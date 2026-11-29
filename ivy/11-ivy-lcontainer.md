@@ -311,7 +311,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 
 ## 3. @if のコンパイル結果：conditionalCreate と conditional
 
-`@if (show) { <p>hi</p> }` は、作成ブロックに `ɵɵconditionalCreate(0, Tpl, 1, 0)`、更新ブロックに `ɵɵconditional(ctx.show ? 0 : -1)` と出力されます。
+`@if (show) { <p>hi</p> }` は、作成ブロックに `ɵɵconditionalCreate(0, Tpl, 2, 0, "p")`（中は p と文字の 2 つなので decls は 2、中身が要素 1 つなので 5 番目にその名前）、更新ブロックに `ɵɵconditional(ctx.show ? 0 : -1)` と出力されます。
 
 📄 `angular/packages/core/src/render3/instructions/control_flow.ts` L74–102 （▶ の行: 88, 97）
 
@@ -579,7 +579,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 229 │ }
 ```
 
-197 行目、配列上の位置は `10 + index`。200〜202 行目、0 番以外なら 1 つ前のビューの `NEXT` を自分に向け、204〜206 行目、途中への挿入なら自分の `NEXT` を後ろのビューに向けて `addToArray`（`splice`）、末尾なら 208〜209 行目で `push` して `NEXT = null`。212 行目で `lView[PARENT] = lContainer`。**埋め込みビューの PARENT はコンテナ**で、ビューではありません。228 行目で `Attached` フラグが立ち、変更検知の対象になります。
+197 行目、配列上の位置は `10 + index`。200〜202 行目、0 番以外なら 1 つ前のビューの `NEXT` を自分に向け、204〜206 行目、途中への挿入なら自分の `NEXT` を後ろのビューに向けて `addToArray`（`splice`）、末尾なら 208〜209 行目で `push` して `NEXT = null`。212 行目で `lView[PARENT] = lContainer`。**埋め込みビューの PARENT はコンテナ**で、ビューではありません。228 行目で `Attached` フラグを立てます。新しく作ったビューは createLView の時点でもう `Attached` なので、この行が効くのは一度外したビューを入れ直すときです。
 
 📄 `angular/packages/core/src/render3/node_manipulation.ts` L764–778 （▶ の行: 768–769, 773, 777）
 
@@ -707,9 +707,9 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 ## ここまでの呼び出し
 
 - 👤 `templateFn(rf & 1, ctx)` — ɵcmp.template（作成ブロック）
-  - `ɵɵconditionalCreate(0, Tpl, 1, 0)` — instructions/control\_flow.ts L74
+  - `ɵɵconditionalCreate(0, Tpl, 2, 0, "p")` — instructions/control\_flow.ts L74
     - `declareNoDirectiveHostTemplate(...)` — instructions/template.ts L200 — *TNode（Container）を作成・取得*
-      - `templateCreate(tNode, lView, tView, 0, Tpl, 1, 0, flags)` — template.ts L55 — *初回: createTView で埋め込み TView*
+      - `templateCreate(tNode, lView, tView, 0, Tpl, 2, 0, flags)` — template.ts L55 — *初回: createTView で埋め込み TView*
         - `createContainerAnchorImpl(...)` — template.ts L344 — *renderer.createComment('container')*
         - `appendChild(tView, lView, comment, tNode)` — node\_manipulation.ts L670
         - `createLContainer(comment, lView, comment, tNode)` — view/container.ts L56 — *10 要素の配列 → lView\[28\]*

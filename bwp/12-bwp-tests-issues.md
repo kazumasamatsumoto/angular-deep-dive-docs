@@ -502,4 +502,5 @@ spec の入力が狭いからです。prerender の重要 CSS の spec は `p` �
 
 ---
 
-← 前: [schematics の CLI：bin/schematics.ts](11-bwp-schematics-cli.md)
+← 前: [schematics の CLI：bin/schematics.ts](11-bwp-schematics-cli.md)  
+次: [ng new の schematic：ng-new と workspace](../sgen/01-sgen-ng-new.md) →

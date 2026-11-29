@@ -4,7 +4,7 @@
 
 これまでの連載で、本家（angular/angular・angular/angular-cli・angular/components）のソースを読んでいる途中で見つけた不具合や食い違いを、シリーズごとに 1 か所に集めたものです。どれも本家には issue も PR も出していません。手元で直したものは、本家の木とは別の複製（`../angular-fix` など）の枝にだけあります。
 
-この一覧は、各章の「このシリーズで見つけたもの」などの節を `npm run build` のたびに集め直して作っています（54 シリーズ）。行番号や確かめ方は各章のとおりで、デモは各章の「サイトで読む」（https://angular-deep-dive-cyan.vercel.app）から動かせます。
+この一覧は、各章の「このシリーズで見つけたもの」などの節を `npm run build` のたびに集め直して作っています（55 シリーズ）。行番号や確かめ方は各章のとおりで、デモは各章の「サイトで読む」（https://angular-deep-dive-cyan.vercel.app）から動かせます。
 
 ## 手元で直したもの（見つけた不具合を手元で直す）
 
@@ -1388,3 +1388,18 @@ refactor-jasmine-vitest は、44129f66a3（2026-09-10）のあと、2026-10-24�
 > **ポイント**
 >
 > 直ったものは 3 つの形に分かれます。22.2.x の枝に cherry-pick されて 22.2.7 に入ったもの（B1 の ssr-dev-server の Host、B15 の `--debug=false`、B14 の karma の schema の説明）、origin/main だけで直って 22.2.x には無いもの（B10 の copy-assets の symlink、#34164）、どちらでも未修正のものです。未修正のものの多くは、2 つの builder の間の名前の確かめ（prerender・app-shell・extract-i18n が `@angular/build:application` を知らない）と、記録しないと見えないログの抜け（karma の spec が無い文、ssr-dev-server の stdout の無視）でした。
+
+## ng new と ng generate の schematic を読む：@schematics/angular の作る側
+
+### [spec と issue を読む：@schematics/angular の作る側を固めているもの](sgen/12-sgen-tests-issues.md) — 6. このシリーズで見つけたもの（食い違いと不具合）
+
+第 1〜11 回の記録で確かめた、説明・schema の約束と実装の食い違い、壊れる入力、不具合です。行は 44129f66a3、「main」は origin/main（1e4b0960d8、2026-11-27）と 22.2.x の枝（v22.2.7）で直っているか、「issue」は gh で探した結果です。種類は、利用者に見える振る舞いが約束と違うものを「不具合」、使われない option やコードの残りなど読み手が誤るものを「食い違い」、できないことを「制限」、文言だけのものを「説明」、空白などを「見た目」、spec の書き方を「spec」にしました。A は第 1〜6 回、B は第 7〜11 回で見つけたものです。
+
+> **🧪 DEMO — 食い違いと不具合を絞る**
+>
+> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sgen-tests-issues)
+
+> [!NOTE]
+> **ポイント**
+>
+> 直ったものの多くは 2026-09〜11 の修正で、main に入ったあと 22.2.x の枝に cherry-pick されて 22.2.7 に入りました（B19〜B26、A16〜A24）。中でも「angular.json の component の既定（`type`・`exportDefault`）を、中から呼ばれた component が受け継ぐ」形が、app-shell（B19）・module（A23）・application（A4）・library（A15）の 4 か所に出ていて、A4 と A15 はまだ直っていません。SchematicTestRunner は angular.json の既定を入れ子の schematic に入れないので、この形は spec では見えず、記録では CLI の `optionTransforms` をまねて再現しました。未修正のもののうち 2 つの不具合（B1・B2）は、browser builder のアプリに app-shell を足す場合で、2025-03 の da6ef626f9 から spec の無いままです。
