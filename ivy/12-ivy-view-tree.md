@@ -237,7 +237,7 @@ angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモ�
 109 │ 
 ```
 
-1 つ目は子コンポーネントです。237〜239 行目、`createComponentLView` はコンポーネントの `LView` を作ってすぐ親の子リストに繋ぎます。234〜235 行目のコメント：**「コンポーネントビューだけが直接ビューの木に入る。埋め込みビューはコンテナ経由でアクセスする」**。2 つ目はコンテナです。108 行目、`templateCreate` は `LContainer` を作って親の子リストに繋ぎます。つまり `CHILD_HEAD` から辿れる子は**コンポーネントビューとコンテナ**の 2 種類で、埋め込みビューはコンテナの 10 番以降に入っていて、この連結リストには直接現れません。
+1 つ目は子コンポーネントです。237〜239 行目、`createComponentLView` はコンポーネントの `LView` を作ってすぐ親の子リストに繋ぎます。234〜235 行目のコメント：**「コンポーネントビューだけが直接ビューの木に入る。埋め込みビューはコンテナ経由でアクセスする」**。2 つ目はコンテナです。108 行目、`templateCreate` は `LContainer` を作って親の子リストに繋ぎます。ほかに、`ViewContainerRef` を初めて注入したときにその場でコンテナを作る `createContainerRef`（view\_container\_ref.ts 709 行目）と、foreign\_component.ts 83 行目も同じように `LContainer` を繋ぎます。つまり `CHILD_HEAD` から辿れる子は**コンポーネントビューとコンテナ**の 2 種類で、埋め込みビューはコンテナの 10 番以降に入っていて、この連結リストには直接現れません。
 
 ## 4. insertView：埋め込みビューの PARENT はコンテナ
 
@@ -588,7 +588,7 @@ angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモ�
 
 **Q. CHILD\_HEAD から辿れるのは何ですか？埋め込みビューも含まれますか？**
 
-含まれません。`addToEndOfViewTree`（construction.ts 320 行目）を呼ぶのは `createComponentLView`（237 行目、コンポーネントビュー）と `templateCreate`（template.ts 108 行目、`LContainer`）の 2 か所だけです。埋め込みビューは `insertView` でコンテナの 10 番以降に入るので、`destroyViewTree`（node\_manipulation.ts 274 行目）のように コンテナに出会ったら `lContainer[CONTAINER_HEADER_OFFSET]` へ下る、という辿り方になります。
+含まれません。`addToEndOfViewTree`（construction.ts 320 行目）を呼ぶのは `createComponentLView`（237 行目、コンポーネントビュー）と `templateCreate`（template.ts 108 行目、`LContainer`）のほか、`ViewContainerRef` を初めて注入したときにコンテナを作る `createContainerRef`（view\_container\_ref.ts 709 行目）と foreign\_component.ts 83 行目の 4 か所で、繋ぐのはどれもコンポーネントビューか `LContainer` です。埋め込みビューは `insertView` でコンテナの 10 番以降に入るので、`destroyViewTree`（node\_manipulation.ts 274 行目）のように コンテナに出会ったら `lContainer[CONTAINER_HEADER_OFFSET]` へ下る、という辿り方になります。
 
 **Q. transplanted view とは何ですか？**
 

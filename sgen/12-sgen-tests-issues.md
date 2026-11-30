@@ -413,4 +413,5 @@ service-worker の `target`（B6、2019 年から）と、tailwind の `package`
 
 ---
 
-← 前: [web-worker・service-worker・ai-config の schematic](11-sgen-workers-ai.md)
+← 前: [web-worker・service-worker・ai-config の schematic](11-sgen-workers-ai.md)  
+次: [standalone への移行の入口：3 つのモードと共通の道具](../migx/01-migx-standalone-modes.md) →
