@@ -285,4 +285,5 @@ ngclass-to-class（9ab611de284 と同じ変更）と output-migration の ID の
 
 ---
 
-← 前: [クエリと output の移行の残り：signal-queries・output・model-output](11-migx-queries-outputs.md)
+← 前: [クエリと output の移行の残り：signal-queries・output・model-output](11-migx-queries-outputs.md)  
+次: [@Component を読む：ComponentDecoratorHandler.analyze](../anx/01-anx-component-analyze.md) →

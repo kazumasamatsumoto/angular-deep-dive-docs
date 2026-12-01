@@ -4,7 +4,7 @@
 
 これまでの連載で、本家（angular/angular・angular/angular-cli・angular/components）のソースを読んでいる途中で見つけた不具合や食い違いを、シリーズごとに 1 か所に集めたものです。どれも本家には issue も PR も出していません。手元で直したものは、本家の木とは別の複製（`../angular-fix` など）の枝にだけあります。
 
-この一覧は、各章の「このシリーズで見つけたもの」などの節を `npm run build` のたびに集め直して作っています（56 シリーズ）。行番号や確かめ方は各章のとおりで、デモは各章の「サイトで読む」（https://angular-deep-dive-cyan.vercel.app）から動かせます。
+この一覧は、各章の「このシリーズで見つけたもの」などの節を `npm run build` のたびに集め直して作っています（57 シリーズ）。行番号や確かめ方は各章のとおりで、デモは各章の「サイトで読む」（https://angular-deep-dive-cyan.vercel.app）から動かせます。
 
 ## 手元で直したもの（見つけた不具合を手元で直す）
 
@@ -1418,3 +1418,19 @@ refactor-jasmine-vitest は、44129f66a3（2026-09-10）のあと、2026-10-24�
 > **ポイント**
 >
 > 第 9・11 回の B11・B12・B20 は同じ形です。移行が「入力・クエリではない」または「宣言だけ移さない」と後から判断したものは、「このファイルのものは全部移した」という import の片付けの数に入らず、隣のものが移ると `Input`・`ViewChild` の import だけが消えます。閉じた issue の修正（#64112・#63541）は宣言の側だけを直していて、import の片付けとログの数は元のままです。
+
+## デコレーターの解析の読み残し：@Component・@Directive・@NgModule・@Injectable の handler を行で埋める
+
+### [spec と issue を読む：handler を固めているもの](anx/12-anx-tests-issues.md) — 5. このシリーズで見つけたもの（食い違いと不具合）
+
+第 1〜11 回の記録で確かめた、通るべきなのに落ちる入力・落ちるべきなのに通る入力・診断にならない例外・コメントと実装の食い違い・使われない行です。行は 8576f161ae4、記録は npm の 22.2.7、「main」は新しい本家（74961c66242）で同じかどうか、「issue」は gh で探した結果です。A は第 1〜6 回、B は第 7〜11 回で見つけたものです。
+
+> **🧪 DEMO — 食い違いと不具合を絞る**
+>
+> 29 件
+>
+> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/anx-tests-issues)
+
+gh の検索では、この表のどの行にも、同じ内容の開いた issue と PR は見つかりませんでした（検索語は「animate.leave legacy animations」「has no selector, please add it」「ModuleWithProviders intersection」「emitDeclarationOnly spread」「relativeContextFilePath」など）。閉じた issue があるのは A6 だけで、#26729（同じイベントの @HostListener を 2 つ書くと 1 つだけ残る）は 2026-01-08 に Not planned で閉じられています。
+
+行を並べると、同じ形が 2 つの側から見つかっています。**手元の名前で比べる**検査は、@Input とクエリの組み合わせ（A8）と @Service の衝突（B9）の 2 か所で、別名の import で誤ります。ほかの検査は `isAngularDecorator` で import 元を見ています。**local のコンパイルで式を文字列で比べる** encapsulation の判定は、変数経由（A2）と別名の import（B15）の 2 つの書き方で、診断なしに Emulated に落ちます。重いものから並べると、診断にならずに emit が例外で止まる B8（`static ɵprov`）、出力が静かに変わる A1・A2・B15、ほかの診断を消す B5（NG2004 の throw）です。

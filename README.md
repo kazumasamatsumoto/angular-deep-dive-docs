@@ -1,6 +1,6 @@
 # Angular Deep Dive
 
-Angular の内側（angular/angular と angular/angular-cli のソース）を、1 ステップずつ読む日本語の連載です。全 80 シリーズ・899 章。
+Angular の内側（angular/angular と angular/angular-cli のソース）を、1 ステップずつ読む日本語の連載です。全 81 シリーズ・911 章。
 
 各章の Markdown は、[サイト](https://angular-deep-dive-cyan.vercel.app) の本番ビルドから `npm run build` で作っています。コードの引用は行番号つきで、▶ の付いた行が本文で読む行です。デモはボタンで動くので、各章の「サイトで読む」から開いてください。
 
@@ -88,6 +88,7 @@ Angular の内側（angular/angular と angular/angular-cli のソース）を�
 78. [webpack の builder の内側：@angular-devkit/build-angular と schematics の CLI](bwp/README.md)（12 章）— browser builder・webpack の設定（common・styles・dev-server）・自前の webpack プラグイン・babel の最適化・dev-server と SSR・prerender と app-shell・webpack の i18n・karma・schematics の CLI・spec と issue
 79. [ng new と ng generate の schematic を読む：@schematics/angular の作る側](sgen/README.md)（12 章）— ng-new と workspace・application とその雛形・library・generate の小さな schematic（directive・pipe・service・guard・interceptor・resolver ほか）・module・server と ssr・app-shell・config と environments・tailwind と vitest-browser・web-worker と service-worker・ai-config・spec と issue
 80. [マイグレーションの読み残し：standalone・制御フロー・inject・signal の移行を行で埋める](migx/README.md)（12 章）— standalone への移行の 3 つの段（変換・NgModule の削除・bootstrap の切り替え）・制御フローの解析と書き換え・inject() への移行の分析と書き換え・signal input の移行の内側・ngClass と ngStyle・クエリと output の移行の残り・spec と issue
+81. [デコレーターの解析の読み残し：@Component・@Directive・@NgModule・@Injectable の handler を行で埋める](anx/README.md)（12 章）— コンポーネントの handler の解析と解決・テンプレートとスタイルの読み込み・@Directive の共通の解析（host・inputs・outputs・クエリ）・関数で書く input と output・NgModule の handler・@Injectable と @Pipe・共通の道具と診断・spec と issue
 
 ## 作り直し方
 
