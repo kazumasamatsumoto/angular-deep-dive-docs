@@ -304,4 +304,5 @@ gh の検索では、この表のどの行にも、同じ内容の開いた issu
 
 ---
 
-← 前: [handler が共有する道具と診断：common/src](11-anx-common-tools.md)
+← 前: [handler が共有する道具と診断：common/src](11-anx-common-tools.md)  
+次: [TemplateTypeCheckerImpl の状態：shim・ファイルの記録・前の結果の引き継ぎ](../tcx/01-tcx-checker-state.md) →

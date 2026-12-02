@@ -4,7 +4,7 @@
 
 これまでの連載で、本家（angular/angular・angular/angular-cli・angular/components）のソースを読んでいる途中で見つけた不具合や食い違いを、シリーズごとに 1 か所に集めたものです。どれも本家には issue も PR も出していません。手元で直したものは、本家の木とは別の複製（`../angular-fix` など）の枝にだけあります。
 
-この一覧は、各章の「このシリーズで見つけたもの」などの節を `npm run build` のたびに集め直して作っています（57 シリーズ）。行番号や確かめ方は各章のとおりで、デモは各章の「サイトで読む」（https://angular-deep-dive-cyan.vercel.app）から動かせます。
+この一覧は、各章の「このシリーズで見つけたもの」などの節を `npm run build` のたびに集め直して作っています（58 シリーズ）。行番号や確かめ方は各章のとおりで、デモは各章の「サイトで読む」（https://angular-deep-dive-cyan.vercel.app）から動かせます。
 
 ## 手元で直したもの（見つけた不具合を手元で直す）
 
@@ -1434,3 +1434,19 @@ refactor-jasmine-vitest は、44129f66a3（2026-09-10）のあと、2026-10-24�
 gh の検索では、この表のどの行にも、同じ内容の開いた issue と PR は見つかりませんでした（検索語は「animate.leave legacy animations」「has no selector, please add it」「ModuleWithProviders intersection」「emitDeclarationOnly spread」「relativeContextFilePath」など）。閉じた issue があるのは A6 だけで、#26729（同じイベントの @HostListener を 2 つ書くと 1 つだけ残る）は 2026-01-08 に Not planned で閉じられています。
 
 行を並べると、同じ形が 2 つの側から見つかっています。**手元の名前で比べる**検査は、@Input とクエリの組み合わせ（A8）と @Service の衝突（B9）の 2 か所で、別名の import で誤ります。ほかの検査は `isAngularDecorator` で import 元を見ています。**local のコンパイルで式を文字列で比べる** encapsulation の判定は、変数経由（A2）と別名の import（B15）の 2 つの書き方で、診断なしに Emulated に落ちます。重いものから並べると、診断にならずに emit が例外で止まる B8（`static ɵprov`）、出力が静かに変わる A1・A2・B15、ほかの診断を消す B5（NG2004 の throw）です。
+
+## テンプレート型チェックの読み残し：TemplateTypeChecker・記号・帯域外の診断・拡張診断を行で埋める
+
+### [spec と issue を読む：TemplateTypeChecker と拡張診断を固めているもの](tcx/12-tcx-tests-issues.md) — 5. このシリーズで見つけたもの（食い違いと不具合）
+
+第 1〜11 回の記録で確かめた、通るべきなのに落ちる入力・落ちるべきなのに通る入力（誤検出・見逃し）・コメントと実装の食い違い・公開物の問題です。行は 8576f161ae4、記録は npm の 22.2.7、「main」は新しい本家（74961c66242）で同じかどうか、「issue」は gh で探した結果です。番号は「章-通し番号」です。
+
+> **🧪 DEMO — 食い違いと不具合を絞る**
+>
+> 41 件
+>
+> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/tcx-tests-issues)
+
+gh の検索（検索語は「was first declared here」「native event called」「next.angular.dev」「NG8116」「keyof typeof」「uninvokedFunctionInTextInterpolation」など）では、「既知」と書いた行のほかに、同じ内容の issue と PR は見つかりませんでした。
+
+行を並べると、同じ形がいくつかの章から見つかっています。**関連情報にテンプレートの offset と .ts のファイルを組ませる**形は、a46292af260 が 2 か所を直したあとも oob.ts:261（5-2）と template\_semantics\_checker.ts:156（11-1）に残っています。**キャッシュの鍵や消す範囲が足りない**形は、invalidateClass がクラスの記号のキャッシュだけを消して同じファイルの別のクラスに古い位置を返す 1-1 と、getPotentialElementTags が option を鍵に入れない 3-1 です。**決まった形だけを調べて、ほかを「問題なし」とする**判定は、typeof の制約（8-1、見逃し）・selector の文字列（11-2、誤検出）・外側の最初の ng-template だけを文脈にする補完（7-1、@for と @if の名前が出ない）で外れます。**文を formatExtendedError に通し忘れる**形は 10-5 と 11-3、**コメントや型が実装から離れた**ものは 2-1・4-1・6-4・8-3・9-1 などです。重いものから並べると、テンプレートの誤りを黙って通す 8-1、正しい書き方に警告を出す 11-2、言語サービスで古い型を返す 1-1、補完の候補が欠ける 7-1、公開物のすべてのエラーのリンクが変わる 5-1 です。
