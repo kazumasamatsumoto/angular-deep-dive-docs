@@ -4,7 +4,7 @@
 
 これまでの連載で、本家（angular/angular・angular/angular-cli・angular/components）のソースを読んでいる途中で見つけた不具合や食い違いを、シリーズごとに 1 か所に集めたものです。どれも本家には issue も PR も出していません。手元で直したものは、本家の木とは別の複製（`../angular-fix` など）の枝にだけあります。
 
-この一覧は、各章の「このシリーズで見つけたもの」などの節を `npm run build` のたびに集め直して作っています（58 シリーズ）。行番号や確かめ方は各章のとおりで、デモは各章の「サイトで読む」（https://angular-deep-dive-cyan.vercel.app）から動かせます。
+この一覧は、各章の「このシリーズで見つけたもの」などの節を `npm run build` のたびに集め直して作っています（59 シリーズ）。行番号や確かめ方は各章のとおりで、デモは各章の「サイトで読む」（https://angular-deep-dive-cyan.vercel.app）から動かせます。
 
 ## 手元で直したもの（見つけた不具合を手元で直す）
 
@@ -1450,3 +1450,17 @@ gh の検索では、この表のどの行にも、同じ内容の開いた issu
 gh の検索（検索語は「was first declared here」「native event called」「next.angular.dev」「NG8116」「keyof typeof」「uninvokedFunctionInTextInterpolation」など）では、「既知」と書いた行のほかに、同じ内容の issue と PR は見つかりませんでした。
 
 行を並べると、同じ形がいくつかの章から見つかっています。**関連情報にテンプレートの offset と .ts のファイルを組ませる**形は、a46292af260 が 2 か所を直したあとも oob.ts:261（5-2）と template\_semantics\_checker.ts:156（11-1）に残っています。**キャッシュの鍵や消す範囲が足りない**形は、invalidateClass がクラスの記号のキャッシュだけを消して同じファイルの別のクラスに古い位置を返す 1-1 と、getPotentialElementTags が option を鍵に入れない 3-1 です。**決まった形だけを調べて、ほかを「問題なし」とする**判定は、typeof の制約（8-1、見逃し）・selector の文字列（11-2、誤検出）・外側の最初の ng-template だけを文脈にする補完（7-1、@for と @if の名前が出ない）で外れます。**文を formatExtendedError に通し忘れる**形は 10-5 と 11-3、**コメントや型が実装から離れた**ものは 2-1・4-1・6-4・8-3・9-1 などです。重いものから並べると、テンプレートの誤りを黙って通す 8-1、正しい書き方に警告を出す 11-2、言語サービスで古い型を返す 1-1、補完の候補が欠ける 7-1、公開物のすべてのエラーのリンクが変わる 5-1 です。
+
+## コードを書き出す側の読み残し：translator・import の管理・JIT 向けの変換を行で埋める
+
+### [spec と issue を読む：translator と JIT 向けの変換を固めているもの](trx/12-trx-tests-issues.md) — 5. このシリーズで見つけたもの（食い違いと不具合）
+
+第 1〜11 回の記録で確かめた、通るべきなのに落ちる入力・落ちるべきなのに通る入力・コメントと実装の食い違い・版の違いです。行は 8576f161ae4、記録は npm の 22.2.7、「main」は新しい本家（74961c66242）で同じかどうかです。番号の A は第 1〜6 回、B は第 7〜11 回の記録から来ています。
+
+> **🧪 DEMO — 食い違いと不具合を絞る**
+>
+> 29 件
+>
+> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/trx-tests-issues)
+
+第 1〜6 回の translator の側では、.d.ts に書けない型を analyze が素通りして emit で例外になる A1 と、typeof の型の import が抜けて壊れた .d.ts になる A2 が重く、どちらもライブラリの利用者に届きます。読む人のいない設定や道（A6 の Context.isStatement、A7 の createThrowStatement、A11 の入れ物）と、spec が直接見ていない訪問者（A13）も目立ちます。行を並べると、同じ形がいくつかの章から見つかっています。別々の変換が同じファイルを触るとき、それぞれが「元のソース」だけを見て判断する形は、i0 の重複（B1）と、jit: true の input の debugName（B7、本家で直った）です。TypeScript の消す判断と食い違う形は、型だけの import を値で参照する B2 です（使い回した import を emit resolver の上書きで残す仕掛けが、import type には効かない）。診断を捨てる・黙って諦める形は、計算されたプロパティ名の入力が消える B3 と、getText() の失敗を握りつぶす B7 です。重いものから並べると、.js が構文の誤りになる B1、JIT のテストで DI が ReferenceError になる B2、入力が黙って消える B3、確かめていない spec の B4 です。

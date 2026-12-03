@@ -370,4 +370,5 @@ shard ごとの、filter に当たって走った件数と、その shard に割
 
 ---
 
-← 前: [拡張診断（2）：null の扱い・構造ディレクティブ・属性・@let とテンプレートの意味の検査](11-tcx-extended-rest.md)
+← 前: [拡張診断（2）：null の扱い・構造ディレクティブ・属性・@let とテンプレートの意味の検査](11-tcx-extended-rest.md)  
+次: [出力 AST を TypeScript に直す（1）：ExpressionTranslatorVisitor と文](../trx/01-trx-translator-statements.md) →
