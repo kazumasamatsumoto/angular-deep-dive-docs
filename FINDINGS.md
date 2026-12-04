@@ -4,7 +4,7 @@
 
 これまでの連載で、本家（angular/angular・angular/angular-cli・angular/components）のソースを読んでいる途中で見つけた不具合や食い違いを、シリーズごとに 1 か所に集めたものです。どれも本家には issue も PR も出していません。手元で直したものは、本家の木とは別の複製（`../angular-fix` など）の枝にだけあります。
 
-この一覧は、各章の「このシリーズで見つけたもの」などの節を `npm run build` のたびに集め直して作っています（59 シリーズ）。行番号や確かめ方は各章のとおりで、デモは各章の「サイトで読む」（https://angular-deep-dive-cyan.vercel.app）から動かせます。
+この一覧は、各章の「このシリーズで見つけたもの」などの節を `npm run build` のたびに集め直して作っています（60 シリーズ）。行番号や確かめ方は各章のとおりで、デモは各章の「サイトで読む」（https://angular-deep-dive-cyan.vercel.app）から動かせます。
 
 ## 手元で直したもの（見つけた不具合を手元で直す）
 
@@ -1464,3 +1464,19 @@ gh の検索（検索語は「was first declared here」「native event called�
 > ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/trx-tests-issues)
 
 第 1〜6 回の translator の側では、.d.ts に書けない型を analyze が素通りして emit で例外になる A1 と、typeof の型の import が抜けて壊れた .d.ts になる A2 が重く、どちらもライブラリの利用者に届きます。読む人のいない設定や道（A6 の Context.isStatement、A7 の createThrowStatement、A11 の入れ物）と、spec が直接見ていない訪問者（A13）も目立ちます。行を並べると、同じ形がいくつかの章から見つかっています。別々の変換が同じファイルを触るとき、それぞれが「元のソース」だけを見て判断する形は、i0 の重複（B1）と、jit: true の input の debugName（B7、本家で直った）です。TypeScript の消す判断と食い違う形は、型だけの import を値で参照する B2 です（使い回した import を emit resolver の上書きで残す仕掛けが、import type には効かない）。診断を捨てる・黙って諦める形は、計算されたプロパティ名の入力が消える B3 と、getText() の失敗を握りつぶす B7 です。重いものから並べると、.js が構文の誤りになる B1、JIT のテストで DI が ReferenceError になる B2、入力が黙って消える B3、確かめていない spec の B4 です。
+
+## テンプレートの命令の読み残し：補間・スタイル・制御フロー・要素の命令を行で埋める
+
+### [spec と issue を読む：命令を固めているもの](inx/12-inx-tests-issues.md) — 5. このシリーズで見つけたもの（食い違いと不具合）
+
+第 1〜11 回の記録で確かめた、不具合・JIT と AOT の食い違い・spec の穴・コメントと実装の食い違いです。行は 8576f161ae4、記録は npm の 22.2.7、「main」は新しい本家（74961c66242）で同じかどうか、「issue」は gh で探した結果です。番号の a は第 1〜6 回、b は第 7〜11 回の記録から来ています。
+
+> **🧪 DEMO — 食い違いと不具合を絞る**
+>
+> 28 件
+>
+> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/inx-tests-issues)
+
+重いものから並べると、作業木で再現と修正を確かめた不具合が 3 つです。**a11**（第 4 回）は、静的な style がある要素で 2 つのディレクティブが同じスタイルをホストで束縛すると、弱い側の値が DOM に書かれるもので、styling.ts の `findStylingValue` の残りの値（residual）の読み方が原因です。**a14**（第 6 回）は、既定の OnPush のコンポーネントで、@for の初回の描画と末尾に足した項目の重複した track の値に NG0955 が出ないもので、list\_reconciliation.ts の後片付けのループが重複を数えないことが原因です。**b8**（第 10 回）は、別名で `name` を公開したホストディレクティブを持つ CVA で、利用者の `name` が自動の名前で上書きされるもので、control.ts:204 の読む名前が原因です。どれも作業木で落ちる it を足し、直すと既存の spec も含めて通りました。
+
+次に、見える害は無いが約束から外れているもの（**b1** の `ɵɵdomElementContainerEnd` の戻り値）、JIT と AOT で答えが違うもの（**b2**・**b3**）、spec が固めていない形（**a3**・**a5**・**a13**・**b12**）、そして古くなったコメント（**a1**・**a7**・**a10**・**b7** など）です。コメントの食い違いは、同じ形が何度も出ました。命令やフラグが後から入れ替わり（stylingApply の削除、firstUpdatePass の追加、\[field\] から \[formField\] への改名）、文書だけが前のまま残った形です。

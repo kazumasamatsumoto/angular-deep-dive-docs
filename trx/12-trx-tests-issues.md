@@ -316,4 +316,5 @@ Executed 3 out of 3 tests: 3 tests pass.
 
 ---
 
-← 前: [signal の input・model・output・query を JIT で動かす変換](11-trx-jit-initializer.md)
+← 前: [signal の input・model・output・query を JIT で動かす変換](11-trx-jit-initializer.md)  
+次: [{{ }} の命令：textInterpolate と interpolation1〜8](../inx/01-inx-interpolation.md) →

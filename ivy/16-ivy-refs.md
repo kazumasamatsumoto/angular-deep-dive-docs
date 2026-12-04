@@ -530,7 +530,7 @@ inject した場所のビューから、挿入先の木をルートまでです�
 
 **Q. detach() したビューは本当に何もされなくなりますか？**
 
-`detach()`（view\_ref.ts 222 行目）は `_lView[FLAGS]` の `Attached` ビットを落とすだけです。変更検知の走査（`detectChangesInView`）は `Attached` の無いビューを refresh しませんが、`viewRef.detectChanges()` を直接呼べば 314 行目で検査されます。`markForCheck()` も `markAncestorsForTraversal` （view\_utils.ts）が `Attached` でない親で止まるので、detach されたビューの上には伝わりません。
+`detach()`（view\_ref.ts 222 行目）は `_lView[FLAGS]` の `Attached` ビットを落とすだけです。変更検知の走査（`detectChangesInView`）は `Attached` の無いビューを refresh しませんが、`viewRef.detectChanges()` を直接呼べば 314 行目で検査されます。一方 `markForCheck()` が呼ぶ `markViewDirty`（mark\_view\_dirty.ts）は `Attached` を見ずに根まで登って `Dirty` を立てるので、detach されたビューの上にも伝わります（伝わっても、detach されたビュー自身は走査で飛ばされます）。`Attached` でない親で止まるのは、signal の更新などが使う `markAncestorsForTraversal`（view\_utils.ts）のほうです。
 
 **Q. ComponentRef.setInput() はテンプレートの \[input\] 束縛と同じですか？**
 
