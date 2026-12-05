@@ -1,6 +1,6 @@
 # Angular Deep Dive
 
-Angular の内側（angular/angular と angular/angular-cli のソース）を、1 ステップずつ読む日本語の連載です。全 84 シリーズ・947 章。
+Angular の内側（angular/angular と angular/angular-cli のソース）を、1 ステップずつ読む日本語の連載です。全 85 シリーズ・959 章。
 
 解説はこのリポジトリの Markdown で読めます。コードの引用は行番号つきで、▶ の付いた行が本文で読む行です。動画のある章には、章の頭とシリーズの目次に「▶ 動画で見る」のリンクがあります（YouTube）。ボタンで動かすデモは、Markdown では説明だけを載せています。
 
@@ -92,6 +92,7 @@ Angular の内側（angular/angular と angular/angular-cli のソース）を�
 82. [テンプレート型チェックの読み残し：TemplateTypeChecker・記号・帯域外の診断・拡張診断を行で埋める](tcx/README.md)（12 章）— TemplateTypeCheckerImpl の状態と shim・診断の集め方と非推奨の提案・スコープと import の候補・テンプレートの記号・帯域外（OOB）の診断・TypeCheckContext と TCB の書き出し先・補完・TCB の小道具・設定の API・拡張診断（2 章）・spec と issue
 83. [コードを書き出す側の読み残し：translator・import の管理・JIT 向けの変換を行で埋める](trx/README.md)（12 章）— 出力 AST を TypeScript に直す ExpressionTranslatorVisitor（文と式・演算子と関数）・AstFactory の約束と TypeScript 版・型の翻訳と TypeEmitter・ImportManager と import の使い回し・Ivy の変換の残り・signal の debugName の自動付与・JIT 向けのデコレーターの書き下し・signal の入力と query の JIT 変換・spec と issue
 84. [テンプレートの命令の読み残し：補間・スタイル・制御フロー・要素の命令を行で埋める](inx/README.md)（12 章）— 補間の命令（textInterpolate と interpolate）・値の補間・スタイルとクラスの命令・@if と @switch の命令・@for の命令と差分・要素とコンテナとテンプレートの命令・要素の検証と DOM のプロパティ・shared.ts と描画の入口・control の命令・リスナーとそのほかの小さな命令・spec と issue
+85. [API ドキュメントの抽出：ngtsc/docs と angular.dev の api-gen を行で読む](apid/README.md)（12 章）— getApiDocumentation と DocsExtractor・DocEntry の型と JSDoc・クラスのメンバー・ディレクティブとパイプ・関数と initializer API・定数と enum とデコレーター・Bazel の抽出ルール・コード例の差し込み・マニフェスト・描画の流れ・変換・spec と issue
 
 ## 作り直し方
 

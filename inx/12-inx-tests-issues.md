@@ -281,4 +281,5 @@ a11（styling.ts の findStylingValue の residual）、a14（list\_reconciliati
 
 ---
 
-← 前: [リスナーと小さな命令：listener・twoWay・arrowFunction・attachSourceLocations](11-inx-listener-misc.md)
+← 前: [リスナーと小さな命令：listener・twoWay・arrowFunction・attachSourceLocations](11-inx-listener-misc.md)  
+次: [getApiDocumentation と DocsExtractor：入口のファイルから DocEntry の配列まで](../apid/01-apid-extractor.md) →
