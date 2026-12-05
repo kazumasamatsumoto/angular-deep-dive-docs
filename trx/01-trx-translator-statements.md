@@ -4,7 +4,7 @@
 
 > translator/src/translator.ts の前半：TranslatorOptions と Context、ExpressionTranslatorVisitor の作り、変数・関数の宣言・式文・return・if の文の直し方、名前の読み出しと関数の呼び出し、安全なアクセス（?.）の判定、ソースマップの範囲の付け方。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/trx-translator-statements)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -374,7 +374,7 @@ angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモ�
 >
 > 比べるための 1 本（ts.factory の普通のプロパティアクセスで a?.b に .c をつないだもの）：`(a?.b).c()`
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/trx-translator-statements)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 「pure の呼び出し」では、コメントが文ではなく呼び出しの節に付きます（`/*@__PURE__*/ init();`）。Closure の設定では `/** @pureOrBreakMyCode */` です。
 - 「1 行・複数行・JSDoc のコメント」では、改行を含む 1 行コメントが 2 つの `//` に割れ、JSDoc は複数行コメントとして付きます。

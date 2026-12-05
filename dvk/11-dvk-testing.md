@@ -4,7 +4,7 @@
 
 > schematics/testing/\*・tools/node-modules-test-engine-host.ts・architect/testing/\*：schematic を手元で走らせる SchematicTestRunner（sink も post task も無い）、本番との違い、builder を試す TestingArchitectHost、テンプレートを写した一時フォルダの TestProjectHost。
 
-angular/angular-cli · 読了 約 11 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/dvk-testing)
+angular/angular-cli · 読了 約 11 分 · 中核
 
 ---
 
@@ -517,7 +517,7 @@ angular/angular-cli · 読了 約 11 分 · 中核 · [サイトで読む（デ�
 >
 > ボタンを押すと記録が出ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/dvk-testing)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（runSchematic と TestingArchitectHost）
 

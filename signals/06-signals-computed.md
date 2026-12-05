@@ -4,7 +4,7 @@
 
 > COMPUTED\_NODE の producerMustRecompute と producerRecomputeValue を 1 行ずつ読む。初回は UNSET、計算中は COMPUTING にして自分を読んだら「Detected cycle in computations.」（コード無しの Error）、例外は ERRORED としてキャッシュして次に読んだ人にも投げる、新しい値が equal なら version を進めない（下流の再計算が止まる）。読まれない computed は計算されないことをデモで確かめる。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/signals-computed)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -323,7 +323,7 @@ angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモ�
 >
 > `lazy = computed(() => lazySrc() * 2)`。「計算回数」は computation が呼ばれた累計です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/signals-computed)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 開いた直後は 0 回です（63〜68 行目は計算しない）。「lazy() を読む」で 1 回、もう一度押しても 1 回のまま（第 5 回の近道か poll で最新と判定）。「lazySrc を +1」しても増えず、その後に読んだときに初めて 2 回になります。
 
@@ -331,7 +331,7 @@ angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモ�
 >
 > `boom = computed(() => { const v = boomSrc(); if (v < 0) throw new Error(...); return v * 10; })`。boomSrc の初期値は -1。例外は `try/catch` で捕まえて表示しています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/signals-computed)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 1 回目の「2 回読む」で計算回数は 1、2 回とも同じ Error オブジェクト（`true`）です。もう一度押しても 1 のまま。「boomSrc を 5 に」してから読むと 2 回目の計算が走って `50`。-1 に戻して読むと 3 回目の計算で、新しい Error が保存されます。
 
@@ -339,7 +339,7 @@ angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモ�
 >
 > `self = computed(() => self() + 1)`。このサイトの本番ビルドでは `ngDevMode` が偽なので、136 行目のとおりメッセージは空文字になります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/signals-computed)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 計算回数は 1。5 節のとおり、内側の `self()` は 133 行目で止まるので計算関数は 2 回目を呼ばれず、2 回目の読み込みは 6 節のキャッシュです。
 

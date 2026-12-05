@@ -4,7 +4,7 @@
 
 > schema.json の既定（include は \*\*/\*.spec.ts と \*\*/\*.test.ts、splitting は true）が architect で足されてから、options.ts の normalizeOptions が reporters・browsers・quiet・setupFiles・runnerConfig を正規化し、preserveSymlinks を build の target から継ぐ（dc27e17fc2 → 4187e5e277 → 6c6bb21485、#34162 の watcher の 4 本）。dependency-checker.ts と createProjectResolver（0010b922f8）が jsdom などを確かめ、--list-tests はその後で一覧だけを出す。test-discovery.ts の findTests が glob とパスを分け（exclude は glob にだけ効く）、getTestEntrypoints が entry の名前を付ける（-2 の重なり、128 文字の短縮と SHA-256 から xxhash への変更 cda8830710）。#34089（--include でも全部をコンパイル、origin/main の 5e05373507）と #34335（見つけた順、01afbf418c）も、本物の ng test の 10 通りの記録で確かめる。
 
-angular/angular-cli · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/vit-discovery)
+angular/angular-cli · 読了 約 12 分 · 中核
 
 ---
 
@@ -687,7 +687,7 @@ $ git show 01afbf418c -- packages/angular/build/src/builders/unit-test/test-disc
 >
 > include を書かない
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/vit-discovery)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読めることを並べます。
 

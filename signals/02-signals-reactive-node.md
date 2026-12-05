@@ -4,7 +4,7 @@
 
 > REACTIVE\_NODE プロトタイプの全フィールド（version / lastCleanEpoch / dirty / producers / consumers / kind / consumerAllowSignalWrites など）を 1 つずつ読み、createSignal が getter 関数に \[SIGNAL\] でノードを付ける行、SIGNAL\_NODE が REACTIVE\_NODE を展開したコピーで、各ノードはそれを Object.create でプロトタイプにすること（IIFE と tree-shaking）、isSignal の判定、core の signal() が primitives の createSignal を包む行を追う。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/signals-reactive-node)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -403,7 +403,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > 最初は `hasOwn(node, 'version')` が `false` で、version はプロトタイプの 0 が見えています。1 回 update すると `signalValueChanged` の `node.version++`（[第 1 回](01-signals.md) 4 節）で自分のプロパティができ、`true` になります。「set(同じ値)」では version は増えません（[第 4 回](04-signals-set.md)）。`debugName` は開発サーバーでは `'count'`、本番ビルド（このサイトの公開版）では `undefined` です（6 節 84 行目）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/signals-reactive-node)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

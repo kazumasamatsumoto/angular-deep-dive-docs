@@ -4,7 +4,7 @@
 
 > render/api.ts・api\_flags.ts、i18n/tokens.ts・locale\_data\_api.ts、animation/utils.ts の未読の行：Renderer2 の各メソッドの約束（namespace・flags・listen の戻り値）、RendererStyleFlags2 の Important が camelCase で効かないこと、DEFAULT\_CURRENCY\_CODE・TRANSLATIONS の例のコード、animate.enter の検査。章の中で inject した本物の Renderer2 で確かめる。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/crh-renderer)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -500,7 +500,7 @@ L132〜136 のコメント（[ロケールのデータの章](../loc/12-loc-loca
 >
 > 押すと、この章のコンポーネントが `inject(Renderer2)` で受け取った renderer のメソッドを呼んで、結果を表にします。作った要素は下の作業場所か、document に付けない要素の上で試し、最後に取り除きます。`listen` で付けた物は返った関数で外します。5 はこの章のテンプレートの 4 つの `span` に `'red !important'` を束縛し、変更検知のあと `style` を読んで、束縛を外します。6 の下の表は、Node（domino の上の JIT、開発モードと本番）で `bootstrapModule` と animate.enter を動かした記録の再生です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/crh-renderer)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

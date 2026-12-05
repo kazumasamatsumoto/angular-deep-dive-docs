@@ -4,7 +4,7 @@
 
 > cd-analyzer（analyzer.ts・highlighting.ts・data-stream.ts）が、テンプレートが実行されたコンポーネントを数えて光らせ、パネルの木に回数を流す仕組み（07605ba793b）と、performance-track.ts が performance.measure で Chrome の Performance パネルに段を出す仕組み、core の enableProfiling（console.timeStamp）と Performance パネルからのリンク（95f56d33fe6）。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-cd-analyzer)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -647,7 +647,7 @@ Performance パネルに Angular の段を出すものは、もう 1 つあり�
 >
 > 「記録を再生する」を押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-cd-analyzer)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることです。
 

@@ -4,7 +4,7 @@
 
 > migrations/signal-migration/src の input\_detection・inheritance\_graph・flow\_analysis・template\_reference\_visitor・convert-input：@Input を .ts のデコレーターと .d.ts のメタデータから見つける 2 つの道、継承の地図、型の絞り込みを守るための流れの解析の残り（届かない行で止まる）、テンプレートのどの式を見るか（@defer の hydrate when を見ない）、input() の呼び出しを組み立てる convertToSignalInput と、宣言だけを移さない 43〜50 行目。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/migx-signal-input-internals)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -904,7 +904,7 @@ transform の戻り値の型が宣言の型に代入できなければ（231〜2
 >
 > 書き換え後の .ts の型検査（本物の @angular/core 22.2.7、strict。テンプレートは検査しない）: 0 件。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/migx-signal-input-internals)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 | 入力の使い方 | --insert-todos | --best-effort-mode | 行 |
 | --- | --- | --- | --- |

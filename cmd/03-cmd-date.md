@@ -4,7 +4,7 @@
 
 > pipes/date\_pipe.ts と i18n/format\_date.ts の未読の行：書式の記号の表の 1 行ずつを本物の formatDate で通す（W・aaaa・B/b・ZZZZ の 10 行が en-US の出力と違う）、Format examples と Usage example、timezone と value の受け付ける形、ISO 週の年と w の無い Y。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cmd-date)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -115,7 +115,7 @@ angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモ�
 >
 > ⍽ は U+202F（幅の狭い改行しない空白）、␣ は U+00A0（改行しない空白）を目に見えるようにした印です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmd-date)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 違った 10 行を、実装の側から読みます。
 
@@ -547,7 +547,7 @@ angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモ�
 
 > **🧪 DEMO — 190〜195 行目の例をテンプレートに書く**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmd-date)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 5 つとも文字としては合いますが、`medium` と `shortTime` の `PM` の前は U+202F です（≈ の 2 行）。CLDR 42 から en の時刻の書式が `h:mm a` になったためで、テストで `toBe('9:43 PM')` と書くと落ちます。
 
@@ -639,7 +639,7 @@ angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモ�
 >
 > 上の「全部を本物で通す」を押すと、このページの列が埋まります。記録は TZ=UTC の Node なので、端末の時刻に戻る行はこのページ（あなたの端末）と記録で違って見えます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmd-date)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 1. **timezone はオフセット以外も読む**
 
@@ -658,7 +658,7 @@ angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモ�
 
 > **🧪 DEMO — 年の境目の週**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmd-date)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ISO 8601 の週は月曜に始まり、1 月 4 日を含む週が第 1 週です。2014-12-29（月）は 2015 年の W01、2016-01-03（日）は 2015 年の W53 です。126〜129 行目の `Y` はこの「週の年」で、`y` の暦の年とは年末年始の数日だけ違います。
 

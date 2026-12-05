@@ -4,7 +4,7 @@
 
 > animations/src/animation\_metadata.ts の前半の未読の行：AnimationMetadataType、trigger と state と style と animate の説明と例、timings の文字列の形、AUTO\_STYLE と「\*」。説明に書かれた約束を本物で確かめる。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/anm-trigger-state)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -699,7 +699,7 @@ DEMO の「@.disabled」で、説明文のそれぞれを確かめました。`[
 >
 > ボタンは、記録のスクリプトがシナリオごとにページを読み直して取った結果を再生します（開発モードと本番相当の 2 回）。「説明と違う」の行は左に印を付けます。2 つのモードで結果が違う行は、本番の欄に値を出します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/anm-trigger-state)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（trigger を書いてから要素が動くまで）
 

@@ -4,7 +4,7 @@
 
 > ng\_module/src/handler.ts の resolve・compilePartial・compileLocal と module\_with\_providers.ts：スコープの診断と NG2005、ɵinj に書く imports を組ごとに選ぶ規則、selector の無い宣言（NG2004）、partial と local の ɵmod・ɵinj の違い、ModuleWithProviders の型の読み取り、emitDeclarationOnly の .d.ts。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/anx-ngmodule-resolve)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -690,7 +690,7 @@ local では resolve の答えを受け取りません（984 行目の引数に�
 >
 > コンパイラの option（既定に足したもの）: `{"compilationMode":"full"}`
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/anx-ngmodule-resolve)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 「3 つの mode」：full の ɵmod は `ɵɵdefineNgModule({ type })` だけで、宣言の列は `ɵɵsetNgModuleScope` の文に出ます。partial は `ɵɵngDeclareNgModule` の中に、local は `ɵinj` の imports に `[Lib.forRoot(), A, Lib]`（書いた式をつなげたもの）が出ます。
 - full と partial の ɵinj の imports は `[Lib.forRoot(), Lib]` で同じです。後ろの `Lib` は exports から来ています。

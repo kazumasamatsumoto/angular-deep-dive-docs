@@ -4,7 +4,7 @@
 
 > execute → initialize → serveWithVite。ビルド結果をディスクに書かず、メモリから配信する仕組み。ポート確認やホスト警告もここで出ている。
 
-angular/angular-cli · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/boot-dev-server)
+angular/angular-cli · 読了 約 12 分 · 中核 · [▶ 動画で見る](https://youtu.be/f-gl0ZCMze0)
 
 ---
 

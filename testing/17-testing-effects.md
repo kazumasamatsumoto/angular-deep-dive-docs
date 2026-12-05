@@ -4,7 +4,7 @@
 
 > root effect と view effect が、テストの TestBed.tick()・fixture.detectChanges()・await fixture.whenStable() からどこで流れるか（zoneless ではどれも appRef.tick の synchronizeOnce で root → view の順、zone の detectChanges だけは自分で root effect を flush する）。TestBed.runInInjectionContext で作る effect が必ず root effect になる理由。core/test/test\_bed\_effect\_spec.ts の 5 本の it が確かめていることと、render3/reactivity\_spec.ts が別のターゲットにあること。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/testing-effects)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -287,7 +287,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > 「set だけ」では、set の直後の行で回数が増えていません。effect の行はそのあと、スケジューラが予約した tick の中で（root → view の順に）出ます。テストの `await whenStable()` が待っているのはこの tick です。「set → すぐ appRef.tick()」では、`tick()` から戻った直後の行で、もう両方の回数が増えています。テストの `TestBed.tick()` は、これを `includeAllTestViews` 付きで呼んでいるだけです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/testing-effects)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. root effect だけのテスト
 

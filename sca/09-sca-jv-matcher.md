@@ -4,7 +4,7 @@
 
 > refactor/jasmine-vitest/transformers/jasmine-matcher.ts・jasmine-misc.ts：toBeTrue・toHaveBeenCalledOnceWith・jasmine.any・objectContaining などの対応、clock・pending・fail ほかの扱い。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sca-jv-matcher)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -1211,7 +1211,7 @@ angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デ�
 >
 > it を選ぶと、元の Jasmine の書き方と、選んだ版の変換器の出力、各版の Vitest の結果を見られます。下線の付いたボタンは Jasmine と結果が違った it です。「ng test の型のエラー」は 22.3.0（main と同じ中身）で変換して `ng test` したときに、その it の中で出たものです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sca-jv-matcher)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 7. テストと直し方
 

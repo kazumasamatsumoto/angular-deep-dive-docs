@@ -4,7 +4,7 @@
 
 > control\_flow.ts の後半と list\_reconciliation.ts：ɵɵrepeaterCreate が LView に置く 3 つと track の関数（ɵɵrepeaterTrackByIndex・ByIdentity）、LiveCollectionLContainerImpl と $index・$count の付け直し、ɵɵrepeater の NG0956 の判定と @empty、reconcile の遅い道と後片付け、後片付けの道が重複を数えないために OnPush では NG0955 が出ない場合。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/inx-repeater)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -656,7 +656,7 @@ NG0955 は、`recordDuplicateKeys`（75〜83 行目）が集めた「キー → 
 >
 > 手元の記録のスクリプト rec-ch6.mjs は、6 つの組のコンポーネントを dev ビルドし、`ɵɵrepeater`・`reconcile`・遅い道の関数に加えて、最初の `reconcile` の呼び出しのときに `LiveCollectionLContainerImpl` の prototype の `attach`・`detach`・`create`・`destroy`・`updateValue`・`updateIndexes` と親の `swap`・`move` を包みました。`console.warn` も包んで、警告が出た位置に並べています。ビューには作られた順に「ビュー#番号」を付けました。OnPush の組だけは v22 の既定のまま（ほかは値を変えずに検査する場面のために Eager）です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/inx-repeater)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 「先頭と末尾を入れ替え」は `swap(0, 4)` 1 回（中で detach 2・attach 2）で、作り直しはありません。
 - 「track $index」で先頭に足すと、ビューは動かずに `updateValue` で中身が 1 つずつずれ、最後に 1 つ作られます。キーが番号なので、どの行も「同じキーの別の値」になります。

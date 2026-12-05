@@ -4,7 +4,7 @@
 
 > setScopeOnDeclaredComponents が declarations の各コンポーネントに directiveDefs / pipeDefs / schemas を書き込む。transitiveScopesFor → DepsTracker.getNgModuleScope の computeNgModuleScope が imports / declarations / exports を集める手順、ownerNgModule、verifySemanticsOfNgModuleDef が検出する重複宣言と standalone 混入。JIT が実際に動く場所。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-jit-scope)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -509,7 +509,7 @@ exports のループは[前章](05-ngmodule-exports.md)で読みました。NgMo
 >
 > SharedModule（declarations: X, Y, ShoutPipe / exports: X, ShoutPipe）を使う AppModule を 5 パターン用意しました。`computeNgModuleScope(AppModule)` が imports → declarations → exports の順に何を Set に足し、どこで poisoned になるかをログにします。行番号は deps\_tracker.ts。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-jit-scope)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 7. registerNgModule と ownerNgModule：JIT では使われない側
 

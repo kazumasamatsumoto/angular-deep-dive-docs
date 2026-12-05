@@ -4,7 +4,7 @@
 
 > ViewContainerRef を読む。LContainer もまた先頭に固定の枠を持つ配列で、insert はすでに刺さっているビューを黙って外してから挿す。
 
-angular/angular · 読了 約 9 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/view-container)
+angular/angular · 読了 約 9 分 · 中核
 
 ---
 
@@ -138,7 +138,7 @@ angular/angular · 読了 約 9 分 · 中核 · [サイトで読む（デモが
 >
 > どれだけ動かしても、ビューの合計は増えません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/view-container)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 4. ここから何が見えるか
 

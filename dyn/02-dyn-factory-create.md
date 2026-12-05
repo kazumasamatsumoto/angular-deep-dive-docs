@@ -4,7 +4,7 @@
 
 > ComponentFactory.create が signal の読み取りを外し、注入器と環境を決め、TracingService があれば componentCreate で包んで（c19066c741a）createComponentRef に進むまで。ChainedInjector が要素の側に渡す「要素だけを調べて」という印と、それがつながった ChainedInjector の中で効く条件、環境の注入器を親に持つ Injector.create を elementInjector に渡すと environmentInjector の上書きが効かないこと、RendererFactory2 が取れないときの NG0407。ホストの要素を探すか作るか、ViewContainerRef だけが差し込む場所の名前空間を渡す修正（2ab5ff56ded、22.1 系列には 9a8e4826b9d で v22.1.4 から）。ページの上で注入器の組み合わせと selector ごとのタグ名・名前空間の表を作る。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/dyn-factory-create)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -243,7 +243,7 @@ spec は 2 本です。1 本目は環境の注入器だけを渡します。
 >
 > `DFC_ONLY` はアプリの根に無いトークン、`DFC_ROOTED` は `providedIn: 'root'` で `'root（providedIn）'` を返すトークンです。この章のコンポーネントは `providers` で `DFC_ONLY` だけを持っています。ボタンを押すと、組み合わせごとに `createComponent(DfcProbe, { environmentInjector, elementInjector, hostElement })` で作り、2 つを `inject` した値を読んで、すぐ `destroy` します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/dyn-factory-create)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 1. **「なし」と「Injector.create（parent なし）」：環境の注入器の上書きが効く**
 
@@ -414,7 +414,7 @@ v22.1.4
 >
 > 上の 7 行は関数の `createComponent` で `hostElement` を渡さずに作り、上の枠に置いてから読みます。下の行は、下の SVG の中の 2 か所（`<ng-container #svgVcr>` と、`<foreignObject>` の中の `<div #foVcr>`）の ViewContainerRef から作ります。読んだらすぐ `destroy` します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/dyn-factory-create)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 1. **selector から属性と class も付く**
 

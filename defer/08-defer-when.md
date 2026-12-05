@@ -4,7 +4,7 @@
 
 > ɵɵdeferWhen が、update pass のたびに bindingUpdated で値の変化を確かめ、偽で未描画なら placeholder を、真に変わったときだけ triggerDeferBlock を呼ぶ行。いちど本体を出したあとに偽へ戻っても戻らない理由と、signal を読む when 式が変更検知とどうつながるか、OnPush の中でふつうのフィールドを読む when。
 
-angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/defer-when)
+angular/angular · 読了 約 11 分 · 中核
 
 ---
 
@@ -173,7 +173,7 @@ defer\_spec.ts の describe `with OnPush` の 4 件目です。`MyCmp` は `chan
 >
 > 試し方：A で true → false → true と押すと、最初の true で Complete になり、そのあと false にしても Complete のままです（3 節）。A の呼び出し回数は、この章の view が更新されるたびに増えます（表を足すこと自体も signal の更新なので、1 回の操作で数回増えます）。B は「1 秒後に ready = true」のあと 1 秒待ち、「親のボタン」を押しても Placeholder のままで、B の呼び出し回数も増えません。OnPush の子に印が付かないからです。「子に markForCheck()」を押すと、子の update pass が走って when が真を見て、Complete になります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/defer-when)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

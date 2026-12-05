@@ -4,7 +4,7 @@
 
 > ng add がパッケージのバージョンを決めてインストールし、そのパッケージの ng-add schematic を走らせる行。ng update が package.json と registry を比べて更新の組（packageGroup）を決め、インストールの後に migration-collection.json の migrations をバージョンの範囲で選んで走らせる行。@schematics/angular の migrations の例。package.json の書き換えは Tree を通さず直接書き、インストールに失敗したら戻すこと、ng add --dry-run はインストールしないこと。
 
-angular/angular-cli · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cli-add-update)
+angular/angular-cli · 読了 約 14 分 · 発展
 
 ---
 
@@ -949,7 +949,7 @@ packageGroup は各パッケージの package.json に書かれています。
 >
 > 上の `migration-collection.json` の 5 件の `version`・`optional`・`recommended` を章の .ts に手で写し、126〜145 行目の選び方を自作の関数で再現しました。semver の比較は `1.2.3` と `1.2.3-rc.0` の形だけを扱う単純な実装で、それ以外の範囲の書式（`^` や `||` など）は扱いません。版を 1 つしか書かない `22` や `22.1` は `coerceVersionNumber` と同じく補います。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cli-add-update)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 9. migration を走らせる：必須は順に、任意は選ばせる
 

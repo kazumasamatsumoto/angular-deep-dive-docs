@@ -4,7 +4,7 @@
 
 > expression\_parser/lexer.ts が式を Token（識別子・キーワード・演算子・文字列・数値）に分け、parser.ts の \_ParseAST が優先順位ごとの関数（parsePipe → parseExpression → parseConditional → … → parsePrimary）で再帰下降する手順。パイプが一番弱い演算子である理由、?. の SafePropertyRead / SafeKeyedRead / SafeCall、テンプレートで使えない構文（代入の制限、new など）をどこで弾くか、エラーからの回復。
 
-angular/angular · 読了 約 15 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/compiler-expression-parser)
+angular/angular · 読了 約 15 分 · 発展
 
 ---
 
@@ -1148,7 +1148,7 @@ v22 の式パーサは矢印関数を読めます（`items.filter(i => i.on)`）
 >
 > 「解析」を押すと `@angular/compiler`（インストール版 22.2.6）を読み込み、`new Lexer().tokenize()` の結果と、`new Parser(new Lexer())` の `parseBinding` または `parseAction` が返す木を表示します。読み込みはボタンを押したときだけです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/compiler-expression-parser)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 `binding: a?.b | p:1` では根が `BindingPipe`、`exp` の下に `SafePropertyRead` が来ます（3 節の図）。`binding: a = 1` は 1299 行目のエラーと `EmptyExpr`、`action: a = 1; b()` は `Chain` の下に `Binary('=')` と `Call` が並びます。`(a.) + 1` はエラーが 2 つ出ても、`Binary('+')` の木が最後まで返ることを見てください（7 節）。
 

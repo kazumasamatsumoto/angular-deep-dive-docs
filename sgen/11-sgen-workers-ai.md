@@ -4,7 +4,7 @@
 
 > web-worker/index.ts・service-worker/index.ts・ai-config/index.ts：worker のファイルと共有の tsconfig と隣のファイルへのコード、NgModule の ServiceWorkerModule と使われない target の option、AI のツールごとの指示のファイルと MCP サーバーの設定。
 
-angular/angular-cli · 読了 約 11 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sgen-workers-ai)
+angular/angular-cli · 読了 約 11 分 · 中核
 
 ---
 
@@ -771,7 +771,7 @@ Markdown は、既にあれば 134〜144 行目で警告して作りません（
 >
 > `web-worker` を option `{"project":"demo","name":"app","path":"src/app"}` で走らせた記録（22.2.7）。作られたファイル 2・書き換えられたファイル 2・予約された task 0。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sgen-workers-ai)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読めることです。
 

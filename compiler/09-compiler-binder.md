@@ -4,7 +4,7 @@
 
 > t2\_binder.ts の R3TargetBinder.bind が、テンプレートの各要素について directive\_matching.ts の SelectorMatcher でセレクタを照合し、どのディレクティブ・コンポーネントが付くかを決める手順。CssSelector の分解、:not() の扱い、#ref がどこを指すか、テンプレート変数のスコープ（Scope）、パイプ名の収集（usedPipes）、BoundTarget が後段（依存の絞り込み・型検査）に渡す情報。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/compiler-binder)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -1043,7 +1043,7 @@ angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモ�
 >
 > 左に 1 行 1 セレクタ、右に要素を書きます。ボタンを押すと `@angular/compiler`（22.2.6）を読み込み、1 節と同じく `addSelectables(CssSelector.parse(sel), sel)` で登録し、要素は `parseTemplate` → `createCssSelectorFromNode` → `match` の順に通します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/compiler-binder)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 既定の入力では、`.a:not(.b)` は `class="a b"` のボタンに一致せず（5 節の 462〜465 行目）、`class="a"` のボタンにだけ一致します。`button:hover` の解析結果は `element: "hover"` で、`<hover>` に一致します（2 節の警告）。`<ng-template [ngIf]="x">` の CssSelector は `ng-template[ngIf]` で、値が空です（4 節の 213〜215 行目）。
 
@@ -1051,7 +1051,7 @@ angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモ�
 >
 > 左は「名前 | セレクタ | component か directive | exportAs | input 名（カンマ区切り）」の 1 行 1 ディレクティブ。本物の ngtsc はクラスの解析結果からこのメタデータ（`DirectiveMeta`）を作りますが、ここでは手で作って `new R3TargetBinder(matcher).bind({ template })` を呼びます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/compiler-binder)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 既定の入力では、`<button mat-button>` に `OtherButton`・`MatButton`・`Tooltip` の 3 つが付き、bind はエラーを出しません（8 節）。`#b` は一致した中で最初のコンポーネント（937 行目の `find`）、`#t="tip"` は `Tooltip`、`#x="nope"` は `null` です。`color` は `MatButton` の input なのでそちらへ、`mat-button` 属性はどの input でもないので要素そのものへ行きます（966〜967 行目）。
 

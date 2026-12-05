@@ -4,7 +4,7 @@
 
 > transform/src の trait.ts・compilation.ts・api.ts・declaration.ts・transform.ts と imports/src/default.ts の未引用の部分：trait の 4 つの状態がそれぞれ持つ欄、TraitCompiler の handler 表と getAnalyzedRecords（差分ビルドへの引き継ぎ）・runAdditionalChecks（拡張診断と意味の検査を handler に回す）、IvyTransformationVisitor と transformIvySourceFile の受け渡し、default import を残す記録係（DefaultImportTracker）、ES5 向けの $localize の書き下しの設定が ConstantPool の文にしか渡らないこと、Closure の @fileoverview の付け替え。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/trx-ivy-transform-rest)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -691,7 +691,7 @@ transform パッケージが外に出すのは、ngtsc の core が並べる 3 �
 >
 > Pending → Analyzed → Resolved と進み、compile が ɵfac・ɵcmp を返す。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/trx-ivy-transform-rest)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 📄 `記録のスクリプト rec-ch8.mjs`
 

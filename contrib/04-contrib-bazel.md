@@ -4,7 +4,7 @@
 
 > BUILD.bazel に並ぶ ts\_project・ng\_project・zoneless\_jasmine\_test・zoneless\_web\_test\_suite などの規則と、//packages/forms/test:test のようなラベルの読み方。tools/defaults.bzl が規則を包んで tsconfig の選択と strict deps の検査を足している理由、依存（deps）を書かないと import できない理由（sandbox と strict deps）、bazel query / cquery で「このファイルを含むターゲット」「この変更で走るテスト」を探す方法、キャッシュの場所と消し方。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/contrib-bazel)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -167,7 +167,7 @@ angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモ�
 >
 > ラベルの読み方の規則を小さな関数で再現したものです（Bazel を呼んでいるわけではありません）。`:x` や素の名前は「今いるパッケージ」で解釈します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/contrib-bazel)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 4. tools/defaults.bzl：規則を包んでいる理由
 

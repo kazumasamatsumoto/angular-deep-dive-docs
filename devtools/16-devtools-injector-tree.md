@@ -4,7 +4,7 @@
 
 > バックエンドが ɵgetInjectorResolutionPath・ɵgetInjectorProviders で集める注入器の道筋と provider（logProvider の #55570 も再現）、パネルの injector-tree-fns.ts が道筋を逆にして要素の注入器と環境の注入器の 2 つの木に分けて重ねる行と、ɵgetDependenciesFromInjectable の依存が要素の注入器の分だけ落ちる理由。core の側（di-debug）はリンク。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-injector-tree)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -562,7 +562,7 @@ a3a77649754（fix、2026-08-17）より前は、この購読が `afterRenderEffe
 >
 > 「記録を再生する」を押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-injector-tree)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることです。
 

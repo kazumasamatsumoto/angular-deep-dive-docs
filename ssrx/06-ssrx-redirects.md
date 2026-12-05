@@ -4,7 +4,7 @@
 
 > createRedirectResponse が状態コードと Location と Vary を作る行、許す状態コード、ヘッダーを保つ修正（d9fb854c9a・998b8298e3・ff1160e301）、相対のリダイレクトですべての :param を置き換える修正（0bd22dae09）。utils/url.ts の joinUrlParts・buildPathWithParams・stripMatrixParams と、ルートの区切りを decode して照合する修正（53b9623b7b）、Router で URL を正規化して比べる修正（c34c569b07）。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ssrx-redirects)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -779,7 +779,7 @@ d9fb854c9a は #33473（「`UrlTree` を返すガードのリダイレクトで�
 >
 > `new Headers({ 'Set-Cookie': 'sid=1' })` を渡すと、その同じオブジェクトに `Location` が書かれ（true）、`Vary` は X-Forwarded-Prefix、応答の `Set-Cookie` は sid=1 でした。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ssrx-redirects)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 `isValidRedirectResponseCode` の記録： `301`→許す、`302`→許す、`303`→許す、`304`→許さない、`307`→許す、`308`→許す、`200`→許さない
 

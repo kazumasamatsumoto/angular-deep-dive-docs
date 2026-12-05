@@ -4,7 +4,7 @@
 
 > compiler の i18n の spec（test/i18n/・test/render3/view/i18n\_spec.ts）、compiler-cli のコンプライアンステスト（r3\_view\_compiler\_i18n のゴールデン）、core の render3/i18n と acceptance/i18n\_spec.ts、localize の src と tools の spec。それぞれのターゲットを手元で走らせるコマンドと、ゴールデンの出力を読む方法。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/loc-testing)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -381,7 +381,7 @@ common の `test/i18n/`（format\_date・format\_number・locale\_data\_api・lo
 >
 > 2026-11-03 に ../angular（8576f161ae4）で 1 回ずつ走らせた結果を、この章の .ts に持っています（通信はしない）。フィルタは、そのとき使ったものです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/loc-testing)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 | ターゲット | spec | フィルタ | 本数 | 時間 |
 | --- | --- | --- | --- | --- |

@@ -4,7 +4,7 @@
 
 > ワーカーが状態（版の一覧・タブの割り当て・最新のハッシュ・LRU の表・取ってきた時刻）を Cache Storage の中に JSON で置く CacheDatabase と CacheTable（db-cache.ts・database.ts）、キャッシュの名前 ngsw:/:db:control などの付け方と、スコープごとに名前を分ける NamedCacheStorage・Adapter（adapter.ts）。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sw-database)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -467,7 +467,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > 本物の `ngsw-worker.js`（`@angular/service-worker` 22.2.6 の配布物）を、偽物のブラウザ（`sw-sandbox.ts`。Cache Storage・サーバー・タブ・時計をメモリの上の偽物にしたもの）の上で動かします。下の表はその偽物の Cache Storage の中身で、`db:` の付いた表のエントリーを押すと、`cacheEntry(名前, パス)` で本文（JSON）を読みます。このページの本物の Cache Storage には何も書きません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sw-database)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 見てほしいところ（2026-11-03 に Node で同じ部品を使って確かめた結果）：
 

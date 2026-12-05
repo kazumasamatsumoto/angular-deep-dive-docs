@@ -4,7 +4,7 @@
 
 > angular.json の budgets（initial / anyComponentStyle / bundle など）を calculateThresholds が警告とエラーの閾値に直し、calculateSizes が種類ごとに大きさを数え、checkBudgets が比べる行。BYTES\_IN\_KILOBYTE が 1000 である理由、stats-table がビルドの最後に出す表（Initial / Lazy、Raw size と Estimated transfer size）の作り方。
 
-angular/angular-cli · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cli-budgets)
+angular/angular-cli · 読了 約 12 分 · 中核
 
 ---
 
@@ -564,7 +564,7 @@ budgets を調べるのは、esbuild のバンドルと[第 7 回](07-cli-code-s
 >
 > 下のコードは `bundle-calculator.ts` の 308〜337 行目・61〜121 行目・357〜393 行目と `format-bytes.ts` を、この章の `.ts` に書き写した自作の再実装です（`@angular/build` は読み込んでいません）。初期値はこのサイトの `angular.json` の production の `initial` 予算と、今回の本番ビルドの Initial total（412.83 kB）です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cli-budgets)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 6. 表の 1 行：logBuildStats と Estimated transfer size
 
@@ -797,7 +797,7 @@ Estimated transfer size は「配信時に圧縮されたらこのくらい」�
 >
 > `/index.csr.html`（ビルドが書いたままの HTML）から `<script type="module">`・`modulepreload`・stylesheet を集め、JS の静的 `import "./…"` も辿って取ってきます。大きさは `arrayBuffer().byteLength`（展開後のバイト数）で、Raw size と同じものです。予算は `maximumWarning: 500kB` / `maximumError: 1MB` を上の自作の関数で判定します。本番ビルドで動かしたときの見方です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cli-budgets)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 呼び出しの流れ
 

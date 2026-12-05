@@ -4,7 +4,7 @@
 
 > tools/webpack/configs/styles.ts・plugins/postcss-cli-resources.ts・css-optimizer-plugin.ts・any-component-style-budget-checker.ts：グローバルとコンポーネントのスタイルの loader の並び、url の書き換え、CSS の最適化、コンポーネントのスタイルの予算。
 
-angular/angular-cli · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/bwp-webpack-styles)
+angular/angular-cli · 読了 約 12 分 · 発展
 
 ---
 
@@ -1246,7 +1246,7 @@ postcss の宣言（`background: …`）ごとに、値に `url` の文字が無
 >
 > 見つからない url()（`src/broken.scss` の `url(img/missing.png)`）の開発のビルド：
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bwp-webpack-styles)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## テストと直し方
 

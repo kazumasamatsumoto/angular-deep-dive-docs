@@ -4,7 +4,7 @@
 
 > directive・pipe・service・guard・interceptor・resolver・class・enum・interface：自分で名前を整えてから generateFromFiles を呼ぶ形と、generateFromFiles に任せるだけの形、関数型の guard・interceptor・resolver の雛形、型と接尾辞の付け方。
 
-angular/angular-cli · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sgen-small-generators)
+angular/angular-cli · 読了 約 12 分 · 基礎
 
 ---
 
@@ -489,7 +489,7 @@ interface だけは `prefix` を名前の前にそのまま付け（`--prefix=I`
 >
 > 22.2.7・standalone のアプリ ／ options `{"project":"shop","name":"highlight"}`
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sgen-small-generators)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## テストと直し方
 

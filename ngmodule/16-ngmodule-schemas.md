@@ -4,7 +4,7 @@
 
 > SchemaMetadata はただの {name}。コンパイル時は RegistryDomSchemaChecker.checkElement / checkTemplateElementProperty、実行時（JIT）は validateElementIsKnown / isPropertyValid の matchingSchemas。tView.schemas === null が「AOT で検査済み」の印になる行、エラーメッセージが @NgModule.schemas と @Component.schemas を出し分ける行、strict mode のフラグ。
 
-angular/angular · 読了 約 11 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-schemas)
+angular/angular · 読了 約 11 分 · 基礎
 
 ---
 
@@ -821,7 +821,7 @@ construction.ts 164 行目、`def.schemas` が `createTView` の引数になり�
 >
 > 文面に入るデコレータ名: `@NgModule.schemas`（AOT: dom.ts L56 / L107、JIT: element\_validation.ts L102 / L191）。ホストが AOT コンパイル済みなら JIT 列の検査は L80 / L150 で即 return し、何も出ません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-schemas)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

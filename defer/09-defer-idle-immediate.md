@@ -4,7 +4,7 @@
 
 > ɵɵdeferOnIdle が onIdleWrapper で IdleScheduler に頼み、IdleScheduler が requestIdleCallback（無ければ setTimeout）で塊ごとの関数をまとめて呼ぶ行、idle の timeout の指定、ɵɵdeferOnImmediate が予定を作らずにすぐ発火する行。injectAsync の章と共有する IdleScheduler は差分だけを書く。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/defer-idle-immediate)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -382,7 +382,7 @@ diff --git a/packages/core/src/defer/idle_scheduler.ts b/packages/core/src/defer
 >
 > 段のボタンを押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/defer-idle-immediate)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることです。
 

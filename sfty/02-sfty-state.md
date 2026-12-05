@@ -4,7 +4,7 @@
 
 > types.ts の ReadonlyFieldState と FieldState のメンバー（value・errors・disabledReasons・metadata・min/max などの読み口、markAsTouched・reset）、どれが Signal でどれが関数か、ReadonlyFieldTree から得たときに書き込みを消す仕組み。node.ts の実装とどう対応するか。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sfty-state)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -652,7 +652,7 @@ f().name(): ng.form0 / f.name().name(): ng.form0.name
 >
 > モデルは `{name: 'Ada'}`、ルールは `required`・`minLength(3)`・ロック中だけ理由つきで `disabled`・`ctx.state` を取っておくだけの `validate`。入力欄は `[formField]="f.name"` で結んであり、打つと `controlValue` から `value` へ同期されます。ボタンを押すと「今の値」の列が読み直されます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sfty-state)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - **最初**：`formFieldBindings` は入力欄の 1 個、`name` は `sftys.name`、`max`・`maxLength`・`min` は「実行時」も「今の値」も `undefined`（metadata が無い）、`minLength` は Signal で 3 です。下の一覧で `ctx.state === f.name()` が `true`、`'set' in ctx.state.value` も `true` です。
 - **1（value.set('Al')）**：`errors` が `["minLength"]` になり、`getError('minLength')?.minLength` が 3 です。`dirty` は変わりません（`value` に直接書いても dirty にはならない。dirty にするのは `controlValue` の側）。

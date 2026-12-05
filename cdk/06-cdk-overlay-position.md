@@ -4,7 +4,7 @@
 
 > ボタンの下にメニューを出すとき、指定した位置の候補を前から順に試し、画面に収まるかを測って選ぶ計算。\_getOriginPoint と \_getOverlayPoint が基準点を出す行、\_getOverlayFit が画面からはみ出す量と見える面積を測る行、全部はみ出すときに「縮めれば収まる候補」→「一番よく見える候補を withPush で押し戻す」の順で選ぶ行、minWidth/minHeight が無いと withFlexibleDimensions が効かない理由、GlobalPositionStrategy との違い。
 
-angular/components · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-overlay-position)
+angular/components · 読了 約 14 分 · 発展
 
 ---
 
@@ -736,7 +736,7 @@ v22 では戦略も `createFlexibleConnectedPositionStrategy(injector, origin)` 
 >
 > 候補は 下 → 上 → 右 → 左 の順。「開く」を押してから、スライダーでボタンを動かす・パネルを大きくする・ページをスクロールしてボタンを画面の上端や下端に寄せる、で候補が切り替わります。表は 5 節と同じ式をこのページで計算し直したもの（px、正の値が画面の外）、「選ばれた候補」は本物の `positionChanges` の値です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-overlay-position)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > [!NOTE]
 > **ポイント**

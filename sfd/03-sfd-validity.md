@@ -4,7 +4,7 @@
 
 > parse エラーが 3 つの出す側から FormField の parseErrorsSource に入り、FormField.parseErrors（f43bad4d7b7 の shallowArrayEquals）を通ってフィールドの errors() に並ぶまで、validity.badInput を parse エラーにする行、input\_validity\_monitor.ts が :valid / :invalid のアニメーションの animationstart で input イベントの無い変化を拾う仕組みとリスナーの外し忘れの修正（6cc54e5edef）、transformed\_value.ts の transformedValue、同じフィールドの別の要素に parse エラーが届く #71632 と \[formControl\] での 1 回遅れ（#71127）。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sfd-validity)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -537,7 +537,7 @@ $ git show 67c4e8fc6c3 -- packages/forms/src/directives/ng_control.ts   # angula
 >
 > 本物の `@angular/forms/signals`（22.2.6）です。1 つ目は `vol`（`50`）に `type="number"` と `type="range"` をつなぎ、どちらの要素にも `errors` の input を持つだけのディレクティブ（`sfdvErrorsProbe`）を乗せています。number に `5e` と打ってから「読み直す」を見てください。2 つ目は `transformedValue` で `1,234` と表示する部品を、`[formField]` と `[formControl]` の両方につないでいます。3 つ目は日付の input を `@if` の中に後から置きます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sfd-validity)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 | 操作（手元の headless Chrome） | 見えたもの | 行 |
 | --- | --- | --- |

@@ -4,7 +4,7 @@
 
 > common/src/util.ts・evaluation.ts・schema.ts・diagnostics.ts・metadata.ts：デコレーターと forwardRef の見分け方、enum と standalone の読み方（local の encapsulation を含む）、参照を出力の式にする道具、schemas、よく出る診断（値が静的でない・宣言の重複・provider の誤り・host directive の写像）の作り方、setClassMetadata の組み立て。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/anx-common-tools)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -1146,7 +1146,7 @@ experimental-local で、デコレーターの値がコンパイルの外のフ�
 >
 > コンパイラの option（既定に足したもの）: `{}`
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/anx-common-tools)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 見比べると、次のことが分かります。
 

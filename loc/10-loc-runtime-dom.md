@@ -4,7 +4,7 @@
 
 > 翻訳で要素の順番が変わっても正しい場所に入る仕組み（i18n\_insert\_before\_index.ts の insertBeforeIndex）、ɵɵi18nEnd、テキストノードと要素の作り方（i18n\_apply.ts の applyCreateOpCodes）、ɵɵi18nAttributes が i18n-title を翻訳して属性に入れる流れ、ɵɵi18nExp と ɵɵi18nApply。ページの上で翻訳を読み込んでから i18n の付いたコンポーネントを作るデモ。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/loc-runtime-dom)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -781,7 +781,7 @@ TI18n.update = [
 >
 > 下の枠の中は、ボタンを押すまで空です（プリレンダーした HTML にも入っていません）。ボタンを押すと、`loadLocalize()`（`@angular/localize` を読み込み、`ɵ$localize` を `globalThis.$localize` に置く。`@angular/localize/init` がする 1 行と同じ）→ `loadTranslations`（選んだ翻訳）→ `@if` で子（`loc-runtime-dom-demo.ts`。このサイトのビルドが本当に `$localize` にコンパイルしたもの）を作る → 描画のあとで `<p>` の子ノードを読む → `clearTranslations()` の順に動きます。2 回目からは、いったん子を壊して作り直します。表の「前に入る先」と「予想」は、3〜5 節を写した**移植**で計算したもので、「実際の DOM」は本物です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/loc-runtime-dom)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 どちらのボタンを先に押しても、**2 回目からは DOM も title も 1 回目の翻訳のまま**です（「いまの $localize が返す文字列」は替わっているのに）。子の `consts` の関数は、子の `TView` を作るときに 1 回だけ評価され（[ivy-tview](../ivy/05-ivy-tview.md) の `getOrCreateComponentTView`）、その `TView` はコンポーネントの定義に残るからです。第 9 回 7 節の `TI18n` もその `TView` の中にあります。だから実行時の翻訳は、**アプリを起動する前に**読み込みます（[第 14 回](14-loc-runtime-translations.md)）。このデモをやり直すには、ページを再読み込みしてください。
 

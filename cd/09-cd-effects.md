@@ -4,7 +4,7 @@
 
 > コンポーネントの中で作った effect は LView\[EFFECTS\] に入り refreshView の中で走る。外で作った effect は ZoneAwareEffectScheduler.flush で tick の冒頭に走る。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cd-effects)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -606,7 +606,7 @@ effect だけが dirty でテンプレートは dirty でないとき、ビュ�
 >
 > 作った場所（コンポーネントの constructor / root の service）と、きっかけ（作成直後 / 読んでいる signal の set）を選ぶと、通る関数が順に並びます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cd-effects)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. EFFECTS\_TO\_SCHEDULE：初回 Update の後に動かすもの
 

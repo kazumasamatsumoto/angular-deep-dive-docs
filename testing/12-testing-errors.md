@@ -4,7 +4,7 @@
 
 > TestBed がテストモジュールに入れる TestBedApplicationErrorHandler と INTERNAL\_APPLICATION\_ERROR\_HANDLER の差し替えが、イベントのリスナーやスケジューラの tick、PendingTasks.run で捕まえたエラーを利用者の ErrorHandler に渡したあと、whenStable を待つ Promise があれば reject、なければ投げ直す流れ。TestBed.tick() を直接呼んだときは ErrorHandler を通らずにそのまま投げること、rethrowApplicationErrors: false で元の振る舞いに戻す行。fixture の constructor が ngZone.onError を購読して投げ直す理由と、zone.js が無いときと fakeAsync の中では投げない例外。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/testing-errors)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -334,7 +334,7 @@ listeners.ts の 92 行目で利用者のハンドラを呼び、投げたら 93
 >
 > test\_bed\_compiler.ts 1012〜1021 行目と application\_error\_handler.ts 20〜41 行目を、小さな関数で再現しています。本物の TestBed は使いません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/testing-errors)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## テストと直し方
 

@@ -4,7 +4,7 @@
 
 > ɵcmp の dependencies から作られた directiveDefs / pipeDefs が createTView で directiveRegistry / pipeRegistry に入る。ɵɵelementStart の firstCreatePass で findDirectiveDefMatches が全 def の selectors を isNodeMatchingSelectorList で照合し、コンポーネントを先頭に並べる手順。ɵɵpipe が pipeRegistry を後ろから探す行。マッチしなかった &lt;app-x&gt; が NG0304「not a known element」になる場所と schemas。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/standalone-directive-registry)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -461,7 +461,7 @@ angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモ�
 >
 > ボタンを押した時点でこの章の TView は既に作られている（この文章が描かれている）ので、`ɵcmp.tView` は `null` ではありません。`directiveRegistry` の並びは `dependencies` からパイプを除いた並び、`pipeRegistry` はパイプだけです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/standalone-directive-registry)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

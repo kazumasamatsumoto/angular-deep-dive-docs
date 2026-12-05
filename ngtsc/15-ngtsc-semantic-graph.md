@@ -4,7 +4,7 @@
 
 > SemanticSymbol の isPublicApiAffected・isTypeCheckApiAffected・isEmitAffected、DirectiveSymbol と PipeSymbol と NgModuleSymbol がそれぞれ何を比べるか、SemanticDepGraphUpdater が前のグラフと今のグラフを照らして「影響を受けるファイル」を広げる行。テンプレートだけを変えたら、使う側のファイルは作り直さない理由。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-semantic-graph)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -1080,7 +1080,7 @@ pipe の公開の形は 76 行目の名前（`{{ x | name }}` の `name`）だ�
 >
 > これは記録です。@angular/compiler-cli 22.1.6 を Node で動かした結果（TypeScript 6.0.3）。2 回目のビルドについて、新しいグラフの記号ごとに本物の `isPublicApiAffected`・`isTypeCheckApiAffected` を前回の記号で呼んだ答えと、`needsEmit`・`needsTypeCheckEmit`、`priorTypeCheckingResultsFor` の答え、`writeFile` に来たファイルを保存しました。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-semantic-graph)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 | 変え方 | Tip の公開の形 | Tip の型チェックの形 | Card・List の JS | Card・List の TCB | 決めた行 |
 | --- | --- | --- | --- | --- | --- |

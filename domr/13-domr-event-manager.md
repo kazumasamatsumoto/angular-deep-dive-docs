@@ -4,7 +4,7 @@
 
 > EVENT\_MANAGER\_PLUGINS（BrowserModule と bootstrapApplication の providers で入る DomEventsPlugin・KeyEventsPlugin）、EventManager のコンストラクタが DomEventsPlugin 以外を逆順にして DomEventsPlugin を必ず最後に置く行、\_findPluginFor が supports を順に聞いて結果を \_eventNameToPlugin に覚える行と NG05101 が出る条件、EventManagerPlugin の抽象クラス。ページの上で本物の EventManager にイベント名を振り分けさせるデモ。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/domr-event-manager)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -216,13 +216,13 @@ renderer から呼ばれる入口の `EventManager.addEventListener` は、`_fin
 >
 > このサイトの本物の `EventManager`（`@angular/platform-browser` 22.2.6、root の環境インジェクタにある 1 つ）の private な `_plugins` を型を外して読みます。何も登録しません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/domr-event-manager)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > **🧪 DEMO 2 — イベント名を入れて、どのプラグインに決まるか**
 >
 > ボタンを押すと、browser.ts の 270〜274 行目と同じ 2 つの provider と `EventManager` だけを持つ小さな環境インジェクタを `createEnvironmentInjector` で作り、その中で本物の `EventManager` を DI に new させます。1 行に 1 つの名前について、両方の `supports()` と、`_findPluginFor`（`@internal`。型を外して呼ぶ）が返したプラグイン、呼ぶ前に `_eventNameToPlugin` に入っていたかを出します。リスナーは付けません。同じ名前を 2 行入れると、2 回目は「覚えていた」になります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/domr-event-manager)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 初期値で押すと、`keydown.foo.a`・`keydown`・`foo` は `DomEventsPlugin` に決まります。`keyup.ente`（enter の打ち間違い）は `KeyEventsPlugin` に決まります。`parseEventName` はキーの名前が正しいかを確かめないからです。この名前のリスナーは**エラーも出さず、どのキーでも呼ばれません**。最後の `click` は 1 つ目と同じ名前なので「覚えていた」になります。
 
@@ -230,7 +230,7 @@ renderer から呼ばれる入口の `EventManager.addEventListener` は、`_fin
 >
 > `new EventManager([new ɵKeyEventsPlugin(document)], ngZone)` を作り、どこにも付けていない `div` に `'click'` を登録しようとします。捕まえた例外の `message` をそのまま出します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/domr-event-manager)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 開発ビルドで見ると `NG05101: No event manager plugin found for event click. Find more at https://v22.angular.dev/errors/NG05101` でした（22.1.6 の開発ビルド。spec の 63 行目の main の版は next.angular.dev）。`KeyEventsPlugin` の 66 行目が `false` を返し、後ろに誰もいないので 103 行目に入りました。本番ビルドでは 107 行目の文が落ちて、番号とリンクだけになります。
 

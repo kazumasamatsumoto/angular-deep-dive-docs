@@ -4,7 +4,7 @@
 
 > @for の並べ替えでビューを外してすぐ入れ直すとき、leavingNodes・cancelLeavingNodes・reusedNodes が「消える途中の要素」を取り消したり重複を消したりする仕組み、control\_flow.ts の clearDetachAnimationList と detachedLeaveAnimationFns で待ち行列から関数を抜く行。acceptance の「animation element duplication」の spec。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/animations-leave-reorder)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -330,7 +330,7 @@ leave が終わったとき（animation.ts 347・385 行目）に一覧から外
 >
 > ここまでは、この章を書いたとき（サイトが 22.1.6）の記録です。22.2.6 に上げたあと（2026-11-17）は、「並べ替え」の 60 ms 後も `[ #5 B / #3 C / #1 A ]` のままで、動かした #1 A に `lo-in` は付きませんでした。22.2.6 には 7e678e0ed72 と同じ変更（af2c7e386d8）が入っているからです。ほかのボタンの記録は同じでした。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/animations-leave-reorder)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

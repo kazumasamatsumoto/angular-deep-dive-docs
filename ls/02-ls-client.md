@@ -4,7 +4,7 @@
 
 > extension.ts の activate から client.ts の AngularLanguageClient がサーバーのプロセスを起動するまで（使う TypeScript の場所、ログの設定）。commands.ts のコマンド（サーバーの再起動・TCB を見る・テンプレートとコンポーネントの行き来）が、独自の LSP リクエストとしてサーバーに届く流れ。インラインテンプレートの中だけを Angular に回す embedded\_support.ts。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ls-client)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 

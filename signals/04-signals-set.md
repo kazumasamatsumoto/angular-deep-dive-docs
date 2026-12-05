@@ -4,7 +4,7 @@
 
 > signalSetFn が producerUpdatesAllowed で書き込みを許すか判定し、equal（既定は Object.is）で同じ値なら何もしない行、signalValueChanged が version++ → producerIncrementEpoch → producerNotifyConsumers → postSignalSetFn の順に呼ぶ行。consumerAllowSignalWrites が false の consumer（computed・linkedSignal・テンプレート）の中で書くと NG0600 になり、そのメッセージを application\_ref.ts の publishSignalConfiguration が差し込む仕組み。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/signals-set)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -355,7 +355,7 @@ primitives の既定は 11〜13 行目、**メッセージもコードも無い 
 >
 > 開発サーバーでは `` NG0600: Writing to signals is not allowed in a `computed` ``、本番ビルド（このサイトの公開版）では `NG0600` だけが表示されます（5 節の 76 行目と 207 行目）。例外は computed の計算関数の中で投げられ、computed がいったん保存してから、読んだ側（このデモの `try`）に投げ直します（[第 6 回](06-signals-computed.md)）。untracked で包むと activeConsumer が `null` になるので、検査を通ってしまいます（4 節の表）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/signals-set)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

@@ -4,7 +4,7 @@
 
 > validate と組み込みのルール（required・min・pattern など）が返すエラーの形（validation\_errors.ts）、子孫にエラーを配る validateTree、validateAsync がフィールドごとの resource でサーバーに聞き 'pending' を経てエラーになる流れと validateHttp、Zod などの Standard Schema をつなぐ validateStandardSchema。エラーがどのフィールドに付くか（fieldTree の指定）。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/forms-sf-validation)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -856,7 +856,7 @@ issue の付け先です。173 行目、ルールを付けたフィールドか�
 >
 > 本物の `@angular/forms/signals`（22.2.6）です。username は `validate`（3 文字以上）と `validateAsync` （`resource` の loader が 800 ms の `setTimeout` で答える擬似サーバー。`admin`・`root`・`angular` は使用中）。根に `validateTree`（confirm が password と違えば confirm にエラー）と `validateStandardSchema`。サイトには Zod を依存として入れていないので、Standard Schema は `'~standard'` の interface を満たす手書きのオブジェクトで再現しています（`forms-sf-validation.ts` の `passwordRules`）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/forms-sf-validation)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 username に `ad` と打っても問い合わせは起きません。`tooShort` で `syncValid` が偽なので、4 節 150 行目で params が `undefined` のままです。`admin` まで打つと「問い合わせ開始」が出て、800 ms の間は username も根も `pending() = true`（内部の `status` は `'unknown'`）で、`valid()` も `invalid()` も `false` です。速く打つと「中断」が出ます。params が変わると resource が前の読み込みを中断するからです。password と confirm のエラーは、どちらも根に付けたルールから来ていますが、`f().errors()` は空のままで、`errorSummary()` に付け先ごとに出ます（3 節 215 行目と 6 節 174〜178 行目）。
 

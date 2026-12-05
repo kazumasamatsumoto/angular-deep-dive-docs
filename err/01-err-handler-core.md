@@ -4,7 +4,7 @@
 
 > フレームワークの中から呼ばれる入口 INTERNAL\_APPLICATION\_ERROR\_HANDLER が、ApplicationRef の生成で循環しないよう ErrorHandler を最初のエラーまで取らない理由（1c1ad12ad3e、#58970）、壊れた注入器から取らない修正（c4dd258658f・538de86a725）、zone の扱いを factory に入れた d399d7d02b6。入口を通る場所と ErrorHandler を直接取る場所（output・afterRender）の grep と、子の注入器の ErrorHandler に届くのはどちらか。ページの上で別のアプリを作り、自分の ErrorHandler に届くエラーを数える。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/err-handler-core)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -373,7 +373,7 @@ packages/core/src/render3/after_render/manager.ts:51:  private readonly errorHan
 >
 > 押すたびに `createApplication` で別のアプリを作り、providers に「受けたものを記録するだけの ErrorHandler（A）」と `provideZonelessChangeDetection()` を入れて、選んだ場所でエラーを投げます。終わったら `destroy()` します。このサイト自身の ErrorHandler には届かないので、ブラウザのコンソールには何も出ません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/err-handler-core)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 2026-11-15 に本番ビルドを headless Chrome で開き、全部のボタンを押した結果（@angular/core 22.1.6）です。
 

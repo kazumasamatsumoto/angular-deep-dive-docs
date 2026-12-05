@@ -4,7 +4,7 @@
 
 > InputModalityDetector が keydown・mousedown・touchstart を document の capture で拾い、直前の入力手段を覚える行。FocusMonitor が focus を受けたとき、その記録と 1ms（タッチは 650ms）の時間窓から origin（keyboard / mouse / touch / program）を決め、cdk-keyboard-focused などのクラスを付ける行。キーボードのときだけ枠を見せる CSS の書き方、スクリーンリーダーの偽イベントの見分け方、Shadow DOM の扱い。
 
-angular/components · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-focus-monitor)
+angular/components · 読了 約 13 分 · 中核
 
 ---
 
@@ -674,7 +674,7 @@ root のリスナーは 1 つの関数で `focus` と `blur` を受けます。1
 >
 > 「監視を始める」を押すと、枠に `monitor(枠, true)` を付けます。枠の中のボタンを、マウスでクリック・Tab キーで移動・タッチ、と手段を変えてフォーカスしてみてください。サービスはこのボタンを押したときに初めて作られ、document にリスナーが張られます（1 節の 207〜209 行目）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-focus-monitor)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 マウスでクリックすると `mouse`、Tab で入ると `keyboard`、「focusVia」のボタンでは `program` になります。「focusVia」のボタン自体をマウスで押しているので、直前の入力は `mouse` ですが、291 行目で `program` に上書きされてから `focus()` されるので、origin は `program` です。ボタン 1 からボタン 2 へ Tab で移っても、枠の origin は `null` を挟みません。5 節の 439〜443 行目で、中で移っただけの `blur` を無視しているからです。
 

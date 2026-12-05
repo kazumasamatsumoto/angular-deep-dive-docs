@@ -4,7 +4,7 @@
 
 > TcbDirectiveOutputsOp と TcbUnclaimedOutputsOp が (event) を subscribe や addEventListener の呼び出しとして書き、$event に型を付ける行。output() と EventEmitter、DOM イベントの型（checkTypeOfDomEvents）、keyup.enter のような修飾付きのイベントの型、アニメーションのイベント。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-outputs-events)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -383,7 +383,7 @@ checkTypeOfDomEvents が偽なら、242〜243 行目で `($event: any) => ...` �
 >
 > ボタンでテンプレートと設定を切り替えて TCB を作ります。強調した行が `$event` を受けるハンドラの始まりです。`/*T:EP*/` は「イベントの引数」の印（[第 16 回](16-typecheck-diagnostics-mapping.md)）です。events.ts は、この章を書いたときのサイトの 22.1.6 と読んでいるソースで同じでした。いまのサイトの 22.2.6 の events.ts には、312e1d80890（strictUnclaimedEventNames、22.2.0）の `checkUnclaimedEventNames` の分岐が足されていますが、デモの設定はこの値を持たないので、出力は変わりません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-outputs-events)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 2026-11-02 に Node で同じ関数を呼んで確かめた出力の要点です（位置コメントと型の印は消してある）。
 

@@ -4,7 +4,7 @@
 
 > ReflectionHost の約束（getDecoratorsOfDeclaration・getMembersOfClass・getConstructorParameters・getImportOfIdentifier・getDeclarationOfIdentifier）と TypeScriptReflectionHost の実装、コンストラクタの引数の型を値に戻す typeToValue（import type だと注入できない理由）、ClassMember の種類。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-reflection)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -1019,7 +1019,7 @@ import でなければ（同じファイルで宣言したクラスなど）、1
 >
 > 場面のボタンを押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-reflection)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることです。
 

@@ -4,7 +4,7 @@
 
 > directives/shared.ts の setUpControlValueAccessor が行う手順（setUpValidators → writeValue → setDisabledState → setUpViewChangePipeline → setUpModelChangePipeline → setUpBlurPipeline → setUpDisabledChangeHandler）。updateOn が change / blur / submit のときの \_pendingValue と \_pendingChange、emitModelToViewChange で入力欄に書き戻さない理由、cleanUpControl の後片付け。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/forms-setup-control)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -356,7 +356,7 @@ control 側の登録は配列への `push` です（562 行目・571 行目）�
 >
 > A に打っても **B は変わりません**（3 節の 510 行目）。「setValue」のボタンでは A と B の両方が変わります（511〜512 行目で 2 つの関数が呼ばれる）。`submit` のときは、`valueChanges` が `ngSubmit` より先に出ます。`onSubmit` が `syncPendingControls` を呼んでから `ngSubmit` を出すためです（第 12 回）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/forms-setup-control)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

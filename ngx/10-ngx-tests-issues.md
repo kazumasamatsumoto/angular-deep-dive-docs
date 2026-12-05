@@ -4,7 +4,7 @@
 
 > packages/angular/cli の spec と e2e が、このシリーズで読んだ約束をどこで固めているか、手元での走らせ方と結果、area: @angular/cli の issue の表と、このシリーズで見つけた食い違い。
 
-angular/angular-cli · 読了 約 10 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngx-tests-issues)
+angular/angular-cli · 読了 約 10 分 · 基礎
 
 ---
 
@@ -164,7 +164,7 @@ Run Target Tool 13   Serve Tools 9   Doc Search Tool 2   migrateSingleFile 8   m
 
 > **🧪 一覧（種類で絞れます）**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngx-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 聞かれそうな質問
 

@@ -4,7 +4,7 @@
 
 > DirectiveDecoratorHandler の detect・analyze（extractDirectiveMetadata で selector・inputs・outputs・host・queries・exportAs・hostDirectives を読む）・symbol（DirectiveSymbol）・register・resolve・compileFull の流れ、継承したメタデータ、抽象クラスの扱い、R3DirectiveMetadata を @angular/compiler の compileDirectiveFromMetadata に渡すところ。コンポーネントの handler（既存の章）との違い。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-directive-handler)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -1052,13 +1052,13 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > このサイトに入っている本物の `@angular/compiler` を、ボタンを押したときに読み込みます。3-6 節と同じ項目の `R3DirectiveMetadata` を組み、host は `parseHostBindings`（ngtsc と同じ関数）で分けてから渡します。出力は JIT の評価器が文字列にしたもので、ngtsc の出力（TypeScript の printer）とは括弧と改行の付き方が違います。host の式を壊す（`[attr.title] = color +` など）と、`verifyHostBindings` の誤りを出して compile に進みません。3-4 節の 2069〜2076 行目と同じ止め方です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-directive-handler)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > **🧪 DEMO 2 — 記録：同じようなディレクティブを本物の ngtsc で emit した結果**
 >
 > これは記録です。@angular/compiler-cli 22.1.6 を Node で動かした結果（`NgtscProgram` で emit）。「handler が作った meta」は、`NgCompiler` の private な `compilation` から `TraitCompiler.recordFor` を呼んで `analysis.meta` の一部を取り出したものです（学習用に中を覗いています）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-directive-handler)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 見比べると、次のことが分かります。
 

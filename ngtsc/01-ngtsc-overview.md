@@ -4,7 +4,7 @@
 
 > packages/compiler-cli/src/ngtsc のディレクトリの分担（core・transform・annotations・reflection・partial\_evaluator・imports・metadata・scope・incremental・cycles・typecheck・hmr・perf・diagnostics）と、ngc の入口 main.ts から NgtscProgram・NgCompiler・TraitCompiler・DecoratorHandler までの層。テンプレートのコンパイラ（@angular/compiler）との分担。各章へのリンク。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-overview)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -326,7 +326,7 @@ angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモ�
 >
 > 「記録を再生する」を押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-overview)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることです。
 

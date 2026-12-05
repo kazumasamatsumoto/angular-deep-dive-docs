@@ -4,7 +4,7 @@
 
 > r3\_template\_transform が属性名の接頭辞（bind- / on- / bindon- / \[ \] / ( ) / \[( )\] / \* / # / ref- / let- / @）を見分け、template\_parser/binding\_parser.ts の BindingParser が parsePropertyBinding / parseEvent / parseInterpolation で ParsedProperty と ParsedEvent を作る行。\[attr.\] \[class.\] \[style.\] の BindingType、セキュリティコンテキストの決め方、\*ngFor="let x of xs; trackBy: f" を parseTemplateBindings が key と value の組に分ける手順。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/compiler-binding-parser)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -1406,7 +1406,7 @@ angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモ�
 >
 > 「解析」を押すと `@angular/compiler`（インストール版 22.2.6）を読み込み、`<タグ 属性></タグ>` を `parseTemplate` で解析して、R3 AST の `attributes` / `inputs` / `outputs` / `references`、`*` があれば外側の `Template` の `templateAttrs` / `variables` を並べます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/compiler-binding-parser)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 `[attr.aria-label]` は name が `aria-label`・type が Attribute に、`(keydown.enter)` は name が `keydown.enter` のまま（target なし）、`(window:resize)` は target が `window` になります。`[(value)]` は inputs に TwoWay、outputs に `valueChange`（TwoWay）の 2 行です。`*ngFor` の行は、外側の `Template` に `templateAttrs` と `variables` が並び、`Element` の側には何も残りません。
 

@@ -4,7 +4,7 @@
 
 > idle.ts の IdleScheduler（最後の fetch から 5 秒、最初に積んでから遅くても 30 秒で、積んだ仕事を直列に走らせる）と、積まれる仕事の全部（ナビゲーションのたびの更新の確認・起動のときの更新の確認と掃除・版の取り込み・ハッシュの無いファイルの取り直し）。どのタブも使っていない古い版のキャッシュを消す cleanupCaches が、起動（初期化）のときにしか積まれないこと。applicationMaxAge がビルドの時刻から数えられること（issue #71720）。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sw-idle-cleanup)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -341,7 +341,7 @@ driver.ts:972:    this.idle.schedule(`initialization(${appVersion.manifestHash})
 >
 > **本物の ngsw-worker.js（@angular/service-worker 22.2.6）を偽物のブラウザの上で動かしています**（タイマーと `Date.now` は仮想の時計。`sw-sandbox.ts` の先頭のコメント）。v1 を入れてからタブ a でナビゲーションし（592 行目の更新の確認が積まれる）、仮想の時計を 0.5 秒ずつ進めながら、選んだ間隔で `/main.js` を取り続けます。サーバーに `/ngsw.json?ngsw-cache-bust=…` が届いた時刻が「アイドルの仕事が走った時刻」です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sw-idle-cleanup)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 Node で同じものを動かした結果は、「1 回だけ」と「6 秒ごと」が 5.0 秒、「2 秒ごと」と「4 秒ごと」が 30.0 秒でした。4 秒ごとなら 28 秒の fetch のときに 54 行目が 2000 を出し、30 秒ちょうどで走ります。
 
@@ -349,7 +349,7 @@ Node で同じものを動かした結果は、「1 回だけ」と「6 秒ご�
 >
 > 本物のワーカーで、v1 を入れる → タブ a を開く → サーバーを v2 にして `CHECK_FOR_UPDATES` → タブ b を開く → v3 → タブ c を開く → タブを閉じて待つ → `restart()` で起こし直す、と進め、各段でキャッシュの名前（`cacheContents()`。ハッシュは先頭 8 文字）と、本物の `/ngsw/state` の版ごとのタブと Task queue を並べます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sw-idle-cleanup)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 1. **① の Task queue**
 

@@ -4,7 +4,7 @@
 
 > acceptance の animation\_spec.ts が beforeEach で resetTestEnvironment し直してアニメーションを有効にする仕組み、tickAnimationFrames が requestAnimationFrame を 16.6 ms の tick にする行、旧エンジンの MockAnimationDriver と NoopAnimationsModule。このサイトの ng test（Vitest + jsdom）で animate.enter が何もしないことを確かめ、利用者が自分のテストで何を確かめられるか。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/animations-testing)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -296,7 +296,7 @@ it('call the leave handler directly', async () => {
 >
 > このページの本物の `animate.enter="aty-in"` / `animate.leave="aty-out"`（500ms）です。ボタンを押したときだけ、要素の有無・クラス・`getAnimations()` の数が変わったフレームを記録し、要素の上で `animationend` を聞きます（3 秒で止める）。OS の設定で動きを減らしていても、このデモは動きます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/animations-testing)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「消す」を押した直後（同期）は、要素はまだあり、`.aty-out` もまだ付いていません。leave は待ち行列に積まれ、描画のあとに走るからです（[第 4 回](04-animations-queue.md)）。次のフレーム（ログでは 2ms 後）には `.aty-out` が付いて `getAnimations()` が 1 になり、500ms ほどあとの `animationend` と同じフレームで要素が無くなります（2026-11-01 に Chrome で確かめた）。`animationend` の `animationName` は `aty-pop-out` ではなく `_ngcontent-ng-c…_aty-pop-out` でした。コンポーネントのスタイルのカプセル化が keyframes の名前を書き換えるからで（[compiler-shadow-css](../compiler/18-compiler-shadow-css.md)）、名前で比べるテストではこの接頭辞に気を付けます。6 節の jsdom では、この全部が飛ばされて `detectChanges()` の直後に消えました。acceptance の spec が `tickAnimationFrames(1)` で進めたり `animationend` を手で送ったりしているのは（[第 17 回](17-animations-legacy-compat.md)の 980・985 行目）、このフレームとイベントを時計の上で再現するためです。
 

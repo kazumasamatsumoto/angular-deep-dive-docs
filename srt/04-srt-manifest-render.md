@@ -4,7 +4,7 @@
 
 > manifest.ts の AngularAppManifest と AngularAppEngineManifest に何が入り、ビルドがどう書き、サーバーがいつ読むか。utils/ng.ts の renderAngular が 1 リクエストに 1 つのプラットフォームを作り、失敗・リダイレクト・ストリームの取り消し・接続の切断のどこからでも 1 回だけ壊す行と、それを直した fd1a2091d2・6a3446770a・origin/main の 47bc9c3969（22.2.7 と 22.1.7 で比べた記録）。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/srt-manifest-render)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -531,7 +531,7 @@ $ git show 37f1a74913   # 2026-06-16「avoid caching non-SSG page lookups」node
 >
 > 22.2.7 の記録の最後で、`ɵextractRoutesAndCreateRouteTree` の木の `toObject()` を `routes` に入れた manifest を置き直し、`ɵdestroyAngularServerApp()` のあとに作ったアプリで `GET /` を送りました。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/srt-manifest-render)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読めることです。
 

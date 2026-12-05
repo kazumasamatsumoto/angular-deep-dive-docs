@@ -4,7 +4,7 @@
 
 > migrations/use-application-builder/\*・trust-proxy-headers・add-istanbul-instrumenter：browser から application builder への options の付け替え、server target と依存の置き換え、スタイルの ~・^ の import の書き換え（css-import-lexer）、ほかの ng update の移行。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sca-build-migrations)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -1011,7 +1011,7 @@ CSS の文法を全部読むのではなく、69 行目で `'@import '`（空白
 >
 > ボタンは、手元の記録のスクリプトが `@schematics/angular` の `migration-collection.json` の移行を `runSchematic` で走らせた記録を再生します。下の枠は log の行と、変わったファイルごとの差分（前後 2 行つき、`…` は省いた行）、消えた・できたファイルです。22.2.7 と 22.2.0-next.7 で結果が違ったものは 2 つ並べています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sca-build-migrations)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ![use-application-builder の 2 つの段。前の段は移せる project の build target だけを書き換え、後ろの段はワークスペース全体の builder の名前と依存を替える。後ろの段に進むかは「@angular-devkit/build-angular: で始まる builder が残っているか」だけで決まる。](../assets/sca-build-migrations-1.svg)
 

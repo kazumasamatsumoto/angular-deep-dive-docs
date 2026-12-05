@@ -6,7 +6,7 @@
 
 Signal の実体は @angular/core/primitives/signals にある ReactiveNode という小さなオブジェクトと、それを producer と consumer の双方向リンクでつないだグラフです。signal() を読むと activeConsumer にリンクが張られ、set() すると version とグローバルな epoch が進み、consumer に dirty が伝わります（push）。computed は読まれたときに初めて、依存先の version を見比べて再計算するかを決めます（pull）。この仕組みの上に computed・linkedSignal・effect・afterRenderEffect・input()・model()・toSignal・resource・httpResource・Signal Forms が組み立てられています。primitives と core と compiler の実際の行で、1 ステップずつ追います。
 
-全 18 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/signals)
+全 18 章
 
 1. [Signal の概観：version と epoch、2 つのカウンタで無駄な再計算を止める](01-signals.md)  
    signal() / computed() の中身を graph.ts から読む。バージョン番号とエポックという 2 つのカウンタだけで、無駄な再計算を止めている仕組みを追う。

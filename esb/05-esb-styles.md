@@ -4,7 +4,7 @@
 
 > tools/esbuild/stylesheets の未読の行：言語という値と create、PostCSS を 1 回だけ用意する getter と onStart（失敗のときの扱い）、PostCSS の結果の混ぜ方・警告・依存、Sass のコンパイラ（sass-embedded と JavaScript 版）・パッケージの深い import・警告、Less の読み込み、エラーのときに Sass のスタックから拾う watchFiles、url() のエラーの注とキャッシュの鍵の頭。
 
-angular/angular-cli · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/esb-styles)
+angular/angular-cli · 読了 約 13 分 · 中核
 
 ---
 
@@ -1070,7 +1070,7 @@ Sass のコンパイルが失敗すると、CSS が無いので `loadedUrls`（�
 >
 > `createStylesheetBundleOptions` が返す設定（Sass・Less・CSS の 3 つの `create` と css-resource）で、小さなファイルを 1 つずつ束ねました。各プラグインの onLoad を包んで、返した `loader` と `watchFiles` を記録しています。Tailwind の代わりに、`@tailwind` を 1 つの規則に置き換えて警告を 1 つ出す小さな PostCSS のプラグイン（fake-tailwind）を使いました。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/esb-styles)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 どう録ったか：
 

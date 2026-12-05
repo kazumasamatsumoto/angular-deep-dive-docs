@@ -6,7 +6,7 @@
 
 @angular/common は、ほとんどのアプリが最初に import するパッケージです。NgClass や NgForOf のような組み込みのディレクティブ、DatePipe や KeyValuePipe のような pipe、その下で日付と数を文字列にする formatDate と formatNumber、画像を速く出す NgOptimizedImage、URL を読み書きする Location、ページの中の位置へスクロールする ViewportScroller が入っています。どれも小さなファイルに分かれていて、1 つずつ読み切れる大きさです。そして 2026 年も修正がよく入る場所です（日付の書式の長さの上限、プロトタイプ汚染の対策、画像の preload の crossorigin、URL の index.html の扱いなど）。このシリーズは、各ディレクティブと pipe が core のどの仕組み（differ・ViewContainerRef・pure pipe のキャッシュ）を使っているか、日付と数の書式の文字列をどう読むか、NgOptimizedImage が srcset と preload をどう作るか、Location と ViewportScroller が URL と位置をどう扱うかを 1 つずつ読みます。ページの上のデモは、本物のディレクティブ・pipe・formatDate・NgOptimizedImage・テスト用の Location を動かします。各章の最後に、その仕組みの spec と手元での走らせ方を置きます。最終回は、開いている issue を読みます。
 
-全 20 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/cmn)
+全 20 章
 
 1. [common の全体像：ディレクティブ・pipe・i18n・画像・Location](01-cmn-overview.md)  
    packages/common/src のディレクトリの分担（directives/・pipes/・i18n/・location/・navigation/・viewport\_scroller.ts・platform\_id.ts・dom\_adapter.ts）と、公開の入口 common.ts、CommonModule と standalone の import の違い、@angular/common/testing と @angular/common/locales の役目。各章へのリンク。ページの上で、1 つの値を本物の pipe と書式の関数に順に通すデモ。

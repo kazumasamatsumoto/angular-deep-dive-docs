@@ -4,7 +4,7 @@
 
 > i18n・i18n-title のような印と、その値の meaning|description@@id を読む行（meta.ts の parseI18nMeta）。テンプレートの要素からメッセージを作る i18n\_parser.ts と、メッセージの木（i18n\_ast.ts の Message・Text・Container・Placeholder・TagPlaceholder・Icu・IcuPlaceholder・BlockPlaceholder）。&lt;ng-container i18n&gt; と、@if などのブロックの中の i18n。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/loc-markup)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -597,7 +597,7 @@ ICU の 2 つ（`Icu` と `IcuPlaceholder`）の作り方は [第 7 回](07-loc-
 >
 > 「読む」を押すと 2 つのことをします。(1) このページの @angular/compiler 22.2.6 の `parseTemplate` の結果（R3 AST）をたどり、要素や属性の `i18n` に載った `Message` を並べます（木は `visit` で 1 行にしたもの）。(2) `compileI18nTemplate` でコンパイルし、consts の `$localize` の 1 つめの部品を @angular/localize 22.2.6 の `ɵparseMetadata` で読みます。2 つの表の順番は違います（consts は ICU などの部品が先に並ぶ）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/loc-markup)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 初期値では、`<h1>` の meaning が `"site header"`・description が `"greeting"`・customId が `"hello"` になり、`<img>` は属性 `title` にだけメッセージが載ります。`<ng-container i18n="cart">` の木には `TagPlaceholder START_BOLD_TEXT` と `BlockPlaceholder START_BLOCK_IF` が並びます。印の値を `"m | d"` や `"desc@@a|b"` に変えると、2 節の切り方がそのまま見えます。
 

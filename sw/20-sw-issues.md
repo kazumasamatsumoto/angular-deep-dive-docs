@@ -4,7 +4,7 @@
 
 > service-worker は security の直ししか受け付けない、という方針（PACKAGE.md と、その後の README）を先に確かめ、area: service-worker のラベルで開いている issue と 2025-11 以降に閉じた issue を表にする。更新の確認が効かない、VERSION\_READY が余分に出る、プッシュの購読が出てこない、先読みの失敗から戻れない、applicationMaxAge の数え方など。どの issue がこのシリーズのどの章の行に関係するか、このシリーズで見つけた不具合らしきもの。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sw-issues)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -111,7 +111,7 @@ gh pr view 67918 -R angular/angular --comments
 >
 > 2026-11-03 に gh で取ったデータを、このページの中に持っています（通信はしない）。「章」の列は、その issue を読むときに開いておくとよい章です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sw-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 開いている 6 件（ラベルあり）のうち 5 件は 2021〜2024 年に立ったもので、メンバーのコメントがあるのは #44402（gkalpak、2022 年）だけで、どれにも angular/angular の PR は付いていません。#55975・#54036・#48702・#45377 には、2026-09-29 に arturovt が「maintenance mode で security の直ししか受けないので閉じてよい」と書いています。
 - 閉じた 15 件（ラベルあり）のうち NOT\_PLANNED は 12 件で、#47567・#47455・#38690・#37133・#25865 は、2026-09-29 に JeanMeche が README の方針（0 節）へのリンクを書いて同じ日にまとめて閉じたものです。#36086 も 2026-10-23 に「package は maintenance mode」として閉じています。

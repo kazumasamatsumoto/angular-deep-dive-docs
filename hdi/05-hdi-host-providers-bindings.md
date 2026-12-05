@@ -4,7 +4,7 @@
 
 > host directive の providers があると viewProviders が host: true で取れなかった不具合の修正（886cf6c452a）、host directive の入力の別名と静的な属性の初期値の配線（setupHostDirectiveInputsOrOutputs・setupInitialInputs）、特定のディレクティブに届ける inputBinding / outputBinding の範囲の判定、ホストと host directive の host バインディングとライフサイクルの順。ページの上の本物で、子から inject した値とノードの上の並びを読む。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/hdi-host-providers-bindings)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -362,7 +362,7 @@ issue #65724（2025-11-30、「Host directive with provider breaks viewProviders
 >
 > 「描く」を押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/hdi-host-providers-bindings)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 読み取れることです（「描く」を押したあと）。
 
@@ -475,7 +475,7 @@ issue #65724（2025-11-30、「Host directive with provider breaks viewProviders
 >
 > `HdiPbDirA` は `HdiPbShared` を何も露出せずに、`HdiPbDirB` は `value` を露出して持ちます。`createComponent(HdiPbBare, {directives: [...]})` に 2 つを渡し、`HdiPbDirB` に `inputBinding('value', () => 'inputBinding の値')` を付けて、`detectChanges()` します。このページは `ngDevMode` が **無効（本番ビルド）** です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/hdi-host-providers-bindings)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「HdiPbDirB → HdiPbDirA」では、`HdiPbShared` は `HdiPbDirB` の範囲に入り、値が届きます。`HdiPbDirA` の範囲は始まりが終わりより大きい（空の）範囲です。「HdiPbDirA → HdiPbDirB」では、`HdiPbShared` は `HdiPbDirA` の範囲に入り、`HdiPbDirB` の範囲が空になります。`hostDirectiveInputs` には `value` があるのに、開発ビルドでは NG0315、本番ビルドでは投げずに値が届きません（初期値のまま）。テンプレートの `[value]` や `setInput` なら、範囲を見ない `setAllInputsForProperty` を通るので届きます。
 

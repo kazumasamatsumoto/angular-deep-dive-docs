@@ -4,7 +4,7 @@
 
 > setInputValue がつながる前は値を Map に置き、つながったあとは ComponentRef.setInput に渡す行。setInput が Object.is で同じ値を弾く行、ngOnChanges のための SimpleChanges を NgOnChangesFeature が箱にためて tick の中で 1 回だけ渡す行、isViewDirty・markForRefresh と NotificationSource.CustomElement の通知、runInZone。v22 の既定（zoneless・OnPush）では何回入れても tick は 1 回にまとまる（scheduleDetectChanges は 0cebfd7462c で消えた）。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/elements-inputs-cd)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -286,7 +286,7 @@ constructor の 108 行目で、スケジューラは注入器から `ChangeDete
 >
 > 「要素を作ってつなぐ」を押すと、`createCustomElement(ElIcdLabel, { injector })` で作ったクラスを `el-inputs-cd-label` の名前で登録し（2 回目からは登録済みのものを使います）、`document.createElement` で作った要素を下の枠に入れます。`ElIcdLabel` は `@Input() value` を 1 つ持ち、`changeDetection` を書いていない（v22 の既定の OnPush の）コンポーネントです。表の「時刻」はボタンを押してからのミリ秒です。「DOM」の行は、要素に付けた `MutationObserver` が要素の中の書き換えを見つけたときに出ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/elements-inputs-cd)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 試すと分かることです（本番ビルドをヘッドレスの Chrome で動かして確かめた結果は、章末の「テストと直し方」の最後にあります）。
 

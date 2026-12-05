@@ -4,7 +4,7 @@
 
 > hostDirectives は ɵɵHostDirectivesFeature で def に貼られ、セレクタ照合の後に resolveHostDirectives がマッチ結果へ割り込んで並び順（ホストのディレクティブ → ホスト本体）を決める。findHostDirectiveDefs の再帰、inputs / outputs の別名マップ、ngtsc の validateHostDirectives（NG2014）と実行時 validateHostDirective（NG0308）が standalone を要求する行。NgModule のスコープを経由しないから standalone でなければならない、を実物で示す。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/standalone-host-directives)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -835,7 +835,7 @@ ngtsc は `hostDirectives` の値を評価して、1 つずつ `HostDirectiveMet
 >
 > `<app-hd-child>` には `label` という input は無く、`DataTagDirective` の `tag` が 7 節 267〜269 行目の分岐で別名登録されています。`ngOnInit` はホストディレクティブが先、コンポーネントが後です（4 節の順 1 → 2）。子コンポーネントの中で `inject(DataTagDirective)` が通るのは、同じノードのインジェクタに両方のインスタンスが並ぶからです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/standalone-host-directives)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

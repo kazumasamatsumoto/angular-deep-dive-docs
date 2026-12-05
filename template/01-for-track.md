@@ -4,7 +4,7 @@
 
 > @for の差分アルゴリズムを読む。両端から詰める走査と、入れ替えを 1 回の操作で済ませる判定。track を書き間違えたときに何が起きるかが分かる。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/for-track)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -234,7 +234,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > 元のリストは \[a, b, c, d\]。変更の種類によって、必要な操作がどう変わるかを見ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/for-track)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「track が不安定」を選んだときだけ、全件の破棄と作成になります。これが `track $index` や毎回新しい id を使ったときに起きることです。
 

@@ -6,7 +6,7 @@
 
 @defer の塊は、テンプレートに書くと ɵɵdefer という命令とトリガーの命令（ɵɵdeferOnViewport など）にコンパイルされ、packages/core/src/defer/ のコードが実行時に動かします。塊ごとに、TView の側の記録（TDeferBlockDetails：各状態のテンプレートの番号、依存を読み込む関数、minimum と after）と、LView の側の記録（LDeferBlockDetails：今の状態、トリガーの後片付けの関数）が作られます。トリガーが発火すると依存を import() で読み込み、placeholder・loading・本体・error のどれかのビューを LContainer に入れ替えます。SSR でハイドレーションを使うときは、hydrate トリガーの付いた塊はサーバーで中身まで描かれ、ブラウザでは脱水のまま残って、トリガーが来たときに親の塊から順にハイドレートされます。このシリーズでは、命令が作る記録、状態の切り替えとその時間の決まり、依存の読み込み、トリガーの 1 つずつの実装、prefetch、後片付け、サーバーでの @defer、hydrate トリガーとハイドレーションの順番、そして spec の読み方を 1 つずつ読みます。テンプレートの構文（compiler-control-flow-blocks）、@defer の依存がコンパイラで import() になるまで（standalone-defer-deps）、テストの道具（testing-defer）、インクリメンタルハイドレーションの概観（incremental-hydration）、イベントの記録と再生（event-replay）はこれまでの章に書いたので、そこへリンクします。ページの上のデモは、このサイトのページに置いた本物の @defer の塊を動かすか、本物の @angular/core 22.1.6 と @angular/platform-server を Node で動かした記録を再生します。各章の最後に、その仕組みの spec と手元での走らせ方を置きます。最終回は、開いている issue を読みます。
 
-全 20 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/defer)
+全 20 章
 
 1. [@defer の全体像：命令・記録・状態・トリガー](01-defer-overview.md)  
    テンプレートの @defer がコンパイルで ɵɵdefer とトリガーの命令になり、packages/core/src/defer/ の各ファイル（instructions・interfaces・utils・rendering・triggering・timer\_scheduler・idle\_scheduler・dom\_triggers・cleanup・registry・discovery）がどう分担して動かすか。塊が placeholder から本体に変わるまでの道筋の全体図と、各章へのリンク。

@@ -4,7 +4,7 @@
 
 > area: security・core: sanitization・core: DOM rendering・core: CSS encapsulation・core: stylesheets・core: styling bindings・core: event listeners・core: event dispatch・core: host and host bindings のラベルで開いている issue と、2025-11 以降に閉じた issue の表。security の issue の流れ（VRP）、どの issue がこのシリーズのどの章の行に関係するか、2026 年に入った修正（insertBefore のエラー、SVG のアニメーション属性、ReDoS、ホストのバインディングのサニタイズ）の読み方。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/domr-issues)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -108,7 +108,7 @@ git -C ../angular log --since=2026-01-01 --format='%h %ad %s' --date=short -- \
 >
 > 2026-11-04 に gh で取ったデータを、このページの中に持っています（通信はしない）。「章」の列は、その issue を読むときに開いておくとよい章です。題そのものではなく、内容を日本語で短くしました。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/domr-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 開いている issue の半分ほどは 2015〜2021 年に立った機能の要望で（#18877 ホストを持たないコンポーネント、#17766 ディレクティブの styles、#8866 passive のリスナーなど）、コメントは多いのに PR が付いていないか、付いた PR が閉じています。
 - 2026 年に立ったものは security が中心です。開いている #71618・#71219・#70743 は、どれも第 17・18 回の表と名前空間の行の話です（3 節）。

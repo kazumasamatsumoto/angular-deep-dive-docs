@@ -4,7 +4,7 @@
 
 > GridRow・GridCell・GridCellWidget が、セルの中のボタンや入力欄へ Enter で入り Escape で出る仕組み（widget の activate / deactivate と 3 つの widgetType）、セルを行の外で宣言すると GRID\_ROW が見つからない問題（#32603）と、注入トークンを公開して継いだ部品を作れるようにした変更（8d3da9ea36、22.2 から）。
 
-angular/components · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/aria-grid-cells)
+angular/components · 読了 約 12 分 · 発展
 
 ---
 
@@ -772,7 +772,7 @@ export { GRID, GRID_CELL, GRID_ROW, Grid, GridCell, GridCellWidget, GridRow };
 >
 > Tab で grid に入り、矢印キーでセルを動きます。入力欄のセルで Enter（または英数字のキー）を押すと activate し、矢印キーが入力欄の中のカーソルを動かすようになります。Escape（または Enter）で出ます。キーのあと、フォーカスがどこにあるか、`data-active-control="widget"` のウィジェット、`(activated)` / `(deactivated)` / `(click)` をログに出します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/aria-grid-cells)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 2026-11-02 にヘッドレスの Chrome でこのページを開き、本物のキー入力で確かめた結果です（サイトが 22.1.8 だったとき）。いまの 22.2.7 の grid-cell-widget.ts は、host に `'ngGridCellWidget': ''` の 1 行が足されたところだけが引用と違います（c00b72e178、#34077「activate composed widgets when child inputs receive focus」、22.2.7）。ウィジェットを `hostDirectives` で付けたときにも属性が付くようにするもので、テンプレートに `ngGridCellWidget` と書いているこのデモの動きは変わりません。そのぶん、grid-cell-widget.ts の 44 行目より後の行番号は 22.2.7 では 2 つ下にずれます。
 

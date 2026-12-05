@@ -4,7 +4,7 @@
 
 > AfterRenderManager.execute が synchronizeOnce の末尾で呼ばれる。4 つのフェーズの順番と、フックの中でビューを dirty にするとループに戻る仕組み。
 
-angular/angular · 読了 約 11 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cd-after-render)
+angular/angular · 読了 約 11 分 · 発展
 
 ---
 
@@ -576,7 +576,7 @@ angular/angular · 読了 約 11 分 · 発展 · [サイトで読む（デモ�
 >
 > sequence を追加して「execute()」を押すと、manager.ts L79-80 の 2 重ループどおりの順番が出ます。破線は once（afterNextRender）で、1 回走ると消えます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cd-after-render)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 6. フックの中でビューを dirty にすると
 

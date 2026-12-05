@@ -4,7 +4,7 @@
 
 > di/injectable.ts・injection\_token.ts・forward\_ref.ts・service.ts・jit/injectable.ts・jit/service.ts の未読の行：providedIn の各値、factory つきの InjectionToken、forwardRef と resolveForwardRef の例、v22 の @Service、JIT のときの作られ方。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/crd-injectable-token)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -705,7 +705,7 @@ JIT の `compileService` は 3 節の `compileInjectable` と同じ形の getter
 >
 > 押すと、本物の `@angular/core`（22.2.6）の `Injector.create` と `createEnvironmentInjector` で injector を作って get し、すぐ destroy します。`'platform'`・`'root'` の役は `ɵINJECTOR_SCOPE` を provide した自分の injector がします（このページの root には何も残さない）。「JIT（記録）」の列は同じ関数を Node（domino の上の JIT、開発モード）で走らせた手元の記録で、例外の文は開発モードの長い文です。#の後ろの番号は、その表の中で作った順です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/crd-injectable-token)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 説明文の例を ngc にかける
 

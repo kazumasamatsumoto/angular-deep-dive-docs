@@ -4,7 +4,7 @@
 
 > ToolbarPattern が ToolbarWidget と ToolbarWidgetGroup を 1 本の List として並べ、ラジオのような group の中と外で矢印キーの意味を変える行。22.1.8 にあった選択の Behavior を #33747 が外した差を diff で読み、同じ API 名でも中身が変わったことを確かめる。サイトは 22.2.7 で、デモは選択の無い形で動く。
 
-angular/components · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/aria-toolbar)
+angular/components · 読了 約 12 分 · 発展
 
 ---
 
@@ -661,7 +661,7 @@ angular/components · 読了 約 12 分 · 発展 · [サイトで読む（デ�
 >
 > Tab でツールバーに入り、← / → で動きます。「揃え」の group の中では ↑ / ↓ でも動きます。22.2.7 は #33747 のあとなので、ツールバーは選択を持ちません。「揃え」と「太字」の状態は、このページが signal と `(click)` で持っています（#33747 の例の `SimpleToolbarToggleButton` と同じ形）。キーやクリックのあと、今のフォーカス、ページが持つ状態、各ウィジェットの tabindex をログに出します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/aria-toolbar)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 2026-11-17 にヘッドレスの Chrome でこのページを開き、本物のキー入力（CDP の `Input.dispatchKeyEvent`）で確かめた結果です。このサイトの依存を 22.2.7 に上げたあとの記録です。22.1.8 のときの記録（2026-11-02）では、Enter / Space で `value()` が変わり、group の外の ↓ でページが動きませんでした。
 

@@ -4,7 +4,7 @@
 
 > DatePipe のコンストラクタが LOCALE\_ID・DATE\_PIPE\_DEFAULT\_TIMEZONE・DATE\_PIPE\_DEFAULT\_OPTIONS を受け取る行、transform が null・空・NaN を null にし、format・timezone・locale の既定を決めて formatDate を呼び、例外を invalidPipeArgumentError に包む流れ。DatePipeConfig と provide の書き方。ページの上で本物の DatePipe と formatDate に値を渡すデモ。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-date-pipe)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -301,7 +301,7 @@ export const appConfig: ApplicationConfig = {
 >
 > 試すと分かること：`DATE_PIPE_DEFAULT_OPTIONS` の timezone `-1200` と古いトークン `+0500` を両方入れると `-1200` が勝つ（273〜274 行目）。timezone に `''` を渡すと、どちらの既定も使われない。format に `''` を渡すと結果は空文字。`'tomorrow'` は `NG02311` を中に持つ `NG02100`。`'y'` × 257 は `NG02300`（第 10 回）。`YYYY/MM/dd` は開発モードの検査で例外です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-date-pipe)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## テストと直し方
 

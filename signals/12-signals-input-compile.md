@@ -4,7 +4,7 @@
 
 > ngtsc の initializer\_functions.ts がクラスフィールドの初期化子から input / input.required / model / output / viewChild などを import 元まで確かめて見つける行、input\_function.ts が InputMapping に isSignal を立てる行、compiler が inputs を \[InputFlags.SignalBased, "name"\] の形で出す行。実行時に setInput が applyValueToInputSignal を呼ぶ経路と、型検査用の ɵINPUT\_SIGNAL\_BRAND\_WRITE\_TYPE。compliance fixture の実際の出力を読む。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/signals-input-compile)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -764,7 +764,7 @@ angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモ�
 >
 > ↑ `reflectComponentType(SicTarget).inputs`（公開 API）。↓ 学習用に覗く `SicTarget.ɵcmp.inputs`（7 節 530 行目の形）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/signals-input-compile)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 `flag` の行は transform が「—」です。booleanAttribute を指定しているのに ɵcmp には入っていません（3 節 74 行目、6 節の表の 2 行目）。それでも `setInput('enabled', '')` で `flag()` が `true` になるのは、8 節 58 行目でノードの `transformFn` が呼ばれるからです。`legacyFlag` は ɵcmp 側に関数（`fn`）があり、8 節 61 行目の枝を通ります。
 

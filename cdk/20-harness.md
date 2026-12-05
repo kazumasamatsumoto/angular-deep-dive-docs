@@ -4,7 +4,7 @@
 
 > ComponentHarness が locatorFor で子の要素やハーネスを探し、TestElement の click や getText を通して操作する設計。HarnessEnvironment の抽象メソッドを TestbedHarnessEnvironment が実装する行、操作のたびに変化検知と whenStable を待つ行、parallel() で読み取りをまとめる仕組み。
 
-angular/components · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/harness)
+angular/components · 読了 約 13 分 · 中核
 
 ---
 
@@ -610,7 +610,7 @@ angular/components · 読了 約 13 分 · 中核 · [サイトで読む（デ�
 >
 > 1 つずつ await すると、読み取り 8 回のそれぞれの前で安定化します（8 回）。`parallel` にすると、6 節の前後 1 回ずつの 2 回になります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/harness)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 6. 操作のたびの安定化と、parallel でのまとめ
 

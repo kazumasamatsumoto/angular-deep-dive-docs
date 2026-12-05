@@ -4,7 +4,7 @@
 
 > FormGroup の controls と \_forEachChild、\_updateValue が enabled な子だけで value を組み立てる行、getRawValue、setValue と patchValue の違い（assertAllValuesPresent・assertControlPresent）、addControl / removeControl / setControl が \_registerOnCollectionChange と \_onCollectionChange を呼ぶ理由。FormArray の push・insert・removeAt と負の添字（\_adjustIndex）、FormRecord。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/forms-form-group-array)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -626,7 +626,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > 2 つ目：`new FormGroup({name: FormControl('Alex'), age: FormControl(20)})` に `setValue` / `patchValue`。投げたエラーは try/catch で捕まえて表示します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/forms-form-group-array)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 試すと次のことが見えます。
 

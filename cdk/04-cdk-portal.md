@@ -4,7 +4,7 @@
 
 > ComponentPortal・TemplatePortal・DomPortal が「出す中身」を、PortalOutlet が「出す場所」を表す設計。BasePortalOutlet.attach が種類で分岐する行、DomPortalOutlet が createComponent で作った要素を外の DOM ノードに移し、ApplicationRef に attachView する行、CdkPortalOutlet ディレクティブが ViewContainerRef を使う違い。破棄の順番。
 
-angular/components · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-portal)
+angular/components · 読了 約 13 分 · 中核
 
 ---
 
@@ -596,7 +596,7 @@ TemplatePortal は、108 行目で Portal が持っている `ViewContainerRef` 
 >
 > DomPortal を出すと、元の場所に `<!--dom-portal-->` が残ります（portal-directives.ts の `attachDomPortal` も 3 節の 150〜153 行目と同じ手順）。別のボタンを押すと、印と入れ替わって span が戻ります。ComponentPortal の中身は、出口の `ViewContainerRef` の注入器（132 行目）から、この章のコンポーネントの `providers` にあるトークンを見つけます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-portal)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > **🧪 DEMO 2 — DomPortalOutlet で、Angular の外の div に出す**
 >
@@ -606,7 +606,7 @@ TemplatePortal は、108 行目で Portal が持っている `ViewContainerRef` 
 >
 > detach では 2 節の手順で中身だけが消え、出口の `div.my-outlet` は残ります。dispose では 169 行目で出口の div も消えます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-portal)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

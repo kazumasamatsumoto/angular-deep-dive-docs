@@ -4,7 +4,7 @@
 
 > R3Injector.destroy が onDestroy に積んだサービスの ngOnDestroy とコールバックを呼ぶ順番、hasOnDestroy で登録される行、destroy 後に get すると NG0205 になる行。要素側では provider の ngOnDestroy が registerDestroyHooksIfSupported で TView の destroyHooks に積まれ、inject(DestroyRef) は NodeInjectorDestroyRef（LView の破棄に連動）になる。takeUntilDestroyed がそれを使う行。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/di-destroy)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -432,7 +432,7 @@ LView の破棄では、`cleanUpView` が `executeOnDestroys`（`tView.destroyHo
 >
 > `<app-destroy-child>` は `providers: [NodeScopedService]` を持ち、フィールドで先にサービスを inject し、その後で自分の `inject(DestroyRef).onDestroy` を登録します。サービスもコンストラクタで `inject(DestroyRef).onDestroy` を登録します。「隠す」を押すと `@if` の埋め込みビューが破棄され、呼ばれた順にログが並びます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/di-destroy)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - ①② が `executeOnDestroys`：`tView.destroyHooks` の並び（di\_setup.ts 286 行目で provider が先に、要素の終わりでコンポーネントが後に積まれた）
 - ③④ が `processCleanups` の `ON_DESTROY_HOOKS`：`storeLViewOnDestroy`（destroy\_ref.ts 90 行目）で登録した順。サービスが先に作られたので ③ が先
@@ -442,7 +442,7 @@ LView の破棄では、`cleanUpView` が `executeOnDestroys`（`tView.destroyHo
 >
 > `createEnvironmentInjector([EnvScopedService, ...], 章の環境インジェクタ)` で子のインジェクタを作り、`get` でサービスを作らせてから 外からも `env.get(DestroyRef).onDestroy(...)` で登録し（`EnvironmentInjector.onDestroy` は `@internal` なので公開 API の `DestroyRef` 経由。1 節のとおり中身は同じインジェクタ）、`destroy()` します。その後で `get` と `onDestroy` を試します（例外は捕まえて表示）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/di-destroy)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 最初の行の `true`：R3Injector.get の 330〜331 行目と destroy\_ref.ts 71 行目で、`DestroyRef` はインジェクタ自身
 - ① が 278〜279 行目、②③ が 285〜286 行目。②（サービスが登録）と ③（外から登録）は `onDestroy` を呼んだ順

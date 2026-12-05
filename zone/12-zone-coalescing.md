@@ -4,7 +4,7 @@
 
 > delayChangeDetectionForEvents が checkStable を rAF まで遅らせる。1 クリックで複数のイベントが連続しても変更検知は 1 回。\_outer.run で外に出る抜け道。
 
-angular/angular · 読了 約 11 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/zone-coalescing)
+angular/angular · 読了 約 11 分 · 発展
 
 ---
 
@@ -379,7 +379,7 @@ angular/angular · 読了 約 11 分 · 発展 · [サイトで読む（デモ�
 >
 > ネストした `(click)` の段数と、ループで呼ぶ `ngZone.run()` の回数を変えて、オプションごとの結果を比べます。数字はこの章で引用した分岐（455〜459 行目、478〜491 行目、401 行目）から導いたものです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/zone-coalescing)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 4. runOutsideAngular：フックの無い zone でタスクを作る
 

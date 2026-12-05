@@ -4,7 +4,7 @@
 
 > TestBedCompiler が class DynamicTestModule を用意し、configureTestingModule の declarations / imports / providers を積み、finalize で compileNgModuleDefs → applyTransitiveScopes（transitiveScopesFor + patchComponentDefWithScope）→ applyProviderOverrides → new NgModuleRef → runInitializers と進む。overrideProvider が効く位置。本番 AOT のアプリでも、テストでは JIT のスコープ計算が動いている。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-testbed)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -869,7 +869,7 @@ test\_bed.ts 522 行目、`initTestEnvironment(BrowserTestingModule, platformBro
 >
 > overrideProvider 無し。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-testbed)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

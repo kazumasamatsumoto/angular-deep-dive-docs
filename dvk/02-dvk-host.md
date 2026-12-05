@@ -4,7 +4,7 @@
 
 > core/src/virtual-fs/host/\*・core/node/host.ts：Host の約束（Observable で返す読み書き）、メモリの host、別のフォルダに見せる scoped と alias、同期の包み、変更を記録してあとで流す record、Node の本物のファイルシステムへのつなぎ。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/dvk-host)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -919,7 +919,7 @@ directory の rename（217〜226 行目）は、219 行目で `from/` で始ま�
 >
 > ボタンは、22.2.7 の dist を記録のスクリプトから呼んだ入力と結果を再生します。1 行目が呼んだもの、下の枠が結果です。Observable は 1 回だけ購読し、`next` の回数と値、`complete` したかを書きました。例外とエラーは左に印を付けます。5 の path の `<work>` は作業用の場所です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/dvk-host)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ### ここまでの呼び出し（schematic の tree.rename がディスクに届くまで）
 

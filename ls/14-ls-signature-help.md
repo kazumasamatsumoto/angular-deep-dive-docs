@@ -4,7 +4,7 @@
 
 > signature\_help.ts が、テンプレートの中の関数呼び出しの ( の後ろで、TCB の中の対応する位置で TS の getSignatureHelpItems を呼ぶ仕組み。linked\_editing\_range.ts が、開きタグの名前を書き換えると閉じタグも一緒に変わる範囲を返す行。
 
-angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ls-signature-help)
+angular/angular · 読了 約 11 分 · 中核
 
 ---
 
@@ -505,7 +505,7 @@ angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモ�
 >
 > テンプレートを本物の `parseTemplate`（ngtsc の言語サービス向けの解析と同じオプション）で R3 AST にし、すべての要素について `linked_editing_range.ts` の 121〜145 行目と 70〜84 行目の判定を移植したもので範囲を出します。本物はカーソルの位置の要素 1 つだけを見ます（`getTargetAtPosition` を通る）が、ここでは全部の要素を並べます。範囲の 2 つの文字列が違えば赤くします。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ls-signature-help)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 1. **`<div>…</div>`**
 

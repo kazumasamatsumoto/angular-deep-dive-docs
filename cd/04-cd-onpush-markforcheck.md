@@ -4,7 +4,7 @@
 
 > CheckAlways が立っていないビューは Dirty がないと飛ばされる。markViewDirty は親へ親へと Dirty を立てながら根まで登り、途中で止まらない。
 
-angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cd-onpush-markforcheck)
+angular/angular · 読了 約 11 分 · 中核
 
 ---
 
@@ -210,7 +210,7 @@ angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモ�
 >
 > ノードをクリックすると、そのビューで `markForCheck()` を呼んだことになります（mark\_view\_dirty.ts L41-50 の while）。「Global 走査」は detectChangesInView の理由 1（CheckAlways）と理由 2（Dirty）だけで判定し、refreshView 末尾（L363）で Dirty を落とします。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cd-onpush-markforcheck)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 3. 呼び出し元 1：ChangeDetectorRef.markForCheck()
 

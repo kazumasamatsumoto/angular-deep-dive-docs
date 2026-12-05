@@ -4,7 +4,7 @@
 
 > platform-server の http.ts のインターセプタが、相対の URL を location の origin で絶対にする行と、バックスラッシュの URL で外へ出ないようにした修正（140c4d04cb3）。SSR の fetch の応答に上限を付けた修正（2acca1165d7）。HttpClient の大きな流れは http の章へ。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ssrx-server-http)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -396,7 +396,7 @@ index 83e1adfb1af..961bcc6d151 100644
 >
 > これは Node で動かした記録です（v24.22.1、@angular/platform-server と @angular/common 22.1.6）。`platformServer` に `url: 'http://localhost:4000/app/page'` と `<base href="/app/">` の文書を渡し、`provideServerRendering()` と `provideHttpClient()` でアプリを起動しました。`globalThis.fetch` を「届いた URL を書き留めて作り物の応答を返す関数」に差し替えたので、本物の `FetchBackend` がそれを呼び、ネットワークには出ていません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ssrx-server-http)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 同じスクリプトで、上限を変えた 3 つの注入器に、作り物の 3 種類の応答（Node の `ReadableStream` で作った本文）を返した記録です。
 

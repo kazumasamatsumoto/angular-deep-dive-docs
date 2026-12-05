@@ -4,7 +4,7 @@
 
 > get が setCurrentInjector で自分を current にしてから records を引き、無ければ injectableDefInScope で tree-shakable な provider をその場で登録し、それも無ければ parent.get へ委ねる順番。hydrate が value を NOT\_YET → CIRCULAR → 実体に書き換えて循環依存（NG0200）を検出する行、エラーが get を抜けるたびに prependTokenToDependencyPath が ngTokenPath の先頭へトークンを積み、一番外側の get だけが「A -&gt; B -&gt; C」の経路に整形する仕組み、NullInjector が NG0201 を投げる行。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/di-r3-injector-get)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -536,7 +536,7 @@ factory の中の `ɵɵinject(B)` は、2 節 342 行目で inject 実装が `un
 >
 > ボタンを押すと結果が出ます（新しいものが上）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/di-r3-injector-get)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 | ボタン | 開発ビルドの message（このサイトの @angular/core 22.1.6 を開発モードで実行して確認） | 本番ビルド |
 | --- | --- | --- |

@@ -4,7 +4,7 @@
 
 > tools/esbuild/watcher.ts の未読の行：BuildWatcher と options、パスの正規化と照合のキー、変更をまとめて next() で返す WatcherQueue、cwd の外のファイルを購読する ParcelExternalManager、createParcelWatcher と createChokidarWatcher の add・remove・close。
 
-angular/angular-cli · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/esb-watcher)
+angular/angular-cli · 読了 約 12 分 · 中核
 
 ---
 
@@ -674,7 +674,7 @@ chokidar（Node の fs.watch や、定期的に stat を取る polling で監視
 >
 > 同じ操作を 4 通りで比べる：
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/esb-watcher)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 「同じファイルを 30 ms ごとに 5 回保存」は、polling では 1 つの ChangedFiles（modified に 1 つ）にまとまりました。Parcel は、macOS の FSEvents が通知をまとめて遅れて届けるので、2 つに分かれています。どちらも同じファイルは 1 回しか入りません（157 行目の Set）。
 - 「60 ms ごとに 15 回保存」は、polling では 500 ms ごとに 2 つ。静かになるのを待たず、最初の通知から 500 ms で区切る 147〜148 行目と 535 行目のとおりです。

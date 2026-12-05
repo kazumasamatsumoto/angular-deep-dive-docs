@@ -4,7 +4,7 @@
 
 > アプリの側の SwPush（requestSubscription・subscription・messages・notificationClicks・notificationCloses・pushSubscriptionChanges・unsubscribe、push.ts）と、ワーカーの側の onPush・handlePush（決まった 15 個の欄だけを showNotification に渡す）、onClick・handleClick が notification.data.onActionClick の operation（openWindow・focusLastFocusedOrOpen・navigateLastFocusedOrOpen・sendRequest）を実行する行。強制リロードで止まる issue #48702。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sw-push)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -464,7 +464,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > **本物の ngsw-worker.js（@angular/service-worker 22.2.6）を偽物のブラウザの上で動かしています**。偽物の `registration.showNotification` は呼ばれた引数を記録するだけで、このページは本物の通知を出しません（`sw-sandbox.ts` の先頭のコメント）。アプリの側の `SwPush` は動かしません。購読を作るには本物のブラウザの `PushManager` と本物の Service Worker の登録が要るからです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sw-push)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 初期値のまま押すと、`options` から `unknownField` が消え（2 節の 420 行目）、タブには `unknownField` を含んだ本文の全体が `PUSH` で届きます（411〜414 行目）。`"notification"` を消して押すと、`showNotification` は呼ばれず `PUSH` だけが届きます（415〜417 行目）。
 
@@ -472,7 +472,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > 1 行ごとに新しいワーカーを作り、`onActionClick.default` に operation を入れた通知を push → 記録された `options` で `notificationclick` を起こします。「窓を開いた」は偽物の `clients.openWindow` の記録、「タブの動き」は偽物のタブの `focus`・`navigate` の記録、「サーバーに届いた」は偽物のサーバーの log です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sw-push)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 Node で同じ手順を動かした結果（2026-11-03）は 3 節の表のとおりでした。`navigateLastFocusedOrOpen` でタブがあると `navigate /inbox?id=1 → focus`、url を `inbox`（相対）にした `openWindow` は `/inbox`（スコープが `/` なので）、`action` を `reply` にした行は `onActionClick.reply` が無いので何もせず、`NOTIFICATION_CLICK` だけが届きます。
 

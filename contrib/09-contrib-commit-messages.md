@@ -4,7 +4,7 @@
 
 > commit-message-guidelines.md の header・body・footer の規則と、それを検査する .ng-dev/commit-message.mjs と ng-dev の validateCommitMessage（scopes は 24 個、feat・fix・perf は scope 必須、body は 20 文字以上で docs は不要。summary の大文字・ピリオドは機械は見ない）。BREAKING CHANGE と DEPRECATED の footer、コミットから CHANGELOG が作られる仕組み（feat・fix・perf と注記のあるものだけ、scope ごと）、fixup コミットとレビュー後の整理、.gitmessage と husky のフック（手元は警告だけで、強制は PR の CI の validate-range）。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/contrib-commit-messages)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -967,7 +967,7 @@ summary が CHANGELOG の 1 行に、scope が見出しに、`BREAKING CHANGE:` 
 >
 > CHANGELOG での扱い
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/contrib-commit-messages)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 全体の流れ
 

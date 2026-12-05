@@ -4,7 +4,7 @@
 
 > area: common・common: image directive・core: pipes のラベルで開いている issue と、この 1 年に閉じた issue の表。どの issue がこのシリーズのどの章の行に関係するか、2026 年に入った修正（日付の書式・数の書式・画像・Location・ViewportScroller）の読み方と、その修正に付いた spec。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-issues)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -78,7 +78,7 @@ git log HEAD..origin/main -- packages/common/src     # 手元の木より新し�
 >
 > 2026-11-05 に gh で取ったデータを、このページの中に持っています（通信はしない）。「章」の列は、その issue を読むときに開いておくとよい章です。内容は題そのものではなく、日本語で短くしました。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 開いている 25 件のうち 11 件が `common: image directive`（NgOptimizedImage）で、ほとんどが 2023〜2024 年の機能の要望です（`<picture>`・メディアクエリ・Observable のローダーなど）。PR が開いているのは #59495（#71694）と #69636（#69955）の 2 件だけです。
 - コメントが多いのは、#15360（70 件、NgComponentOutlet の input・output）・#61501（44 件、signal の時代の pipe）・#43727（34 件、async pipe の null）。どれも 1 つの関数の直しでは終わらない設計の話です。

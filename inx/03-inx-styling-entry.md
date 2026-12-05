@@ -4,7 +4,7 @@
 
 > instructions/styling.ts の前半：ɵɵstyleProp・ɵɵclassProp・ɵɵstyleMap・ɵɵclassMap が 1 つの束縛に使う LView と TData の 4 つの箱、最初の更新での登録（stylingFirstUpdatePass）、ホストの束縛が後に走って弱い側に入る順、@Input('class') に \[class\] が奪われる道、命令の頭のコメントに残る stylingApply と falsy の説明。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/inx-styling-entry)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -320,7 +320,7 @@ angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモ�
 >
 > 手元の記録のスクリプト rec-ch3.mjs は、8 つのコンポーネントを dev ビルドし、4 つの命令・`checkStyling…`・`stylingFirstUpdatePass`・`insertTStylingBinding`・`updateStyling…`・`findStylingValue`・`applyStyling` を包みました。`checkStyling…` を呼び終えた直後に、その束縛の `lView[i]`・`lView[i + 1]`・`tData[i]`・`tData[i + 1]` を読み、`tData[i + 1]` は prev / next の番号と 2 つの重複の印に分けて表示しています（└ の行）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/inx-styling-entry)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - どの種類でも、「値を変えずにもう一度検査」は `bindingUpdated` の 1 回だけで終わります。登録（`insertTStylingBinding`）は初回の 1 回だけです。
 - 「\[class\]」で `"a b"` → `["b", "c"]` にすると、`updateStylingMap` は名前の順に 1 回なめて、消える `a` と増える `c` の 2 回だけ `applyStyling` を呼びます。`b` には触りません。

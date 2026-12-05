@@ -4,7 +4,7 @@
 
 > builders/karma/index.ts・browser\_builder.ts・find-tests-plugin.ts・tools/webpack/plugins/karma/karma.ts：builderMode の振り分け、組み込みの Karma の設定、webpack の compiler を Karma の framework に渡してメモリから配る古い形、ビルドの成否の伝え方。
 
-angular/angular-cli · 読了 約 11 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/bwp-karma)
+angular/angular-cli · 読了 約 11 分 · 発展
 
 ---
 
@@ -751,7 +751,7 @@ Karma が知らない要求は、187 行目で webpack-dev-middleware に渡し�
 >
 > `ng run demo:test` — 終了コード 1（4475 ms）
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bwp-karma)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読めることです。
 

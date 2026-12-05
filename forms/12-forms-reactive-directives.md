@@ -4,7 +4,7 @@
 
 > FormControlDirective が ngOnChanges で setUpControlValueAccessor を呼ぶ行、FormGroupDirective（AbstractFormDirective）が子のディレクティブを directives の配列で持ち、form が差し替わると \_updateDomValue で付け直す仕組み、FormControlName が ControlContainer から自分の control を探す手順、ngSubmit と submitted、formControlName に対応する control が無いときのエラー。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/forms-reactive-directives)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -787,7 +787,7 @@ angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモ�
 >
 > 入力欄に打ってから差し替え、もう一度戻すと、打った値は元の `FormGroup` に残っていて、戻したときの `writeValue` で入力欄に戻ります。`registerOnTouched(…)` は、外すときの noop と、つなぐときの本物の関数が同じ形なので見分けていません。（この並びは、同じコンポーネントを vitest + jsdom で動かして確かめました。）
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/forms-reactive-directives)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 8. submit と reset
 
@@ -911,7 +911,7 @@ angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモ�
 >
 > 22.1.6 では、開発モード（`ng serve`）なら「Cannot find control with name: 'nope'」、本番ビルドなら `TypeError` が出ました。いまのサイトの 22.2.6 の本番ビルドでは、ボタンを押すと `TypeError` ではなく `NG01055` のエラーが出ます（下の囲みの修正。本番ではメッセージが削られ、番号だけになります）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/forms-reactive-directives)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > [!NOTE]
 > **さらに深く**

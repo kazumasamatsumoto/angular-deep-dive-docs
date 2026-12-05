@@ -4,7 +4,7 @@
 
 > パッチ済みリスナー → ZoneTask.invokeTask → onInvokeTask → onEnter → あなたのハンドラ → markViewDirty → onLeave → checkStable → onMicrotaskEmpty → tick。呼び出し順をすべて並べる。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/zone-click-trace)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -663,7 +663,7 @@ angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモ�
 >
 > ハンドラの書き方を選ぶと、変更検知が「同じイベントディスパッチの中」で起きるか、「別のタスク」で起きるかが変わります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/zone-click-trace)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 全行程（count = count + 1 の場合）
 

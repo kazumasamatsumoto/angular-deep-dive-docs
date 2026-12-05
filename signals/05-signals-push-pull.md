@@ -4,7 +4,7 @@
 
 > set は consumer に dirty を伝えるだけで値は計算しない（push）。読む側が producerUpdateValueVersion → consumerPollProducersForChange で「依存先の version が記録と違うか」を確かめてから再計算する（pull）。lastCleanEpoch で全体が変わっていなければ即答する近道、ひし形の依存（A → B, C → D）で D が 1 回しか計算されない（グリッチが出ない）理由、通知中の読み込みと effect の同期実行を禁じる inNotificationPhase。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/signals-push-pull)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -335,7 +335,7 @@ B・C・D はそれぞれ 1 回ずつ計算されます。そして D の comput
 >
 > A の初期値は 1。どの computed も計算するたびに回数を 1 増やします。A〜D はテンプレートからは読んでいない（non-live）ので、表は操作のたびに取ったスナップショットです。各行は「その操作の間に何回計算されたか」です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/signals-push-pull)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 試す順番と、期待する結果です。
 

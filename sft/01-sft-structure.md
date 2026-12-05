@@ -4,7 +4,7 @@
 
 > field/structure.ts の FieldNodeStructure が、モデルの値のキーを見て子の FieldNode を作る手順。children と materializedChildren の違い、getChild と ensureChildrenMap が子を段ごとに必要になったときだけ作る仕組み（98c5afdb021）、computeChildrenMap が前の子を使い回す条件、Root と Child の構造の違い。掃除の effect（manager.ts）が children() でたどるため、最初の変更検知で全部の子が作られてしまうこと（#70627）も本物で確かめる。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sft-structure)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -777,7 +777,7 @@ materializedChildren に替えた: 1 回目の tick 後 0 / rows[5].name を読�
 >
 > モデルは `{profile: {name, email}, address: {city, zip}, note}`。ボタンを 1 から順に押してください。「操作の直後」はボタンの処理の中で同期に、「次の描画の後」は `afterNextRender` で、掃除の effect（7 節）が流れた後に見ます。覗いているのは `f().structure` の `materializedChildren()`（子を作らずに、作られた子だけ）と `_areChildrenMaterialized()`（子の表があるか）と `fieldManager.structures.size` です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sft-structure)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - **1 を押した直後**は、根の行だけが印を持ち、子の表は「なし」です（5 節）。**描画の後**には全部の行が印を持ちます（7 節の 84 行目）。
 - **2・3** を押す時点では、1 の後の描画（掃除の effect）でもう全部作られているので、印も子の表も変わりません。ボタンの処理が終わるたびに描画が走るので、「作っただけで、まだ effect が流れていない木」を 2 で読むことはできません。

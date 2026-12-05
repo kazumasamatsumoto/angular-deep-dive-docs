@@ -6,7 +6,7 @@
 
 @angular/aria は、見た目を持たずに WAI-ARIA のパターン（listbox・tabs・tree・grid・combobox・menu など）のキーボード操作・フォーカス・選択・ARIA 属性だけを受け持つディレクティブの集まりです。中は 3 層になっています。テンプレートに書く ngListbox などのディレクティブ、その裏で状態を持つ UI Pattern（ListboxPattern など）、そして複数の Pattern が共有する Behavior（フォーカス・移動・選択・頭文字検索・展開）です。このシリーズは、Pattern が core の signal ではなく SignalLike を使う理由と、項目を DOM の順に並べる SortedCollection から始め、Behavior を 1 つずつ読み、それを組み合わせた各部品へ進みます。各章の最後に、その仕組みを確かめている spec と、components リポジトリでの走らせ方（ブラウザで動く bazel のテスト）を置きます。最終回は、開いている issue と、それに付いた外部の PR を読みます。
 
-全 20 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/aria)
+全 20 章
 
 1. [Angular Aria の全体像：ディレクティブ・UI Pattern・Behavior の 3 層](01-aria-overview.md)  
    @angular/aria のエントリポイント（accordion・combobox・grid・listbox・menu・tabs・toolbar・tree と private）と、ディレクティブ → UI Pattern → Behavior の 3 層。Listbox ディレクティブが自分の input を \`...this\` で ListboxPattern に渡す行。CDK の a11y（ListKeyManager）や CDK Menu との違い、このサイトの 22.2.7（書いたときは 22.1.8）と読んでいる 22.2.0-next.5 の差。spec の置き場と、ブラウザで走る bazel のテスト。

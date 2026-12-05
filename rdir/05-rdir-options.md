@@ -4,7 +4,7 @@
 
 > router\_config.ts の ExtraOptions・RouterConfigOptions・InMemoryScrollingOptions の各項目と既定値（読む側の || と ||=）、forRoot が各項目をどの provider にするか（options をコピーせず RouterScroller が書き込む・scrollOffset と ROUTER\_INITIALIZER は forRoot だけ）、ROUTER\_FORROOT\_GUARD が開発モードにしか無いこと、provideRouter の withX との対応表と、移行ツールが case の無い 3 項目を withRouterConfig に入れる行。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/rdir-options)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -486,7 +486,7 @@ L571〜608の switch（[importProvidersFrom](../ngmodule/14-ngmodule-import-prov
 >
 > ボタンを押すと、`createApplication` でこのサイトとは別のアプリを 2 つ作ります。1 つは `importProvidersFrom(RouterModule.forRoot(routes, options))`、もう 1 つは 6 節の移行ツールと同じ対応で書いた `provideRouter(routes, withX…)` です。`PlatformLocation` は URL を配列に積むだけの偽物、`ViewportScroller` は呼ばれた順に記録するだけの偽物に替えてあり、`PathLocationStrategy`・`HashLocationStrategy`・`RouterScroller` は本物です。このページの URL・履歴・スクロールは変わりません。それぞれ文書に付けない div にルートのコンポーネントを `appRef.bootstrap` し（最初のナビゲーションと `RouterScroller.init` はこのとき）、30 ms 待ってから `'/a?q=1#x'` へ移動し、読み終えたら `destroy` します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/rdir-options)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > [!NOTE]
 > **ポイント**

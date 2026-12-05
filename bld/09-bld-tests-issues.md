@@ -4,7 +4,7 @@
 
 > このシリーズで読んだ sass・i18n・chunk-optimizer・dev-server・Vite の middleware・unit-test と ng-packagr の約束を固める spec、手元での走らせ方と結果、作業木で試した直し、関係する issue の表と、このシリーズで見つけた食い違いと不具合。
 
-angular/angular-cli · 読了 約 10 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/bld-tests-issues)
+angular/angular-cli · 読了 約 10 分 · 基礎
 
 ---
 
@@ -233,7 +233,7 @@ ng-packagr の target のテストは、16〜25 行目で build の target を�
 
 > **🧪 DEMO — 開いている issue を章で絞る**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bld-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 6. このシリーズで見つけたもの（食い違いと不具合）
 
@@ -241,7 +241,7 @@ ng-packagr の target のテストは、16〜25 行目で build の target を�
 
 > **🧪 DEMO — 見つけたものを種類と章で絞る（38 件）**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bld-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 第 5〜8 回で見つけたものは、gh で開いている issue と閉じた issue を検索して、同じ報告は見つかりませんでした。近いものとして、#34248 は 7 回目の 94 行目とは別の原因（ビルドの側の古い中身）、#28656 は 133 行目の正規表現が正しい ID を拒んだ別の件（2024-10 に閉じた）、#34044 は 5 回目の 116〜118 行目で閉じた件です。
 

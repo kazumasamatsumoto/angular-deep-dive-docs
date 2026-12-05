@@ -4,7 +4,7 @@
 
 > jsaction="click:handler;keydown:;" の書式（イベントの種類と行き先の名前を : と ; で区切る、名前を省いた形）と、ActionResolver の parseActions がそれを辞書に直す行、cache.ts が要素に解析の結果を貼っておく行（属性が変わったときの扱い）、attribute.ts・property.ts・char.ts の定数。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/jsaction-attribute)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -360,7 +360,7 @@ Angular がこの属性を書くのはサーバーだけです。テンプレー
 >
 > 試し方の例：(1) 始める → A を押す（`"save"` が届き、`__jsaction` が貼られる）。(2) 例の `click:;keydown:;` を選び「属性だけ書き換える」→ A を押す（属性は変わったのに `"save"` のまま。252〜253 行目）。(3)「属性を書き換えてキャッシュも消す」→ A を押す（`""` が届き、Enter の keydown も届く）。(4) `toString` を選んでキャッシュも消して押す（このサイトの 22.2.6 では `"toString"` が届き、`__jsaction` は `{ "click": "toString" }`。22.1.7 までは行き先なしで、`__jsaction` が関数になっていた）。(5)「作り直す」（A と B の `__jsaction` も消して始め直す）→ A を押す前に「getActionCache(A) を呼ぶ」→ A を押す（属性があるのに行き先なし）。B は A と同じ文字列なので、両方押すと「同じオブジェクト」が `true` になります（274 行目の共有）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/jsaction-attribute)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > [!WARNING]
 > **ハマりどころ**

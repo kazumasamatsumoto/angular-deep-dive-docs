@@ -4,7 +4,7 @@
 
 > builders/unit-test/builder.ts・runners/vitest/executor.ts・plugins.ts・builders/ng-packagr/builder.ts・private.ts：知らない build の target と実行器の失敗、NG\_TEST\_LOG、ng-packagr を呼ぶ builder とその結果の返し方（無いとき・watch のとき）、@angular/build/private が出しているもの。
 
-angular/angular-cli · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/bld-unit-test-packagr)
+angular/angular-cli · 読了 約 12 分 · 発展
 
 ---
 
@@ -580,7 +580,7 @@ Vitest を起動するのに使う options はこの 14 個です。ここから
 >
 > 5 回目の小さなアプリに `src/app/shared.spec.ts` を 1 つ置き、`NG_TEST_LOG=2 ng test demo --watch=false` を走らせた出力です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bld-unit-test-packagr)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 どう録ったか：
 

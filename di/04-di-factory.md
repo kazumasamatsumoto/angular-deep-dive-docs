@@ -4,7 +4,7 @@
 
 > ngtsc の getConstructorDependencies が引数の型と @Inject / @Optional / @Self / @SkipSelf / @Host / @Attribute を読み、compiler の compileFactoryFunction が target（Injectable / Directive / Component / Pipe / NgModule）ごとに ɵɵinject か ɵɵdirectiveInject かを選ぶ。デコレータがビットになる行、型が解決できないとき AOT では NG2003 か ɵɵinvalidFactory()、JIT では ɵɵinvalidFactoryDep（NG0202）になる違い、親クラスの ɵfac を使う ɵɵgetInheritedFactory。実際の出力例を読む。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/di-factory)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -736,7 +736,7 @@ JIT（ブラウザでデコレータを実行してコンパイルする方式�
 >
 > サブクラスの ɵfac は親とは別の関数（IIFE で包んだ方）ですが、中で `ɵɵgetInheritedFactory` が親の ɵfac を見つけ、親の引数で子を作ります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/di-factory)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

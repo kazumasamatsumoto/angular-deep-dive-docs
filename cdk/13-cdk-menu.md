@@ -4,7 +4,7 @@
 
 > cdkMenuTriggerFor が Overlay でメニューを開き、開いたメニュー自身が MenuStack に自分を積む行。矢印キーで隣のメニューへ、Esc で 1 段閉じる動きが ListKeyManager とスタック（close / closeSubMenuOf / closeAll と emptied）でどう決まるか。サブメニューへマウスを斜めに動かしても閉じない menu aim（TargetMenuAim）が、直近の座標から伸ばした直線とサブメニューの矩形の交差を多数決して 300ms 待つ判定。
 
-angular/components · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-menu)
+angular/components · 読了 約 14 分 · 発展
 
 ---
 
@@ -898,7 +898,7 @@ menu aim は `cdkTargetMenuAim` を付けたメニューにだけあります（
 >
 > 「ファイル」を開き、「最近開いたファイル ▸」に乗ってサブメニューを出してから、右下の f.txt へマウスを斜めに動かしてください。menu aim がオフだと途中の「保存」に乗った瞬間にサブメニューが閉じ（ログに closed が出る）、オンだと閉じません。キーボード（矢印・Esc・Tab）でも試せます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-menu)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > [!NOTE]
 > **ポイント**

@@ -4,7 +4,7 @@
 
 > directives/ng\_class.ts・ng\_style.ts・ng\_template\_outlet.ts・ng\_component\_outlet.ts の未読の行：受け取れる値の形、単位つきのキー、context と injector と inputs の約束、例。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cmd-attr-outlets)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -375,7 +375,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > 押すと、本物の `@angular/common`（22.2.6）のディレクティブを使う小さなコンポーネントを行ごとに `createComponent` で作り（文書に付けない div の上）、`detectChanges` して class・style の属性と文字を読みます。style の値を捨てるかどうかはブラウザーが決めるので、このページの結果が本物です。使ったテンプレートは下の欄にあります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmd-attr-outlets)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 📄 `DEMO 1 のテンプレート（上から NgClass・NgStyle・NgTemplateOutlet・NgComponentOutlet の 4 つ）`
 
@@ -417,7 +417,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > 押すと、このページ（本番ビルド）で 2 つの誤った値を描きます。左の 2 列は Node（domino の上の JIT）の記録です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmd-attr-outlets)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

@@ -6,7 +6,7 @@
 
 「CLI とビルド」と「起動の全手順」で、ng build が executeBuild に入って esbuild でコードとスタイルを束ねる流れは読みました。それでも @angular/build の builders/application と tools/esbuild には、まだ 1 行も引いていない行がまとまって残っています。angular.json の options を正規化する normalizeOptions、ビルドの結果を dev-server に渡す ExecutionResult と Result の型、esbuild を包む BundlerContext と後処理の残り、ディスクに残るキャッシュ、そして外部パッケージ・仮想モジュール・wasm・CommonJS の検査などの小さなプラグインです。このシリーズではそれを順に埋め、最後に spec と issue を読みます。デモは本物の @angular/build を Node で動かした記録を再生します。
 
-全 6 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/abl)
+全 6 章
 
 1. [normalizeOptions：angular.json の options がビルドの設定になるまで](01-abl-options.md)  
    builders/application/options.ts の未読の行：ApplicationBuilderExtensions と schema に無い内部の options、normalizeOptions が fileReplacements・loader・outputMode・server・ssr・appShell・index・security を既定値と絶対パスにそろえる段、返す値、入口・外部依存・Tailwind・@angular/core の版を決める補助関数。getLocaleBaseHref は i18n の章が読んだので、記録で値だけを見る。

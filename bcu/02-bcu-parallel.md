@@ -4,7 +4,7 @@
 
 > tools/angular/compilation/parallel-compilation.ts と parallel-worker.ts、jit-compilation.ts・typescript-compilation.ts の未読の行：ワーカーに渡す InitRequest と MessagePort、スタイルの変換をメインに頼み返す番号つきの依頼、成功と失敗で閉じるポート、update で溜める変わったファイル、JitCompilation と AOT・JIT の共通の親 TypeScriptCompilation。
 
-angular/angular-cli · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/bcu-parallel)
+angular/angular-cli · 読了 約 12 分 · 発展
 
 ---
 
@@ -461,7 +461,7 @@ JIT（`aot: false`）では Angular のコンパイラを使わず、TypeScript 
 >
 > [前回](01-bcu-aot.md)と同じワークスペースに、作り方を変えて initialize → diagnoseFiles → emitAffectedFiles を 2 回（2 回目は counter.ts を `signal(10)` に変え、compiler-plugin と同じく先に `update`）頼みました。時刻はその作り方の頭からのミリ秒、Node v24.22.1 の 1 回の実測です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bcu-parallel)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 並列ありの 1 回目の `initialize` は、並列なしより AOT で 120 ms、JIT で 240 ms ほど長くかかりました。ワーカーのスレッドを立て、その中で TypeScript と @angular/compiler-cli を読み直すからです。2 回目からはワーカーが前回のプログラムを持っているので、差はほとんどありません。ワーカーへの `run` は 1 回のビルドで initialize・diagnose・emit の 3 回、2 回目はその前に update が 1 回です。`diagnose` の返事の `timings` は「なし」でした。`NG_BUILD_DEBUG_PERF` を付けないと、151 行目（前の章の引用）の `getAndClearCumulativeDurations` が `undefined` を返すからです。
 

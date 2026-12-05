@@ -4,7 +4,7 @@
 
 > packages/core/schematics の中身（migrations/ は ng update で走るもの、ng-generate/ は自分で選んで走らせるもの、utils/ は共通部品）。migrations.json と collection.json の違い、新しい形（Tsurge）と古い形（Tree と ChangeTracker）の 2 つの書き方の一覧、spec の置き場と走らせ方。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/mig-overview)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -205,7 +205,7 @@ angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモ�
 >
 > `migrations.json` と `collection.json` の中身を、2026-11-03 の ../angular から章の .ts に手で写したもの（移植）です。「書き方」の列は上の grep で決めました。本物の一覧は版が変わると増減します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/mig-overview)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. ng update @angular/core 1 回で、このディレクトリのどこが走るか
 

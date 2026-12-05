@@ -4,7 +4,7 @@
 
 > Rule が Tree・Observable・Promise・Rule・void のどれを返してもよく callRule がそろえること、chain が Rule を順に流す行、apply(url("./files"), \[template(), move()\]) が別の Tree を作り、mergeWith が今の Tree に重ねる行、MergeStrategy、template が &lt;%= %&gt; を処理する仕組みと applyTemplates、externalSchematic。
 
-angular/angular-cli · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/schematics-rules)
+angular/angular-cli · 読了 約 13 分 · 中核
 
 ---
 
@@ -730,7 +730,7 @@ MergeStrategy はビットの組み合わせです。13〜15 行目の 3 つの�
 >
 > `/__name@dasherize@if-flat__/__name@dasherize__.__type@dasherize__.ts.template`
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/schematics-rules)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. move：置き場所へ動かす
 

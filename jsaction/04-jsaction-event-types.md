@@ -4,7 +4,7 @@
 
 > event\_type.ts の EventType の一覧、BUBBLE\_EVENT\_TYPES と CAPTURE\_EVENT\_TYPES（focus・blur・load・error などを捕獲の段で付ける理由）、MOUSE\_SPECIAL\_EVENT\_TYPES、EARLY\_EVENT\_TYPES と isEarlyEventType、event.ts の getBrowserEventType・addEventListener・removeEventListener が passive と capture を決める行。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/jsaction-event-types)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -410,7 +410,7 @@ passive を渡す人は誰でしょうか。`EventContract.addEvent(eventType, p
 >
 > これはライブです。このページが読み込んだ本物の `@angular/core/primitives/event-dispatch`（22.2.6）の `EventContract` と `EventContractContainer` を、「契約を作る」を押したときだけ、下の点線の箱に作ります。`addEvent('focus')`・`addEvent('click')`・`addEvent('mouseenter')` を呼び、dispatcher には届いた `EventInfo` をそのまま表に足す関数を登録します（Angular の `EventDispatcher` は通さないので、jsaction 属性は読まれません。[第 7 回](07-jsaction-resolver.md)）。「付けたリスナー」の表は、`EventContractContainer` の private の配列 `handlerInfos`（event\_contract\_container.ts 37 行目）を読んだものです。比べるために、箱には素の `focus` のリスナーを泡立ちの段でも 1 つ付けます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/jsaction-event-types)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ヘッドレスの Chrome（本番ビルド）で、CDP の `Input` で本物のクリック・Tab・マウスの移動を送って確かめた結果です。
 

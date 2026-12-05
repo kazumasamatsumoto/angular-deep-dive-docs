@@ -4,7 +4,7 @@
 
 > authoring/queries.ts の未読の行：viewChild・viewChildren・contentChild・contentChildren の required・read・descendants、値が入る時と required の例外、例のコード。
 
-angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cra-signal-queries)
+angular/angular · 読了 約 11 分 · 中核
 
 ---
 
@@ -450,7 +450,7 @@ required の「必ず一致する」を破ると、読んだときに `NG0951: C
 >
 > 押すと、本物の `@angular/core`（22.2.6）で小さなコンポーネントを `createComponent` で作り（文書に付けない div の上。ApplicationRef には付けない）、`detectChanges` してクエリの signal を読み、destroy します。「値が入る時」は afterNextRender を待つので一呼吸かかります。「記録（開発モード）」の列は、同じ関数を Node（domino の上の JIT、開発モード）で走らせた手元の記録です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cra-signal-queries)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 説明文の例を ngc にかける
 

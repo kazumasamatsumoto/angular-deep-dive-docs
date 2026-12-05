@@ -4,7 +4,7 @@
 
 > annotations/component/src/handler.ts の detect・preanalyze・analyze：デコレーターの引数の読み取り、standalone と imports、テンプレートとスタイルの準備、@defer の依存の集め方、encapsulation・changeDetection などの解析の結果（ComponentAnalysisData）。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/anx-component-analyze)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -615,7 +615,7 @@ analyze が返すのは 2 層です（`@Directive` と同じ形。[@Directive �
 >
 > これは記録です。npm の `@angular/compiler-cli` 22.2.7 の `NgtscProgram` に小さなプロジェクト（app.ts と、必要なら child.ts など）を渡して emit しました。「ComponentAnalysisData の抜粋」は、学習のために NgCompiler の private な `compilation` から `traitCompiler.recordFor(クラス)` を呼び、App クラスの trait の `analysis` を覗いたものです。手元のパスは `<work>` に置き換えています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/anx-component-analyze)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 見比べると、次のことが分かります。
 

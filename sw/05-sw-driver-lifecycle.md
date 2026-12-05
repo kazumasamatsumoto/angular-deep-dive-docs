@@ -4,7 +4,7 @@
 
 > ngsw-worker.js の入口（worker/main.ts）が Adapter と CacheDatabase を作って Driver に渡し、Driver が install で skipWaiting、activate で clients.claim と初期化の合図を送る流れ。ensureInitialized と initialize（DB から版の一覧と割り当てを読む、無ければ ngsw.json を取ってくる）、DriverReadyState（NORMAL・EXISTING\_CLIENTS\_ONLY・SAFE\_MODE）。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sw-driver-lifecycle)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -503,7 +503,7 @@ angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモ�
 >
 > 本物の `ngsw-worker.js`（このサイトに入っている @angular/service-worker 22.2.6 の配布物）を、偽物のブラウザの上で動かします。偽物にしたのは `self.caches`・`self.fetch`・`clients`・タイマーと `Date.now`（仮想の時計）などで、一覧は `sw-sandbox.ts` の先頭のコメントにあります。このページに本物の Service Worker は登録しません。アプリは `/index.html`・`/main.js`・`/styles.css`（グループ app、prefetch）と `/assets/logo.svg`（グループ assets、lazy）です。`settle(ms)` は仮想の時計を ms 進めます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sw-driver-lifecycle)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 そのまま 4 回押すと、次のように進みます（ハッシュは 8 文字に縮めています）。
 

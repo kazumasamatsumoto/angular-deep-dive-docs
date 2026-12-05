@@ -4,7 +4,7 @@
 
 > EventType 17 種類を、1 回のナビゲーションで出る順に並べ、送信元の行を表にする。NavigationCancellationCode と NavigationSkippedCode の意味。Router.subscribeToNavigationEvents が公開前に stateManager と RedirectRequest を処理する順序、RouterScroller と withDebugTracing の購読。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/router-events)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -722,7 +722,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > 各行の送信元は navigation\_transition.ts / check\_guards.ts / activate\_routes.ts / router\_scroller.ts の events.next（forwardEvent）の行です。「成功」は `admin`（loadChildren）→ `users` の 2 段を初めて開くとき。斜体の行は非公開イベントで、Router.events には出ません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/router-events)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. キャンセルとエラー：code で理由を読む
 

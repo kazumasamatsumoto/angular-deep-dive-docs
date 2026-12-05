@@ -4,7 +4,7 @@
 
 > LView\[REACTIVE\_TEMPLATE\_CONSUMER\] に入る consumer。consumerBeforeComputation で依存を集め、signal が変わると consumerMarkedDirty → markAncestorsForTraversal。CheckAlways 用の一時 consumer も。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cd-signal-consumer)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -668,7 +668,7 @@ angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモ�
 >
 > テンプレートが `count()` と `name()` を読むコンポーネント 1 つを再現します。ボタンの順番を変えて、consumer.dirty と poll の結果がどう変わるかを見てください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cd-signal-consumer)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 8. 一時 consumer：埋め込みビューを直接 detectChanges したとき
 

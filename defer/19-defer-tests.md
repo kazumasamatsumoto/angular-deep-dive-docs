@@ -4,7 +4,7 @@
 
 > packages/core/test/acceptance/defer\_spec.ts（約 5600 行）の describe の地図と、依存の読み込みを止める書き方（DEFER\_BLOCK\_DEPENDENCY\_INTERCEPTOR や手作りの Promise）、タイマーを進める書き方。packages/platform-server/test/incremental\_hydration\_spec.ts がサーバーで描いた HTML をブラウザ側でハイドレートする書き方。手元での走らせ方と、@defer の不具合を spec の形で再現する手順。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/defer-tests)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -84,7 +84,7 @@ INFO: Elapsed time: 4.807s
 >
 > 行と it の数は、下の spec-map.mjs が ../angular（8576f161ae4）の spec ファイルを行頭の字下げで読んで数えたものです（このページの中に持っていて、通信はしません）。「it（直下）」はその describe のすぐ下の it、「it（全部）」は入れ子の describe の分も足した数です。「章」は、describe の中の it の名前と中身を読んで、この章の書き手が付けた対応です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/defer-tests)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 📄 `手元の作業フォルダの spec-map.mjs（describe と it を字下げで数える。node spec-map.mjs <spec.ts>… で JSON を出す）`
 
@@ -557,7 +557,7 @@ it('should finish hydration when loading fails and there is no @error block', as
 >
 > これは記録です。本物の @angular/core 22.1.6（開発モード・JIT）を Node で、domino の DOM の上で動かした結果です。テンプレートは spec の 2493〜2504 行目と同じ形と、そこから `@error` を外した形で、interceptor は `setTimeout` のあとで reject する Promise を返します。click のあと 101 ms 待ってから `appRef.tick()` し、1000 ms のうちに安定したかを残しました。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/defer-tests)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - `@error` がある形は、もとの it と同じく本体が消えて `@error` が出て、安定に戻り、登録簿も `hydrating` も空になりました。拾われなかった reject が 1 つあるのは、[第 17 回](17-defer-hydration-queue.md)の 4 節の `cleanupRemainingHydrationQueue` で reject した Promise を、だれも受け取っていないものです。
 - `@error` の無い形は、NG0750 が `ErrorHandler` に届いたあと、1 秒たっても安定せず、`d0` が登録簿と `hydrating` に残り、jsaction も残りました（記録の `html`）。

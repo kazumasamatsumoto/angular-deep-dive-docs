@@ -4,7 +4,7 @@
 
 > tools/oxc/traversal.ts の traversePostOrder と pushChildNodes が、子を逆順に積み、関数とクラスの境目と TypeScript の型だけのノードを見分けながら、親より先に子を訪ねる仕組み。再帰からの書き換え（2b85529e82）と、linker と最適化の走査を 1 つにした変更（f4dad31cce）。
 
-angular/angular-cli · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/oxc-traversal)
+angular/angular-cli · 読了 約 12 分 · 発展
 
 ---
 
@@ -433,7 +433,7 @@ angular/angular-cli · 読了 約 12 分 · 発展 · [サイトで読む（デ�
 >
 > `traversal.ts` の 312〜353 行目（クラスの枝を除く）と、`pushChildNodes` の 119〜161・211〜221 行目の枝、`pushNodesReverse`（87〜99 行目）を写した関数を、手で書いた `f(a, () => g(b.c));` の木で動かします。繰り返しのたびに、スタックの中身（下が底）を書き出します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/oxc-traversal)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 4. 再帰からの書き換え（2b85529e82）
 
@@ -660,7 +660,7 @@ two esbuild: import"@angular/core";class d{}export{d as Foo};
 >
 > `oxc-transform_spec.ts` の 52〜68 行目の入力を、`{ link: true, advancedOptimizations: true, topLevelSafeMode: true }` で変換しました。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/oxc-traversal)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## テストと直し方
 

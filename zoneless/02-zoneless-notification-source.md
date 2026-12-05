@@ -4,7 +4,7 @@
 
 > MarkAncestorsForTraversal / SetInput / MarkForCheck / Listener / RootEffect …。それぞれ誰が、どのコード行から送っているのかを 1 つずつ特定する。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/zoneless-notification-source)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -669,7 +669,7 @@ core の外からは、どちらも `ɵNotificationSource` / `ɵChangeDetectionS
 >
 > 開発者コードの操作を選ぶと、送られる `NotificationSource` と送信元の行を表示します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/zoneless-notification-source)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（markForCheck の例）
 

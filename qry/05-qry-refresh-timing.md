@@ -4,7 +4,7 @@
 
 > 結果がいつ見えるようになるか。ɵɵqueryRefresh は dirty で、かつ「作成の段か」と「static か」が一致するときだけ集めて代入する。static は部品のビューの作成の段の最後に 1 回だけで、@if の中は取れない。refreshView の中ではコンテンツのクエリが埋め込みビューの後、ビューのクエリが子のコンポーネントの後。signal のクエリは ɵɵqueryAdvance で番号だけ進め、CreationMode が下りたあと読まれたときに集める。コンストラクタ・ngOnInit・ngAfterViewInit・effect の中で読んだ値をページの上の本物で記録し、required で結果が無いときの NG0951 も見る。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/qry-refresh-timing)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -338,7 +338,7 @@ signal のクエリは computed のノードに、23〜25 行目の `_lView`・`
 >
 > 部品 `qrt-probe` のテンプレートは `<span #top>` と、`@if (on())` の中の `<span #inIf>` です。それぞれを `@ViewChild(…, {static: true})`・`@ViewChild(…)`・`viewChild(…)` の 3 通りで読みます。コンストラクタ・`ngOnInit`・`ngAfterContentInit`・`ngAfterViewInit` と、コンストラクタで作った `effect`（2 つの `viewChild()` を読む）の中で、6 つの値を記録します。「@if を切り替えて detectChanges」は、`on` を切り替えた直後と、`qrt-probe` の `detectChanges()` のあとに 1 行ずつ足します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/qry-refresh-timing)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 本番ビルドをヘッドレスの Chrome で開いて「描く」を押したときの記録です（値があるものは要素名と中身）。
 

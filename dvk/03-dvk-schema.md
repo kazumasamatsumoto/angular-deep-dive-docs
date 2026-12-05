@@ -4,7 +4,7 @@
 
 > core/src/json/schema/\*：ajv を包む CoreSchemaRegistry、format の追加、x-prompt と smart default（$default）、既定値を入れる transforms、schema の木を歩く visitor と pointer。
 
-angular/angular-cli · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/dvk-schema)
+angular/angular-cli · 読了 約 14 分 · 発展
 
 ---
 
@@ -1226,7 +1226,7 @@ JSON pointer は値の中の場所を `/a/b/0` の形で表す決まり（RFC 69
 >
 > ボタンは、手元の記録スクリプトで `@angular-devkit/core` の 22.2.0-next.7（old、44129f66a3 と同じソース）と 22.2.7（new）に同じ schema と値を通した出力を再生します。`success` と返った `data`、ajv のエラー（`keyword`・`instancePath`・`message`・`params`）、`SchemaValidationException` の文、provider に渡った定義を出しています。2 つの版で違う記録は左に印を付け、両方を並べます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/dvk-schema)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ### ここまでの呼び出し（schematic のオプションを 1 回検査する）
 

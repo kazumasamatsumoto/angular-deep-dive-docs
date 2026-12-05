@@ -4,7 +4,7 @@
 
 > isStable が PendingTasksInternal の hasPendingTasks を読むだけであること、whenStable が appRef.whenStable を待ち、その間に起きたエラーで Promise を reject する仕組み（whenStableRejectFunctions）、whenRenderingDone。HttpClient や Router が PendingTasks を足すので await fixture.whenStable() で待てる理由。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/testing-when-stable)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -196,7 +196,7 @@ zoneless のテストでは `await fixture.whenStable()` が「待つ」ため�
 >
 > これは再現ではなく、このサイト自身の `ApplicationRef` と `PendingTasks`（`@angular/core` の公開 API）です。isStable は購読し続けず、操作の 50ms 後に 1 回だけ今の値を読みます（購読して画面に出し続けると、その描画のための tick がまた isStable を揺らすからです）。タスクを持ったままこのページを離れると、ページのコンポーネントが壊れるときに全部外します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/testing-when-stable)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 タスクを 2 つ足して「whenStable を待つ」を押すと、1 つ外しても解決せず、50ms 後の isStable も `false` のままです。2 つ目を外すと解決が記録され、isStable は `true` になります。ボタンを押すこと自体もリスナーの通知でスケジューラにタスクを足させるので（[zoneless-listener-path](../zoneless/08-zoneless-listener-path.md)）、押した瞬間の値ではなく 50ms 後の値を読んでいます。
 

@@ -4,7 +4,7 @@
 
 > @angular/core の package.json の ng-update が migrations.json を指し、各項目の version と factory（./bundles/&lt;名前&gt;.cjs#migrate）で走るものが決まる流れ（CLI の側は cli-add-update へ）。BUILD.bazel の bundle\_entrypoints と rollup.config.js で 23 個のマイグレーションを 1 つずつ .cjs にまとめる仕組み（external と chunk、.cjs にする理由）、今は誰も使っていない load\_esm.ts と、ESM の @angular/compiler-cli を require で読んでいる今の形。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/mig-entry-bundles)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 

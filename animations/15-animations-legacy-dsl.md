@@ -4,7 +4,7 @@
 
 > trigger・state・transition・style・animate・query・stagger・group・sequence が返すメタデータのオブジェクト、AnimationAstBuilder が検証して AST にする行、"void =&gt; \*" や ":enter" を関数にする transition の式、AnimationTransitionFactory と AnimationTimelineBuilder が時間とスタイルを積んでキーフレームの命令を作る手順。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/animations-legacy-dsl)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -487,7 +487,7 @@ $ grep -n "return {type: AnimationMetadataType" packages/animations/src/animatio
 >
 > この章のコンポーネントの `miniParseTransitionExpr` は、`animation_transition_expr.ts` 19〜106 行目の規則を写した再現です（`@angular/animations` はこのサイトに入っていません）。式・前の値・次の値を変えると、作られた関数ごとに一致するかを表示します。エラーは原文と同じ文言を文字列で出します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/animations-legacy-dsl)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 4. AnimationTrigger：最初に一致した transition を選ぶ
 
@@ -836,7 +836,7 @@ $ grep -n "return {type: AnimationMetadataType" packages/animations/src/animatio
 >
 > この章のコンポーネントの `miniBuildTimeline` は、上の `TimelineBuilder`（810〜968 行目）と `visitAnimate` / `visitStyle`（386〜425 行目）を、1 つの要素・`group` と `query` なしに絞って写した再現です。最初の 2 つは `animations/browser/test/dsl/animation_spec.ts` の it と同じ並びで、結果が spec の期待値と同じになることを ng test で確かめました（テストの節）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/animations-legacy-dsl)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 2 つ目の並び（spec 381 行目）では、animate のあとの `style({opacity: 0.6})` で 413〜414 行目の 1ms が入り、全体が 2001ms、offset が 0.4998 と 0.5002 になります。「1 フレーム後に値を飛ばす」ことを、時刻を 1ms ずらした 2 つの keyframe で表しているわけです。
 

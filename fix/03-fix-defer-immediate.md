@@ -4,7 +4,7 @@
 
 > 2024 年の修正（383e093e6a1）が足した「サーバーでは placeholder を描く」条件が、あとの作り直しで落ちていた件。git log -S と git show で消えた行を追い、full\_app\_hydration\_spec に spec を足して空の SSR 出力を確かめ、条件を戻す。元の修正に spec が無かったことが、なぜ後退を招いたか。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/fix-defer-immediate)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -175,7 +175,7 @@ platform-server の `:test` は、サーバーの描画とハイドレーショ�
 >
 > これは手元の複製で走らせた記録の再生です。「2. 直す前に走らせる」の失敗の文の中に、placeholder の無いサーバーの出力（`<!--container-->` が 4 つ）がそのまま出ています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/fix-defer-immediate)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 聞かれそうな質問
 

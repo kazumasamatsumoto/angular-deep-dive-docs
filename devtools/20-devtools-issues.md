@@ -4,7 +4,7 @@
 
 > area: devtools のラベルで開いている issue と、2025-11-01 以降に閉じた issue の表。どの issue がこのシリーズのどの章の行に関係するか、2025 年 11 月〜2026 年に入った修正の commit 20 個の読み方と、その修正に付いた spec。手元の木と main の差。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-issues)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -69,7 +69,7 @@ git log --format='%h %ad %s' --date=short HEAD..origin/main -- devtools         
 >
 > 2026-11-05 に gh で取ったデータを、このページの中に持っています（通信はしない）。開いているものの日付は立った日、閉じたものは閉じた日です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 開いている 12 件のうち 4 件が[第 16 回](16-devtools-injector-tree.md)（注入器の木）の話で、不具合として残っているもの（#70452・#57516・#55570）はどれもここに集まっています。
 - 閉じた 26 件のうち 5 件が[第 17 回](17-devtools-signal-graph.md)の話（塊・見張り・ブレークポイント・文書）で、signal のグラフは 2026 年にいちばん動いた場所です。

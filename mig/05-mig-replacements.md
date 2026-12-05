@@ -4,7 +4,7 @@
 
 > Replacement（どのファイルの）と TextUpdate（何文字目から何文字目を何に）の形、groupReplacementsByFile、Tree の recorder で remove と insertRight を順に当てる行。import を足したり消したりする ImportManager と applyImportManagerChanges、古い形の ChangeTracker。ページの上で TextUpdate を文字列に当てるデモ。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/mig-replacements)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -592,7 +592,7 @@ Tsurge より前に書かれたマイグレーション（inject・route-lazy-lo
 >
 > 上が元のファイル、下が TextUpdate の並び（JSON）です。「当てる」を押すと、各 TextUpdate が消す範囲を表にし、当てたあとの文字列を出します。当てる処理はこのサイトの `mig-template.ts` の `applyTextUpdates` で、`run_in_devkit.ts` 137〜141 行目の **簡略版（移植）**です。本物の `UpdateRecorder` と違って**範囲が重なると例外にします**。本物は 3 節の表のとおり例外を出さずに結果が変わります。位置は 0 始まりの文字数です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/mig-replacements)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「重ならない 3 つ」は signal input の移行（[第 8 回](08-mig-signal-input-references.md)）の小さな形です。import の `Input` を `input` に、`@Input() ` を空に、初期値の `''` を `input('')` にします。3 つとも元の文字列の位置で書いてあり、前の置き換えで文字数が変わっても後ろの位置を直していないことを確かめてください。「範囲が重なる」は宣言全体の置き換えと `@Input() ` の削除が重なる例で、このデモはエラーにします。同じ並びを本物の `UpdateRecorderBase` に当てると例外にならず、**114 から 133 が消えて、何も入りません**。1 つ目が 114 に入れた `name = input('');` を、2 つ目の `remove(114, 9)` が消すからです（3 節の表の 4 行目と同じ）。
 

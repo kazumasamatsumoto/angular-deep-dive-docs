@@ -4,7 +4,7 @@
 
 > resolve\_names.ts が式の中の名前をコンポーネントのプロパティ（ctx.x）、テンプレート変数、#ref のどれかに決める行、generate\_variables.ts が子テンプレートで親の変数を読むための SemanticVariable を作る行、resolve\_contexts.ts と nextContext、リスナーの中で save\_restore\_view.ts が ɵɵrestoreView / ɵɵresetView を入れる理由、variable\_optimization.ts が使われない変数を消す行。
 
-angular/angular · 読了 約 15 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/compiler-variables)
+angular/angular · 読了 約 15 分 · 発展
 
 ---
 

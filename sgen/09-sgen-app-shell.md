@@ -4,7 +4,7 @@
 
 > app-shell/index.ts：router-outlet の検査、server の呼び出し、provideServerRendering への withAppShell の差し込み、AppShell のコンポーネントの生成と 22.2.7 の type の修正、消えた appShell の option と app-shell の target。
 
-angular/angular-cli · 読了 約 10 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sgen-app-shell)
+angular/angular-cli · 読了 約 10 分 · 発展
 
 ---
 
@@ -358,7 +358,7 @@ $ git show e9ae950364 -- packages/schematics/angular/app-shell/index.ts   # 2026
 >
 > `app-shell` を option `{"project":"demo"}` で走らせた記録（22.2.7）。作られたファイル 7・書き換えられたファイル 4・予約された task 1。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sgen-app-shell)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読めることです。
 

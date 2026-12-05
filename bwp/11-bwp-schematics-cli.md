@@ -4,7 +4,7 @@
 
 > packages/angular\_devkit/schematics\_cli/bin/schematics.ts・blank/\*：schematics コマンドの引数の読み方、collection と schematic の解決、dry-run と出力、対話の質問、blank と schematic の雛形。
 
-angular/angular-cli · 読了 約 11 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/bwp-schematics-cli)
+angular/angular-cli · 読了 約 11 分 · 中核
 
 ---
 
@@ -993,7 +993,7 @@ dry-run の出来事（Tree が sink に渡すファイルの操作。[Tree と 
 >
 > 作られたファイル: （なし）
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bwp-schematics-cli)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読めることです。
 

@@ -4,7 +4,7 @@
 
 > tools/esbuild/angular/compiler-plugin.ts の未読の行（初期化と emit の失敗、プログラムに無いファイル、JSON の置き換え、Web Worker、片付け）、compilation-state.ts（Primary と Secondary の文脈、markAsReady と待ち合わせ）、FileReferenceTracker、jit-plugin-callbacks.ts、component-stylesheets.ts の残り、rewrite-bazel-paths.ts。
 
-angular/angular-cli · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/esb-compiler-rest)
+angular/angular-cli · 読了 約 12 分 · 発展
 
 ---
 
@@ -1099,7 +1099,7 @@ compiler-plugin.ts の 450 行目と 561 行目（onLoad の頭）で、esbuild 
 >
 > この回の SourceFileCache の referencedFiles（ワークスペースの中だけ）：src/main.server.ts、src/app/counter.ts、src/app/counter.html、src/app/counter.scss、src/main.ts、src/polyfills.ts、src/server.ts、src/environments/environment.prod.ts、src/environments/environment.ts、src/app/counter.scss、src/app/\_vars.scss
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/esb-compiler-rest)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 1 回目では、polyfills の束の onStart が main より先に始まり、`waitUntilReady` を読んで待ちます。Primary の `markAsReady` と同じ時刻に Secondary の Promise が決まり、続けて compilerOptions も決まって、2 つの onStart が同じミリ秒に終わりました。2・3 回目は main が先に終わっているので、Secondary の `waitUntilReady` は読んだその場で決まります（1 節の 49〜51 行目）。JIT の 2 回目（\_vars.scss）は、SourceFileCache の invalidate が `false` でした。JIT では 432〜437 行目の referencedFiles にスタイルが入らないからです。それでも main の束が束ね直されるのは、esbuild の watchFiles に `_vars.scss` があり、BundlerContext の invalidate が真になるからです。
 

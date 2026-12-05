@@ -4,7 +4,7 @@
 
 > inject-migration がコンストラクタの引数を inject() を使うプロパティに変える仕組み（analysis.ts の調べ方、@Inject・@Optional・@Self などのデコレーターの変換、super() と引数を使うコンストラクタの扱い、backwardsCompatibleConstructors などの設定）。v22 の新しい @Service に @Injectable を変える service-migration。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/mig-inject)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 

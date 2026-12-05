@@ -6,7 +6,7 @@
 
 CDK（Component Dev Kit）は、Angular Material から見た目を取り除いた「振る舞いだけの部品」です。浮く UI を body の下に出す Overlay、その中身を差し込む Portal、フォーカスを閉じ込める FocusTrap、キーボードで項目を選ぶ ListKeyManager、読み上げを伝える LiveAnnouncer、1 万行を数十行で見せる仮想スクロール、行とセルを組み立てる table、木を描く tree、指に付いてくるドラッグ、そしてテストで部品を操作するハーネス。どれも DOM とブラウザの癖に正面から向き合ったコードです。この回のデモは本物の @angular/cdk をこのページの中で動かします。
 
-全 21 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/cdk)
+全 21 章
 
 1. [CDK の概観：見た目を持たない部品と、エントリポイントの層](01-cdk-overview.md)  
    @angular/cdk が @angular/cdk/overlay のような 20 あまりの二次エントリポイントに分かれている理由と、BUILD.bazel の deps で決まる依存の層（platform・bidi・coercion・collections・portal → observers・layout・scrolling → a11y → overlay・table・tree・drag-drop → dialog・menu）。見た目を持たない CDK が構造の CSS だけを \_CdkPrivateStyleLoader で読み込む仕組み。Material や新しい @angular/aria が CDK のどこを使っているか、どの回がどこを扱うかの地図。

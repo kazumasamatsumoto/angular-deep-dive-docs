@@ -6,7 +6,7 @@
 
 「application builder の読み残し」で、options の正規化・結果の形・BundlerContext・キャッシュ・小さなプラグインを埋めました。それでも @angular/build の tools/esbuild には、ng build と ng serve が毎回通るのに 1 行も引いていない行がまとまって残っています。ブラウザ・サーバー・polyfills の束ね方を決める application-code-bundle、Babel で JS を後処理する JavaScriptTransformer とそのワーカー、ファイルの変更を拾う watcher、ビルドの後で翻訳を差し込む I18nInliner、Sass と Less を CSS にするスタイルのプラグイン、そして compiler-plugin の残りです。このシリーズではそれを順に埋め、最後に spec と issue を読みます。デモは本物の @angular/build を Node で動かした記録を再生します。
 
-全 7 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/esb)
+全 7 章
 
 1. [束ね方の設定を作る関数：ブラウザ・polyfills・サーバー・SSR の入口の esbuild オプション](01-esb-code-bundle.md)  
    tools/esbuild/application-code-bundle.ts の未読の行：createBrowserCodeBundleOptions・createBrowserPolyfillBundleOptions・createServerPolyfillBundleOptions・createServerMainCodeBundleOptions・createSsrEntryCodeBundleOptions と、共通の getEsBuildCommonOptions・getEsBuildCommonPolyfillsOptions。

@@ -4,7 +4,7 @@
 
 > signal-queries-migration が @ViewChild・@ViewChildren・@ContentChild・@ContentChildren を見つけ、signal-migration と同じ参照の仕組みで書き換える流れ。QueryList の toArray()・first・last・get() を配列の操作に直す書き換え（fn\_\*.ts）、QueryList の changes を使うと移行できない理由。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/mig-signal-queries)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 

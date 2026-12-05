@@ -4,7 +4,7 @@
 
 > @if の as の別名を if の前の var にする行、@for の $index などの暗黙の変数（null! as number）と track の式、@switch の case と、リスナーの中に再掲するガード（=== と、default なら他の全部の !==）、@default never を never への代入にする行、@let を TCB の const にする行。checkControlFlowBodies を見るブロックと見ないブロック（@defer の中身は常に検査）、@defer の trigger、22.2 の keyed defer と @boundary。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-control-flow)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -854,7 +854,7 @@ f7597cb7d93（2026-04-20、#70463）で入った `@boundary` の型チェック�
 >
 > プリセットを選ぶか、テンプレートを書き換えて「TCB を作る」を押してください。ボタンを押したときだけ `@angular/compiler` を読み込んで動きます。Environment は記録だけの差し替えで、参照はクラス名のまま、pipe は `_pipe_名前` と書きます（[第 5 回](05-typecheck-environment.md)の本物は import と宣言を足します）。設定の既定は `strictTemplates` 相当です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-control-flow)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 見るところ（2026-11-02 に Node で同じ 22.1.6 を呼んで確かめた出力です）：
 

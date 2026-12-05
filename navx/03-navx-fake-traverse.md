@@ -4,7 +4,7 @@
 
 > traverseTo・back・forward・go が entries の中の位置を動かす行、synchronousTraversals、updateNavigationEntriesForSameDocumentNavigation が push・replace・traverse で entries を書き換える行、popstate と hashchange と currententrychange の順。取り消された traverse の修正（86dc1283e8c）と、仕様の更新に合わせた変更（d3552051988・5988bdedaeb、新しい本家の a8233232f5a）。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/navx-fake-traverse)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -707,7 +707,7 @@ angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモ�
 >
 > 「始める」を押すと、このページで、配布物（`@angular/core` 22.1.6 の `fesm2022/testing.mjs`）の `FakeNavigation` の範囲を 1 文字も変えずに写したファイル（`navx-fake-navigation.vendor.ts`）を読み込み、`new ɵFakeNavigation(createHTMLDocument(''), 'https://example.com/')` を 1 つ作ります。写しの元は 22.1.6 です。このサイトの今の依存 22.2.6 の `fesm2022/testing.mjs` の `FakeNavigation` は、a8233232f5a（v22.2.0 から）で仕様に合わせて書き換わっているので、写しは前の形のままにしてあります。navigate・currententrychange・navigatesuccess・navigateerror・`'disposed'` は navigation に、popstate と hashchange は `fake.window`（div）にリスナーを付けています。このページの `window` にも popstate と hashchange を数えるだけのリスナーを付けています（デモを閉じると外します）。このページの URL と履歴は変わりません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/navx-fake-traverse)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 試してほしい順です。
 

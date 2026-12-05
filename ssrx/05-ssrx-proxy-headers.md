@@ -4,7 +4,7 @@
 
 > X-Forwarded-Host・X-Forwarded-Proto・X-Forwarded-Prefix などを、明示して許したときだけ使うようにした修正（5adc925414）と、その設定の正規化、環境変数（126b19b9c7）、すべての X-Forwarded-\* への対応（b75423d7a0）、標準の Forwarded ヘッダー（7ef9ed24d3）。X-Forwarded-Prefix による開いたリダイレクトの修正（f086eccc36・4d564f66f6）。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ssrx-proxy-headers)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -906,7 +906,7 @@ f086eccc36 と 4d564f66f6 の正規表現は「当てはまったら拒む」（
 >
 > これは Node で動かした記録です。本物の `createWebRequestFromNodeRequest` に、本物の `IncomingMessage`（`url: '/products'`）と設定を渡して `Request` を作り、本物の `AngularAppEngine`（`allowedHosts: ['app.example.com', 'internal.local']`、同じ `trustProxyHeaders`）の `handle` に渡しました。「残ったヘッダー」は、同じ `Request` を `sanitizeRequestHeaders` にかけたあとに残ったプロキシのヘッダーです。入口の無いマニフェストなので、検査を通ると `null`（「通った」）です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ssrx-proxy-headers)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 押すと分かることです。
 

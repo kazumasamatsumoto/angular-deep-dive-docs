@@ -4,7 +4,7 @@
 
 > platform-browser-dynamic の public\_api.ts と src の compiler\_factory.ts・platform\_providers.ts・resource\_loader/resource\_loader\_impl.ts・version.ts：platformBrowserDynamic が置くもの、JitCompilerFactory が今は何もしないこと、COMPILER\_OPTIONS が効く場所、ResourceLoaderImpl と templateUrl。
 
-angular/angular · 読了 約 10 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/pbd-dynamic)
+angular/angular · 読了 約 10 分 · 発展
 
 ---
 
@@ -338,7 +338,7 @@ CLI のアプリは、JIT のビルドでも `templateUrl` を import に替え�
 >
 > ボタンは、pbd-dynamic.demo-dyn.ts の関数を、Node（domino の window を置いた JIT、@angular/core・platform-browser・compiler 22.2.6）で関数ごとに起動し直し、開発モードと本番（`ngDevMode = false`）で動かした記録を再生します。platform-browser-dynamic は `npm pack` で取った 22.2.6 を手元の作業用の場所で使い、サイトの依存には入れていません。「説明と違う」の行は左に印を付けます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/pbd-dynamic)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（platformBrowserDynamic で templateUrl のモジュールを起動する）
 

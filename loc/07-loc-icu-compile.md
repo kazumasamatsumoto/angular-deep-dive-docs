@@ -4,7 +4,7 @@
 
 > {count, plural, =0 {...} other {...}} がメッセージの中で別のメッセージ（サブメッセージ）になり、VAR\_PLURAL と ICU のプレースホルダーでつながる仕組み（i18n\_parser の ICU の扱い・icu\_serializer.ts・wrap\_icus.ts）。ɵɵi18nPostprocess に渡す表と、i18nNormalizeLineEndingsInICUs。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/loc-icu-compile)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -770,7 +770,7 @@ R3 AST の `Icu` ノード（[R3 AST の章](../compiler/07-compiler-r3-ast.md)�
 >
 > 「コンパイルする」を押すと、`compileI18nTemplate`（legacy ID なし）で JS を作り、consts の `$localize` を 1 つずつ取り出して、本物の `ɵparseMessage`（`$localize` が実行時に使う関数）で ID を数えます。`ɵɵi18nPostprocess` の表と、親の `:ICU@@…:` の ID がサブメッセージの ID と同じかも並べます。翻訳は読み込みません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/loc-icu-compile)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 最初の例では `i18n_0` がサブメッセージ（部品 1 つ、`{INTERPOLATION}`・`{START_BOLD_TEXT}` を文字として含む）、`i18n_1` が親（`:ICU@@…:` の部品を含む）です。後処理の表は `VAR_PLURAL → �1�`・`INTERPOLATION → �2�`・`INTERPOLATION_1 → �3�`・`START_BOLD_TEXT → <b>` で、最後の表は「違う」になります。case から `{{count}}` と `<b>` を消すと「同じ」になり、2 節の注意の条件どおりです。
 

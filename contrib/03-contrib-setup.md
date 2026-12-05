@@ -4,7 +4,7 @@
 
 > .nvmrc と package.json の engines・packageManager で決まる Node と pnpm の版、pnpm install が pnpm-workspace.yaml と .pnpmfile.cjs で何をするか（husky で置く git のフックを含む）、bazelisk が .bazelversion の Bazel を取ってくる仕組み、Bazel が MODULE.bazel で自分専用の Node と npm パッケージを持ってくること、.bazelrc の設定。実際にこのマシンで pnpm install と最初の bazel test を走らせたときの時間・ディスク・出力。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/contrib-setup)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -614,7 +614,7 @@ $ du -sh node_modules ~/Library/pnpm ~/Library/Caches/bazelisk /private/var/tmp/
 >
 > 端末で `node -v` と `npx -y pnpm@12.3.4 -v`（または入っている `pnpm -v`）を打ち、出力を貼ってください。比べる先は .nvmrc の `24.21.0` と package.json 9・13 行目の `12.3.4` です（この判定は本文の規則を小さな関数で再現したもので、外部とは通信しません）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/contrib-setup)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 聞かれそうな質問
 

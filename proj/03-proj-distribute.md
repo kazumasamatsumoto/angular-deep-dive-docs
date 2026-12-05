@@ -4,7 +4,7 @@
 
 > ɵɵprojectionDef が、外の側の TView にあるホストの TNode に projection が無いときだけ、ホストの直接の子を 1 回だけ走査し、matchingProjectionSlotIndex で枠を決めて projectionNext の連結リストに繋ぐ行（template シリーズで読んだ範囲の先）。最初に合った枠が勝つこと、ngProjectAs は getProjectAsAttrValue で取り出され isSelectorInSelectorList で完全一致で比べられること（空の値は TypeError）、@if・@for・ng-container・テキストがそれぞれ 1 つのノードとして振り分けられること。ページの上の本物で振り分けの結果と TNode を見る。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/proj-distribute)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -342,7 +342,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > 「組み立てて描く」を押すと、このサイトの `@angular/compiler`（22.2.6）を読み込み（それまでは読み込みません）、選んだ子を並べた外の側のテンプレートを、**そのたびに新しいコンポーネントとしてコンパイル**して描きます。コンパイルは JIT の入口 `CompilerFacadeImpl.compileComponent` に、本物の `JitEvaluator` と、core の本物の命令（`ɵɵprojectionDef` など）を渡して行い、できた ɵcmp をクラスに付けて `ViewContainerRef.createComponent` で描きます。新しいクラスは新しい TView なので、ホストの TNode も新しく、振り分けは毎回 1 回目です（1 節の 99 行目）。中の側は 4 つの枠 `[header]`・`h2, .title`・`*`・`svg` を持ちます。描いたあと、外の側の TView の中のホストの TNode を探して、`projection` と `projectionNext`、`child` と `next` を読みます（このサイトの 22.2.6 の非公開の形。確かめるためだけに読む）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/proj-distribute)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 最初に選ばれている 6 つで確かめられることです（このサイトの本番ビルドで確かめました）。
 

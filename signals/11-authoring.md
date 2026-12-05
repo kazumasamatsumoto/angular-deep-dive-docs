@@ -4,7 +4,7 @@
 
 > input() は signal にプロパティを 2 つ足しただけ。viewChild() はカウンタを読む computed。どちらも Signal の仕組みを組み替えて作られている。
 
-angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/authoring)
+angular/angular · 読了 約 11 分 · 中核
 
 ---
 
@@ -181,7 +181,7 @@ angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモ�
 >
 > 子は `flag = input(false, { transform: booleanAttribute })`。親は文字列を `[flag]` に渡します。`booleanAttribute` は `'false'` と `null`/`undefined` 以外を `true` にする関数です（core/src/util/coercion.ts）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/authoring)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 4. required を早く読むと NG0950、コンパイラは NG8118
 
@@ -255,7 +255,7 @@ ngtsc の検査 `ForbiddenRequiredInitializersInvocationRule` です。66 行目
 >
 > 子は `label = input.required<string>()`。コンストラクタの中で `const read = this.label; read()` を try/catch し、結果をテンプレートに出します。親は `[label]="'hello'"` を渡しています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/authoring)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 開発ビルドでは `code = -950` と `NG0950: Input "label" is required but no value is available yet. Find more at …` が出ます。名前の `"label"` は、利用者が `debugName` を書いていないのに出ています。コンパイラが開発ビルド用に `debugName: "label"` を足しているからで、その変換は[第 18 回](18-signals-debug.md)で読みます。本番ビルドでは 133 行目の `ngDevMode` が偽なのでメッセージは `NG0950` だけになります。同じ子のテンプレートでは、更新パスのあとに読むので `'hello'` が読めています。
 
@@ -509,7 +509,7 @@ ngtsc の検査 `ForbiddenRequiredInitializersInvocationRule` です。66 行目
 >
 > 章コンポーネントに `box = viewChild<ElementRef>('box')` があり、下の `@if` の中に `<span #box>` があります。`effect` が `box()` を読み、値が変わるたびに 1 行足します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/authoring)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 8. @ViewChild との違いは「代入される」か「読むと計算される」か
 

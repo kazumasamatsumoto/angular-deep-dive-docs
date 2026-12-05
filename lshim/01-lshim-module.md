@@ -4,7 +4,7 @@
 
 > location\_upgrade\_module.ts の LocationUpgradeModule.config() が返す 6 つの provider（設定・UrlCodec・APP\_BASE\_HREF\_RESOLVED・LocationStrategy・Location・$locationShim）と、5 つの設定のうち実際に読まれる 3 つ（hashPrefix と serverBaseHref は読まれない）。base href が appBaseHref → APP\_BASE\_HREF → '' の順で決まり &lt;base&gt; を読まないこと、$locationShimProvider が $locationProvider の形だけを持って throw すること、utils.ts の 3 つの関数、AngularJS の側の factory('$location', downgradeInjectable($locationShim)) での差し替えまで。
 
-angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/lshim-module)
+angular/angular · 読了 約 11 分 · 中核
 
 ---
 
@@ -349,7 +349,7 @@ $ git show 8f592950191 -- packages/common/upgrade   # refactor(core): remove unn
 >
 > `<work>/lshim-demo/a/record-module.mjs` が、@angular/common 22.1.6・@angular/upgrade 22.1.6・AngularJS 1.8.3・zone.js 0.16.3 を jsdom 26.1.0 の上で起動した記録です。設定ごとに Node を 1 本起こし、AngularJS の側は `.factory('$location', downgradeInjectable($locationShim))` で差し替えています。ブラウザの中では何も起動しません。設定を選び、「次の段へ」で 1 段ずつ進めてください。赤い URL は、ブラウザの `location.href` と `$location.absUrl()` が食い違っている列です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/lshim-module)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読めることを、設定ごとに並べます。
 
@@ -446,7 +446,7 @@ AngularJS の `module.factory(name, fn)` は、内部で `name + 'Provider'` と
 >
 > `<work>/lshim-demo/a/record-register.mjs` の記録です（スクリプトの全文は 6 節のデモの「記録スクリプトの全文を見る」）。どの場合も `<base href="/">` と `config()` で起動しています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/lshim-module)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - **同じモジュールの config**: `$locationProvider` のキーは `$get` だけで、`html5Mode` は `undefined` です。AngularJS は 1 つのモジュールの中で factory などの登録を先に、config を後に流すので、差し替えた後の provider が見えます。
 - **依存モジュールの config**: 先に読まれる依存モジュールからは、ng の元の `$locationProvider` が見え、`html5Mode()` も呼べます。ただし設定しても、使われるのは差し替えた `$location` です。

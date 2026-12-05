@@ -4,7 +4,7 @@
 
 > application/files/\*：common-files・module-files・standalone-files の雛形、template の変数と条件、app.config.ts・app.routes.ts・main.ts・app.ts が option でどう変わるか。
 
-angular/angular-cli · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sgen-application-files)
+angular/angular-cli · 読了 約 12 分 · 基礎
 
 ---
 
@@ -418,7 +418,7 @@ spec は standalone なら 7 行目で `imports: [App]`、NgModule なら 11〜1
 >
 > 作られたファイル（12 個）: public/favicon.ico src/app/app.config.ts src/app/app.css src/app/app.html src/app/app.routes.ts src/app/app.spec.ts src/app/app.ts src/index.html src/main.ts src/styles.css tsconfig.app.json tsconfig.spec.json
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sgen-application-files)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「standalone・--view-encapsulation=ShadowDom」と「（44129f66a3）」を続けて押すと、`app.ts` の `encapsulation` の有無が 3 節のとおり変わります。NgModule の 2 つの回は `main.ts` を比べてください。
 

@@ -4,7 +4,7 @@
 
 > {{ d | date:"short" }} を本物のコンパイラ（ngtsc の記録と、ページの上の @angular/compiler）にかけ、出てきた JS と TCB の中で pipe に関係する部分を全部指さす。dependencies の DatePipe、作成のときの ɵɵpipe、更新のときの ɵɵpipeBind2、decls と vars に足される枠と箱（引数の数 + 1）、型チェックの \_pipe1.transform。「宣言」＝依存・枠・呼び出し・型の 4 つの約束が、どの段でどの行から生まれるかの地図。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/pipe-what-declared)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -227,7 +227,7 @@ NG8113 (Warning) JsonPipe is not used within the template of What
 >
 > 例を選ぶかテンプレートを書き換えて、「コンパイルする」を押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/pipe-what-declared)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 例ごとに確かめられることです（このサイトの本番ビルドで確かめました）。
 

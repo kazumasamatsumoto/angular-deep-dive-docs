@@ -4,7 +4,7 @@
 
 > waitForAsync が Zone\[\_\_symbol\_\_("asyncTest")\] に委ね、AsyncTestZoneSpec がマクロタスクとマイクロタスクが無くなるまでテストの終わりを待つ仕組み。zone.js/testing が jasmine の describe を SyncTestZone、it / beforeEach を queueRunner ごとの ProxyZone で走らせるように包む行、fakeAsync と waitForAsync が ProxyZone を必要とする理由とエラー文、Vitest 用の別パッチ（vitest-patch）。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/testing-wait-for-async)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -363,7 +363,7 @@ angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモ�
 >
 > zone.js は動かさず、本体の中身ごとに「どのフックが、どの順に呼ばれ、3 つのフラグがどう変わるか」を並べた再現です。「次へ」で 1 つずつ出します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/testing-wait-for-async)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. ProxyZone：中身を入れ替えられるゾーン
 

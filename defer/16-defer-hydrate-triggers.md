@@ -4,7 +4,7 @@
 
 > ɵɵdeferHydrateOnTimer・ɵɵdeferHydrateOnImmediate・ɵɵdeferHydrateWhen・ɵɵdeferHydrateOnHover などが、どれも shouldAttachTrigger(Hydrate) を確かめて hydrateTriggers の Map に書き、サーバーではその場で triggerDeferBlock(Hydrate) で中身を描き、ブラウザでは timer・idle を予約・immediate をすぐ開始・viewport・hover・interaction・never は何もしない行。ハイドレーションの後に processAndInitTriggers が入れ子の塊も含めて timer・idle・immediate・viewport のトリガーを張る行と、interaction・hover が jsaction の道に回る理由。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/defer-hydrate-triggers)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -537,7 +537,7 @@ cfe2cda1100（2026-07-23、fix、#69908「ルートの中の `@defer (hydrate �
 >
 > 段のボタンを押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/defer-hydrate-triggers)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることです。
 

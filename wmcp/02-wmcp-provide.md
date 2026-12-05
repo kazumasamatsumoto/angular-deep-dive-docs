@@ -4,7 +4,7 @@
 
 > provide\_tools.ts が環境の初期化でツールを順に declare する行（3b0ae5fef03）と、注入器を作る関数が戻る前に registerTool まで進む順番、SSR で無効にする修正（e50d47a4931）、説明を必須にした変更（c121407c0da）、注入器の destroy での取り消しとルートの自動の後片付け、ブラウザの側で解決した重複したツール名の issue（#68899）と、いまは Promise を捨てるので重複が処理されない reject になること、ツールごとの型推論を提案して閉じた PR（#70159・#71658、#70125 は開いたまま）。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/wmcp-provide)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -479,7 +479,7 @@ exit=0
 >
 > 「注入器を作る」は `createEnvironmentInjector([provideExperimentalWebMcpTools([search, open])], 親)` を呼びます。作る間だけ `document.modelContext` に作り物を置き、作り終えたら消します。ブラウザに本物の `modelContext` があるときは動かしません。本物のブラウザと spec の polyfill は、同じ名前の 2 回目を `InvalidStateError` で reject します。この作り物は reject せず、「登録しない」と記録するだけです（理由は下の注意）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/wmcp-provide)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 手元の Chrome で押した結果です。
 

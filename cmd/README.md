@@ -6,7 +6,7 @@
 
 「common の内側」では、ディレクティブ・pipe・書式・画像・Location が動く行を読みました。それでも packages/common/src には、1 行も引いていない行が四千行近く残っています。大半は、NgOptimizedImage・DatePipe・formatDate・NgIf・NgForOf・Location などに付いた説明文（JSDoc）と例のコードで、これは angular.dev の API リファレンスにそのまま載ります。このシリーズでは説明文を 1 段落ずつ読み、そこに書かれた約束を本物の @angular/common を動かして確かめ、最後に spec と issue を読みます。
 
-全 9 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/cmd)
+全 9 章
 
 1. [NgOptimizedImage の説明文：入力と検査の約束](01-cmd-image.md)  
    directives/ng\_optimized\_image/ng\_optimized\_image.ts・asserts.ts・error\_helper.ts の未読の行：冒頭の箇条書きの約束（preconnect の自動生成は angular-cli の webpack ビルダーだけ）、Step 1〜3 と custom loader の例（src に -undefined.jpg）、ngSrcset・decoding の説明、開発モードの検査が出す文。説明文の形の img を本物で描き、開発（記録）と本番を並べる。

@@ -4,7 +4,7 @@
 
 > 注入コンテキストとは「\_currentInjector が undefined でない、または \_injectImplementation がある」区間のこと（isInInjectionContext の 1 行）。コンストラクタ・フィールド初期化子・factory・runInInjectionContext の中で立つ理由、setTimeout や await の後で消える理由、null のときの limp mode（injectRootLimpMode）、assertInInjectionContext を使う API（effect、toSignal、takeUntilDestroyed など）。デモで実際に NG0203 を捕まえて表示する。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/di-injection-context)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -442,7 +442,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > 章コンポーネントは `providers: [{ provide: CTX_TOKEN, useValue: 'element' }]` を持ちます。最初の 3 行はページを開いた時点で記録したものです。ボタンを押すと行が増えます。NG0203 は `try/catch` で捕まえて表示しているので、コンソールには出ません。本番ビルドではメッセージが短く `NG0203` だけになります（`ngDevMode` が偽のため 101 行目の文が消える）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/di-injection-context)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 (2) の 2 行の違いは 2 節 (c) の 39〜43 行目です。`inject(Injector)`（`NodeInjector`）を渡すと `RetrievingInjector` に包まれ、要素から探すので `'element'`。`inject(EnvironmentInjector)`（`R3Injector`）を渡すとそのまま使われ、要素の providers は見ないので `null` です。(3) は await 前が `true`、後が `false` と NG0203 になります。`optional: true` を付けていても NG0203 は投げられます。98 行目の検査は optional を見る前にあるからです。
 

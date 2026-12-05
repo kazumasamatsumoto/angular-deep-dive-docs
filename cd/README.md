@@ -6,7 +6,7 @@
 
 ApplicationRef.tick() が呼ばれてから DOM が書き換わるまで。どのビューを更新し、どれを飛ばし、フックやエフェクトをいつ呼ぶのかを関数単位で追います。
 
-全 9 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/cd)
+全 9 章
 
 1. [変更検知は何を見て「省略」するか（概観）](01-change-detection.md)  
    LView のフラグと refreshView() の実装から、OnPush・markForCheck・Signal の 3 つがどう一本の仕組みに合流しているかを読み解く。

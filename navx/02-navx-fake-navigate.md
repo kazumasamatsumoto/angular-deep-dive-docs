@@ -4,7 +4,7 @@
 
 > FakeNavigation.navigate が InternalNavigateOptions を作り、dispatchNavigateEvent が NavigateEvent を作って配り、intercept の handler を集め、commit で URL と履歴を更新し、handler の Promise を待って navigatesuccess か navigateerror を出すまで。abortOngoingNavigation、committed と finished の 2 つの Promise、フォーカスとスクロールの扱い。仕様の手順の名前との対応。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/navx-fake-navigate)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -786,7 +786,7 @@ angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモ�
 >
 > ボタンを押すと、このページで、配布物（`@angular/core` 22.1.6 の `fesm2022/testing.mjs`）の `FakeNavigation` の範囲を 1 文字も変えずに写したファイル（`navx-fake-navigation.vendor.ts`）を読み込み、`new ɵFakeNavigation(createHTMLDocument(''), 'https://example.com/start')` を毎回新しく作って navigate を呼びます。写しの元は 22.1.6 です。このサイトの今の依存 22.2.6 の `fesm2022/testing.mjs` の `FakeNavigation` は、a8233232f5a（v22.2.0 から）で仕様に合わせて書き換わっているので、写しは前の形のままにしてあります。リスナーは `navigate`・`currententrychange`・`navigatesuccess`・`navigateerror` と、`event.signal` の abort に付けています。80 ミリ秒待ってから表を作ります。このページの URL と履歴は変わりません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/navx-fake-navigate)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 試してほしい組み合わせです。
 

@@ -1326,7 +1326,7 @@ await cycle(); // 3 回目に戻す
 
 > **🧪 一覧（種類で絞れます）**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/anm-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ng コマンドの内側
 
@@ -1336,7 +1336,7 @@ await cycle(); // 3 回目に戻す
 
 > **🧪 一覧（種類で絞れます）**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngx-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## @angular-devkit の内側
 
@@ -1346,7 +1346,7 @@ await cycle(); // 3 回目に戻す
 
 > **🧪 一覧（種類で絞れます）**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/dvk-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 22.2.7 で直っていたのは、テンプレートの例外（99741e8eb5・3ed20d1db0）、smart default の provider と知らないキーの文（ad04d689bb・c0e6b3cf68）、`DelegateTree` の `partition`・`filter`（e7fd1bd9cb・1854c1714d）、`chain` の入れ子（cf1f3b9d43）で、どれも main にも入っています。第 7〜11 回の不具合は、どれも main で同じ行のままでした。
 
@@ -1358,7 +1358,7 @@ await cycle(); // 3 回目に戻す
 
 > **🧪 一覧（種類で絞れます）**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sca-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 refactor-jasmine-vitest は、44129f66a3（2026-09-10）のあと、2026-10-24〜11-17 に 11 の修正が main に入り（うち 7 つは 22.2.7 にも。第 8〜10 回の「直った」の行）、今も PR が 3 つ開いている、動きの多い所です。直っていない不具合のうち refactor のものは、変換の出力の文字列としては「正しく」、変換後を Vitest か型の検査に通して初めて見えるものがほとんどでした。utility と migrations の不具合は、spec の無いファイル（`change.ts`・`json-file.ts`・`css-import-lexer.ts`・`app_component.ts`）か、spec が通らない形（別のパッケージの builder、config schematic の名前の規則）の上にありました。
 
@@ -1370,7 +1370,7 @@ refactor-jasmine-vitest は、44129f66a3（2026-09-10）のあと、2026-10-24�
 
 > **🧪 DEMO — 見つけたものを種類と章で絞る（38 件）**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bld-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 第 5〜8 回で見つけたものは、gh で開いている issue と閉じた issue を検索して、同じ報告は見つかりませんでした。近いものとして、#34248 は 7 回目の 94 行目とは別の原因（ビルドの側の古い中身）、#28656 は 133 行目の正規表現が正しい ID を拒んだ別の件（2024-10 に閉じた）、#34044 は 5 回目の 116〜118 行目で閉じた件です。
 
@@ -1382,7 +1382,7 @@ refactor-jasmine-vitest は、44129f66a3（2026-09-10）のあと、2026-10-24�
 
 > **🧪 DEMO — 食い違いと不具合を絞る**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bwp-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > [!NOTE]
 > **ポイント**
@@ -1397,7 +1397,7 @@ refactor-jasmine-vitest は、44129f66a3（2026-09-10）のあと、2026-10-24�
 
 > **🧪 DEMO — 食い違いと不具合を絞る**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sgen-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > [!NOTE]
 > **ポイント**
@@ -1412,7 +1412,7 @@ refactor-jasmine-vitest は、44129f66a3（2026-09-10）のあと、2026-10-24�
 
 > **🧪 DEMO — 食い違いと不具合を絞る**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/migx-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > [!NOTE]
 > **ポイント**
@@ -1429,7 +1429,7 @@ refactor-jasmine-vitest は、44129f66a3（2026-09-10）のあと、2026-10-24�
 >
 > 29 件
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/anx-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 gh の検索では、この表のどの行にも、同じ内容の開いた issue と PR は見つかりませんでした（検索語は「animate.leave legacy animations」「has no selector, please add it」「ModuleWithProviders intersection」「emitDeclarationOnly spread」「relativeContextFilePath」など）。閉じた issue があるのは A6 だけで、#26729（同じイベントの @HostListener を 2 つ書くと 1 つだけ残る）は 2026-01-08 に Not planned で閉じられています。
 
@@ -1445,7 +1445,7 @@ gh の検索では、この表のどの行にも、同じ内容の開いた issu
 >
 > 41 件
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/tcx-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 gh の検索（検索語は「was first declared here」「native event called」「next.angular.dev」「NG8116」「keyof typeof」「uninvokedFunctionInTextInterpolation」など）では、「既知」と書いた行のほかに、同じ内容の issue と PR は見つかりませんでした。
 
@@ -1461,7 +1461,7 @@ gh の検索（検索語は「was first declared here」「native event called�
 >
 > 29 件
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/trx-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 第 1〜6 回の translator の側では、.d.ts に書けない型を analyze が素通りして emit で例外になる A1 と、typeof の型の import が抜けて壊れた .d.ts になる A2 が重く、どちらもライブラリの利用者に届きます。読む人のいない設定や道（A6 の Context.isStatement、A7 の createThrowStatement、A11 の入れ物）と、spec が直接見ていない訪問者（A13）も目立ちます。行を並べると、同じ形がいくつかの章から見つかっています。別々の変換が同じファイルを触るとき、それぞれが「元のソース」だけを見て判断する形は、i0 の重複（B1）と、jit: true の input の debugName（B7、本家で直った）です。TypeScript の消す判断と食い違う形は、型だけの import を値で参照する B2 です（使い回した import を emit resolver の上書きで残す仕掛けが、import type には効かない）。診断を捨てる・黙って諦める形は、計算されたプロパティ名の入力が消える B3 と、getText() の失敗を握りつぶす B7 です。重いものから並べると、.js が構文の誤りになる B1、JIT のテストで DI が ReferenceError になる B2、入力が黙って消える B3、確かめていない spec の B4 です。
 
@@ -1475,7 +1475,7 @@ gh の検索（検索語は「was first declared here」「native event called�
 >
 > 28 件
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/inx-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 重いものから並べると、作業木で再現と修正を確かめた不具合が 3 つです。**a11**（第 4 回）は、静的な style がある要素で 2 つのディレクティブが同じスタイルをホストで束縛すると、弱い側の値が DOM に書かれるもので、styling.ts の `findStylingValue` の残りの値（residual）の読み方が原因です。**a14**（第 6 回）は、既定の OnPush のコンポーネントで、@for の初回の描画と末尾に足した項目の重複した track の値に NG0955 が出ないもので、list\_reconciliation.ts の後片付けのループが重複を数えないことが原因です。**b8**（第 10 回）は、別名で `name` を公開したホストディレクティブを持つ CVA で、利用者の `name` が自動の名前で上書きされるもので、control.ts:204 の読む名前が原因です。どれも作業木で落ちる it を足し、直すと既存の spec も含めて通りました。
 

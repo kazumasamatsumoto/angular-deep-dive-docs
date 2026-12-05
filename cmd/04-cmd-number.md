@@ -4,7 +4,7 @@
 
 > pipes/number\_pipe.ts・i18n/format\_number.ts・currencies.ts・pipes/i18n\_plural\_pipe.ts・i18n\_select\_pipe.ts と、説明文が引く packages/examples の例：例のテンプレートを本物で描いてコメントの output と並べる（fr の通貨は CA$ ではなく $CA）、digitsInfo の形と丸め、currency の display と桁、複数形の選び方と mapping の null。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cmd-number)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -194,7 +194,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 > 下は、4 つの例のテンプレートの `<p>` を、この章の中の 1 つのコンポーネントにそのまま写したものです（値も例と同じ `pi = 3.14159265359`・`a = 0.259`・`b = 1.3495`）。fr のデータは例と同じく `registerLocaleData(localeFr, 'fr')` で入れています。  
 > ただし pipe の引数が 2 つ以上の 6 行（number\_pipe.ts の 35 行目、percent\_pipe.ts の 29 行目、currency\_pipe.ts の 29・32・35・38 行目）は、同じ引数で pipe の `transform` を呼んだ値を出しています。引数が 2・3・4 つの pipe はテンプレートで `ɵɵpipeBind3`・`ɵɵpipeBind4`・`ɵɵpipeBindV` にコンパイルされ、このサイトのほかの章のテンプレートはどれも使っていないので、core のその関数が初期の JS（どのページでも最初に読む分）に入って 0.75 kB 増えたためです（本番ビルドで測りました）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmd-number)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 並べると、通貨の fr の行（currency\_pipe.ts の 37〜38 行目）だけが文字が違います。コメントは `'0 001,35 CA$'`、出力は `0 001,35 $CA` です。fr のデータでは CAD の記号が `$CA` で、examples に同梱の locale-fr.ts の中でも CAD は `'$CA'` です。このコメントは例を足した 60935b29fc1（2017-08、#18935）から変わっていません（`git log -L37,38`、後は prettier の 2024-01 の整形だけ）。fr の行は、ほかに空白の種類も違います。桁の区切りは U+202F、`%` と `$CA` の前は U+00A0 で、コメントは普通の空白です。
 
@@ -662,7 +662,7 @@ I18nSelectPipe の 19〜20 行目「どのキーにも合わなければ other�
 >
 > 各行は `new DecimalPipe('en-US')` などの本物の pipe か `formatCurrency` を直接呼んだものです。印は `=` 同じ、`≈` 空白の種類だけ違う、`≠` 違う（説明文に output が無い行は空）。⍽ は U+202F、␣ は U+00A0。左の「開発モード（記録）」は同じ demo のファイルを Node で開発モードのまま走らせた記録の再生です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmd-number)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 このページの列は本番ビルドなので、例外の文は `NG02100` などの番号だけになり、boolean の display の `console.warn` も出ません（`transform` の中の `ngDevMode` の分岐。数の書式の章の 1 節）。
 

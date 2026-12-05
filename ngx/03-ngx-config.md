@@ -4,7 +4,7 @@
 
 > src/utilities/config.ts・json-file.ts・eol.ts・completion.ts・prettier.ts・commands/config・commands/completion：ワークスペースとグローバルの設定の探し方（XDG・古い場所・~/.angular-config.json）、ng config の値の道と値の読み替え、jsonc-parser の差分でコメントと字下げを保つ方法と保てない形、ng completion と補完の質問がホームに書くもの、生成したファイルの Prettier での整形。
 
-angular/angular-cli · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngx-config)
+angular/angular-cli · 読了 約 12 分 · 中核
 
 ---
 
@@ -1137,7 +1137,7 @@ schematic が書いたファイルの一覧（`runSchematic`、[ng generate comp
 >
 > ボタンは、手元で本物の `ng` を動かした記録を再生します。`cfg` は `angular.json` の写し（コメントつき・タブと CRLF・先頭のブロックコメント・11 個の要素の配列の 4 種類を、記録のたびに置き直す）、`homes/*` は記録のたびに空にした HOME です。`diff -u` は書き換える前と後です。標準エラーは左に印を付けます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngx-config)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（ng config cli.warnings.versionMismatch false）
 

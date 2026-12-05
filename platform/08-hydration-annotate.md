@@ -4,7 +4,7 @@
 
 > サーバーで annotateForHydration が appRef.components を回り、コンポーネントの LView ごとに serializeLView で SerializedView（テンプレートの番号、コンテナのビュー、要素コンテナの大きさ、切り離されたノード、ノードの道順）を作り、同じ内容を 1 つにまとめて ngh 属性に番号を書き、配列を TransferState（キー \_\_nghData\_\_）に入れる行。テキストノードの境目の印（ngtns / ngetn）、ShadowDom のコンポーネントを飛ばす理由、nghm の印。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/hydration-annotate)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -699,7 +699,7 @@ HTML に毎回載るので、キーは 1〜2 文字です。`__nghData__` に出
 >
 > いまの DOM からは ngh 属性がもう消えています（ブラウザが読んだ後に消すため。[第 10 回](10-hydration-claim.md)）。そこでボタンで `fetch(location.pathname)` して、このページの HTML を取り直し、`DOMParser` で解析します。`<script id="ng-state">` を `JSON.parse` して `__nghData__` を番号順に並べ、各番号を指している要素のタグ名を添えます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/hydration-annotate)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 一覧を見ると、`app-code`（ソースの引用）の番号がいくつかに分かれ、中身は `x` の数だけが違うはずです。`app-code` は 1 行を `@for` の 1 ビューで描くので、`x` が引用の行数です。6 節の `x` のまとめで行が 1 つにまとまり、4 節のまとめで**行数の同じ引用どうしが同じ番号を共有**しています。`{}` の番号は、制御フローも投影の道順も持たないコンポーネント（`app-callout` など）がまとめて指しています。
 

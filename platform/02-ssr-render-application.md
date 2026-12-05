@@ -4,7 +4,7 @@
 
 > renderApplication / renderModule が createServerPlatform で platformServer を作り、bootstrap し、renderInternal で whenStable を待ってから prepareForHydration（annotateForHydration とイベント記録用スクリプトの挿入）、BEFORE\_APP\_SERIALIZED、PlatformState.renderToString と進み、最後にプラットフォームを破棄する行。ngServerMode、SERVER\_CONTEXT（ng-server-context 属性）、allowedHosts の検査。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ssr-render-application)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -629,7 +629,7 @@ platform-server 自身が 1 つ登録しています。33〜35 行目、`seriali
 >
 > ボタンを押すと `fetch(location.pathname)` でこのページの HTML を取り直し、`DOMParser` で解析します。第 1 回のデモは印の「数」を数えました。ここでは、`renderInternal` が書いた場所を 1 つずつ見て、書いた行と、いまの DOM の同じ場所を並べます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ssr-render-application)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 `ngh` だけが「いまの DOM」で消えています。ブラウザが読んで消したからです（[第 10 回](10-hydration-claim.md)）。`ng-server-context` と `ng-version` はブラウザで付け直されたのではなく、ハイドレーションでサーバーの要素がそのまま使われたので残っています。
 

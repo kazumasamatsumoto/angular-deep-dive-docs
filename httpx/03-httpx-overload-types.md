@@ -4,7 +4,7 @@
 
 > client.ts の get・post などが observe（body・events・response）と responseType（json・text・blob・arraybuffer）の組み合わせごとにオーバーロードを持つ理由、TypeScript がどれを選ぶか（型引数の数で候補を絞り、上から最初に合うもの）、options を変数に入れると responseType が string に広がって選ばれなくなる落とし穴（as const）、公開の型 HttpClientCommonOptions の変数が get では通らず head・post では Observable&lt;Object&gt; として通る違い、実行時の分岐との対応。開いている #49760・#21866 を型の面から読む。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/httpx-overload-types)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -397,7 +397,7 @@ h1 の `http.head(url)` は `Observable<Object>` です。HEAD の応答は HTTP
 >
 > 「実行する」を押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/httpx-overload-types)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 押すと分かることです。
 

@@ -4,7 +4,7 @@
 
 > utils/index-file の augment-index-html.ts・index-html-generator.ts・inline-fonts.ts の未読の行：crossorigin と SRI の既定、遅延チャンクの integrity を載せる importmap（と &lt;base&gt; との並び）、ヒントの属性、lang と dir、image の preconnect、生成器の型と読み込みのエラー、Google Fonts と Adobe Fonts の取りに行き方。
 
-angular/angular-cli · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/bcu-index)
+angular/angular-cli · 読了 約 13 分 · 中核
 
 ---
 
@@ -873,7 +873,7 @@ ng build の最後に出る `index.html` は、あなたが書いた `src/index.
 
 > **🧪 DEMO — @angular/build 22.2.7 の index.html の仕上げ（記録）**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bcu-index)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「IndexHtmlGenerator」の「CSR だけ」は、全部に通す列が 2 つ（augment と postTransform）、CSR の列が 1 つ（nonce）でした。`generateDedicatedSSRContent` を真にすると CSR の `<body>` に `ngcm=""` が付き、SSR の側にイベントを溜めておく小さな script（`ng-event-dispatch-contract`）が入ります。2 つの列は属性を書き直すので、`defer` が `defer=""` になっています。
 

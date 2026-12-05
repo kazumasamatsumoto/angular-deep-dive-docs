@@ -4,7 +4,7 @@
 
 > translator/src/type\_translator.ts と type\_emitter.ts：.d.ts に書く型（ɵɵComponentDeclaration など）を出力 AST の型から TypeScript の型ノードに直す道、組み込みの型・式を型として訳す道・訳さない節、型の中の名前を import に付け替える方法、TypeEmitter が型の参照とリテラルだけを作り直して写す仕組みと canEmitType。@Input の transform の引数が import('…') の型や typeof のとき、analyze を素通りして emit の例外や壊れた .d.ts になること。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/trx-type-translator)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -511,7 +511,7 @@ angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモ�
 >
 > 診断 0 件
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/trx-type-translator)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 | transform の引数の型 | analyze の検査（shared.ts:1694〜1733） | .d.ts |
 | --- | --- | --- |

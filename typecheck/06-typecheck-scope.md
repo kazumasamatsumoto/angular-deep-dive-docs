@@ -4,7 +4,7 @@
 
 > Scope.forNodes がテンプレートの各ノードを TcbOp の列にし、render が頭から、resolve が必要になったものを先に実行する仕組み。optional な op（要素・参照）は求められたときだけ書かれる。循環したときの circularFallback（null! と、型コンストラクタをもう 1 回呼ぶ op）、op の種類の一覧、ネストした Scope と、名前ではなくノードで引いて親へたどる探し方。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-scope)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -500,7 +500,7 @@ Scope は作られるときに guard（`@if` の条件のような、型を絞�
 >
 > ボタンを押すと、このサイトに入っている @angular/compiler 22.2.6 の generateTypeCheckBlock が動きます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-scope)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「子の Scope から親の #ref」では、`var _t4 = document.createElement("input")` と `var _t3 = _t4` が子のブロック `{ … }` の**外**（親の Scope の文）に書かれます。子の Scope の表に `r` が無いので 4 節の 320 行目で親へ回り、親の op が親の `addStatement` で文を足すからです。子のブロックはそのあとで親の文として足されます。
 

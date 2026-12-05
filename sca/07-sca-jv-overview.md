@@ -4,7 +4,7 @@
 
 > refactor/jasmine-vitest/index.ts・test-file-transformer.ts・utils/\*：対象のファイルの選び方、変換器を順に当てる仕組み、AST の道具、TODO のコメントと reporter。
 
-angular/angular-cli · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sca-jv-overview)
+angular/angular-cli · 読了 約 12 分 · 中核
 
 ---
 
@@ -1109,7 +1109,7 @@ reporter には 2 つの書き方があります。`recordTodo`（33 行目）�
 >
 > ボタンは、options を変えて `ng g @schematics/angular:refactor-jasmine-vitest` を走らせた 11 回の記録です。「npm install 済み」以外は、各回、node\_modules の無い元のワークスペースを写してから走らせました。「CLI」は CLI が出した CREATE・UPDATE の行、「差分」は走らせる前と後の `diff -u`、「整形だけ」は空白だけが変わったファイルです。パスは `<work>`、日時は `<日時>` に置き換えました。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sca-jv-overview)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 8. テストと直し方
 

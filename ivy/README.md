@@ -6,7 +6,7 @@
 
 コンポーネントは実行時に配列になります。その配列の設計図（TView）、ノード 1 つぶんの情報（TNode）、インスタンスごとの中身（LView）、命令セットを、1 概念 1 ページで読みます。
 
-全 17 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/ivy)
+全 17 章
 
 1. [コンポーネントの実体は配列だった（概観）](01-component.md)  
    LView が Array を継承していること、インスタンスが型紙の slice() で作られること、ライフサイクルフックが TView 側にあることをソースから読む。
@@ -18,7 +18,7 @@
    type / index / child / next / parent / directiveStart / directiveEnd / flags / attrs。要素 1 つにつき 1 個、全インスタンスで共有される。
 5. [TView：テンプレートの設計図](05-ivy-tview.md)  
    type / blueprint / data / bindingStartIndex / expandoStartIndex / フック配列 / components。createTView が何を初期化し、def.tView にどうキャッシュされるか。
-6. [LView：インスタンスごとの 28 + decls + vars + expando](06-ivy-lview.md)  
+6. [LView：インスタンスごとの 28 + decls + vars + expando](06-ivy-lview.md) · [▶ 動画](https://youtu.be/j4QjJdvD9QE)  
    HEADER の 28 スロットを 1 つずつ。createLView が blueprint.slice() で配列を作り、HOST・CONTEXT・INJECTOR・RENDERER を埋めていく手順。
 7. [blueprint と TData：同じ番号で 2 本の配列を引く](07-ivy-blueprint.md)  
    VIEW\_DATA.md に描かれた 4 区画。syncViewWithBlueprint で足りないぶんを伸ばし、allocExpando で末尾に追加する。番号 = 意味、という約束。

@@ -4,7 +4,7 @@
 
 > window の error と unhandledrejection を入口に渡す provideBrowserGlobalErrorListeners（65adb3024d6）の全部の行、Zone.root で付けて変更検知を起こさない修正（0ac949c2666）、error を持たない ErrorEvent を包む修正（572c32a0387、#62078）、zone.js の既定で zone の外の Promise の reject が unhandledrejection にならない道（#51357）、ng new の雛形と TestBed。spec の 2 本が b84859073bf から中身を走らせていないこと。本物のリスナーを偽の window の上で動かす。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/err-global-listeners)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -502,7 +502,7 @@ window に投げる代わりに、`DOCUMENT` を差し替えて **ライブ**に
 >
 > 押すたびに `createApplication` で別のアプリを作ります。providers は自分の ErrorHandler、`provideZonelessChangeDetection()`、`provideBrowserGlobalErrorListeners()`、そして `DOCUMENT` を「`defaultView` が `EventTarget` の偽物」に差し替えたものです。選んだイベントをその偽の window に `dispatchEvent` して、`handleError` に何が届いたかを見ます。本物の window には何も投げません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/err-global-listeners)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 2026-11-15 に本番ビルドを headless Chrome で開き、全部のボタンを押した結果（@angular/core 22.1.6。本番なので包んだ Error の文は `e.message` だけ）です。コンソールの警告・エラーは 0 件でした。
 

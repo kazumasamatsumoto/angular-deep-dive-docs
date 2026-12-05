@@ -4,7 +4,7 @@
 
 > Translator がファイルごとにハンドラーを選び、SourceFileTranslationHandler が Babel のプラグイン（es2015\_translate\_plugin・es5\_translate\_plugin・locale\_plugin）で $localize の呼び出しを翻訳した文字列に置き換える流れ。$localize.locale を文字列にする locale\_plugin、翻訳が無いときの missingTranslation の設定、出力のパス（output\_path.ts）。CLI の I18nInliner との関係は cli-i18n へ。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/loc-translate-tool)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -641,7 +641,7 @@ code      = 'const s = $localize`:@@hello:Hello ${user.name}:NAME:, you have ${n
 >
 > テンプレートリテラルの中身と翻訳を入れて「置き換える」を押すと、このページで本物の `ɵparseMessage`（ID の計算）・`ɵparseTranslation`・`ɵtranslate` を呼び、翻訳が無ければ `translate`（[cli-i18n](../cli/09-cli-i18n.md) の 6 節に引用した 430〜436 行目）と同じように元の部品に戻し、最後に 70〜79 行目を**この章の .ts に移植した関数**で連結の式にします。式は Babel のノードではなく文字列のまま扱い、括弧を付けるかは「括弧の外に演算子があるか」の文字で決める簡略版です（本物は 264 行目の `t.isBinaryExpression`）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/loc-translate-tool)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 📄 `angular/packages/localize/tools/src/source_file_utils.ts` L444–477 （▶ の行: 445, 454–455, 464, 470, 475–476）
 

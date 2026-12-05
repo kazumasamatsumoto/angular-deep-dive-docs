@@ -4,7 +4,7 @@
 
 > provideHttpClient が HttpClient・FetchBackend・HttpInterceptorHandler と xsrfInterceptorFn を並べ、features の ɵproviders を後ろに足す行。v22 で HttpBackend の既定が FetchBackend になったこと、withXhr / withFetch / withInterceptors / withInterceptorsFromDi / withRequestsMadeViaParent / withJsonpSupport / withXsrfConfiguration が何を足すか、矛盾する組み合わせを開発ビルドで止める行、HttpClientModule が provideHttpClient(withInterceptorsFromDi(), withXhr()) を包むだけで出口は HttpXhrBackend になること、v22 では provideHttpClient が無くても HttpClient が root で使えること。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/http-provide)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -522,7 +522,7 @@ providers を 1 つも書かない TestBed で、768 行目の `HttpClient` も�
 >
 > ボタンを押すと `createEnvironmentInjector([...], 章の注入器)` で子の注入器を作り、`get(HttpBackend)` を `instanceof` で調べます。リクエストは送りません。本番ビルドではクラス名が短くなるので、名前ではなく `instanceof` の結果を表示しています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/http-provide)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「何も書かない」と `provideHttpClient()` はどちらも `FetchBackend`（2 節の 130 行目と、ルートの既定）。`withXhr()` と `HttpClientModule` は `HttpXhrBackend`（5 節の 337 行目。モジュールは中で `withXhr()` を呼ぶ）。`withRequestsMadeViaParent()` は、どちらのバックエンドでもなく**親の `HttpHandler` と同じインスタンス**です（6 節の 288・294 行目）。矛盾する組み合わせのボタンは、このページを開発ビルド（`ng serve`）で見ていれば 108 行目と 116 行目の Error の文面を表示し、本番ビルドなら「例外なし」を表示します。102 行目の `if (ngDevMode)` が本番では消えるからです。
 

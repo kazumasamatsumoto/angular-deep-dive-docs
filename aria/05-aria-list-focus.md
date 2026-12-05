@@ -4,7 +4,7 @@
 
 > ListFocus が activeItem の signal から activeIndex を計算し、focusMode が roving なら項目の tabindex を 0 / -1 で切り替え、activedescendant ならコンテナにフォーカスを残して aria-activedescendant を返す行。softDisabled で無効な項目にもフォーカスを置く理由、isFocusable、focus() が要素に本当に focus するかどうかの opts。
 
-angular/components · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/aria-list-focus)
+angular/components · 読了 約 12 分 · 中核
 
 ---
 
@@ -269,7 +269,7 @@ angular/components · 読了 約 12 分 · 中核 · [サイトで読む（デ�
 >
 > これは再現ではなく本物の `ngListbox` です。`cherry` は `[disabled]="true"` です。Tab でリストに入り、上下の矢印キーで動いてみてください。キーを押したあと・クリックしたあと・外からフォーカスが入ったあとに、描画が終わった時点の `document.activeElement`、コンテナと各項目の `tabindex`、`aria-activedescendant` を読んで下に出します（新しい行が上）。背景の色は `data-active`（今の項目）、`✓` は `aria-selected="true"` です。既定の `selectionMode="follow"` なので、動くと選択も付いてきます（[第 7 回](07-aria-list-selection.md)）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/aria-list-focus)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 試すと次のことが見えます。
 

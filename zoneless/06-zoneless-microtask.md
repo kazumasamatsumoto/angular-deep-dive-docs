@@ -4,7 +4,7 @@
 
 > tick 直後の 1 マイクロタスクの間だけ、次の tick を queueMicrotask で予約する。同じ描画フレームに収めるための切り替えと、100 回で止める安全装置。
 
-angular/angular · 読了 約 11 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/zoneless-microtask)
+angular/angular · 読了 約 11 分 · 発展
 
 ---
 
@@ -270,7 +270,7 @@ angular/angular · 読了 約 11 分 · 発展 · [サイトで読む（デモ�
 >
 > `useMicrotaskScheduler`、`switchToMicrotaskScheduler`、予約関数の選択、連続カウンタだけを取り出した最小スケジューラです。時刻は最初の notify からの経過です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/zoneless-microtask)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（シナリオ A）
 

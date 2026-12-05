@@ -4,7 +4,7 @@
 
 > test/ の ng-routes・route-tree・router・app・promise の spec が、このシリーズの各章の約束をどこで固めているか、手元での走らせ方と結果、作業木で行を変えて見つけた「消しても落ちない行」、サーバールートの issue と PR の表と origin/main の続き。
 
-angular/angular-cli · 読了 約 10 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/srt-tests-issues)
+angular/angular-cli · 読了 約 10 分 · 基礎
 
 ---
 
@@ -271,7 +271,7 @@ serverRoutes の `*` と `getPrerenderParams` の検査は、90 行目の `inval
 
 > **🧪 DEMO — サーバールートの issue と PR（34 件、開いているもの 5 件）**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/srt-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 閉じたものは第 2 回（リダイレクトと `getPrerenderParams`）に集まっていて、2026-10 に issue が 5 件続けて閉じています。開いている issue 4 件のうち 3 件は要望（取り出しを止めたい、Router に無い経路を Prerender にしたい、ルートごとの App Shell）で、残りの 1 件が #33555（照合の食い違い）です。それを直す PR #34091 も開いています。NOT\_PLANNED の #29961 は、[第 3 回](03-srt-route-tree.md)のデモの場面 unused と同じ形（`redirectTo` のルートが `**` の 404 を受け継ぐ）で、「エラーは正しい。そのルートを serverRoutes に書く」という回答でした。
 

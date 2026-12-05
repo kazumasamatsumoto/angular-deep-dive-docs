@@ -4,7 +4,7 @@
 
 > imports に 10 個書いても、テンプレートで使った分しか ɵcmp の dependencies に出ない。resolveComponentDependencies が R3TargetBinder でテンプレートを束縛して使用集合を作る手順、componentDependenciesToDeclarations、NgModule だけは使用に関係なく残る行。未使用 import を警告する UnusedStandaloneImportsRule（NG8113）が何を見て、unusedStandaloneImports オプションでどう変わるか。このサイトのビルドで実際に出た警告の正体。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/standalone-used-only)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -463,7 +463,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > `UsedOnlyUnusedDir` が消えています。なお、この未使用 import は本来 NG8113 の警告になるところを、`export const USED_ONLY_DEMO_IMPORTS = [...]` という**export された共有配列**経由で渡しているため警告されていません。その判定（`isPotentialSharedReference`）は 5 節で読みます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/standalone-used-only)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. NG8113：未使用 import を警告する UnusedStandaloneImportsRule
 

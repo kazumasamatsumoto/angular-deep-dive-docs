@@ -4,7 +4,7 @@
 
 > compileComponent が Object.defineProperty で ɵcmp を getter にする行、directiveMetadata で standalone が既定 true になる行、JIT では declarations: \[\] で compile してから getStandaloneDefFunctions で directiveDefs / pipeDefs を貼る理由、hasDirectiveDependencies、schemas の扱い、compilationDepth と flushModuleScopingQueueAsMuchAsPossible の関係。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/standalone-decorator)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 

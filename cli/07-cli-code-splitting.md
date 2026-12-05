@@ -4,7 +4,7 @@
 
 > esbuild の splitting で import() ごとにチャンクができる仕組み、lazy-routes-transformer が loadComponent / loadChildren の import() にルートの情報を残す行、遅延チャンクが閾値より多いと chunk-optimizer が Rolldown（既定。NG\_BUILD\_CHUNKS\_ROLLDOWN=0 で Rollup）で main から辿れるチャンクを束ね直す行（NG\_BUILD\_OPTIMIZE\_CHUNKS）。初期ファイルと遅延ファイルの分け方、modulepreload のヒント。
 
-angular/angular-cli · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cli-code-splitting)
+angular/angular-cli · 読了 約 14 分 · 発展
 
 ---
 
@@ -608,7 +608,7 @@ esbuild の結果を受け取った `BundlerContext` は、metafile を読んで
 >
 > `/index.csr.html`（ビルドが書いたままの HTML）と、このページの HTML（プリレンダー済み）を取り直して比べ、`performance.getEntriesByType('resource')` にある JS を分類します。本番ビルド（`outputMode: "static"`）で動かしたときの見方です。ほかの章から `routerLink` で移ってきた場合、この章のチャンクは preload ではなく `import()` で読まれていますが、表では「このページの HTML が preload に挙げている」ものとして「ルートの preload」に入ります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cli-code-splitting)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 呼び出しの流れ
 

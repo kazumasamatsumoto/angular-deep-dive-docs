@@ -4,7 +4,7 @@
 
 > platform-browser/src/browser/meta.ts・title.ts・tools/\*・security/dom\_sanitization\_service.ts の未読の説明文：Meta の selector の形（updateTag・removeTag の形は例外になる）と addTag・updateTag・removeTag を本物の head で、Title、enableDebugTools と profiler.timeChangeDetection が zoneless で何を測るか、Safe\* の印の型。
 
-angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/pbd-meta-tools)
+angular/angular · 読了 約 11 分 · 中核
 
 ---
 
@@ -324,7 +324,7 @@ platform-browser も 6 つの「印の interface（marker interface）」を自�
 >  「開発モード（記録）」の列は、同じ関数を Node（domino の上の JIT）で、このサイトの index.html と同じ `<title>` と 2 つの `<meta>` を置いた文書で動かした記録です。domino のセレクタはバッククォートや `:` を例外にしないので、1 節の 2 行はページと記録で違います。4・5 つ目は `enableDebugTools` の記録で、zoneless と zone.js（0.16.2）を読んだ Node です。  
 >  本番ビルドの最初に読む JS（Initial total）は、この章を入れても 486.46 kB のままでした（`Meta`・`Title`・`DomSanitizer` はほかの章がもう読んでいる）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/pbd-meta-tools)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（説明文の形の selector で getTag を呼んだとき）
 

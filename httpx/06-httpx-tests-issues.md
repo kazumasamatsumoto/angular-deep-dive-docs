@@ -4,7 +4,7 @@
 
 > packages/common/http/test と testing の spec の分け方と手元での走らせ方。ラベル area: common/http の開いている issue と最近閉じた issue の表、どの issue がこのシリーズのどの章の行に関係するか、2026 年の修正の傾向（小さく、spec つき、1 つの振る舞い）。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/httpx-tests-issues)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -405,7 +405,7 @@ Executed 6 out of 6 tests: 6 tests pass.   （INFO: Elapsed time: 4.804s）
 
 > **🧪 DEMO — area: common/http の issue（89 件）**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/httpx-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 本番ビルドをヘッドレスの Chrome（HeadlessChrome/155.0.8043.0）で開いて確かめると、最初は「開いている」で 36 件、「すべて」で 89 件、章を第 5 回にすると 5 件（そのうち開いているのは 2 件）、語に `xsrf` を入れると 3 件で、コンソールの警告とエラーは 0 件でした（2026-11-06、work/httpx-b/verify.json）。
 

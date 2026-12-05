@@ -4,7 +4,7 @@
 
 > zone/ng\_zone.ts・error\_handler.ts・event\_emitter.ts・pending\_tasks.ts・testability/testability.ts・transfer\_state.ts の未読の行：run・runTask・runGuarded と onStable・isStable の約束、v22 で動かなくなった NgZone の例、ErrorHandler が届く injector、EventEmitter の async と error、PendingTasks.run、TransferState の鍵、Testability.whenStable。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cra-zone-errors)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -818,13 +818,13 @@ DEMO 1 の「TransferState」は、サイトのものに触れず `new TransferS
 >
 > 押すと本物の `@angular/core`（22.2.6）を呼んで表にします。PendingTasks と非同期の EventEmitter はサイトの ApplicationRef.isStable を読むだけで、足したタスクは外します。ErrorHandler はここで作った injector の中だけ、TransferState は new した別の実例です。「記録（開発モード）」は同じ関数を Node（domino の上の JIT、zone.js なし）で走らせた手元の記録です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cra-zone-errors)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > **🧪 DEMO 2 — zone.js ありの記録（Node、zone.js 0.16.2）**
 >
 > このページには zone.js が無いので、zone の約束は手元の記録スクリプトの結果を並べます。「task-tracking あり」は zone.js/plugins/task-tracking も読み込んだ開発モードの記録です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cra-zone-errors)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 説明文の例を ngc にかける
 

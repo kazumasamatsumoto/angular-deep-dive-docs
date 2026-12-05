@@ -4,7 +4,7 @@
 
 > LOCALE\_ID・DEFAULT\_CURRENCY\_CODE などのトークン（tokens.ts）と、それが実行時の i18n に届く setLocaleId（i18n\_locale\_id.ts）。registerLocaleData と findLocaleData（locale\_data\_api.ts）、common/locales のファイルを CLDR から作る generate-locales-tool（plural-function.ts など）。formatDate・formatNumber・I18nPluralPipe がロケールのデータを引く行。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/loc-locale-data)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -503,7 +503,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > 「登録して探す」を押すと、チェックしたデータを読み込み（fr と fr-CA は `@angular/common/locales/*` を動的 import して本物の `registerLocaleData`、global/de は `@angular/common/locales/global/de` を import するだけ）、入力したロケール名で本物の `ɵfindLocaleData` を呼びます。「どの段」は、返ってきたデータの先頭の名前を入力と親の名前に比べて書いたものです。数は本物の `formatNumber(1234567.891, ロケール)` です。**登録は取り消せない**ので、このページを開いている間は残ります（[第 11 回](11-loc-runtime-icu.md)のデモで登録した fr・ru・ar・ja も残っています）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/loc-locale-data)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. common の側：パイプと format 関数がデータを引く行
 

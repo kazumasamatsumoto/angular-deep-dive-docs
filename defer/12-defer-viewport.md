@@ -4,7 +4,7 @@
 
 > ɵɵdeferOnViewport と onViewportWrapper、primitives/defer の onViewport と createIntersectionObserver が、同じ options の IntersectionObserver を 1 つにまとめて数を数える行（getIntersectionObserverKey）、rootMargin などの options、要素が見えたときに呼ぶ関数と後片付け。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/defer-viewport)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -279,7 +279,7 @@ options が無ければ 215〜217 行目で `''`。あれば 219 行目で `root
 >
 > 段のボタンを押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/defer-viewport)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることです。
 

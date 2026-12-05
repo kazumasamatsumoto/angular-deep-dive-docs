@@ -4,7 +4,7 @@
 
 > native.ts の getNativeControlValue と setNativeControlValue が input の type と今のモデルの値の型の組で値を読み書きする行、number | null を text の input につなぐ 41b1410cb8a と null の警告（37f3279fe78）の食い違い、属性を先に値を後に書く range の修正（3524de29f34）、打っている途中の数を残す修正とその revert（2e32872720e・7a626175f75）、radio の同期（9e37a58e14b）、select.ts の MutationObserver と文字の変化を捨てる判定（#71443）。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sfd-native)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -608,7 +608,7 @@ $ git show 9e37a58e14b -- packages/forms/signals/src/directive/control_native.ts
 >
 > 本物の `@angular/forms/signals`（22.2.6）です。`form(signal({ s: '42', n: 5, d: null, sel: 'two', r: 'selected' }), p => { min(p.n, 0); max(p.n, 10) })` の 5 つのフィールドを、`[type]` を束縛した input・select・radio につないでいます。表は操作の後に 1 回だけ DOM を読み直したものです。「打った文字」は `input` イベントの時点の DOM の value（`badInput` ならその印）です。number | null のモデルを text の input につなぐ組み合わせは、欄を空にすると開発モードで NG01921 が出る（2 節）ので、この DEMO には入れていません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sfd-native)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 手元の Chrome で押した結果のうち、コードの行で説明できるものです。
 

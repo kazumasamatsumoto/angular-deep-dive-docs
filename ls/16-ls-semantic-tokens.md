@@ -4,7 +4,7 @@
 
 > VS Code のテンプレートの色は、拡張の syntaxes/ にある TextMate の文法（template.json・expression.json・template-blocks.json）で付く。文法を TypeScript で書いて JSON を作る仕組み、bazel の生成と食い違いの検査、スナップショットの spec。言語サービスの semantic\_tokens.ts がコンポーネントの要素名だけを class として返す行と、LSP サーバーにその受け口が無いこと（#60262）。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ls-semantic-tokens)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -678,13 +678,13 @@ VS Code でテンプレートの `@if` や `{{ … }}` に色が付くのは、�
 >
 > semantic\_tokens.ts の 242 行目と language\_service.ts の 515〜522 行目の式をそのまま書いたものです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ls-semantic-tokens)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > **🧪 DEMO 2 — ClassificationVisitor.visitElement の移植 + 本物の parseTemplate（@angular/compiler 22.2.6）**
 >
 > 本物はスコープのディレクティブから「どの要素名がコンポーネントか」を決めますが（96・129 行目）、ここでは入力欄の名前の一覧で代用します。`button` のようにディレクティブの要素名でも、一覧に入れなければ色は付きません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ls-semantic-tokens)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 6. issue と git の記録
 

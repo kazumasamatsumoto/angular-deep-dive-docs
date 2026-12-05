@@ -4,7 +4,7 @@
 
 > List が ListFocus・ListNavigation・ListSelection・ListTypeahead を 1 つにまとめ、ListboxPattern が keydown / pointerdown の表を組み、Listbox ディレクティブが host に role・aria-multiselectable・aria-activedescendant を書く行。afterRenderEffect で setDefaultState を走らせる理由、選んだ値が無くなった項目を value から外す effect、開発モードの validate と reportViolations。
 
-angular/components · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/aria-listbox)
+angular/components · 読了 約 14 分 · 中核
 
 ---
 
@@ -729,7 +729,7 @@ angular/components · 読了 約 14 分 · 中核 · [サイトで読む（デ�
 >
 > これは再現ではなく本物の `ngListbox` / `ngOption` です。`[(value)]` は章のコンポーネントの `value` signal と結んであり、初期値は `[]` です。キーボードで操作できます。Tab でリストに入り、↑↓・Home・End で動き、Space / Enter で選びます（どのキーが効くかは選択の方式で変わります。2 節の表）。キーやクリックのあと 50ms 待って、各項目の `tabindex`・`aria-selected` と `document.activeElement` を読んでログに出します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/aria-listbox)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 2026-11-02 にヘッドレスの Chrome でこのページを開き、ボタンとキーで操作して記録したログから、見るところを 5 つ挙げます。
 

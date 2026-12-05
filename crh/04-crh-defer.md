@@ -4,7 +4,7 @@
 
 > defer/instructions.ts・triggering.ts・rendering.ts の未読の行：各トリガー（idle・viewport・interaction・hover・timer・immediate）と prefetch の約束、minimum と after、ハイドレーションの trigger。本物で状態の移り変わりを記録する。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/crh-defer)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -248,7 +248,7 @@ DOM の prefetch（hover・interaction・viewport）は、2 節の 712〜717 行
 >
 > 10 個の記録（2026-11-22、本番ビルド、headless Chrome）では、描いて 2 ms で 10 個の `@placeholder` が作られ、`on immediate`（F）と `on idle`（A）の本体が 7〜8 ms、`on timer(800ms)`（E）が 803 ms、枠をスクロールした `on viewport`（B）が 909 ms で出ました。`on timer(200ms)` の 3 つは 226 ms で読み込みを終え、H は `@placeholder (minimum 1s)` のため本体が 1003 ms、I は 203 ms に `@loading` が出て minimum 700ms の 903 ms に本体、J は読み込みが after 300ms より早く終わったので `@loading` を作らず 204 ms に本体でした。G は 400 ms の mouseover で `loadingState` だけが COMPLETE（状態は Placeholder のまま）になり、1711 ms のクリックで `@loading` を通らずに本体が出ました。`loadingState` はブロックごとで、同じ chunk でもブロックごとに NOT\_STARTED から進みます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/crh-defer)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. hydrate のトリガーの説明文
 
@@ -604,7 +604,7 @@ DOM の prefetch（hover・interaction・viewport）は、2 節の 712〜717 行
 >
 > 手元の記録のスクリプトが、Node の上で platform-server 22.2.6 の `renderApplication` で描き（開発モード、JIT）、別のプロセスでその HTML を domino の文書に読み込んでハイドレートし、待ってから記録したものです（crh-defer.data.ts）。部品は作られたときに `console.log` で時刻を書きます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/crh-defer)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「5 つの hydrate のトリガー」では、`hydrate on immediate` と `hydrate on idle` の部品が統計の行より先に、`hydrate on timer(50ms)` が約 50 ms 後に作られ、`hydrate never` と `hydrate on interaction` はそのまま残りました（interaction の要素には `jsaction` と `ngb="d4"`）。`prefetch on idle` は `__nghDeferData__` に何も残しません（[第 1 回の 4 節](01-crh-hydration-api.md)）。
 

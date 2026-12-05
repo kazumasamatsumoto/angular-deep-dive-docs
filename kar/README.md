@@ -6,7 +6,7 @@
 
 @angular/build:karma は、webpack を使っていた @angular-devkit/build-angular:karma の代わりに、application builder の仕組み（esbuild）でテストを束ね、その出力を Karma に配る builder です。v21 から ng test の既定は Vitest になりましたが、既存の多くのプロジェクトは今も Karma で動いており、unit-test builder の runner: "karma" もこの builder を呼びます。約 1300 行のソースを、Karma の設定の作り方、テストを束ねる手順、メモリの上の出力を Karma のサーバーに配る middleware、reporter と coverage、unit-test の karma runner の順に読みます。2026 年の修正（stream controller の守り・preserveSymlinks・localize・launcher と karma-coverage の要求の絞り込み）もたどります。
 
-全 5 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/kar)
+全 5 章
 
 1. [入口と Karma の設定：options の正規化・テストを探す・Karma の設定を作る](01-kar-entry.md)  
    builders/karma の index.ts・options.ts・find-tests.ts・karma-config.ts が、builder の options を正規化し、include / exclude からテストのファイルを探し（先頭の「/」を落とす古い書き方と、絶対パスが見つからないこと）、karmaConfig が無ければ既定の設定から、あれば空から Karma の設定を作るまで。既定の設定の frameworks・plugins・reporters・browsers と、karma.conf.js を読んだあとに builder の値（basePath・singleRun・clearContext・CLI の browsers と reporters）がもう一度上書きする順（#30956）。

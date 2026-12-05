@@ -4,7 +4,7 @@
 
 > tools/esbuild/i18n-inliner.ts・i18n-inliner-worker.ts・i18n-translation-encoder.ts と reader の未読の行：.map の照らし合わせ、翻訳を SharedArrayBuffer に詰める形（頭・索引・置き場）と Blob の道、ロケールの窓とキャッシュの鍵、大きいファイルから配る仕事と結果の組み直し、ワーカーが覚える解析と翻訳とそれを捨てる 3 つの合図、壊れたエスケープとソースマップのつなぎ直し、HMR の inlineTemplateUpdate。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/esb-i18n-inliner)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -1579,7 +1579,7 @@ angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デ�
 >
 > 「ワーカー 2」では main.js（1.1 MB）を 3 つのロケールまとめて 1 回で送っています。22.2.7 は大きいファイルに使うワーカーを「全体 − 1」までに抑える（90ee193bd1・5ea36fe8b8）ので、ワーカー 2 なら 1 本です。44129f66a3 の規則（cli-i18n の章で引いた 515〜517 行目）のままなら、`Math.ceil(3 / 2)` = 2 ロケールずつの 2 回になります。「ワーカー 4」では 1 ロケールずつ 3 回に分かれ、残りが分かれているので `ephemeral` は false です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/esb-i18n-inliner)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 どう録ったか：
 

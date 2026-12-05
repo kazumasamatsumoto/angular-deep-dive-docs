@@ -4,7 +4,7 @@
 
 > runners/vitest/executor.ts と browser-provider.ts が、Vitest を作り、再ビルドのたびに変わった出力から spec を選んで走らせ直し、終わるときに後片付けする行（95510511d9）、ブラウザのモードの provider と headless・CHROME\_BIN（f190263a40・8dd341e21b）、isolate（e9aa7967ba・2d0a1c598c）と quiet、Karma の runner との違い。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/vit-executor)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -726,7 +726,7 @@ Karma の executor は自分で Vitest のような後片付けを持たず、`e
 >
 > 3 本の spec（1 本はわざと落ちる）を 1 回だけ走らせる。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/vit-executor)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読めることを並べます。
 

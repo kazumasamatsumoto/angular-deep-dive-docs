@@ -4,7 +4,7 @@
 
 > locateDehydratedViewsInContainer がコンテナのアンカーの前にある脱水済みビュー（DehydratedContainerView）を数で切り出す行、ビューを作るときに findMatchingDehydratedView がテンプレートの番号で一致するものを取り出す行、使われなかったビューを cleanupDehydratedViews が whenStable の後に DOM から消す行。サーバーとブラウザで @if の分岐が違ったときに何が起きるか。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/hydration-containers)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -654,7 +654,7 @@ angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモ�
 >
 > ボタンを押すと、`fetch(location.pathname)` でこのページの元の HTML を取り直し、`<script id="ng-state">` の `__nghData__` から、すべての `c`（コンテナの記録）を コンテナのビューの中まで再帰で集めます。「在庫のビュー数」は locateDehydratedViewsInContainer の 38 行目と同じ `x ?? 1` の和、「ルートノード数」は calcSerializedContainerSize の 485 行目と同じ式で、この章のコードが計算しています（Angular の関数は呼んでいません）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/hydration-containers)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

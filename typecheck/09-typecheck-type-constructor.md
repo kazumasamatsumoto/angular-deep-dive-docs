@@ -4,7 +4,7 @@
 
 > ジェネリックなディレクティブ（NgForOf&lt;T&gt; など）の T を、入力の値から TypeScript に推論させる「型コンストラクタ」の形と、TcbDirectiveCtorOp・TcbDirectiveTypeOp の使い分け。型引数を TCB に書き出せるかを決める TypeParameterEmitter、書き出せないときに inline に回るか any にする仕組み。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-type-constructor)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -864,7 +864,7 @@ angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモ�
 >
 > プリセットを押すと、テンプレートとディレクティブの定義を切り替えて TCB を作ります。テンプレートは書き換えてから「TCB を作る」を押しても動きます。ディレクティブの定義は固定です。強調した行が、この章で読んだ op の出力です。この 3 ファイル（directive\_constructor.ts・directive\_type.ts・scope.ts の getDirectiveOp）は 22.1.6 と読んでいるソースで同じです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-type-constructor)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 2026-11-02 に Node で同じ関数を呼んで確かめた出力の要点です（`/*T:DIR:0*/`・`/*D:ignore*/` などの印のコメントは省いた）。
 

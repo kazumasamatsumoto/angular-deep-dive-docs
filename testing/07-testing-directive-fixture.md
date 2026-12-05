@@ -4,7 +4,7 @@
 
 > 22.2 で入った TestBed.createDirective（この章を書いたときのサイトの 22.1.6 には未収録、いまの 22.2.6 には収録）が、セレクタからタグ名を決め、DirectiveTestHost という空のホストにディレクティブを載せて DirectiveFixture を返す手順。複数のタグ名を持つセレクタのエラー、directiveInstance と onDestroy、これまでのテスト用ホストコンポーネントを書く方法との比較。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/testing-directive-fixture)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -211,7 +211,7 @@ We need this for harnesses in the CDK.
 >
 > 左の文字列を配列にする部分は簡易版の再現です（タグ名・`[属性]`・`[属性=値]`・`.クラス` だけ。`:not()` は扱いません。本物はコンパイラの `CssSelector.parse`）。配列からタグ名を決める部分は、test\_bed.ts 740〜773 行目をそのまま関数にしたものです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/testing-directive-fixture)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 3. DirectiveTestHost にディレクティブを載せる
 

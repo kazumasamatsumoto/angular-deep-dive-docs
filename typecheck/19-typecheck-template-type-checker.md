@@ -4,7 +4,7 @@
 
 > TemplateTypeCheckerImpl.getSymbolOfNode が shim の中の TCB を探し、SymbolBuilder が位置コメント（findFirstMatchingNode）でテンプレートの節点に当たる TCB の位置（TcbLocation）を決め、getTypeOfSymbol がその位置で ts.TypeChecker に型を尋ねる仕組み。enableTemplateTypeChecker で TCB に足される補完点（this.）と getGlobalCompletions、言語サービスのホバーが getSymbolOfNode の位置で TypeScript の言語サービスに尋ねる流れ。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-template-type-checker)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -810,7 +810,7 @@ CompletionEngine も SymbolBuilder と同じく、getLatestComponentState（940 
 >
 > TCB は本物の generateTypeCheckBlock（このサイトの @angular/compiler 22.2.6）で作ります（ボタンを押したときだけ）。そのあと、選んだ文字位置を**含む位置コメントのうち、いちばん狭いもの**を文字列の上で探して強調します。本物の findFirstMatchingNode は TypeScript の構文木を歩き、AST の span と「ぴったり同じ」コメントを持つ節点を探すので、ここで見せているのは考え方の再現です。点線の枠は補完点の行（`T:COMPCOMP`）です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-template-type-checker)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 既定のテンプレートで位置 30（`name` の a）を選ぶと、`/*29,33*/` の `.name` の行が強調されます。3 節の 686〜691 行目が探す PropertyAccessExpression です。
 - enableTemplateTypeChecker を切って作り直すと、`this. /*T:COMPCOMP*/ /*D:ignore*/;` と `var _t1 /*0,21*/ = document.createElement("span")` の 2 行が消えます（2 節）。後者が無いと、要素の記号（3 節の 158〜161 行目）は見つかりません。

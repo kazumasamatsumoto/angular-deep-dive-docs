@@ -4,7 +4,7 @@
 
 > buildApplicationInternal から executeBuild に入り、コードとスタイルの束を作り、遅延チャンクの整理、budgets、ライセンスの抽出、i18n の差し込み、プリレンダー、service worker、出力ファイルの書き出しと表、と進む段取り。1 つのプログラムで出力と型チェックを別の仕事として回す理由と、各段がどの回に対応するか。
 
-angular/angular-cli · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/build)
+angular/angular-cli · 読了 約 13 分 · 中核
 
 ---
 
@@ -647,7 +647,7 @@ angular/angular-cli · 読了 約 13 分 · 中核 · [サイトで読む（デ�
 >
 > 取得したのは表の `chapter/build/index.html`（5 節の後処理がプリレンダーで作った `Browser` の種類のファイル）です。`Root` の 2 ファイルは `browser/` の外なので、ここからは取得できません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/build)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 9. 「コンパイルが 2 回」について
 

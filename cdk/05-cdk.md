@@ -4,7 +4,7 @@
 
 > createOverlayRef が OverlayContainer（body 直下の cdk-overlay-container）の中に host と pane を作り、OverlayRef が中身の attach・位置の更新・backdrop・破棄を受け持つ行。既定で使うネイティブの popover（popover="manual" と showPopover）でトップレイヤーに上げる理由、スタイルを最初の 1 回だけ読み込む仕組み、SSR で作られたコンテナの掃除。
 
-angular/components · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cdk)
+angular/components · 読了 約 14 分 · 中核
 
 ---
 
@@ -602,7 +602,7 @@ CSS の側は、ブラウザが popover に付ける既定のスタイルを打�
 >
 > ボタンを押すと、本物の `createOverlayRef` で画面中央・backdrop ありの overlay を開きます。中身は `ComponentPortal` で出したコンポーネントで、開いたあと（描画のあと）の body 以下の overlay の DOM と、popover の状態を表示します。backdrop のクリック、Esc、閉じるボタンで `dispose()` します。2 つのボタンで、backdrop の位置（5 節の 481〜488 行目）と popover 属性の有無を比べてください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cdk)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 7. detach と dispose：外す順番、捨てる順番
 

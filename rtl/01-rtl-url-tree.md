@@ -4,7 +4,7 @@
 
 > url\_tree.ts の未読の行（queryParamMap と parameterMap のキャッシュ、UrlSegmentGroup の numberOfChildren と toString、equalSegments・equalPath・mapChildrenIntoArray、UrlSerializer と DefaultUrlSerializer の宣言）、shared.ts の Params・ParamMap・ParamsAsMap・convertToParamMap と defaultUrlMatcher の入口、utils/tree.ts の Tree の残りのメソッドと findNode / findPath。括弧の中の primary の「:」が往復で outlet に化ける不具合（8576f161ae4）と、それを直したコミットも。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/rtl-url-tree)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -611,7 +611,7 @@ $ git show 011675e417d -- packages/router/src/url_tree.ts   # 2026-10-20、fix(r
 >
 > 入力した URL を `new DefaultUrlSerializer()` の `parse` にかけ、できた木の `UrlSegmentGroup` を根から並べます。続けて、各セグメントの `parameterMap` と `UrlTree.queryParamMap` の `get`・`getAll`・`has` を表にし、`serialize` で戻した文字列と入力を比べます。Router は作らないので、このページの URL と履歴は変わりません。読み込むのはボタンを押したときです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/rtl-url-tree)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > [!NOTE]
 > **ポイント**

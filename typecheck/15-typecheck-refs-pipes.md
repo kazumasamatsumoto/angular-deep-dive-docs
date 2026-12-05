@@ -4,7 +4,7 @@
 
 > #ref が要素・ディレクティブ・TemplateRef のどれを指すかを TcbReferenceOp が決める行、checkTypeOfDomReferences と checkTypeOfNonDomReferences、exportAs。pipe の呼び出しを pipeInst の transform として書く仕組み、checkTypeOfPipes が偽のとき、pipe の宣言が見つからないときの診断。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-refs-pipes)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -460,7 +460,7 @@ Scope は要素・Template などを足すたびに `checkAndAppendReferencesOfN
 >
 > どのプリセットでも、`[tip]`（`exportAs: 'tip'`）の `TooltipDir`・コンポーネント `my-cmp`・pipe `upper` と `date` を登録しています。`nopipe` は登録していません。ボタンを押したときだけ動きます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-refs-pipes)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 見るところ（2026-11-02 に Node で同じ 22.1.6 を呼んで確かめた出力です）：
 

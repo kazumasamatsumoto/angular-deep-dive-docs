@@ -6,7 +6,7 @@
 
 「Router の内側」シリーズは、ナビゲーションのパイプラインを中心に読みました。テンプレートに書く RouterLink・RouterLinkActive・RouterOutlet と、Router.events に流れるイベントのクラスは、パイプラインに関係する行だけを引いて、残りを読まずに来ました。このシリーズでは、その残りを行で埋めます。RouterLink の入力（queryParams・state・info・relativeTo・target など）が href とクリックの処理にどう効くか、RouterLinkActive の options と aria-current、RouterOutlet の name・routerOutletData・detach と attach、events.ts の各クラスの toString と取り消しの理由のコード、ExtraOptions と RouterModule.forRoot を順に読み、最後に spec と issue を読みます。デモは、このサイトの中に置いた本物の Router を使います。
 
-全 6 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/rdir)
+全 6 章
 
 1. [RouterLink の入力：queryParams から target まで、href とクリックに効く行](01-rdir-link-inputs.md)  
    router\_link.ts の入力（target・queryParams・fragment・queryParamsHandling・state・info・relativeTo・preserveFragment・skipLocationChange・replaceUrl・browserUrl）が、createUrlTree の options・navigateByUrl の extras・ホストの属性のどれに効くか。a / area とそれ以外で変わる href・tabindex・クリックの扱い、修飾キーと target でブラウザに任せる分岐（今の spec では固められていない）、開発モードだけの UrlTree の検査、22.2.6 との違い。

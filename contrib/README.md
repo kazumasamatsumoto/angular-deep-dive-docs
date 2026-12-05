@@ -6,7 +6,7 @@
 
 ここまでのシリーズで Angular の中を読めるようになりました。このシリーズは、読んだ先で「直す」ための道のりです。リポジトリのどこに何があるか、pnpm と Bazel でどうビルドしてテストを 1 本走らせるか、spec をどう読みどう書くか、公開 API の golden、コミットメッセージの規約と CHANGELOG、PR の CI とラベルとレビュー、ブランチとリリースの列車、issue の仕分けと最初に手を付ける issue の選び方。最後に、実際のリポジトリで見つけた小さな食い違いを題材に、最初の PR までを通しで練習します。
 
-全 15 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/contrib)
+全 15 章
 
 1. [貢献の全体像：issue から CHANGELOG まで](01-contrib-overview.md)  
    バグを見つけてから修正がリリースノートに載るまでの道のり（issue と最小の再現 → 設計の相談 → fork とブランチ → 変更とテスト → コミット → PR → CI と CLA → レビュー → merge ラベル → caretaker のマージと Google 内部のテスト → リリース）。CONTRIBUTING.md の「受け入れられる PR の条件」を 1 つずつ読み、どの回がどこを扱うかの地図。

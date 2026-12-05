@@ -4,7 +4,7 @@
 
 > InjectionToken のコンストラクタが options.factory から ɵprov を作る行、\_\_NG\_ELEMENT\_ID\_\_ を持つトークンが NodeInjector で特別扱いされる仕組み、HostAttributeToken が injectAttributeImpl で要素の属性を読む手順、HOST\_TAG\_NAME がタグ名を返す行、primitives/di の InjectionToken との関係。文字列トークンは型で拒否されるだけで実行時は Map のキーとして動くこと、NG0204 になる本当の条件。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/di-injection-token)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -455,7 +455,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > `GREETING = new InjectionToken('GREETING', {providedIn: 'root', factory: () => ...inject(TokenDemoClock)...})`。章のどこにも provider を書いていません。ɵprov / `__NG_ELEMENT_ID__` は学習用に覗いた値です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/di-injection-token)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > **🧪 DEMO 2 — ホストの属性とタグ名を読む**
 >
@@ -463,13 +463,13 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > `<ng-container appTokTag>` に付けたディレクティブで `inject(HOST_TAG_NAME, {optional: true})`（5 節 66〜68 行目）と、`<span appTokTag>` に付けた同じディレクティブ（63〜65 行目）：
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/di-injection-token)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > **🧪 DEMO 3 — 同じ description のトークン 2 つ、文字列トークン**
 >
 > `SAME_A` と `SAME_B` はどちらも `new InjectionToken('SAME')`。`SAME_A` だけを provide した注入器を作って比べます。エラーは try/catch で捕まえて 1 行目だけ表示します（本番ビルドではメッセージ本文が削られ、コードだけになることがあります）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/di-injection-token)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

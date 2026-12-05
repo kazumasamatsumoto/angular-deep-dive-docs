@@ -4,7 +4,7 @@
 
 > event\_info.ts の EventInfo（イベントの種類・イベント・対象の要素・コンテナ・時刻・行き先・再生かどうか・a11y の click か・解決済みか）を、別々に最小化される契約と dispatcher の間で受け渡すために、名前を付け替えさせない短い名前のオブジェクト（行き先だけが \[名前, 要素\] の配列）で持つ理由と、get・set の関数、createEventInfoFromParameters・createEventInfo・cloneEventInfo（浅い写し）、外へ見せる EventInfoWrapper。
 
-angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/jsaction-event-info)
+angular/angular · 読了 約 11 分 · 中核
 
 ---
 
@@ -426,7 +426,7 @@ angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモ�
 >
 > 見どころ：(1)「普通」で A の文字を押すと、来たときは `Object.keys` が 8 個・`getResolved()` が `undefined`・行き先が `undefined`、行き先の関数の中では 9 個・`true`・`"show"`、終わったあとは行き先がまた `undefined` です（5 節の最後の行）。`getIsReplay()` はずっと `undefined`、`eventPhase` は 3（泡立ちの段）。(2)「貯めてから登録」で押してから登録すると、来たときから `getIsReplay()` が `true`、`eventPhase` は 0（ブラウザの配送は終わっている）で、行き先の関数の中で 101（`EventPhase.REPLAY`）に変わります。`getTimestamp()` は押した時刻のままです。(3)「早期の契約から」は、早期の列の欄が 8 個で `eirp` が `undefined`、移したあと渡されるのは**写し**で、欄の並びが `eia`・`timeStamp` の順に変わり、`getIsReplay()` が `true` です。B（`jsaction` なし）は、どの道でも「行き先の関数の中」が呼ばれません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/jsaction-event-info)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > [!WARNING]
 > **ハマりどころ**

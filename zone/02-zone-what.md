@@ -4,7 +4,7 @@
 
 > ZoneImpl のフィールドは parent / name / \_properties / \_zoneDelegate。fork で子を作り、run で「今の zone」を切り替える。Zone.current の正体は 1 本のスタック。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/zone-what)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -296,7 +296,7 @@ Angular は `NgZone.isInAngularZone()` でこれを使っています （`Zone.c
 >
 > root → angular → child の 3 つの zone があるとします（angular は `properties: {isAngularZone: true}` で fork）。ボタンは `zone.run(fn)` の 891 行目、「fn が return」は 895 行目の finally です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/zone-what)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ### runGuarded は run + エラー処理
 

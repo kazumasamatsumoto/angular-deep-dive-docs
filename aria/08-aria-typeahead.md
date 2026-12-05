@@ -4,7 +4,7 @@
 
 > ListTypeahead.search が打った文字を \_query にためて typeaheadDelay（既定 500 ms）で消し、今の項目の次から label の前方一致で探す行。isTyping の間はスペースを選択ではなく文字として扱う理由。CDK の Typeahead（cdk-key-manager）との違い。
 
-angular/components · 読了 約 10 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/aria-typeahead)
+angular/components · 読了 約 10 分 · 中核
 
 ---
 
@@ -212,7 +212,7 @@ Listbox で Space は 2 つの意味を持ちます。explicit のときの「�
 >
 > 本物の `ngListbox`（@angular/aria 22.2.7、`selectionMode="explicit"`）です。各 option に `[label]` を付けています。「Coconut」は `[disabled]="true"`（softDisabled は既定の true）。Tab でリストに入り、文字を打ってください。キーごとに「前のキーからの時間」と、描画のあとの今の項目を出します（新しい行が上）。`typeaheadDelay` を変えて、同じ打ち方で結果が変わるのを見てください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/aria-typeahead)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 「b」「l」「u」と続けて打つと Banana → Blackberry → Blueberry。ゆっくり（delay より長く空けて）打つと、毎回 1 文字の検索になり、「b」→ Banana、「l」→ Lemon、のように飛びます。
 - 最初の今の項目は Apple です。「a」を何度も素早く打つと、1 回目で Apricot（Apple の次から探す）に動き、2 回目からは動きません（query が "aa" になり当たらない）。delay より長く空けて打つと Avocado → Apple → Apricot と一周します（図の ④）。

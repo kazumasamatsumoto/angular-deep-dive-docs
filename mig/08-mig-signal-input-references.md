@@ -4,7 +4,7 @@
 
 > TS の中の this.x、テンプレートの中の x、ホストバインディングの中の x を見つけて x() に変える仕組み（reference\_resolution・reference\_migration）。if (this.x) { this.x.foo } のように型の絞り込みに頼るコードを、flow\_analysis で調べてローカルの const に取り出す書き換え。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/mig-signal-input-references)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -577,7 +577,7 @@ pass 8 は位置の計算だけが違います。37 行目、ホストのプロ�
 >
 > 「書き換える」を押すと、テンプレートを `parseTemplate`（[ls-overview](../ls/01-ls-overview.md)のデモと同じオプション。マイグレーションはコンパイラが解析済みの AST を使うので、オプションは同じではありません）で解析し、入力の名前の `PropertyRead` を集めて、`{position: 読み出しの終わり, end: 同じ, toInsert: '()'}` の置き換えを作り、`mig-template.ts` の `applyTextUpdates` で当てます。これは pass 7 と `template_reference_visitor.ts` の**簡略版（移植）**です。本物は TCB の記号で「クラスのこの入力か」を決めますが、ここでは「暗黙のレシーバか `this` の読み出しで、名前が一覧にあり、テンプレートの変数（`@for` の `item`・`#ref`・`@let`）と同じ名前ではない」で決めます。書き込みと絞り込みで「移行しない」と決める判定（第 9 回）は、考え方だけを再現しています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/mig-signal-input-references)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 6. TS の参照を書き換える：pass 5
 

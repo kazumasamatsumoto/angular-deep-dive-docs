@@ -4,7 +4,7 @@
 
 > Router.createUrlTree → createUrlTreeFromSnapshot → computeNavigation → tree → updateSegmentGroup。\['../x', {id: 1}\] がどう解釈されるか、相対パスの起点はどこか、queryParamsHandling の merge / preserve が何を足すか。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/router-create-url-tree)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -1015,7 +1015,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > 公開 API の `createUrlTreeFromSnapshot`（create\_url\_tree.ts 79 行目）に渡しています。この関数が `ActivatedRouteSnapshot` から読むのは `root` / `children` / `url` / `outlet` の 4 つだけ（96〜117 行目）なので、「現在の URL」を Route の段ごとに `|` で区切って入力し、その 4 つだけを持つ木を組んで渡します。最後の段が `relativeTo` です。段を空にすると `path: ''` の Route になります。ページは移動しません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/router-create-url-tree)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

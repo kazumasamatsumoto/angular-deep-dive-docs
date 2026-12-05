@@ -4,7 +4,7 @@
 
 > hydrate on interaction・hover の塊で、サーバーが付けた jsaction の属性から、ブラウザの EventContract がイベントを捕まえ、塊の id を見つけてハイドレーションを始め、ハイドレーションの後にそのイベントを本物のリスナーに渡し直すまで。event-replay の章の道との違い。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/defer-hydrate-events)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -354,7 +354,7 @@ window.__jsaction_bootstrap(document.body,"ng",["click","keydown","mouseenter","
 >
 > 場面を選んで、段のボタンを押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/defer-hydrate-events)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることです。
 

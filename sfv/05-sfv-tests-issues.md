@@ -4,7 +4,7 @@
 
 > packages/forms/signals/test/node/api/validators の spec が、このシリーズの各章の約束をどこで固めているか、手元での走らせ方と結果、作業木で 1 行ずつ変えて見つけた spec が固めていない行（parse エラーのクラス・\_\_brand）、組み込みの検証の issue と PR の表、origin/main の続き。
 
-angular/angular · 読了 約 10 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sfv-tests-issues)
+angular/angular · 読了 約 10 分 · 基礎
 
 ---
 

@@ -4,7 +4,7 @@
 
 > resource/api.ts・resource.ts の未読の行：ResourceStatus の各値、params が undefined のとき、reload と abort、set と update でローカルになる約束、stream の形、hasValue と error。本物の resource で状態の表を作り、reload の説明文と stream の undefined の食い違いを見る。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/crh-resource)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -445,7 +445,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > 押すと、このページの `EnvironmentInjector` を `injector` に渡して `resource()` を作り、`params` を変える・`reload()`・`set()`・`destroy()` などをしながら、操作のたびに `status()`・`value()`・`hasValue()`・`isLoading()`・`error()` を読んで表にします。時刻は作ってからの ms です。`loader` はこのページの中の `setTimeout` で解決する Promise で、外への通信はしません。どの resource も最後に `destroy()` します。「Node の記録」は、同じ関数を Node（domino の上の JIT、開発モード）で動かした記録の再生で、開発モードだけの文（`ResourceValueError` の前置きと `debugName`）を見比べられます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/crh-resource)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

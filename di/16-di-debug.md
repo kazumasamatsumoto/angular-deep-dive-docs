@@ -4,7 +4,7 @@
 
 > ngDevMode のときだけ inject のたびに emitInjectEvent / emitProviderConfiguredEvent / emitInstanceCreatedByInjectorEvent が呼ばれ、setInjectorProfiler に登録した関数へ届く。getInjectorProviders / getInjectorResolutionPath / getDependenciesFromInjectable が NodeInjector と R3Injector からどう情報を集めるか。本番ビルドでこれらが消える理由。デモで ng.getInjector 系の関数が使えるかどうかを確かめる。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/di-debug)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -705,7 +705,7 @@ provider の記録では、310〜311 行目で NodeInjector のとき **TNode** 
 >
 > 子コンポーネントは `ElementRef`・`DEBUG_DEMO_TOKEN`（章コンポーネントの providers）・`ApplicationRef` を inject しています。描画後（`afterNextRender`）に `window.ng` があれば、5 節の関数でこの要素のインジェクタを調べます。`ng serve`（開発ビルド）で開くと関数が並び、公開サイト（本番ビルド）では `typeof window.ng` が `undefined` になり何も出ません。**本番ではそれが正しい挙動**です（7 節）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/di-debug)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 経路の先頭は `element <app-debug-probe>`、次に `<app-chapter-shell>`・章のホスト要素・`<router-outlet>`・`<app-root>` と要素を登り、その後に `environment: "Environment Injector"`（ルート）、`environment: null`（名前の無いプラットフォームのインジェクタ）、`null: null`（NullInjector）が続きます。開発ビルドで実際にこの 8 行になりました（要素から環境への飛び移りは 557〜566 行目）
 - 依存一覧の `DEBUG_DEMO_TOKEN ← element <app-chapter-di-debug>` は、章コンポーネントの providers から来たことを経路の引き直し（5 節）で求めた結果

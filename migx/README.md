@@ -6,7 +6,7 @@
 
 ng generate @angular/core:standalone や @angular/core:control-flow、@angular/core:inject を打つと、手元のコードがまとめて書き換わります。「マイグレーションの内側」シリーズはその入口と Tsurge の仕組み、各移行の筋を読みましたが、standalone への移行の 3 つの段（to-standalone・prune-modules・standalone-bootstrap）、制御フローの移行の解析（types.ts・util.ts）、inject() への移行の分析と書き換え、signal input の移行の流れの解析など、約 1 万 3000 行がまだ引かれていません。このシリーズでは、それぞれの移行が何を見つけ、何を判断し、どう書き換えるかを、本物の @angular/core の schematic を Node で動かした記録と並べて読みます。最後に spec と issue を読みます。
 
-全 12 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/migx)
+全 12 章
 
 1. [standalone への移行の入口：3 つのモードと共通の道具](01-migx-standalone-modes.md)  
    packages/core/schematics/ng-generate/standalone-migration/index.ts・util.ts：tsconfig ごとに NgtscProgram を作る入口、path の確かめ、結果を Tree に当てる手順と standalone-bootstrap の後の prune の再帰、3 つのモードが共通で使う道具（ReferenceResolver・NodeLookup・findClassDeclaration・isClassReferenceInAngularModule・isTestCall）。22.2.7 のパッケージでは common/http と animations のクラスの判定が当たらないこと。

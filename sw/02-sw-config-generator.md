@@ -4,7 +4,7 @@
 
 > Generator.process が assetGroups の glob をファイルの一覧に当てて urls と patterns に分け、hashTable にファイルごとの SHA-1 を入れ、dataGroups の maxAge や timeout を ms に直し（duration.ts）、navigationUrls の既定（ファイル名に . や \_\_ を含むものを除く）を正規表現にする流れ。glob.ts の globToRegex と、configVersion・timestamp・appData。ページの上で本物の Generator を動かすデモ。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sw-config-generator)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -578,7 +578,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > 「ngsw.json を作る」を押すと、`sw-sandbox.ts` の `buildManifest` が本物の `new Generator(fs, baseHref).process(config)` を呼びます。`fs` は下のファイルの一覧（1 行に 1 つ。`パス = 中身`、`=` を省くと中身は「中身：パス」）で、ハッシュは Web Crypto の SHA-1 です。「files の glob の正規表現」の表だけは、glob.ts の `globToRegex` を移植した関数で作っています（本物の Generator はこの正規表現を ngsw.json に書かないため）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sw-config-generator)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 初期値のまま押すと、次のことが読み取れます。
 

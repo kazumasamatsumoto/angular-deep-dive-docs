@@ -4,7 +4,7 @@
 
 > r3\_control\_flow.ts が @if / @else if / @else を IfBlock と IfBlockBranch に、@for の「item of items; track item.id; let i = $index」を ForLoopBlock に分解する行（track が必須である理由、暗黙変数 $index など）、@switch、r3\_deferred\_blocks.ts と r3\_deferred\_triggers.ts が @defer のトリガーと @placeholder / @loading の minimum / after を読む行、@let が LetDeclaration になる行。
 
-angular/angular · 読了 約 15 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/compiler-control-flow-blocks)
+angular/angular · 読了 約 15 分 · 中核
 
 ---
 
@@ -1371,7 +1371,7 @@ html の木を R3 AST に変換するのは `HtmlAstToIvyAst` という visitor�
 >
 > ボタンを押すと `@angular/compiler`（このサイトに入っている 22.2.6）を読み込み、入力を `parseTemplate` に通します。表示は返ってきた `nodes` を歩いて主なフィールドだけを書き出したもの、下はパースエラーの一覧です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/compiler-control-flow-blocks)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「@for（track なし）」を解析すると、木には `ForLoopBlock` があり `trackBy: null`、エラーに「@for loop must have a "track" expression」が出ます（4 節の 182〜184 行目）。「エラー例」では、track のパイプ（500 行目）、取り残された @else（2 節の警告）、引数の無い `timer`（525 行目）の 3 つが同時に報告されます。
 

@@ -4,7 +4,7 @@
 
 > get / post などがすべて request に集まり、request が HttpRequest を作って of(req).pipe(concatMap((req) =&gt; this.handler.handle(req))) にする行。購読するまで送られない理由、2 回購読すると 2 回送られる理由、observe が events / response / body のときの filter と map、responseType ごとの型の付け方（オーバーロード）と実行時のチェック。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/http-client-request)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -392,7 +392,7 @@ client.ts の大部分は、中身の無いメソッド宣言の繰り返しで�
 >
 > 本物の `HttpClient` に、ネットワークに出ないバックエンドをつないでいます（`provideHttpClient(...)` の後ろに `{ provide: HttpBackend, useValue: ... }`。後勝ちで差し替わる）。バックエンドの `handle` が返した Observable が購読されるたびに 1 を足し、`Sent` と `Response` を同期的に流します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/http-client-request)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「get() だけ」は 0 回です。2 節までは走っても、523 行目の関数が呼ばれていません。「2 回 subscribe」は 2 回。購読ごとに `of(req)` が流れ、`handler.handle` がそれぞれ呼ばれたからです。`shareReplay(1)` を挟むと、`shareReplay` が元の Observable を 1 回だけ購読して結果を配るので 1 回になります。
 

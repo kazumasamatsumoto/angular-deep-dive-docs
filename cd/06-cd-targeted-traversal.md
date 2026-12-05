@@ -4,7 +4,7 @@
 
 > markAncestorsForTraversal は Dirty ではなく HasChildViewsToRefresh を立てる。Targeted モードは RefreshView か「通り道」のビューしか触らない。OnPush でも signal で更新される理由。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cd-targeted-traversal)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -368,7 +368,7 @@ angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモ�
 >
 > 全部 OnPush の木です。ノードをクリックすると、そのコンポーネントのテンプレートが読む signal を set したことになります （consumer.dirty + markAncestorsForTraversal）。複数クリックしてから「Targeted 走査」を押すと、既に立っている先祖で break する様子（view\_utils.ts L270）も見られます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cd-targeted-traversal)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. tick はどこから Targeted で始まるか
 

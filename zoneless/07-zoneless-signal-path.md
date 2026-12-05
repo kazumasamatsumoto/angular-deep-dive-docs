@@ -4,7 +4,7 @@
 
 > signalSetFn → producerNotifyConsumers → REACTIVE\_LVIEW\_CONSUMER.consumerMarkedDirty → markAncestorsForTraversal → notify → tick → Targeted → refreshView。全関数を順に。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/zoneless-signal-path)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -367,7 +367,7 @@ angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモ�
 >
 > 「set() 直後の DOM」は常に count() より 1 小さい値です。`set()` は予約までしか進まないからです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/zoneless-signal-path)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 2. tick 後：Targeted モードで「通り道」を降りる
 

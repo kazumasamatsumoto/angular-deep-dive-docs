@@ -4,7 +4,7 @@
 
 > platform-browser/src/hydration.ts の未読の説明文：既定の機能の一覧（202 行目の書式の抜けと、既定で入るイベントの再生）、withI18nSupport・withEventReplay の約束を platform-server で描いた HTML と並べ、64 通りの with\* の組み合わせの provider と、開発モードだけの矛盾の例外（本番は片方が黙って勝つ）を確かめる。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/pbd-hydration)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -188,7 +188,7 @@ DEMO の最後のボタンは、このページの文書に残っている印を
 >  ページで呼ばないのは、本番ビルドの最初に読む JS（Initial total）が増えるからです。6 つの `with*` を章から読むと 486.46 kB から 490.46 kB に増えました。増えた分のうち 3.0 kB は core の \_debug\_node-chunk.mjs（ハイドレーションの実装のある chunk）からでした。この章の今の形では 486.46 kB のままです。  
 >  2〜4 つ目は記録の表です。platform-server の表は、`renderApplication` で 2 つのボタンのコンポーネントを描いた HTML の印です（`provideServerRendering()` と、CLI のビルドが入れる event dispatch の script の代わりに空の script を置いた文書）。5 つ目だけは、このページの文書をその場で読みます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/pbd-hydration)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（本番で withIncrementalHydration() と withNoIncrementalHydration() を両方渡したとき）
 

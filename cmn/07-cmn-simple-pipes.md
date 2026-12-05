@@ -4,7 +4,7 @@
 
 > JsonPipe が pure: false である理由と JSON.stringify の引数、SlicePipe が配列と文字列だけを受け取る行（supports）、TitleCasePipe の単語の切り方の正規表現、UpperCasePipe・LowerCasePipe、I18nSelectPipe が Object.hasOwn で mapping を引く行（2026 年 6 月の修正 311aff05aa2）と other への戻り方。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-simple-pipes)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -318,7 +318,7 @@ angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモ�
 >
 > `new TitleCasePipe()` のように、このサイトの本物の `@angular/common` 22.2.6 の pipe を作り、ボタンを押したときに transform を直接呼びます（テンプレートの変更検知は通さないので、pure かどうかは関係ありません）。throw したら捕まえて、エラーの名前と文を表に出します。I18nSelectPipe の表の「修正前の判定」は、311aff05aa2 の前の 1 行をこの章で移植したものです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-simple-pipes)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - TitleCasePipe：`'(angular) "pipes"'` は `'(Angular) "Pipes"'`、`'ß straße'` は `'SS Straße'`、`'one\ttwo'` はタブでも切れて `'One\tTwo'`。
 - SlicePipe：`"😀ab"` を 0, 1 で切ると、長さ 1 の壊れた半分（U+D83D）。オブジェクトや数は 89 行目の throw。

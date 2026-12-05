@@ -4,7 +4,7 @@
 
 > FormControl の reset(…, {emitEvent: false}) で FormResetEvent が出ないことを確かめる spec を form\_control\_spec.ts に 1 本足し、このマシンで実際に走らせた記録で追う練習。足して通す → 実装をわざと壊して失敗の出力（Expected true to be false. とスタックの行）を読む → 既存の統合テストも同時に落ちたことから「足す前に既存のテストを探す」 → 元に戻して通す。どの describe に足すか、名前の付け方、git diff で変更がテストだけかを確かめる。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/contrib-writing-a-test)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -203,7 +203,7 @@ git diff --stat
 >
 > 実装は正しいので、足したテストはすぐ通る。これだけでは「本当にこの挙動を見ているか」は分からない。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/contrib-writing-a-test)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 4. 失敗の出力を読む
 

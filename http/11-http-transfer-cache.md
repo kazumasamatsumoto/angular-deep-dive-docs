@@ -4,7 +4,7 @@
 
 > withHttpTransferCache（provideClientHydration が既定で有効にする）が足す transferCacheInterceptorFn。サーバーでは応答を TransferState に書き、ブラウザでは同じキーがあればネットワークに出ずに返す行、キーの作り方（method・responseType・URL・body・並べ替えた params の SHA-256）、GET と HEAD だけが既定の理由と includePostRequests、認証ヘッダー・credentials・Cache-Control・応答の Set-Cookie で外れる条件、filter / includeHeaders、アプリが安定したらキャッシュを止める行、HTTP\_TRANSFER\_CACHE\_ORIGIN\_MAP。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/http-transfer-cache)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -887,7 +887,7 @@ SSR（サーバーで HTML を描画すること）では、同じ `HttpClient.g
 >
 > 章の中だけの注入器を `createEnvironmentInjector` で 2 つ作っています。どちらも `provideHttpClient()` の後ろに、ネットワークに出ない自作の `HttpBackend`（呼ばれた回数を数える）と、章専用の `new TransferState()` を置いています。左の 5 つのボタンが使う注入器には `ɵwithHttpTransferCache({})` を足しました。この注入器はブートストラップに使われないので 483〜494 行目のリスナーが呼ばれず、`isCacheActive` は `true` のまま（＝安定する前の状態）です。最後のボタンの注入器は何も足さないので、`CACHE_OPTIONS` はこのサイト本体のもの（とっくに安定して `false`）が使われます。キーは 427 行目と同じ並びの文字列を Web Crypto の SHA-256 にかけて作っています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/http-transfer-cache)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ② は 304〜305 行目で返ります。③ は params が 415 行目でキーに入るので別のキーになり、HttpBackend に届きます。④ は 162 行目、⑤ は 165 行目で対象外です。⑥ は同じ TransferState を見ているのに、159 行目の `isCacheActive` が `false` なので届きます。
 

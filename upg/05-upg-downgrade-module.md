@@ -4,7 +4,7 @@
 
 > downgradeModule が $$UpgradeModule.lazyN という AngularJS のモジュールを作り、最初の downgrade したコンポーネントの link で呼ばれる factory の中でだけ Angular を起動する行、複数の downgradeModule の名前と数え方、SyncPromise（promise\_util.ts、c1ae6124c83）で同期に作る理由、zone を既定にした 3 つのコミットと 2a7a5de53fd、UpgradeModule との違い（起動の順・ゾーン・$digest の持ち方）。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/upg-downgrade-module)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -357,7 +357,7 @@ downgradeComponent の link の中のこの長いコメントが、downgradeModu
 >
 > 記録（SyncPromise、22.1.6）の「2 つ目の &lt;cmp-a&gt; を出す」の順:
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/upg-downgrade-module)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. DEMO — Angular はいつ起動するか
 
@@ -367,7 +367,7 @@ downgradeComponent の link の中のこの長いコメントが、downgradeModu
 >
 > AngularJS のモジュールの名前: `$$UpgradeModule.lazy1`
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/upg-downgrade-module)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - **angular.bootstrap**: プラットフォームはまだ無く、AngularJS の起動は NgZone の外です（UpgradeModule は `ngZone.run` の中で起動する。[第 1 回](01-upg-bootstrap.md)）。
 - **1 つ目の &lt;cmp-a&gt;**: link で 418 行目の factory が呼ばれ、`bootstrapModule` の Promise を待つので、操作から戻った時点では中身が空です。NgModule の constructor・`ngDoBootstrap`・コンポーネントの constructor はそのあとに呼ばれ、コンポーネントの constructor の中では `NgZone.isInAngularZone()` が true でした。最後の `$digest` は downgradeComponent の `scope.$evalAsync`（非同期で作ったときの 1 行。[第 2 回](02-upg-downgrade-component.md)）です。

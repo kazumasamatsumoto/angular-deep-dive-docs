@@ -4,7 +4,7 @@
 
 > node/src/common-engine/common-engine.ts の未読の行（2 つのオプションの型・テンプレートのキャッシュ・bootstrap の見分け方・重要 CSS の読み込み先）、peformance-profiler.ts の runMethodAndMeasurePerf と printPerformanceLogs、重なった 2 つのリクエストで片方の render が reject する理由、src/app.ts と hooks.ts の未読の行を CommonEngine の同じ役の行と並べる。
 
-angular/angular-cli · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ssrl-common-engine)
+angular/angular-cli · 読了 約 12 分 · 発展
 
 ---
 
@@ -239,7 +239,7 @@ angular/angular-cli · 読了 約 12 分 · 発展 · [サイトで読む（デ�
 >
 > 次は、同じエンジンで A（150 ms 待つ `/a`）の `render` を呼び、30 ms 後に B（40 ms 待つ `/b`）を呼んだ記録です。どちらも `inlineCriticalCss: false`・`document` を文字列で渡しています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ssrl-common-engine)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. 重なると何が起きるか（44〜56 行目を 2 本並べる）
 

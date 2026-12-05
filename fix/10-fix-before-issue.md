@@ -4,7 +4,7 @@
 
 > 8 つの枝を 1 つに重ねて関係するテストをすべて走らせた結果、spec の衝突、新しい main の上に乗るかの確かめ、gh（読むだけ）で同じ報告や PR を探した結果。issue を書くときに要るもの（最小の再現・版・期待と実際）、レビューで聞かれそうなこと、どれから出すか・出さないか、直さないと決めたものとその理由。
 
-angular/angular · 読了 約 13 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/fix-before-issue)
+angular/angular · 読了 約 13 分 · 基礎
 
 ---
 
@@ -157,7 +157,7 @@ commit message の本文については、ガイドラインがこう書いて�
 >
 > これは手元の複製で走らせた記録の再生です。ボタンを押すと、その手順のコマンドと出力（要るところだけ）が出ます。gh の結果は 2026-11-06 に読むだけで取ったものです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/fix-before-issue)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ### 「1. 8 つを 1 つの枝に重ねる」：Elements の 2 つが衝突した
 

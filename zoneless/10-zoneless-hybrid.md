@@ -4,7 +4,7 @@
 
 > zoneIsDefined / angularZoneId / shouldScheduleTick の zone 判定。zone の中にいるなら zone に任せ、外にいるならスケジューラが動く。onUnstable で予約を取り消す。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/zoneless-hybrid)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -151,7 +151,7 @@ angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモ�
 >
 > 3 つの入力を切り替えると、どの行で決まるかが変わります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/zoneless-hybrid)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 3. 予約するときは zone の外で
 

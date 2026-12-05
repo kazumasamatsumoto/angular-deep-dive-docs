@@ -4,7 +4,7 @@
 
 > builders/application/chunk-optimizer.ts・tools/esbuild/utils.ts・profiling.ts：Rolldown の出力を esbuild の metafile に按分して戻す仕組みと、そのずれ（minify の前の長さ・残るソースマップの行）、失敗したときの 1 つのエラー、出力の表・JSON のログ・ディスクへの書き出しの小道具、NG\_BUILD\_DEBUG\_PERF の計測。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/bld-chunk-optimizer)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -723,7 +723,7 @@ Estimated transfer size の列を作る `calculateEstimatedTransferSizes` の本
 >
 > 遅延ルート 4 つ（a・b は同じ表のモジュールを使う）の小さなアプリを ng build した記録と、esbuild のままの出力から `optimizeChunks` を直接呼んだ記録です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bld-chunk-optimizer)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 どう録ったか：
 

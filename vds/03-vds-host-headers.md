@@ -4,7 +4,7 @@
 
 > Host の検査と CORS は Vite が plugin より先に入れ（allowedHosts が true か https なら入れない）、Angular の host-check-middleware（30b5d81b4a）は 403 の画面を angular.json の案内に替えるだけ。allowedHosts は Vite と SSR（vite/index.ts の正規化 bfdc7b0abb、true を \['\*'\] に 3b99ee140d）の 2 か所へ行き、\["\*"\] は Vite では何も許さない。headers-middleware と Access-Control-Allow-Origin（b85ec6798b、#32923）、chrome-devtools-middleware が返す JSON、ssr-ssl-plugin（HTTP/1.1 53012c89f3、既定の CA に証明書を足す ad99e00ad7・d0e9e81639）を、本物の ng serve の記録で確かめる。
 
-angular/angular-cli · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/vds-host-headers)
+angular/angular-cli · 読了 約 12 分 · 発展
 
 ---
 
@@ -245,7 +245,7 @@ CLI から `--allowed-hosts demo.test` と渡す道は、22.1.7 では使えま�
 >
 > `<work>/vds-demo/b/record-host.mjs` が、@angular/build 22.1.7・vite 8.1.5・Node v24.22.1 で本物の `ng serve` を設定ごとに起動し、`node:http` で Host を指定して `/` を取った結果です（Host には `:port` を付けた）。このページの中ではサーバーを動かしません。「次の要求へ」で 1 件ずつ進めてください。赤い状態は 403 です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/vds-host-headers)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - **既定**: `127.0.0.1` と `localhost` だけ 200（16911・16913 行目）。ほかは 403 で、本文は 3 節の 66 行目の `Blocked request. This host ("…") is not allowed.` と `text/html`。
 - **名前の配列**: `.example.test` は `a.example.test` と `example.test` の両方を通す（16916 行目の 2 つの条件）。一覧に無い `other.test` だけ 403。
@@ -258,7 +258,7 @@ CLI から `--allowed-hosts demo.test` と渡す道は、22.1.7 では使えま�
 >
 > `vds-host-headers.demo-hosts.ts` は、上の 16891〜16919 行目と 26014 行目の条件を写した関数です。変えたのは Node の `net.isIP` を簡単な判定に置き換えた所だけです。入力はこのページの中だけで使い、どこにも送りません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/vds-host-headers)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. headers-middleware と CORS
 
@@ -328,7 +328,7 @@ $ git show b85ec6798b -- packages/angular/build/src/builders/dev-server/vite/ser
 >
 > 同じ記録スクリプトの 3 つ目の部分です。`headers` を書かない起動と書いた起動で、Origin を変えて要求しました。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/vds-host-headers)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - **headers を書かない**: `Access-Control-Allow-Origin` が付くのは Origin が `http://localhost:5000` のときだけ（689 行目の正規表現に合う）。`http://other.test` には付かないので、そのページの JavaScript は応答を読めません。`Vary: Origin` は cors の middleware が毎回付けます。
 - **headers を書いた**: Origin に関係なく、設定した値が全部の応答に付きます。存在しないファイルの 404（Vite の最後の middleware が返す）にも付きます。cors が先に付けた値は、後ろの 37 行目の `setHeader` が上書きします。

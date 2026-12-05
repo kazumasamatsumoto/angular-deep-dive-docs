@@ -4,7 +4,7 @@
 
 > schematics/src/engine/\*・rules/\*・formats/\*：SchematicEngine が collection・schematic・context を作る順と engine host に聞くこと、addTask の予約と TaskScheduler（同じ優先度は予約の逆順、別の context の TaskId は依存にできない）、Tree 以外を返したときの例外の文、url・schematic()・partitionApplyMerge・renameTemplateFiles の規則の残り、html-selector と path の format の検査。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/dvk-engine)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -844,7 +844,7 @@ schematic の `schema.json` の `"format": "html-selector"` と `"format": "path
 >
 > ボタンを押すと記録が出ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/dvk-engine)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（記録の flow）
 

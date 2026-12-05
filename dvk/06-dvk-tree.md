@@ -4,7 +4,7 @@
 
 > schematics/src/tree/\*：HostTree の読み書きと actions（create・overwrite・rename・delete）、UpdateRecorder の挿入と削除の位置、ScopedTree と DelegateTree、merge の衝突の決め方。
 
-angular/angular-cli · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/dvk-tree)
+angular/angular-cli · 読了 約 14 分 · 発展
 
 ---
 
@@ -887,7 +887,7 @@ scope が `/` または空文字のとき、109 行目の `normalizedScope` は 
 >
 > ボタンは、手元の記録のスクリプトが `@angular-devkit/schematics` の `HostTree`・`ScopedTree`・`NullTree` などを直に呼んだ記録を再生します。上の枠が呼んだコード（要点だけ）、下の枠が結果の行、左に印のある枠が例外です。backend は `SimpleMemoryHost` で、ディスクには書いていません。各記録の 2 行目は、どの版の結果かです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/dvk-tree)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ### ここまでの呼び出し（applyToSubtree の中で branchAndMerge）
 

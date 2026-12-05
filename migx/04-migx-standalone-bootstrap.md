@@ -4,7 +4,7 @@
 
 > standalone-bootstrap.ts：bootstrapModule の呼び出しを見つけて bootstrapApplication に替え、AppModule の imports を provide\*・importProvidersFrom・捨てるに振り分け、使っている名前と registerLocaleData を main.ts へ運ぶ流れ。22.2.7 のパッケージでは BrowserAnimationsModule・HttpClientModule の置き換えが起きないこと、起きると withXhr() が落ちること。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/migx-standalone-bootstrap)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -732,7 +732,7 @@ Protractor の検出は、tsconfig の `rootFileNames` のファイルの一番�
 >
 > 書き換わったファイル：src/app/app.ts、src/main.ts ／ 消えたファイル：src/app/app.module.ts
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/migx-standalone-bootstrap)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 どの回でも `app.module.ts` は消えています。[第 1 回](01-migx-standalone-modes.md)の 3 節の再帰（prune の段）です。`platformBrowser` の import は使われないまま残ります。「全部」の回では、写した `const routes` の後ろに `import localeJa from …` の文が来ています。3 節の 302 行目がまとめて 1 か所に入れるためで、TypeScript では import 文はどこに書いても先に読み込まれるので、動きは変わりません。
 

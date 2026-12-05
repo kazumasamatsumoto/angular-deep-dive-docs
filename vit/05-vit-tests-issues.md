@@ -4,7 +4,7 @@
 
 > builders/unit-test の 30 の統合の spec と 2 つの unit の spec が、このシリーズの各章の約束をどこで固めているか、bazel での走らせ方と結果、行を変えても落ちない spec の穴、unit-test builder の issue と PR の表、このシリーズで見つけたもの。
 
-angular/angular-cli · 読了 約 10 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/vit-tests-issues)
+angular/angular-cli · 読了 約 10 分 · 基礎
 
 ---
 
@@ -149,7 +149,7 @@ spec はどれも `describeBuilder(execute, UNIT_TEST_BUILDER_INFO, …)` で ha
 >
 > 行は 44129f66a3 で `grep -n` したもの、「it」は jasmine が数える spec の数です（`include_spec.ts` は 5 通りの入力をループで回すので 6、`coverage-ignore-comments_spec.ts` は istanbul と v8 で 2 回ずつ）。「unit」は `//packages/angular/build:test` に入る 2 つです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/vit-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 📄 `走らせたコマンド`
 
@@ -295,7 +295,7 @@ spec の無い行に it を足した例が 2 つあります。[第 3 回](03-vi
 >
 > 2026-11-17 に gh で読んだもの（読むだけ）。日付は開いた日です。schematics の `refactor-jasmine-vitest` など、unit-test builder の外のものは入れていません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/vit-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 開いている issue の多くは「Vitest の機能を ng test から使いたい」という要望です（`--update` の #32218、`--changed` の #32343、IDE から使う API の #32182）。11 月 16 日に merge された PR #34717 は、`runnerArgs` option で Vitest の CLI の引数の一部（`--update`・`--bail`・`--disableConsoleIntercept`・`--shard` など）を通します。PR の説明によれば、Vitest の引数の解析器は知らない引数も受け付けるので、builder の側で許す一覧と照らし、builder の option と重なる `--reporter` や `--coverage` は builder の option を使うように言って失敗させます。#32218 と #32726 はまだ開いたままです。
 

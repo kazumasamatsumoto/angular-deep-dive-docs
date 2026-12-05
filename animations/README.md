@@ -6,7 +6,7 @@
 
 Angular のアニメーションは今 2 つあります。v20.2 で core に入った animate.enter / animate.leave は、要素に CSS のクラスを付けて、ブラウザのアニメーションが終わるのを待ってから外します。v20.2 で非推奨になり v23 で削除予定の @angular/animations は、trigger や transition の DSL をキーフレームに組み立て、専用のレンダラーとエンジンで動かします。このシリーズは、テンプレートの animate.enter が命令になるところから、アニメーションの待ち行列、いちばん長いアニメーションの見つけ方、要素を消すのを遅らせる仕組み、入れ子と並べ替え、スタイルの後片付けまでを実際の行で 1 ステップずつ読み、旧エンジンのレンダラー・DSL・TransitionAnimationEngine、2 つが同居するときと移行、テストの仕方へ進みます。新しい仕組みのテストはブラウザでしか走らないので、各章の最後に「どの spec が確かめていて、手元のブラウザでどう走らせ、直すならどのファイルか」を置きます。最終回は、この 1 年に直された 50 件の issue と最近の変更を読みます。
 
-全 20 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/animations)
+全 20 章
 
 1. [アニメーションの全体像：core の animate.enter / leave と @angular/animations](01-animations-overview.md)  
    2 つの仕組みがどのパッケージのどのファイルにあるかの地図。@angular/animations の @deprecated 20.2（v23 で削除予定）と、それを巡る issue。新しい仕組みの spec（acceptance/animation\_spec.ts）が Node では isNode で中身を飛ばし、ブラウザ版の acceptance\_web でだけ走ること、その走らせ方と件数の読み方。旧エンジンの spec の置き場。

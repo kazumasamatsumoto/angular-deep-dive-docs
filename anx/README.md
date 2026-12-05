@@ -6,7 +6,7 @@
 
 ngtsc は、クラスに付いた @Component や @Directive、@NgModule、@Injectable を「handler」に渡して読み、ɵcmp や ɵdir、ɵmod、ɵprov を書き出します。ngtsc のシリーズは TraitCompiler と DirectiveDecoratorHandler の筋を読みましたが、annotations の下にはまだ約 8600 行の引かれていない行があります。コンポーネントの handler の analyze・resolve・compile の大半、templateUrl と styleUrls の読み込み、@Directive の共通の解析（directive/src/shared.ts、約 1700 行）、input() や output()・viewChild() などの関数で書く API の見つけ方、NgModule の handler、@Injectable と @Pipe、共通の道具と診断です。このシリーズでは、それぞれの handler が何を読み、何を判断し、何を書き出すかを、本物の @angular/compiler-cli 22.2.7 を Node で動かした記録（入力の .ts と、出た JS・.d.ts・診断）と並べて読みます。最後に spec と issue を読みます。
 
-全 12 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/anx)
+全 12 章
 
 1. [@Component を読む：ComponentDecoratorHandler.analyze](01-anx-component-analyze.md)  
    annotations/component/src/handler.ts の detect・preanalyze・analyze：デコレーターの引数の読み取り、standalone と imports、テンプレートとスタイルの準備、@defer の依存の集め方、encapsulation・changeDetection などの解析の結果（ComponentAnalysisData）。

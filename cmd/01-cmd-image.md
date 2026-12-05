@@ -4,7 +4,7 @@
 
 > directives/ng\_optimized\_image/ng\_optimized\_image.ts・asserts.ts・error\_helper.ts の未読の行：冒頭の箇条書きの約束（preconnect の自動生成は angular-cli の webpack ビルダーだけ）、Step 1〜3 と custom loader の例（src に -undefined.jpg）、ngSrcset・decoding の説明、開発モードの検査が出す文。説明文の形の img を本物で描き、開発（記録）と本番を並べる。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cmd-image)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -890,7 +890,7 @@ placeholder の検査は 864〜868 行目の 3 つです。907〜909 行目で�
 >
 > ※ は、説明文の例のまま使うと説明と違う結果になる場面です（2・3・4 節）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmd-image)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 見どころは 3 つです。step3 の `src` が `-undefined.jpg` で終わること（2 節）、srcsetDoc が開発では `NG02954`、本番では `TypeError` になること（3 節）、そして本番の列では srcset4x・fillWh・priorityLoading・ph10001・base64 が例外なしで描かれることです。検査は開発モードの道具で、本番の動きは「何も言わずにそれらしく描く」になります（fillWh では fill が勝ち、`width`・`height` は静的な属性のまま残ります）。
 

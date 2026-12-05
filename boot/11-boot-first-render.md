@@ -4,7 +4,7 @@
 
 > renderView がテンプレート関数を Create で呼び、DOM を組む。続く tick が Update で呼び、値を流し込む。同じ関数を 2 回呼ぶ理由。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/boot-first-render)
+angular/angular · 読了 約 13 分 · 中核 · [▶ 動画で見る](https://youtu.be/alt6ZsiFz-g)
 
 ---
 
@@ -627,7 +627,7 @@ update ブロックの命令の例です。78 行目で前回の値と比較し�
 >
 > テンプレート関数の呼び出し回数：6 回
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/boot-first-render)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

@@ -4,7 +4,7 @@
 
 > 実際の ngc 出力を見ながら、テンプレート文字列 → トークン → HTML AST → R3 AST → IR → 74 個のフェーズ → 出力という全体図と、AOT・JIT・リンカが同じ compileComponentFromMetadata に合流することを押さえる。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/compiler)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -573,7 +573,7 @@ template 関数とは別に、ngtsc はテンプレートを**型検査専用の
 >
 > ボタンを押すと `@angular/compiler`（このサイトにインストールされている 22.2.6）をその場で読み込み、入力したテンプレートを `parseTemplate(text, 'demo.html', { preserveWhitespaces: false })` に通して、R3 AST のノードを種類ごとに数えます。空白だけのテキストは消えるので Text には数えられません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/compiler)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 聞かれそうな質問
 

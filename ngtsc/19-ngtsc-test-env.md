@@ -4,7 +4,7 @@
 
 > packages/compiler-cli/test/ngtsc の NgtscTestEnvironment（setup・write・driveMain・driveDiagnostics・getContents・enableMultipleCompilations）と、偽のファイルシステムで同じ spec を OS ごとに走らせる runInEachFileSystem、fake\_common（偽の @angular/common）、src/ngtsc の各ディレクトリの単体テストの makeProgram。ngtsc の不具合を spec の形で再現するときの手順。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-test-env)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -735,7 +735,7 @@ ngtsc の不具合を確かめる一番の近道は、本家と同じ形の spec
 >
 > これは記録です。@angular/compiler-cli 22.1.6（TypeScript 6.0.3）を Node で動かした結果です。env.ts は使わず、各 it が env に書くのと同じファイル（`tsconfig-base.json`・`tsconfig.json`・入力）を一時ディレクトリに書き、`readConfiguration` → `performCompilation`（`main()` の中で呼ばれるもの）で動かしました。偽のファイルシステムではなく本物のディスクで、`@angular/core` は手元の木からビルドしたものではなく 22.1.6 の配布物です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-test-env)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 72 行目の it では、`--rootDir ./rootDir` のおかげで出力が `built/rootDir/test.js` ではなく `built/test.js` になり、`templateUrl` の中身が JS に入ります（`Hello World`）。
 - `strictInjectionParameters` の it（ボタンの「3757 行目」）は `noEmitOnError: true`（4 節の base）なので、エラーがあると何も書かれません。`driveDiagnostics` の spec が `getContents` を呼ばないのはこのためです。

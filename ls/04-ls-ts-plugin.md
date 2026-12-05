@@ -4,7 +4,7 @@
 
 > TypeScript がプラグインの factory を自分自身を渡して呼び、create の戻り値で言語サービスを置き換えるまで。ts\_plugin.ts の create が TypeScript の LanguageService と Angular の LanguageService を並べ、メソッドごとに組み合わせる仕組み（withFallback、TS の結果と Angular の結果を足すもの・どちらかを選ぶもの）。NgLanguageService の型（api.ts）、TypeScript を外から受け取る AMD の束、angularOnly などのプラグインの設定と使われていない項目、配られていない override\_rename\_ts\_plugin と今の名前変更の扱い。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ls-ts-plugin)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 

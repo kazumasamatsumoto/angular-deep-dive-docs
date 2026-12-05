@@ -4,7 +4,7 @@
 
 > runners/vitest/plugins.ts の 3 つの plugin が、ビルドの出力を Vitest の module の解決と読み込みにつなぎ、利用者の vitest の設定を消す・警告する・混ぜる行（355ebe8c54・a203dcf1d9・ec10eb3652・8504cfffcf、executor 側の 80edac58b3）、coverage の provider と設定（73233dc5f4・9a3c34bd16・01bd5d0641）、setupFiles の POSIX 化（2274babb66）。
 
-angular/angular-cli · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/vit-plugins)
+angular/angular-cli · 読了 約 14 分 · 発展
 
 ---
 
@@ -744,7 +744,7 @@ $ git show be517539f4 -- …/runners/vitest/plugins.ts   # origin/main、2026-11
 >
 > runnerConfig なし。angular.json の test は builder の名前だけ。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/vit-plugins)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読めることを並べます。
 

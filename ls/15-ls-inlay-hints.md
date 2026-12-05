@@ -4,7 +4,7 @@
 
 > inlay\_hints.ts（2000 行を超える）が、@for の変数・@let・@if の as・参照・イベントの $event・入力と DOM のプロパティ・pipe の戻り値・関数の引数名・@switch・@defer の when に型のヒントを付ける位置と、どのヒントを出すかの設定（InlayHintsConfig）。型は TCB の上で TypeScript に尋ねる。サーバーの handlers/inlay\_hints.ts が VS Code の設定を写す所と、何もせずに返す resolve。ページの上でヒントの位置を置くデモ。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ls-inlay-hints)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -954,7 +954,7 @@ pipe は TCB の中で `_pipe1.transform(value, 'short')` のような呼び出�
 >
 > テンプレートを本物の `parseTemplate` で R3 AST と式の AST にし、本物と同じ節点・同じ位置（`keySpan.end` など）にヒントを置きます（移植です）。型は TypeScript と TCB が無いと決まらないので `?`、引数の名前は関数の宣言が無いので「引数名」と書きます。ディレクティブを登録していないので入力のヒント（`visitTextAttribute`）は出ません。設定を切り替えると、すぐに作り直します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ls-inlay-hints)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 1. **そのまま押す**
 

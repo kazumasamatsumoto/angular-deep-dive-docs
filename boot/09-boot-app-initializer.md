@@ -4,7 +4,7 @@
 
 > ApplicationInitStatus.runInitializers → donePromise。Promise を返す初期化処理が終わるまで、ルートコンポーネントは作られない。PendingTasks との関係も。
 
-angular/angular · 読了 約 10 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/boot-app-initializer)
+angular/angular · 読了 約 10 分 · 中核 · [▶ 動画で見る](https://youtu.be/-mlNadi6IX8)
 
 ---
 
@@ -354,7 +354,7 @@ angular/angular · 読了 約 10 分 · 中核 · [サイトで読む（デモ�
 >
 > `runInitializers`（application\_init.ts L239-275）と `bootstrap()`（bootstrap.ts L137-181）を上から順にたどった結果です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/boot-app-initializer)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

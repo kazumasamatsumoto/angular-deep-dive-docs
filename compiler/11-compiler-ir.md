@@ -4,7 +4,7 @@
 
 > template/pipeline/ir の OpList（双方向リスト）と、その上での挿入・置換・削除の操作、CreateOp と UpdateOp の種類（OpKind）、ConsumesSlotOpTrait / ConsumesVarsTrait などの trait、SlotHandle が後のフェーズで番号を受け取る仕組み、ir の式（ReadVariableExpr、LexicalReadExpr、PureFunctionExpr など）と transformExpressionsInOp。フェーズがこの IR をどう書き換えるかの共通の形。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/compiler-ir)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 

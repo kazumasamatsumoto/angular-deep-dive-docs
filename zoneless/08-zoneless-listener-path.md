@@ -4,7 +4,7 @@
 
 > wrapListener → markViewDirty(Listener) → notify(Listener) → ViewTreeCheck → tick。zone.js ありのときは Listener 通知が無視される理由も。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/zoneless-listener-path)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -345,7 +345,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > 「何も変えないハンドラ」でも tick は走ります（65 行目は無条件）。ただし `bindingUpdated` が 「前回と同じ」と判定するので DOM は書き換わりません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/zoneless-listener-path)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 3. tick 後：RefreshView はモードに関係なく refresh
 

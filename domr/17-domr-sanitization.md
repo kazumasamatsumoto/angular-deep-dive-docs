@@ -4,7 +4,7 @@
 
 > コンパイラが dom\_security\_schema.ts の表で \[innerHTML\] や \[href\] に付ける ɵɵsanitizeHtml・ɵɵsanitizeUrl・ɵɵsanitizeResourceUrl と、ɵɵsanitize\* が「LView の sanitizer → SafeValue の印 → core の \_sanitizeHtml・\_sanitizeUrl」の順に見る分かれ（Sanitizer は既定で null なので、ふつうは core のサニタイザが直接動く）、ホストのバインディングを本当の要素で選び直す修正（d06e3748b7b・f57d5d5c8c3）、DomSanitizerImpl.sanitize の SecurityContext ごとの分かれ。ページの上で本物の DomSanitizer と本物のテンプレートに値を渡すデモ。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/domr-sanitization)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -665,7 +665,7 @@ View Engine の時代は `BrowserModule` が `Sanitizer → DomSanitizer` を pr
 >
 > このページの `inject(DomSanitizer)`（@angular/platform-browser 22.2.6 の `DomSanitizerImpl`）に、下の値と SecurityContext をそのまま渡します。呼んでいる間だけ `console.warn` を横取りして画面に出します（コンソールには出しません）。結果は文字列として表示するだけで、DOM には入れません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/domr-sanitization)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - HTML は `<script>` が中身ごと消え、`onclick` の属性が消え、`href` の頭に `unsafe:` が付きます。
 - STYLE と NONE は何も変えずに返ります（173・183 行目）。SCRIPT と RESOURCE\_URL は文字列なら必ず例外です。
@@ -677,7 +677,7 @@ View Engine の時代は `BrowserModule` が `Sanitizer → DomSanitizer` を pr
 >
 > 章の中で定義した本物のコンポーネント `<div [innerHTML]="html()"></div><a [href]="url()">` を `createComponent` で作り、変更検知を 1 回だけ走らせます。RendererFactory2 は、このサイトの本物の DomRendererFactory2 を記録係（`domr-probe.ts` の `createLoggingRendererFactory`）で包んだもので、下の表は renderer に届いた `setProperty` です。作った要素はページの DOM に付けず、表示したら destroy します。「Sanitizer」の選び方で、`createComponent` に渡す elementInjector に `Sanitizer` を足すかどうかを変えます（5 節の 159 行目が読むトークン）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/domr-sanitization)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 「provide しない」では `Sanitizer` のトークンは `null` です（sanitizer.ts 25 行目）。それでも `<script>` は消え、href は `unsafe:javascript:…` になります。4 節の 71・120 行目、core のサニタイザが直接動いた結果です。
 - DomSanitizer を provide すると 64〜66・114〜115 行目に入りますが、中で呼ぶのは同じ `_sanitizeHtml`・`_sanitizeUrl` なので結果は同じです。

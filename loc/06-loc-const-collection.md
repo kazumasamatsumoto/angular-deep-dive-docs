@@ -4,7 +4,7 @@
 
 > i18n\_const\_collection.ts がメッセージごとに consts の関数に変数を作る行、localize\_utils.ts が $localize のタグ付きテンプレートの文字列（:meaning|description@@id: と :INTERPOLATION:）を組む行、get\_msg\_utils.ts が Closure 用の goog.getMsg を書く行と、2 つを ngI18nClosureMode で分ける出力。i18nUseExternalIds と MSG\_EXTERNAL\_ の名前。ページの上で本物のコンパイラの出力を見るデモ。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/loc-const-collection)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -831,7 +831,7 @@ Closure の側の変数名は 400〜406 行目です。`i18nUseExternalIds` が�
 >
 > 「コンパイルする」を押すと、`loc-compile.ts` の `compileI18nTemplate`（本物の `parseTemplate` → `compileComponentFromMetadata`）で JS を作り、`consts: () => {` の部分だけを切り出します。「i18nUseExternalIds」は 4 節の 400 行目の分岐、「legacy ID」は parseTemplate の `enableI18nLegacyMessageIdFormat`（6 節の 767 行目）に渡ります。出力は JIT の emitter が書いたもので、ngtsc とは違い、タグ付きテンプレートは `$localize(__makeTemplateObject([…], […]), …)` の呼び出しの形、`let` は `var` になり、`goog.getMsg` の前の JSDoc は出ません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/loc-const-collection)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 最初の例で、2 つのチェックを入れたままにすると `MSG_EXTERNAL_welcome$$DEMO_TS_2` と `header|welcome text@@welcome␟3e83…␟6798…` が出ます。両方外すと `MSG_DEMO_TS_2` と `header|welcome text@@welcome` になり、`@@` も meaning も無い `alt` の文は頭そのものが消えます。`MSG_EXTERNAL_` の後ろの数字が、legacy ID の 2 つ目（XMB の 10 進）と同じなのは、どちらも `message.id` だからです。返す配列は `[i18n_2, ['title', i18n_1], ['src', 'a.png', 'alt', i18n_0, 6, 'title']]` で、補間の無い `alt` は 3 節のステップ 2 で静的な属性の値に、補間のある `title` はステップ 3 の組になります（`6` は属性の区切りの印。[consts の章](../compiler/14-compiler-consts-pure.md)）。
 

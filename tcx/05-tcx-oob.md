@@ -4,7 +4,7 @@
 
 > typecheck/src/oob.ts：exportAs の無い参照、見つからない pipe、deferredImports の誤った使い方、変数の重複、@for の track の誤り、@defer の trigger の誤り、双方向バインディングの不一致、required の入力など、TCB の型では捕まえられない誤りの文の組み立てと下線の位置の決め方、関連情報の付け方（知らない要素は dom.ts の DomSchemaChecker の担当）。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/tcx-oob)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -681,7 +681,7 @@ content projection の診断だけは 459 行目で重さ（category）を受け
 >
 > コンパイラの option（既定に足したもの）: `{}`
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/tcx-oob)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 見どころ：
 

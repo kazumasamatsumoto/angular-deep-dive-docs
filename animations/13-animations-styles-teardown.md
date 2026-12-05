@@ -4,7 +4,7 @@
 
 > コンポーネントが壊されるとき NoneEncapsulationDomRenderer.destroy がスタイルを外す行と、allLeavingAnimations（leave 中の LView の ID の Set）が空でない間は外さない理由、命令・node\_animations.ts・control\_flow.ts が ID を足し引きする 7 か所。(animate.leave) は要素を作った時点で足すため、スタイルのタグが残り続ける開いている issue #66244 と、どこを直せばよいかの入口（22.2.6 は 596a40061fa で leave が始まったときに足す形になり、デモの結果が変わる）。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/animations-styles-teardown)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -360,7 +360,7 @@ render3/instructions/animation.ts:427:  allLeavingAnimations.add(lView[ID]);
 >
 > 下の 4 つは、このページのテンプレートに書いた本物の `@if` と `animate.leave` / `(animate.leave)` です（このサイトの `@angular/core` 22.2.6）。A〜D はそれぞれ自分の `styles` を持つ別々のコンポーネントで、styles の中に目印のクラス名（`ast-a-marker` など）が入っています。ボタンを押すと 50ms 後（と、消したときは 1000ms 後）に、`document.head` の `<style>` のうち目印を含むものの数と、`ɵallLeavingAnimations`（`@angular/core` が内部用に export している本物の Set）の大きさを読んで、下の表に 1 行足します。OS の設定で動きを減らしていても、このデモは動きます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/animations-styles-teardown)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ### デモの結果（自動で押したときの記録）
 

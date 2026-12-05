@@ -4,7 +4,7 @@
 
 > i18n.ts・utils/url.ts・utils/ng.ts の残りの行（JSDoc の約束、normalizeLocale、stripTrailingSlash・addLeadingSlash・stripIndexHtmlFromURL・buildPathWithParams）を、JSDoc の例と Accept-Language を本物の関数（44129f66a3 と 22.2.7）に流した記録で照らす。manifest.ts の AngularAppEngine 用マニフェストの置き場と、app-engine.ts の static なフラグ（ɵallowStaticRouteRender など）を誰が立てるか。
 
-angular/angular-cli · 読了 約 11 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ssrl-i18n-url)
+angular/angular-cli · 読了 約 11 分 · 中核
 
 ---
 
@@ -151,7 +151,7 @@ Accept-Language は、ブラウザが「読める言語」を `,` で並べ、`;
 >
 > Node で動かした記録の再生です。ページでは @angular/ssr を読みません。対応ロケールの組とヘッダーを選ぶと、parseLanguageHeader が返した Map（順も本物のまま）と、getPreferredLocale が返した値が出ます。「決め手」は、記録の Map と対応ロケールを見て分類したもので、分類の答えが本物の答えと違えば記録のスクリプトが止まるようにしてあります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ssrl-i18n-url)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読めることを 4 つ書きます。
 
@@ -319,7 +319,7 @@ url.ts も import を持ちません。25 行目は「長さが 2 文字以上�
 >
 > 関数を選ぶと、入力と 2 つの版の答えが出ます。違う行は色が付きます。buildPathWithParams は 22.2.7 では buildUrlWithParams を呼んでいます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ssrl-i18n-url)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 joinUrlParts の `'/base', 'page?x=1/'` は、44129f66a3 では `/base/page?x=1`（クエリの中の末尾の `/` が消える）、22.2.7 では `/base/page?x=1/` です。joinUrlParts は「部品の両端のスラッシュを落とす」関数なので、クエリやハッシュも部品の一部として削っていました。`'https://example.com', 'a'` が `/https://example.com/a` になるように、どちらの版も URL の形を理解してつなぐ関数ではありません。buildPathWithParams の `'/*/*', '/a'` は、44129f66a3 では来たパスの区切りが足りず `undefined` が joinUrlParts に渡って投げ、22.2.7 では `*` を残した `/a/*` を返しました。
 

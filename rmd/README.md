@@ -6,7 +6,7 @@
 
 「Router の内側」と「Router の読み残し」で、ナビゲーションの流れの行はほぼ引き終えました。それでも packages/router/src には、1 行も引いていない行がまだ千行以上あります。大半は models.ts の Route・ガード・Resolve の型と、provideRouter の機能・イベント・ディレクティブに付いた説明文（JSDoc）です。この説明文は angular.dev の API リファレンスにそのまま載るので、説明と実装が食い違えば、読む人はみな同じ思い違いをします。このシリーズでは説明文を 1 段落ずつ読み、そこに書かれた約束を本物の @angular/router を動かして確かめ、最後に spec と issue を読みます。
 
-全 9 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/rmd)
+全 9 章
 
 1. [models.ts の小さな型：GuardResult・RedirectCommand・UrlMatcher・Data・LoadChildren](01-rmd-basic-types.md)  
    models.ts の前半の型と説明文：OnSameUrlNavigation、DeprecatedGuard と DeprecatedResolve、GuardResult と RedirectCommand（返しても投げても redirect）、MaybeAsync、UrlMatchResult と UrlMatcher、Data と ResolveData、LoadChildrenCallback、QueryParamsHandling。ガードの戻り値を替えて本物の Router に移らせ、説明に書かれた約束を確かめる。

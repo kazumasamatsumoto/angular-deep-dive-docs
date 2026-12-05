@@ -4,7 +4,7 @@
 
 > ngtsc の InjectableDecoratorHandler と ServiceDecoratorHandler が何を読み（@Service はコンストラクタ注入を禁止する）、compiler の compileInjectable / compileService が ɵɵdefineInjectable({token, factory, providedIn}) をどう組み立てるか。useClass / useFactory / useValue / useExisting をデコレータに書いたときの factory の違い、ɵɵdefineService が providedIn を root にする行、ɵprov が無いクラスを provider に書いたときの getUndecoratedInjectableFactory。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/di-injectable-compile)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -930,13 +930,13 @@ v22 には `@Service` デコレータがあります（`ApplicationRef` もこ�
 >
 > 「factory === ɵfac」が true なのは種類 A（3 節）。useClass / useFactory / useValue / useExisting は別の関数です。providedIn が null の 2 つは、どこにも provide していないので get が null を返します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/di-injectable-compile)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > **🧪 DEMO 2 — デコレータの無いクラスを providers に書く**
 >
 > `createEnvironmentInjector([UndecoratedNoArgs], env)` と `createEnvironmentInjector([UndecoratedWithArgs], env)` を作って `get` します。後者は `constructor(readonly name: string)` で `length` が 1。エラーは try/catch で捕まえて表示します。providers は `R3Injector` のコンストラクタで records に変換される（そこで 651 行目の `providerToFactory` が走る）ので、NG0204 は `get` より前、**注入器を作った時点**で投げられます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/di-injectable-compile)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

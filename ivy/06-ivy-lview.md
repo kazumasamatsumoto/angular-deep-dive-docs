@@ -4,7 +4,7 @@
 
 > HEADER の 28 スロットを 1 つずつ。createLView が blueprint.slice() で配列を作り、HOST・CONTEXT・INJECTOR・RENDERER を埋めていく手順。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ivy-lview)
+angular/angular · 読了 約 14 分 · 中核 · [▶ 動画で見る](https://youtu.be/j4QjJdvD9QE)
 
 ---
 
@@ -601,7 +601,7 @@ angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモ�
 >
 > 11 個の引数と、それが書き込まれるスロット番号。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ivy-lview)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. あとから埋まるスロット：addToEndOfViewTree
 

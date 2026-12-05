@@ -6,7 +6,7 @@
 
 テンプレート型チェックのシリーズ（typecheck）は、テンプレートを TypeScript の型チェックブロック（TCB）に書き直す筋を読みました。けれども ngtsc/typecheck の下には、まだ約 8200 行の引かれていない行があります。いちばん大きいのは、言語サービスと ngc の両方から呼ばれる TemplateTypeCheckerImpl（checker.ts、約 2200 行）です。ほかに、テンプレートの中のものを記号に直す template\_symbol\_builder.ts、TCB では言えない誤りを報告する oob.ts、TCB をどのファイルに書くかを決める context.ts、補完の completion.ts、拡張診断（extended）の 20 近いチェックがあります。このシリーズでは、それらを本物の @angular/compiler-cli 22.2.7 を Node で動かした記録（テンプレートと、出た診断・記号・補完の候補）と並べて読みます。最後に spec と issue を読みます。
 
-全 12 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/tcx)
+全 12 章
 
 1. [TemplateTypeCheckerImpl の状態：shim・ファイルの記録・前の結果の引き継ぎ](01-tcx-checker-state.md)  
    typecheck/src/checker.ts の TemplateTypeCheckerImpl の骨組み：state（FileTypeCheckingData と shim の記録）とクラスごとの 4 つのキャッシュ、getLatestComponentState、TCB をそろえる 3 つの入口（ensureAllShimsForAllFiles・ensureAllShimsForOneFile・ensureShimForComponent）と 3 つのホスト、maybeAdoptPriorResults による前のビルドの引き継ぎ、inline を使った記録の破棄（clearAllShimDataUsingInlines）、invalidateClass が消すものと消さないもの。

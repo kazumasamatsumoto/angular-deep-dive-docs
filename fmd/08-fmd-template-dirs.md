@@ -4,7 +4,7 @@
 
 > directives/ng\_form.ts・ng\_model.ts・ng\_model\_group.ts・ng\_no\_validate\_directive.ts の未読の行：NgForm の submitted と reset、ngFormOptions と ngModelOptions（name・standalone・updateOn）、NgModelGroup の親、novalidate。例のアプリを本物で動かし、値がいつ入るかを 3 つの時点で読む。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/fmd-template-dirs)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -607,7 +607,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > ボタンを押すと、3 節の 3 つの例（テンプレートはそのまま、`console.log` だけ記録に替えたもの）と、1〜4 節の説明文の中の例を、文書に付けない div の上に作ります。「同期」は最初の `detectChanges()` のすぐあと、「microtask のあと」は `await Promise.resolve()` を 1 回はさんだあと、「macrotask のあと」は `setTimeout(0)` を待ってもう一度 `detectChanges()` したあとです。このページの URL・履歴・入力欄は変わりません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/fmd-template-dirs)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 同じデモのファイルを Node（domino の上の JIT）で開発モードと本番の両方で走らせると、結果は完全に同じでした。`updateOn` の表の `alone`（form の外の `[ngModelOptions]="{updateOn: 'submit'}"`）は、送信する form が無いので、`blur` しても値が入りません。ng\_model.ts の 226〜227 行目の `updateOn` の説明（[ngModel の章](../forms/13-forms-ng-model.md)の引用）は `'submit'` も選べると書くだけで、form の外では値が入らないことには触れていません。
 

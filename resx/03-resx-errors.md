@@ -4,7 +4,7 @@
 
 > loader が投げた値が Error でないときに包む encapsulateResourceError と isErrorLike（22.1.6 では null を投げると TypeError になる。22.2.6 の isErrorLike は null を先に弾く）、error の状態で value() を読むと ResourceValueError が投げられる行と hasValue() の型、rethrowFatalErrors が投げ直すのは NG0992 だけであること。rxResource の Observable が値を出さずに終わったときの NG0991（-991 にした 8975b4346d5）、stream が Observable を返す前に投げたときの後片付けの修正（9ae98753849）。テンプレートで value() を読むときに何が起きるかをページの上で確かめる。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/resx-errors)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -425,7 +425,7 @@ rxResource の `stream` の関数が、Observable を返す前に投げた場合
 >
 > ボタンを押すと、新しい注入器の中に、その値を投げる loader の `resource()`（最後の 2 つは params が投げる resource と `rxResource({ stream: () => EMPTY })`）を作り、`ApplicationRef.whenStable()` で落ち着くのを待ってから読みます。このページは本番ビルドなので、メッセージは 2 節の本番の形です。Angular のクラス名も縮められるので、名前の代わりに `name`・`message`・`cause` の関係を出しています。右の 2 列は、アプリに付けない部品を `createComponent` で作り、`detectChanges()` を自分で `try` の中で呼んだ結果です。アプリに付けた部品なら、同じ例外は `ErrorHandler` に渡り、コンソールに「ERROR」と出ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/resx-errors)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - **文字列・`{code: 42}`・`undefined`**：`error()` の `cause` が投げたもの（607 行目で包まれた）。`name` は `Error`（`ResourceWrappedError` は `name` を決めていない）。
 - **`new Error`・`{name, message}`**：`error()` が投げたものそのもの（604 行目）。

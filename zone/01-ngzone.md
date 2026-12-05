@@ -4,7 +4,7 @@
 
 > 中心にあるのは入れ子カウンタ 1 つだけ。非同期処理を onEnter と onLeave で挟み、0 に戻ったら変更検知。zoneless で外せた理由も分かる。
 
-angular/angular · 読了 約 10 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngzone)
+angular/angular · 読了 約 10 分 · 中核
 
 ---
 
@@ -44,7 +44,7 @@ zoneless が既定になりつつある今、あえて **「zone.js が何をし
 >
 > onEnter / onLeave と同じ動きです。0 に戻ったときだけ変更検知が起きます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngzone)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 2. すべてのタスクを挟む
 

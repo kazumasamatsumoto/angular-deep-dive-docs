@@ -4,7 +4,7 @@
 
 > test/node/types.spec.ts・field\_context.spec.ts・path.spec.ts・api/when.spec.ts・api/debounce.spec.ts・resource.spec.ts が、このシリーズの各章の約束をどこで固めているか、手元での走らせ方と結果、型の spec が jasmine で 0 本でもコンパイル（@ts-expect-error と TS2578）で検査される仕組み、型と debounce・validateHttp の issue と PR の表、origin/main の続き。
 
-angular/angular · 読了 約 10 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sfty-tests-issues)
+angular/angular · 読了 約 10 分 · 基礎
 
 ---
 

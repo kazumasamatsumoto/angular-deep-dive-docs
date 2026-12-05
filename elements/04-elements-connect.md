@@ -4,7 +4,7 @@
 
 > connect が、前の切り離しの予定を取り消すか、initializeComponent でコンポーネントを作る行（壊れたあとのつなぎ直しで作られない #38778 の形も）。要素の子を CSS のセレクターと '\*' で ng-content ごとに分ける extractProjectableNodes（ngProjectAs は効かない）と core の projectNodes・applyProjection、注入器（EnvironmentInjector として渡される）、作る前に貯めておいた入力の値を入れる initializeInputs と、ApplicationRef への attachView。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/elements-connect)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -400,7 +400,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > ng-content を 2 つ持つコンポーネント（`<el-connect-card>`：select は `h3, [card-title] | *`）と、select ありの 1 つだけを持つコンポーネント（`<el-connect-title-only>`：`h3`）を、本物の `createCustomElement` でカスタム要素にします。select は `reflectComponentType(…).ngContentSelectors` で読んだ実物です。子は `document.createElement` などで作り、要素に入れてからつなぎます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/elements-connect)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 試すと分かることです（本番ビルドをヘッドレスの Chrome で動かした結果は章末にあります）。
 

@@ -4,7 +4,7 @@
 
 > GridData がセルの行・列の広がり（rowspan / colspan）から座標の表を作り、GridFocus が今いるセルと座標を別々に持ち、GridNavigation が 3 種類の折り返しで上下左右・行の端へ動き、GridSelection が範囲の中のセルを選ぶ行。Behavior に残る selectionAnchor の linkedSignal と、キーとマウスからの範囲選択を外した 2a13f69e03、無効なセルを roving tabindex の計算から外した修正、大きな表で遅かった 2 つの問題（pointermove・セルの host のバインディング）の直し方。
 
-angular/components · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/aria-grid)
+angular/components · 読了 約 14 分 · 発展
 
 ---
 
@@ -1022,7 +1022,7 @@ angular/components · 読了 約 14 分 · 発展 · [サイトで読む（デ�
 >
 > Tab で grid に入り、矢印キーで動きます。Home / End（行の端）、Ctrl + Home / End、Enter / Space（切り替え）、Shift + Space（行）、Ctrl + Space（列）、Ctrl + A（全部）、Shift + 矢印（何も起きないことを確かめる）を試せます。折り返しの種類は下の選択で変えられます。キーやクリックのあと、今いるセルの `aria-rowindex` / `aria-colindex` と tabindex、`aria-selected="true"` のセルをログに出します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/aria-grid)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 2026-11-02 にヘッドレスの Chrome でこのページを開き、本物のキー入力で確かめた結果です。
 

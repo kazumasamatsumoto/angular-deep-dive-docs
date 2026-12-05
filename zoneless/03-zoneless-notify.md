@@ -4,7 +4,7 @@
 
 > switch 文で 15 種類が 4 つのビットに畳まれる。ViewTreeTraversal / ViewTreeCheck / RootEffects / AfterRender。shouldScheduleTick が「もう予約済み」を弾く。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/zoneless-notify)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -353,7 +353,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > 本物の `notify` と同じ分岐（139 / 151〜194 / 232 / 217 行目）を数字で再現しています。「tick が走る」で `cleanup`（312〜328 行目）の効果を再現します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/zoneless-notify)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

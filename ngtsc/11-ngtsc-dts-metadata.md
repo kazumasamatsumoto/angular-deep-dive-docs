@@ -4,7 +4,7 @@
 
 > node\_modules のライブラリはソースではなく .d.ts で来る。DtsMetadataReader が static ɵdir / ɵcmp: i0.ɵɵDirectiveDeclaration&lt;…&gt; の型引数を番号で読み、selector・inputs（v16 より前と後の 2 つの形）・outputs・exportAs・queries・ngContentSelectors・standalone・hostDirectives・signal を読み直す行、ɵɵPipeDeclaration（pure は分からない）と ɵɵNgModuleDeclaration（型の配列を PartialEvaluator.evaluateType で Reference にする）、型の読み方の補助（readMapType・readStringArrayType）と、親クラス・host directives の typeof のたどり方。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-dts-metadata)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -800,7 +800,7 @@ host directives の型引数は `[{ directive: typeof DeferredContentAware; inpu
 >
 > `getDirectiveMetadata`（`@angular/common` から import。宣言は `node_modules/@angular/common/types/_common_module-chunk.d.ts`）
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-dts-metadata)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録と行を照らし合わせます。
 

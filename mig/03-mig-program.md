@@ -4,7 +4,7 @@
 
 > project\_tsconfig\_paths.ts が angular.json の全ターゲットの tsConfig を集め、名前に test を含むかで build と test に分ける行（58efd86c78f・f72600eaddf の 2 つの修正）、Tsurge の createProgram が NgtscProgram（Angular のコンパイラ込み）か素の TS プログラムを作る分かれ目（create\_program.ts・ngtsc\_program.ts）と ProgramInfo の各フィールド（rootDir の修正 26b0c719eff）。DevkitMigrationFilesystem が schematics の Tree を compiler-cli の FileSystem に見せる仕組み。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/mig-program)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 

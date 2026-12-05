@@ -4,7 +4,7 @@
 
 > refactor/jasmine-vitest/transformers/jasmine-spy.ts・jasmine-type.ts：spyOn・createSpy・createSpyObj・and.returnValue ほかを vi.fn・vi.spyOn に直す規則、jasmine.Spy などの型の書き換え、直せないものの印。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sca-jv-spy)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -1078,7 +1078,7 @@ Jasmine の `spyOn(obj, 'm')` は、元の関数を呼ばずに `undefined` を�
 >
 > ng test の型のエラー（行は変換後のファイル）：
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sca-jv-spy)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 7. テストと直し方
 

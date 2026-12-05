@@ -4,7 +4,7 @@
 
 > debug/debug\_node.ts の未読の行：nativeElement・componentInstance・injector・listeners・triggerEventHandler・query と queryAll の約束、By の述語。本物の TestBed なしで getDebugNode を使って確かめる。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cra-debug)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -342,7 +342,7 @@ L318・L326・L335 の 3 つの約束（最初の 1 つ・すべての要素・�
 >
 > 押すと、上のテンプレートのコンポーネントを本物の `@angular/core`（22.2.6）で `createComponent` し（文書に付けない div の上。ApplicationRef には付けない）、`detectChanges` のあと `getDebugNode` と `By` で読み、destroy します。「記録」の 2 列は同じ関数を Node（domino の上の JIT）で開発モードと本番で走らせた手元の記録です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cra-debug)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## triggerEventHandler の約束を並べる
 

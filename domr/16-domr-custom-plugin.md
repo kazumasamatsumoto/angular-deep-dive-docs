@@ -4,7 +4,7 @@
 
 > multi: true の EVENT\_MANAGER\_PLUGINS に自分の EventManagerPlugin を足すと、supports が先に聞かれる順番、addEventListener で返す関数、NgZone の外でリスナーを付けたいときの manager.getZone()。Hammer の統合が 2026 年 3 月に消えた（f99e7ed20f0）あとの、長押しのような独自のイベントの作り方。ページの上で本物の EventManager に独自のプラグインを入れて動かすデモ。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/domr-custom-plugin)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -264,7 +264,7 @@ hmr\_spec では、`useValue` に**ただのオブジェクト**を渡してい�
 >
 > 「作って描く」を押すと、`createEnvironmentInjector` で小さな木を作ります。中身は `EVENT_MANAGER_PLUGINS` に `ɵDomEventsPlugin`・`ɵKeyEventsPlugin`・この章の `LongPressPlugin`（この順で multi）、本物の `EventManager`、それを使う本物の `ɵDomRendererFactory2`（@angular/platform-browser 22.2.6）です。その木で、テンプレートに `(longpress.600)` と `(click)` を書いた本物のコンポーネントを、共通部品 `domr-probe.ts` の記録係で包んで描きます。ページの root の `EventManager` には何も足しません。`LongPressPlugin` は `pointerdown`（またはボタンにフォーカスして Enter / Space を押し始めたとき）から 600 ミリ秒数え、途中で離すか外れると止めます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/domr-custom-plugin)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録を見ると、`click` の名前でも `LongPressPlugin.supports('click')` が先に呼ばれて `false` を返しています（1 節の順番）。`longpress.600` は renderer に名前のまま届き、`supports` が `true` を返したので `addEventListener` が呼ばれます。長押しの間に `pointerup` で click も 1 回数えられるのは、ボタンの click は DOM の別のイベントで、`DomEventsPlugin` が付けたものだからです。「destroy」を押すと、core がビューの破棄で外す関数を呼び、「外す関数が呼ばれた」が出ます（[第 14 回](14-domr-listen.md)の 5 節）。
 

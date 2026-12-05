@@ -4,7 +4,7 @@
 
 > types.ts の前半と中ほど：MarkAsTouchedOptions・OneOrMany・DisabledReason・ValidationSuccess・AsyncValidationResult、CompatFieldState・FormFieldBinding。null・undefined・void を「成功」とまとめる型と、それをルールの種類ごとに受ける logic\_node.ts の builder・addDefaultField・ArrayMergeIgnoreLogic の扱い、型を外した false や文字列が実行時にどうなるか。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sfty-results)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -428,7 +428,7 @@ disabled 設定なし                        disabled=true [{"field":"age"}]
 >
 > 1 は `validate(p.name, () => …)` が返すものを選ぶと、ルールが走り直して `errors()` が変わります。「型では不可」のものは、型を外して返しています。2 は `disabled` の `when` が返すもの。3 は `[formField]` で結んだ入力欄の binding を覗きます（このデモのコンポーネントの providers に `provideSignalFormsConfig({classes: {'sftyr-touched': (binding) => binding.state().touched()}})`）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sfty-results)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - **1**：`null`・`undefined`・何も返さない・`[]` は `[]` と `true / false`、1 つと配列は `@f.name`（`addDefaultField` が付けた付け先）付きで並び `false / true` です。`false` と `''` はそのままエラーとして並び、`'oops'` と `[…, null]` は投げます（3 節）。
 - **2**：`''` を選ぶと `disabled()` が `true` で `message: ""`。「親」を選ぶと `g` の理由の後ろに `g.age` の理由が並びます（4 節）。

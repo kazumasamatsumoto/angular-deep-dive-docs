@@ -4,7 +4,7 @@
 
 > build\_angular と schematics\_cli の spec が、このシリーズで読んだ約束をどこで固めているか、手元での走らせ方と結果、関係する issue の表と、このシリーズで見つけた食い違い。
 
-angular/angular-cli · 読了 約 10 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/bwp-tests-issues)
+angular/angular-cli · 読了 約 10 分 · 基礎
 
 ---
 
@@ -458,7 +458,7 @@ adjust-typescript-enums.ts と adjust-static-class-members.ts を直す → 95 s
 
 > **🧪 DEMO — issue を章で絞る**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bwp-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 karma の issue が 10 件と最も多く、どれも webpack の側の束の作り方（組み込みの main・context の HTML・coverage）に当たります。schematics の CLI の 4 件のうち 2 件（#26412・#24360）は[第 11 回](11-bwp-schematics-cli.md)の型の推し方の行で、#26412 の「true / false が文字列」は schematic の option の側は dbd81a76c9（2026-01）で真偽になっていますが、issue は開いたままです。
 
@@ -468,7 +468,7 @@ karma の issue が 10 件と最も多く、どれも webpack の側の束の作
 
 > **🧪 DEMO — 食い違いと不具合を絞る**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bwp-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > [!NOTE]
 > **ポイント**

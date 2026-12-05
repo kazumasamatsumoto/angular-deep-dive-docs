@@ -4,7 +4,7 @@
 
 > DecimalPipe・PercentPipe・CurrencyPipe が strToNumber で入力を数に直して formatNumber・formatPercent・formatCurrency を呼ぶ行、getCurrencySymbol と currencies.ts、DEFAULT\_CURRENCY\_CODE。formatNumberToLocaleString の中の parseNumberFormat（#,##0.00 の読み方）・parseNumber・roundNumber と digitsInfo の正規表現、2026 年の修正（digitsInfo の上限 dfdfbe34a57、ロケールの NaN の記号 7596548e9b8）。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-format-number)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -975,7 +975,7 @@ angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモ�
 >
 > 試すと分かること：`NaN` はパイプでは例外（3 節）、関数では `'NaN'`（45〜50 行目）。`''` はパイプでは `null`、`Number('')` は 0。currencyCode に `JPY`、DEFAULT\_CURRENCY\_CODE に `JPY` として 3 行目と 4 行目を比べると、1 節の警告の違いが出ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-format-number)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## テストと直し方
 

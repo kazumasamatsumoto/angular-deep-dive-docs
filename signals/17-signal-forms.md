@@ -4,7 +4,7 @@
 
 > v22 で入った 3 つ目のフォーム API。渡した signal を根の value にし、子は deepSignal で覗くので値のコピーを持たない。検証は computed の中で走り、\[formField\] は ɵɵcontrol で入力欄とつながる。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/signal-forms)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -847,7 +847,7 @@ core 側です。`ɵɵControlFeature` はディレクティブ定義の `control
 >
 > `model = signal({ name: '', email: '' })`、`f = form(model, (p) => { required(p.name); email(p.email); debounce(p.email, 800); })` です。email の欄に打つと `controlValue` はすぐ変わり、`value` と model は打ち終わってから 800 ms 後に変わります。打っている途中で欄の外をクリックすると、その場で同期します（279 行目）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/signal-forms)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「model.set を外から呼ぶ」と、フォームを一切通していないのに 2 つの入力欄が書き換わり、エラーも消えます。4 節の 26 行目の `computed`、7 節の 382 行目の linkedSignal、8 節の 125 行目がつながっているからです。email に `abc` と打った直後は、`controlValue` だけが `abc` で、`errors()` はまだ空です。検証規則が読むのは `ctx.value()`（= `value`）なので、**debounce の間は検証も走りません**。800 ms 後に 408 行目の `sync` が `value` に書いた時点で `email` エラーが出ます。「f.name().value.set」は逆向きで、model の JSON が新しいオブジェクトに変わります（4 節の 33・57 行目）。`f.name().required()` が `true` なのは 6 節の 42 行目の metadata で、name の入力欄には `required` 属性も付いています（開発者ツールで確かめられます）。
 

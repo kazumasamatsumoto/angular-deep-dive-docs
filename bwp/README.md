@@ -6,7 +6,7 @@
 
 いまの ng build は @angular/build の application builder（esbuild）で動きますが、@angular-devkit/build-angular の browser・server・dev-server・karma の builder は webpack の形のまま残り、古いワークスペースや custom-webpack を使うプロジェクトでは今も毎日動いています。use-application-builder の移行が何から何へ移すのかを行で説明するにも、移す前の形を知っておく必要があります。これまでのシリーズは esbuild の側を読み、build-angular の約 9000 行と schematics の CLI はまだ読まれていません。このシリーズでは、webpack の設定がどう組み立てられ、Angular がどんな webpack プラグインと babel のプラグインを足しているのか、dev-server・SSR・prerender・i18n・karma がそれをどう使うのかを、本物の build-angular を Node で動かした記録と並べて読みます。最後に schematics の CLI と spec・issue を読みます。
 
-全 12 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/bwp)
+全 12 章
 
 1. [browser builder の流れ：options から webpack の実行まで](01-bwp-browser.md)  
    packages/angular\_devkit/build\_angular/src/builders/browser/index.ts・utils/webpack-browser-config.ts・build-options.ts：options の正規化、webpack の設定を組む関数、webpack を回して結果を集め、index.html・service worker・i18n の後処理をするまで。

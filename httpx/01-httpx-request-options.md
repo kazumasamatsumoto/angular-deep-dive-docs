@@ -4,7 +4,7 @@
 
 > HttpRequest のコンストラクタが options（headers・context・params・responseType・withCredentials・priority・keepalive・cache・credentials・mode・redirect・referrer・integrity・timeout など）を写す行が、項目ごとに !!・値があるか・typeof・!== undefined・条件なしの 5 通りに分かれていること、写さなかった欄が undefined のまま fetch に渡ること、clone が受け継ぐ行。HttpClient.request から渡る道と、referrer の空文字（cd771d3712f）・post と patch の進捗の指定（c092a002e40）・# の前に params を入れる（cb8ceb1dde6）の修正、そして addBody の { body, ...options } が options の body を優先してしまう副作用。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/httpx-request-options)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -421,7 +421,7 @@ params があるとき、コンストラクタの最後で `urlWithParams`（実
 >
 > options を選んで「送る」を押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/httpx-request-options)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 試すと分かることです。
 

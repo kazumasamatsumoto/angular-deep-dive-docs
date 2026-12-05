@@ -4,7 +4,7 @@
 
 > パッケージの形（3 つの入口と、static が ɵ の名前空間で使う src/common）、AngularJS を window.angular から 1 つの変数に取る angular1.ts、UpgradeModule の constructor と bootstrap が AngularJS のモジュールを 2 つ作り angular.bootstrap を NgZone の中で呼ぶ順、angular1\_providers の一時変数で $injector を Angular の注入器へ渡す橋と、早く引いたときの NG0200、消えた UpgradeAdapter（f86846555bb）と export から外れた getAngularLib（01a179577b5）。AngularJS 1.8.3 と @angular/upgrade 22.1.6 を Node で起動した記録を 1 段ずつ再生する。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/upg-bootstrap)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -597,7 +597,7 @@ AngularJS の `$injector` は 5.2 の run の中でしか手に入りません�
 >
 > `<work>/upg-demo/a/record-bootstrap.mjs` が、AngularJS 1.8.3・@angular/upgrade 22.1.6・@angular/core 22.1.6・zone.js 0.16.3 を jsdom 26.1.0 の上で JIT で起動した記録です。ブラウザの中では何も起動しません。場面を選び、「次の段へ」で 1 段ずつ進めてください。「ゾーン」は `NgZone.isInAngularZone()` の値です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/upg-bootstrap)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「ふつうの起動」の 2 段目を上から読むと、この章の順がそのまま並んでいます。
 

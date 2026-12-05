@@ -4,7 +4,7 @@
 
 > OutOfBandDiagnosticRecorder が TCB を作りながら記録する 22 種類のエラー（存在しない #ref の exportAs、知らない pipe、必須の入力の欠落、@for の track で読めない変数、ng-content に届かない制御フロー、@let への代入など）を、呼んでいる op と一緒に一覧にし、実装が NG8xxx の ts.Diagnostic を作る行、TCB の後で TemplateSemanticsChecker がテンプレート変数への代入を見つける行を読む。エラー番号（負の値はエラーガイドの印、99 を付けて TypeScript の診断に載せる）の決まりと、呼ぶ場所の無くなった suboptimalTypeInference。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-oob)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -695,7 +695,7 @@ pipe はもう少し手が込んでいます。104 行目、場所は pipe の�
 >
 > このサイトに入っている @angular/compiler 22.2.6 の parseTemplate → R3TargetBinder → generateTypeCheckBlock を、ボタンを押したときだけ呼びます。記録係と DomSchemaChecker は「呼ばれたメソッドの名前を残すだけ」の差し替えで、NG 番号の文は 2 節の実装から書き写したもの（実際にはここで作っていない）です。参照はクラス名のまま、pipe は `_pipe_名前` と書く簡易の Environment を使っています（[第 5 回](05-typecheck-environment.md)の本物は import と宣言を足す）。@defer の名前付き deferredImports は、この章を書いたときのサイトの 22.1.6 に無かったので、デモに入れていません（いまの 22.2.6 には keyed defer の判定がありますが、デモの部品は deferredImports を渡しません）。content projection の検査は、デモのディレクティブが `ngContentSelectors` を持てないので起きません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-oob)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 2026-11-02 にプリセットを 1 つずつ押して見たこと（Node で同じ部品を動かしても同じ）：
 

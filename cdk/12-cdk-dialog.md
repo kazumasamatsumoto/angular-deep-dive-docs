@@ -4,7 +4,7 @@
 
 > Dialog.open が OverlayRef を作り、CdkDialogContainer をそこに attach し、中身を Portal で差し込む流れ。コンテナがフォーカスを閉じ込め、最初の要素にフォーカスし、閉じたら元の要素に戻す行。フォーカスが入ったあと背後の要素に aria-hidden を付ける行（aria-modal は既定で付けない理由）、DialogRef の closed と backdropClick・Esc で閉じる行、注入器（DIALOG\_DATA）の親の決まり方。
 
-angular/components · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-dialog)
+angular/components · 読了 約 14 分 · 発展
 
 ---
 
@@ -689,7 +689,7 @@ CDK の `Dialog` は、新しい仕組みをほとんど持っていません。
 >
 > disableClose をオンにすると、Esc と背景のクリックでは閉じず（dialog-ref.ts 73・80 行目）、中のボタンだけで閉じます。viewContainerRef を渡すと、ダイアログの中から章コンポーネントの providers が見えるようになります（4 節の図の ②）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-dialog)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 8. Angular Material の MatDialog との関係
 

@@ -4,7 +4,7 @@
 
 > パネルで値を編集したときの updateState が、バックエンドの property-mutation.ts で道筋をたどってプロパティ（signal なら set）を書き換え、ng.applyChanges で変更検知を走らせる行。書き換えられない値の扱い。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-property-mutation)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -415,7 +415,7 @@ signal の中身は、そのまま書き換えると signal が「変わった�
 >
 > パネルでは `computed`・`input()`・getter の行は入力欄にならないので（1 節）、この 3 つはパネルの代わりに送れば届く、という場面です。`label` は `input('x')` に、JIT のための `@Input({isSignal: true})` を手で付けたものです（第 9 回のデモと同じ）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-property-mutation)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > [!NOTE]
 > **さらに深く**

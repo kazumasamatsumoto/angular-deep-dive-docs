@@ -4,7 +4,7 @@
 
 > instructions/shared.ts・render.ts・change\_detection.ts・all.ts の未引用の部分：描画の入口から更新までの命令の順、ホストの束縛の作成モードと hostBindingOpCodes、名前の変換と DOM への書き込みの文書、束縛のメタデータ（storePropertyBindingMetadata）、ng-reflect と入力に書く 3 つの関数、loadComponentRenderer、束縛とリスナーのエラーの道、命令を集めて export する all.ts。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/inx-shared-render)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -461,7 +461,7 @@ angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモ�
 >
 > 記録のスクリプト ch9.mjs が、描画の入口（`renderView`・`renderComponent`・`refreshView`・`executeTemplate`）、ホストの束縛、プロパティの書き込み、エラーの関数にログポイントを置きました。段階のボタンで、最初の描画と、操作のあとの更新を切り替えます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/inx-shared-render)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 📄 `記録のスクリプト ch9.mjs（共通部分は第 7 回の lib.mjs）`
 

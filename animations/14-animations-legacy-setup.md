@@ -4,7 +4,7 @@
 
 > provideAnimations・provideAnimationsAsync・provideNoopAnimations が入れるもの、AnimationRendererFactory が DomRendererFactory2 を包み、\[@trigger\] の setProperty と (@trigger.done) の listen を横取りする行、begin / end で変更検知の終わりにエンジンを flush する仕組み、provideAnimationsAsync がエンジンを別のチャンクで後から読む流れ。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/animations-legacy-setup)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -863,7 +863,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > このサイトには `@angular/animations` が入っていないので、これは**再現**です。この章のコンポーネントに、`AnimationRendererFactory` の `begin` / `end`（animation\_renderer.ts 81〜130 行目）、`AnimationRenderer.setProperty`（renderer.ts 176〜187 行目）、`AnimationEngine.process`（animation\_engine\_next.ts 99〜107 行目）の「呼ぶ順番と条件」だけを小さな関数で写しました。遷移を DSL から解く部分は省き、flush のときに Web Animations API（`element.animate`）で箱の高さを 0.5 秒動かします。OS の設定で動きを減らしていても、このデモは動きます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/animations-legacy-setup)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「変更検知 1 回」では、1 → 2 → 3 → 2（`title` は普通のプロパティ）→ 4 → 5 の順に光り、箱が動くのは 4 の end のあとです。0.5 秒後に 6 が光り、`_data` が今の番号より小さいので「すぐに呼ぶ」になります（6 節の 96〜97 行目）。「入れ子」では、子の end のときは深さが 1 なので flush せず、親の end でだけ flush します（121 行目）。3 つ目のボタンは 4 節の NG05105 を、エラーの文言を写した関数で投げて捕まえています。
 

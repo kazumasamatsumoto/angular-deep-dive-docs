@@ -4,7 +4,7 @@
 
 > getBootstrapListener → Router.initialNavigation → setUpLocationChangeListener。既定の enabledNonBlocking と withEnabledBlockingInitialNavigation の違いを、APP\_INITIALIZER と BOOTSTRAP\_DONE の行で追う。SSR で blocking が要る理由。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/router-initial-navigation)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -480,7 +480,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > bootstrap.ts L137-178、application\_ref.ts L738-758、provide\_router.ts L274-299 / L395-429 / L469-477 を読んで並べた順です。赤枠が Router 側の処理です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/router-initial-navigation)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. SSR と isStable：何を待っているのか
 

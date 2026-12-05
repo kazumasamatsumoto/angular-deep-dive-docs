@@ -4,7 +4,7 @@
 
 > tools/esbuild の \*\_spec.ts と builders/application/tests が、このシリーズの各章の約束をどこで固めているか、手元での走らせ方と結果、@angular/build の開いている issue のうちこのシリーズの行に当たるものの表。
 
-angular/angular-cli · 読了 約 10 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/esb-tests-issues)
+angular/angular-cli · 読了 約 10 分 · 基礎
 
 ---
 
@@ -249,7 +249,7 @@ stylesheet-cache-key の 5 件は、同じ値なら同じハッシュ、1 つ変
 
 > **🧪 DEMO — 開いている issue を章で絞る**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/esb-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 6. このシリーズで見つけたもの（食い違いと不具合）
 

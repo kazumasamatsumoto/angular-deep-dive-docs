@@ -4,7 +4,7 @@
 
 > area: language-service と area: vscode-extension のラベルで開いている issue と、この 1 年に閉じた issue の表。コンポーネントの自動 import の順番、TS に定義へのジャンプを回す、カスタム要素の型、モノレポの tsconfig など、長く開いているもの。どの issue がこのシリーズのどの章の行に関係するか。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ls-issues)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -65,7 +65,7 @@ git -C ../angular log --format='%h %ad %s' --date=short -F --grep=67108
 >
 > 2026-11-03 に gh で取ったデータを、このページの中に持っています（通信はしない）。「章」の列は、その issue を読むときに開いておくとよい章です（シリーズの外の型チェックの章もあります）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ls-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 開いている 42 件のうち 12 件は 2022 年以前に立っています。いちばん古いのは #13726（2016-12-30）、次が #65527（2017-08-31。元のリポジトリから移されたもの）です。
 - 閉じた 59 件のうち 14 件は NOT\_PLANNED（直さないと決めた）です。2026-10-30 には #65526・#66641・#66699 など移されたものがまとめて閉じられています。

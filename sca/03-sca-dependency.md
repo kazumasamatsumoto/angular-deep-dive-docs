@@ -4,7 +4,7 @@
 
 > utility/dependency.ts・dependencies.ts・generate-from-files.ts：addDependency 規則（type・existing・install）、package.json の並び順、NodePackageInstallTask の予約、ファイルの雛形から生成する共通の規則。
 
-angular/angular-cli · 読了 約 11 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sca-dependency)
+angular/angular-cli · 読了 約 11 分 · 中核
 
 ---
 
@@ -583,7 +583,7 @@ angular/angular-cli · 読了 約 11 分 · 中核 · [サイトで読む（デ�
 >
 > ボタンは、手元の記録のスクリプトが `@schematics/angular` の `utility/dependency`・`utility/dependencies` と、`generateFromFiles` を使う schematic を走らせた記録を再生します。上の枠が呼んだもの、下の枠が結果です。task の行は `runner.tasks` に積まれた予約で、npm は走らせていません。左に印のある枠は例外です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sca-dependency)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ![addDependency の分かれ道。太線の 2 つの帰り道（同じ指定・Skip）は task を決める 216 行目より前にあるので、install が Always でも task は予約されない。](../assets/sca-dependency-1.svg)
 

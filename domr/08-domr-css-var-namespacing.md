@@ -4,7 +4,7 @@
 
 > 2026 年 5 月に入った新しい仕組み（#68846、v22.1.0 から）。コンパイラが全部のコンポーネントの CSS の --x（宣言・var()・@property）と \[style.--x\] の名前に %NS% を入れ（--global-- は外す）、renderer が CSS\_VAR\_NAMESPACE の値（provideCssVarNamespacing で「名前空間 + \_」、無ければ空文字）に置き換える行、CssVarNamespacer.namespace。ルートに置かないと効かない理由、書き換わらないもの（静的な style 属性・\[style\] のオブジェクト・値の中の var()・グローバルな CSS）と、マイクロフロントエンドで変数がぶつからない理由。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/domr-css-var-namespacing)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -315,7 +315,7 @@ npm のライブラリ（部分コンパイルされた `ɵɵngDeclareComponent`
 >
 > `createEnvironmentInjector` で小さな木を作り、その中に 2 つ目の本物の `DomRendererFactory2` と `provideCssVarNamespacing` を入れて、CSS 変数を使うコンポーネントを描きます。Renderer2 への呼び出しは共通部品 `domr-probe.ts` の記録係が残します。チェックを外すと、木に何も入れず、このサイトの DomRendererFactory2 で描きます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/domr-css-var-namespacing)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ヘッドレスの Chrome（開発ビルド、2026-11-04）で、`demo`・チェックなし・空文字（`APP_ID`）の 3 通りを描いた結果です。
 

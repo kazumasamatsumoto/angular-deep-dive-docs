@@ -4,7 +4,7 @@
 
 > builders/karma/tests の options と behavior の spec が、このシリーズの各章の約束をどこで固めているか、手元での走らせ方と結果、Karma の builder の issue と PR の表。
 
-angular/angular-cli · 読了 約 10 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/kar-tests-issues)
+angular/angular-cli · 読了 約 10 分 · 基礎
 
 ---
 
@@ -213,7 +213,7 @@ harness の `karma.conf.js` は webpack 版の雛形のままで、21 行目の 
 >
 > 行は 44129f66a3 で `grep -n` したもの、「it」は jasmine が数える spec の数です（`include_spec.ts` は 8 通りの入力をループで回すので 9）。最後の行は unit-test builder の統合の target（別の target）です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/kar-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 📄 `走らせたコマンド`
 
@@ -297,7 +297,7 @@ spec が無い行は、どれも「builder の値が Karma に渡ったか」を
 >
 > 2026-11-17 に gh で読んだもの（読むだけ）。日付は開いた日です。webpack 版だけの話と、schematics の Karma から Vitest への移行の多くは入れていません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/kar-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 開いている issue で、このシリーズの行に一番近いのは #34250 です。spec のファイルごとに entry を作るので（[第 2 回](02-kar-build.md)）、spec の間で共有するコードは `chunk-*.js` に入り（[第 3 回](03-kar-serve.md)の記録の 2.30 MB のチャンク）、どの spec がその bundle に入るかで初期化の順が変わる、という報告です。11 月 7 日の PR #34668 はその修正案でしたが、merge されずに閉じています。
 

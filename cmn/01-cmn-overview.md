@@ -4,7 +4,7 @@
 
 > packages/common/src のディレクトリの分担（directives/・pipes/・i18n/・location/・navigation/・viewport\_scroller.ts・platform\_id.ts・dom\_adapter.ts）と、公開の入口 common.ts、CommonModule と standalone の import の違い、@angular/common/testing と @angular/common/locales の役目。各章へのリンク。ページの上で、1 つの値を本物の pipe と書式の関数に順に通すデモ。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-overview)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -421,7 +421,7 @@ standalone のコンポーネントでは、`imports: [CommonModule]` と書く�
 >
 > このサイトが使っている本物の `@angular/common` 22.2.6 の pipe のクラスを `new` して、`transform` を直接呼びます（テンプレートの `| date` と同じクラスです。ロケールは `'en-US'`）。`KeyValuePipe` には、このページの本物の `KeyValueDiffers` を渡します。例外も、そのまま表に出します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-overview)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 デモで確かめられることです（2026-11-05 に headless Chrome で、開発ビルドで記録。ブラウザの時間帯は Asia/Tokyo）。
 

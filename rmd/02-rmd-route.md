@@ -4,7 +4,7 @@
 
 > models.ts の Route の説明文：Simple Configuration から Lazy Loading までの例を本物の Router に入れた結果、matcher・outlet・4 つのガード・data と resolve・children と loadChildren の説明、runGuardsAndResolvers の 6 通りを数えた表。「空の path だけが継ぐ」「prefix の redirect は無限ループ」など、今の実装より古い言い方。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/rmd-route)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -501,7 +501,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > 押すと、6 通りの値それぞれで別のアプリを作り、ルートの部品（出口を持つ）を文書に付けない div に bootstrap します。ルートは `{path: 'item/:id', component: Item, runGuardsAndResolvers, canActivate, canDeactivate, resolve}` の 1 つで、表の 7 つの URL へ順に移り、1 回ごとに増えた数を「canActivate / resolver / canDeactivate」で書きます。関数は `(from, to) => to.queryParams['force'] === '1'` です。下の小さな字が説明文から読める答えで、合わない所と説明に書いていない所を赤くします。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/rmd-route)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 1 行目は 781 行目の「活性化のときはいつも走る」で、6 通りとも `1 / 1 / 0` です（canDeactivate は `'/'` の部品のほうに無いので 0）。2 行目以降は説明文の答えと合い、合わないのは `paramsChange` の 3 行目（説明に書いていない）だけです。canDeactivate は、ガードと resolver を走らせるときにだけ数が増えます。`getRouteGuards` が `shouldRun` のときだけ、出口に部品がいる `CanDeactivate` の検査を足すからです（preactivation.ts L138〜174）。部品のインスタンスは 7 回とも作り直されませんでした（再利用）。フラグメントだけの変更と、`onSameUrlNavigation: 'reload'` の同じ URL では、`'always'` 以外は何も走りません。[前の章](01-rmd-basic-types.md)の 2 節で読んだ models.ts L80〜82 の注意のとおりです。
 
@@ -509,7 +509,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > 例ごとに別のアプリを作り、`navigateByUrl` のあとの `router.url` と、`routerState.snapshot` の木を「部品{params} &gt; 子」の形で書きます。`[A | (aux) B]` は兄弟、`(aux)` は名前つきの出口です。title の 3 行は、既定の `DefaultTitleStrategy` のまま動かし、そのアプリの `DOCUMENT` だけを文書に付けない別の `HTMLDocument` に替えています。`Title` サービスはその文書の `title` に書くので、このページの `document.title` は変わりません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/rmd-route)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 title のプロパティの説明（L600〜601、[Route 設定の検証](../router/04-router-route-config.md)の章が引く）は「静的な文字列か、`Resolve` を実装した `Injectable`」で、型（L606）が受ける `ResolveFn<string>` に触れていません。DEMO 2 の最後の 3 行のとおり、関数でも別の文書の title と `snapshot.title` が `"fn jim"` になります。title の解決は[resolve と data と title](../router/13-router-resolvers.md)の章です。
 

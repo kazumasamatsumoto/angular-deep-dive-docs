@@ -4,7 +4,7 @@
 
 > compat/src/signal\_form\_control の SignalFormControl が AbstractControl として振る舞うための行（値の 3 通りの書き方と親への知らせの回数、touched・dirty の伝え方、何もしない・投げるメソッド、ルールで status だけが変わったとき #72009）、compatForm の葉の CompatStructure と検証の写し方（#71634・#71633）、extract.ts の extractValue（b542302a23c で反応するように直った）。origin/main の 12278e5f67b・9e99093bfe3・97bde8aa6cb・4422f4ef509 と 22.2.6。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sft-signal-form-control)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -817,7 +817,7 @@ spec の中身は「正しいならこうなる」を期待にしたもので、
 >
 > 本物の `@angular/forms/signals/compat`（22.2.6）です。`ctrl = new SignalFormControl('', p => { required(p, {when: () => isRequired()}); minLength(p, 3); disabled(p, {when: () => isDisabled()}) })`、`group = new FormGroup({sig: ctrl, other: new FormControl('x')})`。`group.valueChanges`・`group.statusChanges`・`ctrl.valueChanges` の回数を数えています。1 行が 1 回の操作で、左が「操作の直後（同期）」、右が「`ApplicationRef.whenStable()` のあと（effect が走ったあと）」です。値が変わった欄を太字にします。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sft-signal-form-control)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 試すと見えること（数は、ページを開いて最初に「今の状態を記録」を押したところからの差です）。
 
@@ -832,7 +832,7 @@ spec の中身は「正しいならこうなる」を期待にしたもので、
 >
 > `cf = compatForm(signal({name: new FormControl('', Validators.required), addr: new FormGroup({city: new FormControl('Tokyo')}), age: 20}))`。下の 2 行の `extractValue` はテンプレートの `computed` の中で呼んでいて、`FormControl` の値が変わると読み直されます（8 節の b542302a23c）。「子を読む前の根」は、押すたびに新しい `compatForm` を作って、子を読む前と後で根の `valid()` を比べます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sft-signal-form-control)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - name が空のとき、`cf.name().errors()` は `required` を 1 つ持ち、`fieldTree` は無く、`cf().errorSummary().length` は 0 です（7 節、#71634）。`required()` は 22.2.6 なので `true` です（97bde8aa6cb）。
 - `Object.keys(cf.addr)` は `["city"]`、`cf.addr.city` は `undefined`（6 節）。`extractValue` は `addr` を `{"city": …}` の葉として返します。

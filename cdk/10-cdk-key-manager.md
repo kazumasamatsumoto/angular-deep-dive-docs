@@ -4,7 +4,7 @@
 
 > ListKeyManager.onKeydown が上下・Home・End・PageUp などを次の項目の番号に直す行、無効な項目を飛ばす行、withWrap で端から反対側へ回る行。頭文字で選ぶ typeahead が文字を溜めて一定時間で消す仕組み、ActiveDescendantKeyManager と FocusKeyManager の違い（aria-activedescendant か本物のフォーカスか）、TreeKeyManager。
 
-angular/components · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-key-manager)
+angular/components · 読了 約 13 分 · 中核
 
 ---
 
@@ -680,7 +680,7 @@ Home / End は 271〜272 行目・279〜280 行目、`withHomeAndEnd` のとき�
 >
 > リストを Tab かクリックで選んでから ↑↓・Home・End・PageUp/PageDown（3 個ずつ）、または英字キー（B を 2 回、BL など）を押してください。取り消し線の 2 つは `disabled` です。keydown はこのリストの要素だけで受けて `onKeydown` に渡しています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-key-manager)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 FocusKeyManager では、↓ のたびに「呼ばれた」が `focus()` になり、本物のフォーカス（枠）が項目へ移ります。ActiveDescendantKeyManager に切り替えると `setActiveStyles()` になり、フォーカスはリストの枠に残ったまま、`aria-activedescendant` だけが変わります。回り込みを切ると、Lemon で ↓ を押しても動きません（3 節の 441 行目）。Apple から ↓ で Apricot（無効）を飛ばして Banana へ行くのは、回り込みの有無にかかわらず 410 行目か 438 行目の判定です。英字を打つと「溜まった文字」に文字が出て、200ms 後に空に戻ります（4 節の 105・126 行目）。
 

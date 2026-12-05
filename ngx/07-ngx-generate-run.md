@@ -4,7 +4,7 @@
 
 > src/commands/generate・new・run・version・cache・deploy ほか：collection と schematic の選び方（schematicCollections の順、collection:name）、ng new の collection、ng run の target の文字列、ng version の表の作り方、cache の場所と on/off、target の無い lint・e2e・deploy。
 
-angular/angular-cli · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngx-generate-run)
+angular/angular-cli · 読了 約 12 分 · 中核
 
 ---
 
@@ -875,7 +875,7 @@ DEMO の「2. schematicCollections」で、古い `cli.defaultCollection: "my-sc
 >
 > 作業用の場所の ws22（22.2.7）と、その外の空のディレクトリで、本物の `ng` を走らせた標準出力・標準エラー出力・終了コードと、書き換わった angular.json の差分です（2026-11-24）。angular.json を書き換えた記録は、記録のあと元に戻しました。長い出力は先頭だけです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngx-generate-run)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（ng generate hello x、collection の設定あり）
 

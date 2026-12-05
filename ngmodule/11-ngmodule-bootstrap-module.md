@@ -4,7 +4,7 @@
 
 > createPlatformFactory → PlatformRef.bootstrapModule → compileNgModuleFactory（ngJitMode の分岐）→ bootstrapModuleFactory（zoneless が既定で先頭に入る行、errorHandlerEnvironmentInitializer）→ createNgModuleRefWithProviders → bootstrap()（ngZone.run、resolveInjectorInitializers、ApplicationInitStatus.runInitializers、LOCALE\_ID）→ \_moduleDoBootstrap が bootstrap 配列か ngDoBootstrap を選ぶ。bootstrapApplication と同じ bootstrap() 関数のどこで分岐するか。
 
-angular/angular · 読了 約 15 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-bootstrap-module)
+angular/angular · 読了 約 15 分 · 中核
 
 ---
 
@@ -683,7 +683,7 @@ export class AppModule {}
 >
 > 本文で読んだ行の順に進めます。各ステップが終わった時点で、何が存在するかを表示します（実際に NgModule を bootstrap はしていません）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-bootstrap-module)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 10. PlatformRef.destroy は登録されたモジュールを順に destroy する
 

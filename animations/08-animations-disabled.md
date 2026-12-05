@@ -4,7 +4,7 @@
 
 > areAnimationSupported が ngServerMode と document.documentElement.getAnimations の有無で決まる行、ANIMATIONS\_DISABLED トークンで止めたとき enter は何もせず、(animate.leave) だけは登録を続けてすぐ消す理由。サーバーで描いたページやハイドレーション、jsdom のテスト環境（getAnimations が無い）で何が起きるか。
 
-angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/animations-disabled)
+angular/angular · 読了 約 11 分 · 中核
 
 ---
 
@@ -252,7 +252,7 @@ jsdom のテストでは、`animationsEnabled: true` にしても animate.enter 
 
 > **🧪 DEMO 1 — このページの環境を読む**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/animations-disabled)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ふつうのブラウザなら `getAnimations` は `function`、`ɵANIMATIONS_DISABLED` は `false`（16 行目の既定）です。`prefers-reduced-motion` は、OS の「視差効果を減らす」「アニメーションを減らす」の設定で `true` になりますが、Angular は読んでいません。../angular の `packages/core/src` と `packages/platform-browser/src` を `reduced-motion` と `matchMedia` で grep しても 0 件でした。だから、この値が true でも、このシリーズのデモはどれも動きます。
 
@@ -260,7 +260,7 @@ jsdom のテストでは、`animationsEnabled: true` にしても animate.enter 
 >
 > 子のコンポーネント（`<p animate.enter="ads-in" (animate.leave)="onLeave($event)">`。`ads-in` は 600ms のアニメーション）を、ボタンを押したときに `createComponent`（`@angular/core` の関数）で作り、`ApplicationRef.attachView` で変更検知に入れます。(a) ふつうに作る、(b) 子自身の `providers` に `ɵANIMATIONS_DISABLED: true` を置く、(c) `createComponent` の `elementInjector` に渡すインジェクタに置く、の 3 通りです。MutationObserver で、クラスが付いた／外れた時刻と、「消す」を押してから `<p>` が DOM から消えた時刻を記録します。`ɵANIMATIONS_DISABLED` は内部用の名前なので、アプリでは使わないでください（ここでは仕組みを見るためだけに使っています）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/animations-disabled)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - **(a)**：`ads-in` が付き、約 600ms で外れます。「消す」で leave の関数が呼ばれ、`animationComplete()` で消えます。
 - **(b)**：(a) と同じく動きます（2026-11-01 にヘッドレスの Chrome で、(a)〜(c) の 3 通りとも記録して確かめました）。子の `providers` は子の要素のノードインジェクタに入りますが、子のテンプレートの `lView[INJECTOR]` は `createComponent` のときのインジェクタで、そこには入っていないからです（2 節の囲み）。

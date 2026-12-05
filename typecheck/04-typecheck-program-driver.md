@@ -4,7 +4,7 @@
 
 > ProgramDriver（TsCreateProgramDriver）が、元のプログラムに TCB の入った shim を足した ts.Program を作る行。前回のプログラムを oldProgram に渡して TypeScript に差分だけを見させる仕組み、shim の再利用、言語サービスでのファイルの差し替え。incremental\_typecheck\_spec が確かめていること。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-program-driver)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -742,7 +742,7 @@ TypeScript の側の節約も壊さない工夫です。104〜107 行目のコ�
 >
 > 「ビルド」を押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-program-driver)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 inline の印を外して何も変えずに 2 回ビルドすると、2 回目は全ファイルの結果を引き継ぎ、`updateFiles` が空で帰るので、型チェックのプログラムが 1 つも増えません。印を付けると、2 回目以降も `b.component.ts` だけは毎回作り直しになり、そのたびに型チェックのプログラムが 1 つ増えます。
 

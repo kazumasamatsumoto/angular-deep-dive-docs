@@ -4,7 +4,7 @@
 
 > builders/dev-server/vite/hmr.ts が再ビルドの結果から css-update と full-reload のどちらを送り、SSR のアプリをいつ捨てるか（80f9082df4）、ssr-middleware が要求ごとに ɵgetOrCreateAngularServerApp で取り直す行、id-prefix-plugin（004cc41048）と ssr-transform-plugin。22.1.7 で #34163（SSR で古いテンプレートの更新が残る、de91345c13）を再現し、NG\_HMR\_CSTYLES=1 の link の残りも記録で見る。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/vds-hmr-ssr)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -498,7 +498,7 @@ origin/main の de91345c13（2026-09-25）が、両方の middleware に `resetC
 >
 > `<work>/vds-demo/b/record-hmr.mjs` が、@angular/build 22.1.7・vite 8.1.5 の `ng serve` を起動したまま、ヘッドレス Chrome でページを開き、ファイルを 1 つずつ書き換えた記録です。枠は Chrome DevTools Protocol の `Network.webSocketFrameReceived` で取りました（`connected` と `ping` は省いた）。書き換えたファイルは最後に元に戻しています。赤い値は「SSR なし（既定）」の同じ段と違うところです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/vds-hmr-ssr)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「SSR なし（既定）」の段を、ここまでの行と結び付けます。
 
@@ -630,7 +630,7 @@ $ git show 004cc41048 -- packages/angular/build/src/tools/vite/plugins/id-prefix
 >
 > `vds-hmr-ssr.demo-idprefix.ts` は 18〜20 行目と 53〜71 行目を写したもので、今の 58 行目と 004cc41048 より前の `(?:/.+)?` の 2 つで同じ文字列を置き換えます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/vds-hmr-ssr)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 初めの入力は spec の 1 つ目の it と同じ形です。前の正規表現では、最初の `@angular/common` の一致が `/http";import…` から行の終わりまでを「深い path」として食べ、残りの 2 つの `/@id/` が残ります。なお、61 行目は `base` を正規表現に入れるときに escape しません（名前の方は 58 行目で escape する）。`base` に `.` があると「任意の 1 文字」として読まれます。
 

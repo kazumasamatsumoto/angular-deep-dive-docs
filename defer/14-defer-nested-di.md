@@ -4,7 +4,7 @@
 
 > 塊の中の塊、本体のビューの注入器の親（NodeInjector の道と、読み込んだ依存の providers を持つ環境の注入器）、@defer の中の要素を外のクエリが見つけるまで、content projection を塊に入れたとき。defer\_spec.ts の nested blocks・DI・queries・content projection の場面で確かめる。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/defer-nested-di)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -623,7 +623,7 @@ angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモ�
 >
 > このページの上の本物の `@defer` です。テンプレートは `@defer (when outerOn()) { <p #ndOuter>…</p> @defer (when innerOn()) { <defer-nd-leaf #ndLeaf /> } }` で、`defer-nd-leaf` は章の隣の別のファイル（内の塊の中だけで使うので別の chunk）にあり、`NdModule`（providers を持つ NgModule）を import しています。章のコンポーネントは `providers` に `ND_PARENT` を持ち、`viewChild('ndOuter')` と `viewChild('ndLeaf')` の 2 つの signal のクエリを持っています。表の「塊の数」と状態は、`ɵgetDeferBlocks`（@angular/core の内部の関数）で LView を読んだ値で、**内部の形を読んでいるだけ**です。`ɵgetDeferBlocks` は塊の LContainer の中までは入らないので、外の塊が今描いているビュー（LContainer の 10 番。`CONTAINER_HEADER_OFFSET`）を渡してもう一段探しています。状態は `lView[tNode.index + 1]` の 1 番の欄（`interfaces.ts` 232〜245 行目）です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/defer-nested-di)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 このページで試すと、次のようになります（「外を出す」→「内を出す」の順）。
 

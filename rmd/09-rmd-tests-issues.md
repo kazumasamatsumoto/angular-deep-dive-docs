@@ -4,7 +4,7 @@
 
 > packages/router/test の spec が、このシリーズで読んだ説明文の約束をどこで固めているか（固めていないものも）、手元での走らせ方と件数、area: router の issue のうち説明文に当たるものの表、このシリーズで見つけた食い違いの一覧。
 
-angular/angular · 読了 約 10 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/rmd-tests-issues)
+angular/angular · 読了 約 10 分 · 基礎
 
 ---
 

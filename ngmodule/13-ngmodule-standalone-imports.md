@@ -4,7 +4,7 @@
 
 > ɵɵdefineComponent が standalone のときだけ getStandaloneInjector を付ける。StandaloneService.getOrCreateStandaloneInjector が internalImportProvidersFrom でモジュールの providers を集め、createEnvironmentInjector で子の環境インジェクタを作り、ComponentDef ごとにキャッシュする。createRootViewInjector の ChainedInjector、DepsTracker.computeStandaloneComponentScope が import した NgModule の exported を取り込む行。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-standalone-imports)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -817,13 +817,13 @@ JIT（テストや `ngJitMode`）では、同じ計算を `DepsTracker.computeSt
 >
 > 3 つとも同じ注入器名が出ます。テンプレート内の子に専用注入器はできず（4 節）、ルートになった standalone コンポーネントの注入器を共有するからです。この章を `/chapter/...` の URL で開いていれば、章コンポーネントが `RouterOutlet` から `createComponent` されたルートなので、名前は `Standalone[NgmoduleStandaloneImportsChapter]`（バンドラがクラス名に `_` を付けることがあります）、値は `from-module`（章 → TinyA → TinyModule を 5 節の再帰が辿った結果）。シリーズを 1 ページで読む画面では各章が `@defer` の中にあり、2 節 2100〜2101 行目のとおりページ側の `dependencies` には入りません。その代わり 5 節の最後で読んだ `DeferBlock Injector` が providers を集めるので、名前は `DeferBlock Injector`、値はやはり `from-module` です。どちらの画面でも「3 つが同じ注入器を見ている」ことは変わりません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-standalone-imports)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > **🧪 DEMO 2 — createComponent() で TinyA を 2 回、TinyB を 1 回作る**
 >
 > 親には `ApplicationRef.injector`（アプリの根）を渡します。作ったコンポーネントは値を読んだ直後に `destroy()` し、DOM には付けません。`Standalone[...]` という名前は開発モードのビルドでだけ付きます（standalone\_service.ts 38〜41 行目）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-standalone-imports)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 聞かれそうな質問
 

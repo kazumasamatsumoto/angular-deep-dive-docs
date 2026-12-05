@@ -4,7 +4,7 @@
 
 > r3\_template\_transform.ts の HtmlAstToIvyAst が HTML の Element を r3\_ast.ts の Element / Template / Content / Text / BoundText に変える手順。&lt;ng-template&gt; と \* 付き要素が Template になる行、inputs / outputs / attributes / references / variables の振り分け、&lt;ng-content select&gt; の扱い、ngNonBindable、i18n メタデータの付き方。R3 AST の各ノードの形を表にまとめる。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/compiler-r3-ast)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -919,7 +919,7 @@ HTML のコメントは 354 行目で常に `null` を返すので、**R3 AST �
 >
 > 「解析」を押すと `@angular/compiler`（インストール版 22.2.6）を読み込み、`parseTemplate(template, 'demo.html', {}).nodes` を表示します。TemplateElementBoundTextTextContent を色分けしています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/compiler-r3-ast)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 `*ngIf` の例では、外側に `Template`（`tagName: 'div'`、`templateAttrs: [ngIf]`）、その中に `Element`（`references: #box`）、さらに `BoundText` が並びます。外側の `Template` にも `class="box"` が写っているのが、4 節 1049 行目の「投影のための写し」です。`*ngIf + ng-template` の例では外側の `tagName` が `null` になります（1063 行目）。
 

@@ -4,7 +4,7 @@
 
 > utils/index-file/auto-csp.ts の全部：index.html の script を集め、インラインのものに sha256 のハッシュを付け、外部の script を読み込むローダーに置き換え、meta の Content-Security-Policy を足すまで。
 
-angular/angular-cli · 読了 約 11 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/bcu-auto-csp)
+angular/angular-cli · 読了 約 11 分 · 発展
 
 ---
 
@@ -492,7 +492,7 @@ headless Chrome の記録では、`onclick` 属性のボタンを押すと `scri
 
 > **🧪 DEMO — autoCsp の入力と出力（記録、@angular/build 22.2.7 と 44129f66a3）**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bcu-auto-csp)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「インラインの script 1 つ」には `unsafeEval` の版もあり、`script-src` の最後に `'unsafe-eval'` が付きます。「onclick と javascript: の href」はインラインの script が無いのでハッシュが 0 個で、237 行目により `'unsafe-inline'` も付きません。
 

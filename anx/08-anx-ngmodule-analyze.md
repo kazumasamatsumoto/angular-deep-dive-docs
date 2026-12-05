@@ -4,7 +4,7 @@
 
 > ng\_module/src/handler.ts の analyze の残り：resolveTypeList が配列・入れ子・参照・評価できない値を分ける規則、imports を外の要素ごとに評価し直す組（ɵinj 用）、.d.ts のクラスを宣言したときの打ち切り（NG6001）、local のコンパイルで足す import、forwardRef の印と remote scoping、NgModuleAnalysis の形。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/anx-ngmodule-analyze)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -559,7 +559,7 @@ remote scoping（import が循環するとき、コンポーネントの依存�
 >
 > コンパイラの option（既定に足したもの）: `{}`
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/anx-ngmodule-analyze)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 「standalone を declarations に」の NG6008 は analyze ではなく、resolve でスコープを作るとき（`LocalModuleScopeRegistry`）に出ます。analyze は参照の列を作るだけで、standalone かどうかを見ていません。
 - 「standalone を bootstrap に」の NG6009 は analyze で出ます。2 節の打ち切りとは違って analysis は返る（記録の state は Resolved）ので register はされますが、エラーの診断を持つ trait は `TraitCompiler` が書き出さない（[解決と出力の章](../ngtsc/08-ngtsc-trait-resolve-compile.md)）ので、出力は `__decorate` のままです。「standalone を declarations に」も同じです。

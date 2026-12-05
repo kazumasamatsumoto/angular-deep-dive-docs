@@ -4,7 +4,7 @@
 
 > standalone ?? true の行（ɵɵdefineDirective / ɵɵdefinePipe / JIT / ngtsc）。standalone を declarations や bootstrap に入れたときのエラー（NGMODULE\_DECLARATION\_IS\_STANDALONE / NGMODULE\_BOOTSTRAP\_IS\_STANDALONE）。ng generate @angular/core:standalone の 3 モード（to-standalone / prune-modules / standalone-bootstrap）が何を書き換えるか。残る NgModule：ライブラリの forRoot、BrowserModule（内部）、TestBed、CommonModule。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-to-standalone)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -757,7 +757,7 @@ README 42〜44 行目の順に実行する前提で、`mode` の値は 25〜27 �
 >
 > 小さな NgModule アプリに、上で読んだ規則を順に適用した結果です（変換は手書きの文字列。各ステップに実物の関数名と行を添えています）。「次のモード」を押すと README 42〜44 行目の順に進みます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-to-standalone)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 4. 残る NgModule：どこに、なぜ
 

@@ -4,7 +4,7 @@
 
 > ViewContainerRef.createComponent の引数の確かめ（environmentInjector と ngModuleRef を両方渡すと開発モードだけ番号なしの ASSERTION ERROR）、injector の既定が parentInjector でアンカー自身の providers が見えないこと、index の範囲は開発モードだけで子を作ったあとに確かめること、ハイドレーションで記録の無いコンテナを許す 77f1ca08e4a。ホストの要素として script を断る修正（d7f70616a03・9f8e32616b7、NG0905）と、ホストのバインディングを本当のホストで選ぶサニタイズ（d06e3748b7b・f57d5d5c8c3）を、守りの側から読む。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/dyn-vcr-host)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -580,7 +580,7 @@ d7f70616a03 の本文によると、以前の修正（GHSA-692r-grfm-v8x7）は 
 >
 > vcr.get(0..n) の順: `（空）`
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/dyn-vcr-host)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「渡さない」で作ると `WHO` は「なし」、`injector: vcr.injector` ならアンカーの `vhAnchor` の値になります（2 節）。「両方」は本番ビルドなので投げず、`environmentInjector` の値が出ます（1 節の右の列）。script の 3 つは、どれも `code=905` で断られ、要素は document に付いていないので何も残りません。
 

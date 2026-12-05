@@ -4,7 +4,7 @@
 
 > animations/browser/src/dsl/animation\_timeline\_builder.ts の未読の行：頭のコメントが約束する時間の数え方、startTime と duration、group と sequence の分かれ方、keyframes と query と stagger の遅れ、animateChild の keyframe の引き延ばし。本物の build でタイムラインを取り出して並べ、コメントの例と stagger('full') の食い違いを見る。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/anm-timeline)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -939,7 +939,7 @@ animateChild は、この要素にある子のトリガーの遷移（エンジ�
 >
 > ボタンを押すと、その記録の表が出ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/anm-timeline)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（遷移の 1 回分）
 

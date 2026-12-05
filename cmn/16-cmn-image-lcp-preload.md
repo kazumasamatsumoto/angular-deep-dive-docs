@@ -4,7 +4,7 @@
 
 > LCPImageObserver が PerformanceObserver で LCP の画像を見つけて priority の付け忘れを知らせる行（同じ URL の画像の修正 38749698d05）、PreconnectLinkChecker、サーバーで &lt;link rel=preload&gt; を足す PreloadLinkCreator（crossorigin の修正 d14696e4308）、placeholder のぼかしと url() のエスケープ（b56e8651482・3dd35c242ca）、読み込み後に外す removePlaceholderOnLoad（feb86e3fdeb）。ページの上で placeholder の前と後の style を見るデモ。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-image-lcp-preload)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -740,7 +740,7 @@ d14696e4308（2026-07-22、fix(common): preserve crossorigin on image preloads�
 >
 > 「描く」を押すと、`<img ngSrc width="320" height="180" [placeholder] [placeholderConfig]>` を 1 つ持つ小さなコンポーネントを `createComponent` で作って下に描きます。`NgOptimizedImage` はこのサイトの本物（22.2.6）で、`IMAGE_LOADER` だけ、頼まれた大きさの SVG を `data:` の URL で返す関数に差し替えています（placeholder のときは紫の小さな SVG）。描いた直後に `img` の style を読み（前）、`ApplicationRef.attachView` で変更検知の対象にしてから、`load` を待ち、`whenStable()` の後にもう一度読みます（後）。「Renderer2 への呼び出し」は、その間に `img` に届いた呼び出しです（このサイトの本物の `RendererFactory2` を `domr-probe.ts` の記録係で包んだもの）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-image-lcp-preload)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 見どころ：「前」には `background-image: url("svg(30×17)")`（幅 30 は `placeholderResolution`、高さ 17 は 320:180 の比から）と `filter: blur(15px)` があり、「後」は 5 つとも消えます。Renderer2 の表には、読み込みの後に `removeStyle` が並びます（ぼかしを止めていなければ 5 つ）。264〜269 行目のバインディングが `null` になった結果です。placeholder を付けずに `{blur: false}` だけにすると、開発ビルドでは「placeholderConfig だけ」の例外になります（`assertNoPlaceholderConfigWithoutPlaceholder`）。
 

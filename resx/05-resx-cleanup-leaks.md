@@ -4,7 +4,7 @@
 
 > 壊す・params を変える・set() の入口がどれも abortInProgressLoad で AbortController を止めること、abort を受けて購読をやめる rxResource と httpResource の onAbort に足されてきた修正（93e8565f0ef・080b3687d32・e0e902a8fa9・63886758787・5128dec0ca1）を、コミットの差分と spec で読む。読み込み中に params が使えなくなると前の読み込みが止まらない穴と、origin/main の修正（efbab16e567・833c1f2c96c）。ページの上の本物で、loader の回数・abort・まだ解決していない Promise・生きている購読を数える。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/resx-cleanup-leaks)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -516,7 +516,7 @@ diff --git a/packages/core/src/resource/resource.ts b/packages/core/src/resource
 >
 > 子 A は `resource({ params: () => query(), loader })` を持つコンポーネントで、loader は外へ通信せず、選んだ時間だけ `setTimeout` で待つ Promise を返します。「loader が abortSignal を見て止まる」を外すと、abort されても Promise は時間どおりに解決します。子 B は `rxResource` で、stream は 1 秒ごとに値を出し続ける Observable です。数は loader と Observable の中から数えています。`PendingTasks` の仕事はページの上からは数えられないので、「まだ解決していない Promise」を見ます（resource の仕事は、abort されるか Promise が解決するまで外れません）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/resx-cleanup-leaks)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 子 A を作り、'a' を押してすぐ 'b' を押すと、「abort イベント #1」が出て、まだ解決していない Promise は 1 つのままです（#1 は止まり、#2 が待っている）。
 - 'a' を押してすぐ `params = undefined` を押すと、status はすぐ `idle` になりますが、**abort イベントは出ず**、Promise は時間が来るまで残ります。その間、この読み込みの `PendingTasks` の仕事も外れません（5 節の穴。作業木の spec で確かめた）。4 秒にすると分かりやすくなります。

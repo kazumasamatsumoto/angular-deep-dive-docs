@@ -4,7 +4,7 @@
 
 > builders/dev-server/options.ts・vite/index.ts・vite/server.ts：inspect・PORT・allowedHosts の正規化、serveWithVite がビルドの options を書き換える所、ssl と basic-ssl、SSR のデバッガーの待ち、ブラウザからのログとキーボードの r の受け口。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/bld-dev-server-rest)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -692,7 +692,7 @@ SSR があって進み具合の表示（listr2）を出すとき、Ctrl + C で�
 >
 > 偽の BuilderContext（プロジェクトの root は空、build の options は `browser` だけ）と schema の既定値で、dist の `normalizeOptions` を呼びました。行を押すと、入力とログを出します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bld-dev-server-rest)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 どう録ったか：
 

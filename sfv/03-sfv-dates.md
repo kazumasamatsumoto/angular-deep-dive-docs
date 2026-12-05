@@ -4,7 +4,7 @@
 
 > min\_date.ts・max\_date.ts の MIN\_MEMO で下限を 1 回だけ計算する行、MIN\_DATE に値を載せ MIN（LimitSelectionKey）には鍵そのもの（LimitKey）を入れる書き方と、それを 2 段で読む FieldNode.min、null と Invalid Date を検証しない分岐と Invalid Date の下限が min() に残る順序、UTC で比べる約束（2a662755113）と input type=date との往復、CVA の経路の日付の属性（189afa9ce5d）。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sfv-dates)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -457,7 +457,7 @@ $ grep -c "= formatDateForMinMax(" node_modules/@angular/forms/fesm2022/signals.
 >
 > このページを開いているブラウザのタイムゾーン:
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sfv-dates)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 手元の Chrome（タイムゾーン Asia/Tokyo）で押した結果のうち、コードの行で説明できるものです。
 

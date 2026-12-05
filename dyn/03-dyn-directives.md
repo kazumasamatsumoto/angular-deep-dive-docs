@@ -4,7 +4,7 @@
 
 > createComponent の directives に渡したディレクティブが、selector の照合なしでコンポーネントの後ろに並び、host directive が前に差し込まれ、その順にコンストラクタとライフサイクルが回るまでを spec で読む。同じものを 2 回（NG0309）・standalone でないもの（NG0907）の確かめは開発モードだけで、本番では 2 回作られたりそのまま作られたりすること、コンポーネントの host directive をもう一度渡すと 1 つにまとまって後ろに移ること、DirectiveWithBindings の bindings はそのディレクティブだけに届くこと。ページの上でディレクティブを選んで作り直し、ホストの属性とライフサイクルの順を記録する。#68779 で TestBed.createComponent に directives が入らなかった経緯。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/dyn-directives)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -227,7 +227,7 @@ host directive があるときの順を固めているのが次の spec です�
 >
 > ホストの要素の開始タグ:
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/dyn-directives)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 1. **最初の組み合わせ（DdA と DdB）**
 

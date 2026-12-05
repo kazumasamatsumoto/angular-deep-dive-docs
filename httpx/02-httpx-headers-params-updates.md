@@ -4,7 +4,7 @@
 
 > HttpHeaders と HttpParams が append・set・delete を更新の列に積み、読まれたときに 1 つずつ当てる行（a・s・d の分岐）、値を指定した delete と名前だけの delete の違い、配列の値、fromObject と fromString。値の一致を厳密にした修正（f33ee95045a）と、clone を実体化したあとの不変性の修正（ff02a167495）、開いている #44149。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/httpx-headers-params-updates)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -412,7 +412,7 @@ HttpParams で配列を一度に足すのは `appendAll` です。258〜261 行�
 >
 > 本物の `HttpClient` と `FetchBackend` で `get('/api/wire', { observe: 'response', headers })` を 1 回送ります。`fetch` は[第 1 回](01-httpx-request-options.md)と同じく、その間だけ「記録して決まった応答を返す関数」に替えます。応答の `Headers` には `X-Trace` を 2 回 `append` してあります。下の 2 行は、spec と同じく fetch の `Headers` を直接作って `HttpHeaders` に渡したものです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/httpx-headers-params-updates)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 押すと分かることです。
 

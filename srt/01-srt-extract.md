@@ -4,7 +4,7 @@
 
 > routes/ng-routes.ts の getRoutesFromAngularRouterConfig が、ルートコンポーネントを作らず IS\_DISCOVERING\_ROUTES を真にしてアプリを起動し、traverseRoutesConfig と handleRoute が children・loadChildren・matcher・redirectTo を 1 つずつたどって、ルートの一覧と errors を作り、baseHref を付けて RouteTree に入れる手順。0f41585a7c（発見中の印）・4a1833d842（blocking の初回ナビゲーション）・appendPreloadToMetadata と、22.2.7 に入った 0b9a52cc95（'' の子と preload）。
 
-angular/angular-cli · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/srt-extract)
+angular/angular-cli · 読了 約 13 分 · 中核
 
 ---
 
@@ -780,7 +780,7 @@ index 915d7c2b9a..816155c4df 100644
 >
 > withRoutes なし。children・loadChildren（providers つき）・loadComponent・redirectTo・\*\* を持つ Router の設定（base href: `/`）
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/srt-extract)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることを、行と結び付けておきます。
 

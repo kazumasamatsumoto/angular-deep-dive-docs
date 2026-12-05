@@ -6,7 +6,7 @@
 
 URL 文字列が UrlTree になり、Route 設定と照合され、ガードとリゾルバを通り、RouterOutlet にコンポーネントが置かれ、ブラウザの履歴が書き換わる。1 回のナビゲーションで動く関数を 1 つずつ読みます。Router は npm では @angular/router という別パッケージですが、ソースは angular/angular リポジトリの packages/router にあります（core・common・forms も同じ monorepo の中の別パッケージです）。
 
-全 21 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/router)
+全 21 章
 
 1. [Router は 1 本の RxJS パイプライン](01-router.md)  
    URL は木を直列化したもの、という設計思想から読む。switchMap でナビゲーションが打ち消される仕組みと、その取りこぼし対策まで。

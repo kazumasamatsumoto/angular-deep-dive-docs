@@ -4,7 +4,7 @@
 
 > getCleanupHook が beforeEach と afterEach のどちらで resetTestingModule を呼ぶかを destroyAfterEach で決める仕組み。resetTestingModule の try / finally の連なり（destroyActiveFixtures → tearDownTestingModule → オプションを戻す）、fixture の破棄で投げられたエラーを数えて最後に投げる行、removeAllRootElements が DOM の根を消す順番、rethrowErrors の既定値の決まり方。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/testing-reset-teardown)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -279,7 +279,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > test\_bed.ts 545〜582・891〜922・924〜939・975〜997 行目の分かれ道を、そのまま小さな関数にしています。TestBed は動かしていません。fixture は 2 つある想定です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/testing-reset-teardown)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 fixture もモジュールも投げる組み合わせを選ぶと、最後に残るのはモジュールのエラーです。564〜566 行目の try が投げたあと、567 行目からの finally の中で `tearDownTestingModule` が別のエラーを投げると、JavaScript の規則で finally のエラーが前のエラーを置き換えるからです（Node で同じ形の関数を書いて確かめました）。
 

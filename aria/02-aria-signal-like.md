@@ -4,7 +4,7 @@
 
 > ui-pattern-rules.md が Pattern の入力を SignalLike / WritableSignalLike に限る決まりと、signal-like.ts が @angular/core/primitives/signals の createSignal・createComputed・createLinkedSignal から signal・computed・linkedSignal を作り直す行。asReadonly が自分自身を返すこと、debugName を空文字にしている行（理由はソースに無い）と、それを消そうとする PR #32904、どこからも呼ばれていない convertGetterSetterToWritableSignalLike。ディレクティブの input() や model() がそのまま Pattern の入力になる仕組み。
 
-angular/components · 読了 約 11 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/aria-signal-like)
+angular/components · 読了 約 11 分 · 中核
 
 ---
 
@@ -234,7 +234,7 @@ MenuBar のコンストラクタは、SignalLike になれるものを全種類�
 >
 > DOM の要素を 1 つも使わずに `ListboxPattern` と 3 つの `OptionPattern` を作ります。入力は signal-like の `signal()` / `computed()` とアロー関数、`value` だけは `@angular/core` の `signal([])` です。`element` は `() => undefined`。キーのボタンは `new KeyboardEvent('keydown', {key})` を作って `pattern.onKeydown()` に渡します（[第 4 回](04-aria-events.md)）。下の「value（core の signal）」と「activeItem（signal-like の computed）」は、テンプレートが直接読んでいます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/aria-signal-like)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 見るところは 4 つです（2026-11-02 にヘッドレスの Chrome で確かめました）。
 

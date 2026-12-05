@@ -4,7 +4,7 @@
 
 > tools/esbuild/bundler-execution-result.ts の ExecutionResult、bundler-files.ts の BuildOutputFile と createOutputFile、builders/application/results.ts の ResultKind と Result の型、build-action.ts の未読の行（出力ファイルの差分から Incremental を作る所と、書き出し）。
 
-angular/angular-cli · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/abl-results)
+angular/angular-cli · 読了 約 12 分 · 中核
 
 ---
 
@@ -277,7 +277,7 @@ esbuild の出力は `convertOutputFile` で包みます。121 行目、ハッ�
 >
 > 44129f66a3 の bundler-files.ts を esbuild で JS にしたものと、22.2.7 の配布物の bundler-files.js に、同じ操作をしました。esbuild の出力に見立てたオブジェクト（hash は `esbuild-hash`）を convertOutputFile で包み、ハッシュを読み、中身を差し替えて、もう一度読みます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/abl-results)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 44129f66a3 の版では、convertOutputFile も createOutputFile も、中身を差し替えた後に hash が変わりませんでした。22.2.7 では両方とも変わります。これを固める spec は 88b43b929f が足した `tests/options/subresource-integrity_spec.ts` の it（ビルドを通して integrity が中身と合うかを見る形）で、bundler-files.ts の unit の spec はありません。
 
@@ -857,7 +857,7 @@ dev-server は Result のファイルを 1 つずつ updateResultRecord に渡�
 >
 > カウンターのアプリ（CSS ファイルを 1 つ足したもの）を、@angular/build 22.2.7 の `buildApplicationInternal` に `watch: true`・`incrementalResults: true`・`templateUpdates: true`・`sourceMap: true` で渡し、ファイルを 1 つずつ変えて、yield された Result を記録しました。ms は変更を書いてから Result が届くまでです（watcher の待ちを含む）。`main.js` の行には、前回の main.js と違う行の先頭を並べています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/abl-results)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 既定に近い設定の記録で、見どころは 4 つです。「テンプレートだけ変える」は Incremental（background: true）と ComponentUpdate の 2 つが続けて届きます（HMR の章の 5 節）。「public/asset.txt を書き換える」では、アプリのコードは何も変えていないのに main.js が modified になり、違う行は最後の `//# debugId=…` だけでした。理由は[次の章](03-abl-context-post.md)の 6 節です。「counter.ts を壊す」の Failure の次の「直す」は、main.js も index.html も added で、removed は空です（5 節）。NG\_HMR\_CSTYLES=1 に当たる設定に切り替えると、CSS が 2 つずつ並び、上の数が 0 でなくなります。
 

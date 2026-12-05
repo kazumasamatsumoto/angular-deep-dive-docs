@@ -4,7 +4,7 @@
 
 > FetchBackend.handle が Observable の中で doRequest を呼び、fetch に AbortController の signal を渡す行、レスポンスの本文を reader で少しずつ読んで DownloadProgress を流す行、HTTP\_FETCH\_MAX\_RESPONSE\_SIZE の上限、responseType ごとの変換と JSON の解析失敗、ステータス 0 やネットワークエラーの扱い、PendingTasks は手前の HttpInterceptorHandler が持つこと、購読解除で abort する行。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/http-backend-fetch)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -674,7 +674,7 @@ angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモ�
 >
 > fetch に渡った RequestInit（createRequestInit の戻り値 + signal）
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/http-backend-fetch)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「取る」では `Sent` → `ResponseHeader` → `DownloadProgress` → `Response` → `complete` の順に流れます。favicon.ico は小さいので、`DownloadProgress` は 1 回か数回です（6 節のとおり、かけらの数で決まります）。「すぐ unsubscribe」では `Sent` だけが届き、`signal.aborted` が `false` から `true` に変わります。理由を渡さない `abort()` なので、理由は `AbortError` です。中断された `fetch` の reject は 157 行目で error にされますが、購読者はもういないので画面には何も出ません。「上限 4096 バイト」は、サーバーが `content-length` を返していれば 194〜195 行目で、返していなければ 239〜241 行目で止まり、status 0・`NG02825` の error になります。「reportUploadProgress」は 372 行目で投げるので `fetch` は呼ばれず、`Sent` も流れません。
 

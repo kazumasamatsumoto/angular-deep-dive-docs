@@ -4,7 +4,7 @@
 
 > ページの中の SamePageMessageBus（window.postMessage）、content script、background の TabManager、パネルの ChromeMessageBus（chrome.runtime の Port）がメッセージを中継する順番。iframe ごとの接続（frame の id）と、パネルを閉じたときの後始末。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-messaging)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -705,7 +705,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > 「1 行進める」などのボタンを押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-messaging)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れること（# の番号は「ページが先」の場面の記録の行）です。
 

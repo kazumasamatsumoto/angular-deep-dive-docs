@@ -4,7 +4,7 @@
 
 > FakeAsyncTestZoneSpec.onScheduleTask が setTimeout・setInterval・requestAnimationFrame を Scheduler の待ち行列に入れる行、tick(ms) が締め切りの早い順に関数を実行して時刻を進め、周期タイマーを入れ直す仕組み、flush の上限 20 回、マイクロタスクを毎回流す順番、tick の processNewMacroTasksSynchronously。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/testing-fake-async-scheduler)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -686,7 +686,7 @@ fakeAsync の中で `setTimeout` を呼ぶと、zone.js の書き換えた `setT
 >
 > Scheduler と FakeAsyncTestZoneSpec のタイマー部分（並べ方・tick のループ・flush の上限・コールバックのあとのマイクロタスク）を、zone.js を使わずに書き直した再現です。id は本物と違い 1 からの連番です。予約してから tick / flush を押すと、どの順で呼ばれるかがログに出ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/testing-fake-async-scheduler)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 試してほしい組み合わせは 3 つです。「setInterval → tick(10) → discardPeriodicTasks → tick(10) → tick(10)」で、discard のあとにもう 1 回だけ呼ばれること（理由は 7 節）。「setTimeout(自分を入れ直す) → flush()」で 20 回目のあとにエラーになること。「requestAnimationFrame → flush()」で何も呼ばれず、「fakeAsync の終わり」なら 16ms で呼ばれること。
 

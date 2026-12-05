@@ -6,7 +6,7 @@
 
 VS Code でテンプレートの {{ user.name }} にカーソルを置くと型が出て、F12 で定義へ飛べ、. を打てば候補が並びます。これをしているのが Angular の言語サービスです。VS Code 拡張（クライアント）が LSP サーバーを起動し、サーバーは TypeScript の tsserver の ProjectService を自分の中で動かし、そこに Angular のプラグインを差し込みます。プラグインの LanguageService は、ng build と同じ NgCompiler と、前のシリーズで読んだ TemplateTypeChecker に尋ねて答えを作ります。このシリーズは、その 4 つの層を上から順に読み、カーソルの位置からテンプレートのノードを探す仕組み、診断・ホバー・定義へのジャンプ・参照と名前変更・補完・シグネチャヘルプ・インレイヒント・色分け・文書のシンボル・コード修正・リファクタリングを 1 つずつ読みます。拡張もサーバーも angular/angular の中（vscode-ng-language-service/）にあり、ページの上のデモは、このサイトに入っている本物の @angular/compiler で動きます。各章の最後に、その機能を確かめている spec と、手元での走らせ方を置きます。最終回は、開いている issue を読みます。
 
-全 20 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/ls)
+全 20 章
 
 1. [言語サービスの全体像：拡張・サーバー・プラグイン・LanguageService](01-ls-overview.md)  
    VS Code 拡張（client）→ LSP サーバー（server）→ tsserver の ProjectService → Angular のプラグイン（ts\_plugin.ts）→ LanguageService → NgCompiler と TemplateTypeChecker という 4 つの層と、1 回のホバーがそれを通る順番。packages/language-service と vscode-ng-language-service の分担、spec の置き場と走らせ方。

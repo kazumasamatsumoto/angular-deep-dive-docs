@@ -4,7 +4,7 @@
 
 > events.ts の未読の行：EventType と RouterEvent、NavigationStart の navigationTrigger と restoredState、NavigationEnd・Cancel・Error、GuardsCheck と Resolve、RouteConfigLoad、(Child)Activation、Scroll の説明文。本物のナビゲーションで出る順を記録し、「Resolve の段」「popstate のとき以外は null」などの食い違いを示す。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/rmd-events)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -414,7 +414,7 @@ navigation\_transition.ts の 681〜683 行目（[Router.events の全種類](..
 >
 > ボタンを押すと、子の環境インジェクター（`createEnvironmentInjector` に `INJECTOR_SCOPE = 'root'` を置き、Router などをこのサイトと共有しない）に `provideRouter(routes)` で Router を作り、`initialNavigation()` のあとにその場面の移動をして、`Router.events` を全部記録し、`destroy` します。`PlatformLocation` は配列で履歴を持つ偽物で、「戻る」と「hash の変更」はその偽物が popstate / hashchange の listener を呼んで真似ます。このページの URL と履歴は変わりません。「doc の順」の列は、`Event` 型の doc（671〜695 行目）の並びでの番号です。前の行より小さい番号に戻ったところを強調します（新しい `NavigationStart` からは数え直す）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/rmd-events)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 Node（domino の上の JIT）で同じデモのファイルを開発モードと本番の両方で走らせると、13 の場面のイベントの並びは同じで、違ったのは「一致する Route が無い」の例外の文（本番では `NG04002: 'no/such/route'` と短くなる）だけでした。「同じ URL」の `toString()` が `[object Object]` になるのは、`NavigationSkipped` にだけ `toString` が無いためです（[前のシリーズ](../rdir/04-rdir-events.md)の 2 節）。
 

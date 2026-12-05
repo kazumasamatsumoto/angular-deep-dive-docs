@@ -4,7 +4,7 @@
 
 > tools/angular/linker の OxcAstHost が ɵɵngDeclare\* の引数（oxc の AST）を linker に読ませ、StringAstFactory が linker の出力を JavaScript の文字列で組み立てる行。リテラルの見分け方、getRange が行と桁を 0 で返すこと、括弧の付け方、オブジェクトのリテラルの印（a6d5aabfc3）、構文が壊れる件の直し（bad31421cb）、内側の source map を切る理由（7e5510e464）、origin/main の括弧の対応（43aab6a1cf）。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/oxc-linker-host)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -829,7 +829,7 @@ origin/main の 43aab6a1cf（09-21、#34136、Fixes #34129）は、host の全�
 >
 > 手書き。コンストラクタの引数 1 つを注入する factory
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/oxc-linker-host)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 呼び出しの連なり
 

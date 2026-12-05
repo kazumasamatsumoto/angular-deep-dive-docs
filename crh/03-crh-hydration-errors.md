@@ -4,7 +4,7 @@
 
 > hydration/node\_lookup\_utils.ts・error\_handling.ts・i18n.ts の未読の行：DOM のノードをどう探すか、NG0500 ほか不一致のエラー文の組み立て（属性の空白が消える）、i18n のブロックのハイドレーション。わざと不一致を作って本物の文を見る。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/crh-hydration-errors)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -25,7 +25,7 @@ angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモ�
 >
 > 手元の記録のスクリプトが、Node の上で platform-server 22.2.6 の `renderApplication` で描き、別のプロセスでその HTML を domino の文書に読み込んで、`bootstrapApplication` でハイドレートした結果です（開発モードと、`ngDevMode = false` の本番。JIT。crh-hydration-errors.data.ts）。開発モードの記録では、例外のあと文書の中の `__ngDebugHydrationInfo__`（4 節）も集めました。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/crh-hydration-errors)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 1. エラー文の部品：場所の印と、ノードの短い名前
 

@@ -6,7 +6,7 @@
 
 起動・DOM レンダラー・SSR のシリーズで、platform-browser と platform-server の動く行は読みました。それでも、bootstrapApplication・createApplication・provideClientHydration と with\* の機能・Meta・enableDebugTools・renderApplication・platform-browser-dynamic には、1 行も引いていない説明文（JSDoc）と例が残っています。このシリーズでは説明文を 1 段落ずつ読み、そこに書かれた約束を本物のパッケージを動かして確かめ、最後に spec と issue を読みます。
 
-全 7 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/pbd)
+全 7 章
 
 1. [bootstrapApplication と BrowserModule の説明文](01-pbd-browser.md)  
    platform-browser/src/browser.ts の未読の説明文：bootstrapApplication の例（selector の無いルートは NG05104）と引数、BootstrapContext（サーバーでは必須で、渡すとブラウザーの platform の provider は足されない）、createApplication（platform は使い回し、あとの platformBrowser() は開発モードだけ NG0400）、provideProtractorTestingSupport の説明に無い option、BrowserModule の古い一文と二重読み込みの例外。

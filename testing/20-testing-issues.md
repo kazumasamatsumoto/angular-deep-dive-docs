@@ -4,7 +4,7 @@
 
 > area: testing のラベルで開いている issue を種類と優先度で分け、この 1 年に @angular/core/testing などへ入ったコミット（getLastFixture、createDirective、RouterTestingHarness.navigate など）の大きさと種類を並べる。issue を手元の spec で再現する手順と、役に立つコメントの書き方。2026-11-01 時点のスナップショット。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/testing-issues)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -94,7 +94,7 @@ git -C ../angular-main log --since=2025-11-01 --format="%h|%ad|%an|%s" --date=sh
 >
 > データは章のコードに定数として埋め込んであり、GitHub には問い合わせません。番号は github.com の issue を新しいタブで開きます。「関係する回」は issue の主題がどの仕組みに当たるかで、原因がその回の行だと断定するものではありません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/testing-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ### このシリーズで読んだ行で説明できるもの
 
@@ -133,7 +133,7 @@ git -C ../angular-main log --since=2025-11-01 --format="%h|%ad|%an|%s" --date=sh
 
 > **🧪 DEMO — 27 件を type で絞り込む**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/testing-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ### 外から入った変更の例：#71379 RouterTestingHarness.navigate
 

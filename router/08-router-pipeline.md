@@ -4,7 +4,7 @@
 
 > navigation\_transition.ts の switchMap の中を上から下へ。各段で出るイベント、takeUntil と abortController、take(1)、catchError が NavigationCancel / NavigationError / RedirectRequest に振り分ける条件、finalize と rollbackState。以降の章の地図。
 
-angular/angular · 読了 約 15 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/router-pipeline)
+angular/angular · 読了 約 15 分 · 中核
 
 ---
 
@@ -1083,7 +1083,7 @@ Router のナビゲーションは `navigation_transition.ts` の `setupNavigati
 >
 > navigation\_transition.ts L447-1012 を読んで並べた結果です。左線付きが Router.events に出る公開イベント、括弧付きは内部イベントです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/router-pipeline)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（演算子の並び）
 

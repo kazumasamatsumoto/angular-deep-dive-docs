@@ -4,7 +4,7 @@
 
 > バグを見つけてから修正がリリースノートに載るまでの道のり（issue と最小の再現 → 設計の相談 → fork とブランチ → 変更とテスト → コミット → PR → CI と CLA → レビュー → merge ラベル → caretaker のマージと Google 内部のテスト → リリース）。CONTRIBUTING.md の「受け入れられる PR の条件」を 1 つずつ読み、どの回がどこを扱うかの地図。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/contrib-overview)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -380,7 +380,7 @@ angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモ�
 >
 > CONTRIBUTING.md の Contribution Quality（L76〜L91）と Submitting a PR（L99〜L118）を、この章の .ts に写した小さな再現です。変更の種類を選ぶと、当てはまらない項目（6 番はマイクロ最適化だけ、7 番は機能追加だけ）が薄く表示されて数から外れます。満たしている項目にチェックを付けると、足りない項目と、それを扱う回へのリンクが出ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/contrib-overview)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 全体の流れ（1 本にすると）
 

@@ -4,7 +4,7 @@
 
 > coding-standards.md の規則（Google の JavaScript スタイルガイドを土台にした名前の付け方・コメント・JSDoc・try-catch・テストの名前）と、それを機械で守らせる prettier（.prettierrc の 100 文字、ng-dev format changed / staged）、tslint.json（ライセンスの見出し・console.log・fdescribe・\_ メンバーの @internal）、tsec（危険な DOM への書き込みと例外の一覧）。レビューでよく指摘される点を規則の行と結び付け、エラーコード NG0xxx（RuntimeErrorCode の範囲・負の番号・ngDevMode のメッセージ）の付け方を確かめる。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/contrib-coding-standards)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -950,7 +950,7 @@ tsec は Google の、TypeScript のコンパイラに組み込んで「Trusted 
 >
 > 行の長さ（100 文字）・行末の空白・タブ・二重引用符などの「prettier が直す」点、`console.log`・`fdescribe`・`debugger`・`var`・ライセンスの見出し・`@internal` の無い `_` メンバーなどの「tslint が落とす」点、それに名前の付け方などの「レビューで言われる」点を、正規表現で数えます。本物は構文木を見るので、ここで数えた結果と一致しないことがあります。本物は `npx -y pnpm@12.3.4 lint` です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/contrib-coding-standards)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 全体の流れ
 

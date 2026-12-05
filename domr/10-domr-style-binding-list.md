@@ -4,7 +4,7 @@
 
 > TNode の classBindings・styleBindings と TData に置く TStylingRange（前と次の番号を 1 つの数に詰める）、insertTStylingBinding が新しいバインディングをどこに差し込むか、同じ名前を持つ前後のバインディングに重複の印を付ける markDuplicates。初回のテンプレートの実行で 1 回だけ作られる表。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/domr-style-binding-list)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -640,7 +640,7 @@ tmpl1（2）・tmpl2（4）のあと、53 行目で host1（6）を足すと、5
 >
 > 優先順位の低い順（head から next をたどる）: 20 → 22 → 24 → 26 → 28 → 30 → 10 → 12
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/domr-style-binding-list)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

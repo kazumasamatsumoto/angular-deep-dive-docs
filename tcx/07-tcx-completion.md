@@ -4,7 +4,7 @@
 
 > typecheck/src/completion.ts・api/completion.ts・comments.ts と checker.ts の補完の入口：getGlobalCompletions の 3 つの位置とテンプレートの名前の表（@for・@if のブロックの名前が入らない理由）、getExpressionCompletionLocation・getLiteralCompletionLocation の TCB の位置、TCB のコメント（範囲・式の印・ディレクティブの番号）を読む findFirstMatchingNode・findAllMatchingNodes。
 
-angular/angular · 読了 約 11 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/tcx-completion)
+angular/angular · 読了 約 11 分 · 発展
 
 ---
 
@@ -602,7 +602,7 @@ engine の中には 2 つのキャッシュがあります。55〜58 行目は�
 >
 > これは記録です。npm の `@angular/compiler-cli` 22.2.7 で `enableTemplateTypeChecker` を真にした `NgCompiler` を作り、app.html の節点を取り出して 3 つの関数を呼び、返った位置で `ts.LanguageService.getCompletionsAtPosition` を呼びました。位置は「ファイル:文字の位置 …手前の TCB の文字⟦その位置の字句⟧」です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/tcx-completion)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から分かることです。
 

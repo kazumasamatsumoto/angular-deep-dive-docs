@@ -4,7 +4,7 @@
 
 > Recognizer の中で redirectTo を見つけたときの流れ。相対リダイレクトの lineralizeSegments、絶対リダイレクトが AbsoluteRedirect 例外で match を最初からやり直す仕組み、MAX\_ALLOWED\_REDIRECTS、関数形式の redirectTo、canMatch の位置。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/router-redirects)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -750,7 +750,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > apply\_redirects.ts L84-192 の規則（findPosParam / findOrReturn / lineralizeSegments）を同じ順で再現しています。省略: pathMatch 'full'、'\*\*'、カスタム matcher、クエリパラメータ、名前付き outlet。segment に `;k=v` を付けると matrix params として扱います。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/router-redirects)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. 31 回で止まる：MAX\_ALLOWED\_REDIRECTS
 

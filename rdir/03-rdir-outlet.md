@@ -4,7 +4,7 @@
 
 > router\_outlet.ts の未読の行：RouterOutletContract、name を変えたときの ngOnChanges（ngOnDestroy は deactivate を出さない）、4 つの出力がそれぞれ何の後に出るか、RouteReuseStrategy から detach / attach が呼ばれる場所、routerOutletData と ROUTER\_OUTLET\_DATA（未設定は undefined。文書の null は誤り）、RoutedComponentInputBinder の購読の持ち方と後始末。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/rdir-outlet)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -631,7 +631,7 @@ outlet の `detach()` を呼ぶのは `activate_routes.ts` の 109 行目、`att
 >
 > サイトとは別の Router（偽の LocationStrategy つき、`withComponentInputBinding()` 入り）を作り、`<router-outlet [name] [routerOutletData] (activate) (deactivate) (attach) (detach)>` を 1 つ置きました。Route は `a/:id`（ACmp、`id` 入力あり）・`b`（BCmp）・`outlet: 'side'` の `x`（SideCmp）です。`RouteReuseStrategy` は記録を取る小さな実装に差し替えてあり、チェックを入れたときだけ `a/:id` を退避します。コンポーネントの `#` の番号は作られた順で、同じ番号なら同じインスタンスです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/rdir-outlet)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## テストと直し方
 

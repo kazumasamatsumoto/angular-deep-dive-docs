@@ -4,7 +4,7 @@
 
 > Tree の Behavior が DOM の順に並べた平らなリストの上で、見えている項目だけに止まり（TreeListFocus）、→ で開くか最初の子へ進み、← で閉じるか親へ戻る行。parent / firstChild / nextSibling、aria-level・aria-setsize・aria-posinset の計算、クリックが選択と開閉を続けて呼ぶ行と、それをドキュメントで答えた #33468。TreeItemGroup を要素から ng-template の構造ディレクティブにした 2f094f2ffa。CdkTree（cdk-tree）との違い。
 
-angular/components · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/aria-tree)
+angular/components · 読了 約 13 分 · 発展
 
 ---
 
@@ -765,7 +765,7 @@ angular/components · 読了 約 13 分 · 発展 · [サイトで読む（デ�
 >
 > Tab でツリーに入り、↑ / ↓ で動き、→ / ← で開閉します。Home / End、`Shift + *`、文字のキー（例 r）も試せます。キーやクリックのあと、次の描画が終わってさらに 50ms 待ってから（子のビューは開いた次の描画で作られるため）、今いる項目の level と posinset / setsize、開ける項目の `aria-expanded`、DOM にある treeitem の数、`[(value)]` をログに出します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/aria-tree)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 2026-11-02 にヘッドレスの Chrome でこのページを開き、本物のキー入力で確かめた結果です（サイトを 22.2.7 に上げたあと、2026-11-17 に 1〜3 つ目の → / ← の流れを押し直し、treeitem の数 3 → 5 → 7 → 5 と level・位置が同じことを確かめました）。
 

@@ -4,7 +4,7 @@
 
 > protocol/src/lib/messages.ts の Events（getLatestComponentExplorerView・latestComponentExplorerView・startProfiling・profilerResults など）とそのデータの形、MessageBus の約束、パネルの側の PriorityAwareMessageBus が getNestedProperties の返事を待つあいだ getLatestComponentExplorerView を落とし、100ms に 1 回に間引く仕組み。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-protocol)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -567,7 +567,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > 「1 行進める」などのボタンを押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-protocol)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることです。
 

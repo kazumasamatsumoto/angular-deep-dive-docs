@@ -4,7 +4,7 @@
 
 > translator/src/typescript\_ast\_factory.ts・typescript\_translator.ts・context.ts・ts\_util.ts：各メソッドを ts.factory の呼び出しに直す方法、変数宣言の種類、テンプレートリテラルの頭と中と尾、ソースマップの範囲の付け方、コメントの付け方、translateExpression と translateStatement の入口。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/trx-typescript-factory)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -716,7 +716,7 @@ angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモ�
 >
 > 記録のスクリプト rec-ch4.mjs が出力 AST を組み、`translateStatement`・`translateExpression` で直した節の木を、種類・字・合成のコメント・ソースマップの範囲（`ts.getSourceMapRange`）つきで印字しました。「ソースマップ」の場面だけは、直した文を `ts.transpileModule` の before 変換でファイルの後ろに足し、.js.map まで書かせて対応表を読み戻しています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/trx-typescript-factory)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 📄 `記録のスクリプト rec-ch4.mjs`
 

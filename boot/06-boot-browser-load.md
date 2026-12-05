@@ -4,7 +4,7 @@
 
 > HTML の解析、module script の遅延実行、polyfills と main の順番、そして main.ts の最初の 1 行。&lt;app-root&gt; はこの時点では空のタグ。
 
-angular/angular · 読了 約 9 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/boot-browser-load)
+angular/angular · 読了 約 9 分 · 基礎 · [▶ 動画で見る](https://youtu.be/Akt9CpC-h0g)
 
 ---
 
@@ -164,7 +164,7 @@ zone.js の仕事は、`setTimeout`・`Promise.then`・`addEventListener` など
 >
 > 左が「いつ」、中が「何が起きるか」、右が根拠。`type="module"` の 2 つは、どちらも解析完了後に文書順です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/boot-browser-load)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 4. main.js の中：main.ts の最初の 1 行まで
 

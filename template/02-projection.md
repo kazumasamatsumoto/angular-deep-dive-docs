@@ -4,7 +4,7 @@
 
 > コンテンツ投影の振り分けを読む。\* が最後に評価される理由と、対応しているセレクタがタグ名・属性・クラスだけである理由が分かる。
 
-angular/angular · 読了 約 10 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/projection)
+angular/angular · 読了 約 10 分 · 中核
 
 ---
 
@@ -104,7 +104,7 @@ angular/angular · 読了 約 10 分 · 中核 · [サイトで読む（デモ�
 >
 > スロット定義は \[\[card-title\], img, \*\] の順。上から照合されます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/projection)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 3. セレクタは CSS ではない
 

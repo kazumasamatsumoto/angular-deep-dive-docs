@@ -4,7 +4,7 @@
 
 > 2 つの仕組みがどのパッケージのどのファイルにあるかの地図。@angular/animations の @deprecated 20.2（v23 で削除予定）と、それを巡る issue。新しい仕組みの spec（acceptance/animation\_spec.ts）が Node では isNode で中身を飛ばし、ブラウザ版の acceptance\_web でだけ走ること、その走らせ方と件数の読み方。旧エンジンの spec の置き場。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/animations-overview)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -74,7 +74,7 @@ Angular には要素の出入りに動きを付ける仕組みが 2 つありま
 >
 > このページはブラウザで動く本物の Angular（@angular/core 22.2.6）です。ボタンを押すと `show` が切り替わり、`@if` の中の要素が `animate.enter="aov-in"` / `animate.leave="aov-out"`（どちらも 0.6 秒）で出入りします。押した瞬間から 1.5 秒のあいだ、毎フレーム要素の `className` を読み、変わったフレームだけを記録します。`animationstart` / `animationend` は要素に付けたイベントで記録します。OS の設定で動きを減らしていても、このデモは動きます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/animations-overview)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 1. **click の直後は、まだ要素が無い（または、まだ消えていない）**
 

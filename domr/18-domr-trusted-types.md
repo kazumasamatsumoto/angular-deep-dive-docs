@@ -4,7 +4,7 @@
 
 > bypass.ts の SafeValueImpl とその子クラス、allowSanitizationBypassAndThrow が違う種類の印を拒む行、trusted\_types.ts の 'angular' のポリシーと trusted\_types\_bypass.ts の 'angular#unsafe-bypass'、ɵɵtrustConstantHtml、iframe の危ない属性を止める iframe\_attrs\_validation.ts と ɵɵvalidateAttribute（SVG のアニメーション属性の修正 7168bed663b・3499a1321bf）。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/domr-trusted-types)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -175,7 +175,7 @@ angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモ�
 >
 > このページの本物の `DomSanitizer`（@angular/platform-browser 22.2.6）で、値を 5 種類の印に包み、5 つの SecurityContext の `sanitize` に渡した結果です。結果は表に文字列で出すだけで、DOM には入れません。ページの CSP や Trusted Types の設定は変えません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/domr-trusted-types)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 対角線（同じ種類の印と文脈）だけが中身をそのまま返します。`bypassSecurityTrustResourceUrl` は URL の列でも通ります（130 行目）。
 - 「文字列のまま」の行は前の章の 6 節のとおりで、URL は `unsafe:` が付き、SCRIPT と RESOURCE\_URL は例外です。STYLE の列は、文字列ならそのまま返りますが、違う種類の印なら 131 行目で例外です。**STYLE は中身を検査しないのに、違う印は拒む**のが分かります。
@@ -695,7 +695,7 @@ Angular は自分の d.ts に `@types/trusted-types` への依存を出さない
 >
 > @angular/core 22.2.6 の `ɵɵvalidateAttribute('x', タグ, 属性)` を、ボタンのクリックの中（テンプレートの外）で呼びます。このときは選ばれている TNode が無いので（343〜344 行目で `null`）、iframe を外す処理も `attributeName` の読み取りも飛ばして、表で ATTRIBUTE\_NO\_BINDING なら 386 行目の例外になります。名前空間は `':svg:set'` の形で渡すと、[前の章](17-domr-sanitization.md)の `resolveElement` が接頭辞として分けます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/domr-trusted-types)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - `div` の `sandbox`、`iframe` の `src`（RESOURCE\_URL）、`a` の `href`（URL）は ATTRIBUTE\_NO\_BINDING ではないので、352〜354 行目で値が返ります。これらは前の章の `ɵɵsanitize*` の受け持ちで、`ɵɵvalidateAttribute` は付きません。
 - `IFRAME`・`SandBox` の大文字も表を引くときに小文字になるので例外です。

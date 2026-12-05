@@ -4,7 +4,7 @@
 
 > src/analytics/\*・commands/analytics：同意の聞き方と保存場所、送る値の一覧（analytics-parameters）、送らない条件（CI・環境変数）、collector の形。
 
-angular/angular-cli · 読了 約 11 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngx-analytics)
+angular/angular-cli · 読了 約 11 分 · 中核
 
 ---
 
@@ -684,7 +684,7 @@ DEMO の 3 は、command-module.ts などが `ng generate component foo` で渡�
 >
 > **3. 送る直前の要求**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngx-analytics)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（ワークスペースの中で、未設定のまま ng generate）
 

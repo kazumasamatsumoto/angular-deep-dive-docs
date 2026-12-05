@@ -4,7 +4,7 @@
 
 > ɵɵforeignContent と ɵɵforeignContentFn が、同じスロットのテンプレートの LContainer に LogicalOnly を立て（56607967dbb）、埋め込みビューを DOM に足さずに作ってノードだけ返す producer を CONTENT\_ADAPTER に渡す行。外が呼び返す破棄の関数（11b206b9190）、遅れて描く（4847c0e07b1）、ForeignContextInjector（555fc20af04）。ページの上の本物の外のコンポーネントで、破棄の関数を呼んだとき・呼ばなかったときに Angular の子の ngOnDestroy がいつ走るかを記録し、LogicalOnly を見ない getFirstNativeNode のせいで @for の並べ替えが NG05106 になる記録も読む。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/fgn-content)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -673,7 +673,7 @@ acceptance の `lifecycle` の describe が使う橋です。1033 行目、預�
 >
 > このページのコンポーネントは、サイトのビルド（AOT、@angular/compiler-cli 22.2.6）で `foreignImports: [miniImport(Drawer)]` ごとコンパイルされ、本物の `ɵɵforeignComponent` と `ɵɵforeignContent` で動いています。`Drawer` は素の DOM で書いた外のコンポーネントで、赤い点線の枠の中のボタンは外の DOM のボタンです。中に渡す Angular のコンポーネント `fgn-ct-child` は、作られたとき・`ngOnInit`・`ngOnDestroy` を記録に書きます（黒が Angular、赤が外）。外から Angular へ知らせる `notify` は props で渡した関数です（`(click)` などのイベント束縛は NG8025 で書けません）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/fgn-content)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 押してみると、次の順になります（下の記録と同じです）。
 

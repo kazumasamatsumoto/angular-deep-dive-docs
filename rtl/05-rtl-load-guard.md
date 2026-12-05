@@ -4,7 +4,7 @@
 
 > router\_config\_loader.ts（ROUTES・export された loadChildren・maybeResolveResources）・router\_preloader.ts（PreloadingStrategy・PreloadAllModules と NoPreloading・RouterPreloader）・route\_reuse\_strategy.ts（DetachedRouteHandle・destroyDetachedRouteHandle・BaseRouteReuseStrategy）・route\_injector\_cleanup.ts・utils/functional\_guards.ts（mapTo\*）・operators/check\_guards.ts・utils/config\_matching.ts の未読の行。親を保存したときの子の部品と注入器の扱いを作業木の spec で確かめる。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/rtl-load-guard)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -232,7 +232,7 @@ angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモ�
 >
 > 押すたびに `createApplication` で別のアプリを作り、`provideRouter(routes, withPreloading(…))` の本物を動かします。ルートは `'lazy'`（`loadChildren` が `Promise.resolve({default: routes})`）、`'cmp'`（`loadComponent`）、`'guarded'`（`canLoad` つきの `loadChildren`）です。ネットワークは使いません。`appRef.bootstrap` でルートの部品を文書に付けない div に作ると、`APP_BOOTSTRAP_LISTENER` が最初のナビゲーションと `setUpPreloading` を呼びます。40 ms 待ってから 3 つの URL へ順に移り、時刻は bootstrap からの ms です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/rtl-load-guard)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 `PreloadAllModules` では、最初の `NavigationEnd('/')` の直後に `'lazy'` の `loadChildren()` と `'cmp'` の `loadComponent()` が呼ばれ、`'guarded'` は呼ばれません（`canLoad` があるルートは事前読み込みしない、L153〜158の条件）。そのあと `navigateByUrl('/lazy')` しても、読み込み済み（`_loadedRoutes`）なので 2 回目は呼ばれません。`NoPreloading` では、移動したときに初めて呼ばれます。`'guarded'` はどちらの戦略でも、移動したときに `canLoad` → `loadChildren()` の順です。`RouteConfigLoadStart` / `End` は、`loadChildren` でも `loadComponent` でも、事前読み込みでも移動でも出ます。どれも `RouterConfigLoader` の `onLoadStartListener`（L57〜58・L89〜90）を通り、そのリスナーを入れるのは `NavigationTransitions` のコンストラクタ（navigation\_transition.ts L396〜399）だからです。
 
@@ -571,7 +571,7 @@ angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモ�
 >
 > `'edit'`（`canDeactivate` に `RtlLgGuardLeave`）にいる状態から、`'admin/x'` へ移ります。`'admin'` は `canActivate: mapToCanActivate([RtlLgGuardA, RtlLgGuardB])` と、`canActivateChild` に `RtlLgGuardChild` を持ちます。`canDeactivate` と `canActivateChild` は、`mapToCanDeactivate` / `mapToCanActivateChild` が作るのと同じ形の関数（`(...) => inject(クラス).canXxx(...)`）を手で書いています。この 2 つも import すると、3 つの関数の行（約 0.2 kB）が、このサイトの最初に読む JS の共有の部分に入るからです。ガードのクラスは `providedIn: 'root'` で、`RtlLgGuardB` は 10 ms 待ってから答えます。記録は `router.events` の `GuardsCheckStart`・`ChildActivationStart`・`ActivationStart`・`GuardsCheckEnd` と、各ガードの中で書いた行です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/rtl-load-guard)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 最初に `RtlLgGuardLeave.canDeactivate('edit')` が呼ばれ、そのあと `'admin'` の段で `ChildActivationStart('')`（親は根）→ `ActivationStart('admin')` → `RtlLgGuardA` → `RtlLgGuardB` です。A と B は同じ配列の中なので、両方がすぐに呼ばれ（`runCanActivate` が配列を 1 つの `prioritizedGuardValue` にまとめる）、B の 10 ms を待ってから次の段へ進みます。B が `true` なら `'x'` の段に進み、`ChildActivationStart('admin')` → `ActivationStart('x')` → `RtlLgGuardChild.canActivateChild('x')`（親の `canActivateChild` は子の snapshot を受ける）です。B が `false` なら `'x'` の段に入らず、`RtlLgGuardChild` は呼ばれません。ガードのインスタンスは、最初に呼ばれたときの `inject` で 1 つずつ作られます。
 

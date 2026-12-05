@@ -4,7 +4,7 @@
 
 > debugging-tips.md のコンソールの ng と、window.ng が開発モードでだけ作られる仕組み、dev-app（workspace:\* と ibazel）で変更をすぐに試す方法、pnpm build で dist/packages-dist に作ったパッケージを自分のアプリ（例えばこのサイト）に file: で入れて確かめる手順と戻し方、VERSION.full のスタンプで入ったことを確かめる方法、ソースマップの vendor 設定とブレークポイント、コンパイラの出力を見る方法。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/contrib-debugging)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -191,7 +191,7 @@ angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモ�
 >
 > `@angular/core` から `VERSION` と `isDevMode` を import し、描画のあとで `globalThis.ng` を読んでいます。公開しているこのサイトは production のビルドなので `ng` は無く、手元で `ng serve` すると `object` になります。4 節の手順でローカルのビルドに替えると、1 行目が `22.2.0-next.7+sha-8576f16…` の形に変わります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/contrib-debugging)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 3. dev-app：リポジトリの中の試し場
 

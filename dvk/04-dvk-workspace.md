@@ -4,7 +4,7 @@
 
 > core/src/workspace/\*：WorkspaceDefinition・ProjectDefinition・TargetDefinition の形、json/reader が作る Proxy と変更の帳簿（metadata）、コメントと並び順と改行を保って modify で書き戻す writer（字下げは空白 2 つ）、host の約束、architect と targets の取り違え。
 
-angular/angular-cli · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/dvk-workspace)
+angular/angular-cli · 読了 約 12 分 · 中核
 
 ---
 
@@ -1238,7 +1238,7 @@ target は 289 行目の 4 つだけを見せます。記録「targets.set で t
 >
 > ボタンは、`ng new demo-ws --skip-install --skip-git --defaults`（22.2.7）が作った `angular.json` を記録ごとに写し（コメント・タブ・知らないキーなどを足したものもある）、`workspaces.createWorkspaceHost(new NodeJsSyncHost())` で読み書きした記録を再生します。「操作」は走らせたコード、「出力」は値と `console.warn`、「差分」は書く前と後の `diff -u` です。例外は左に印を付けます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/dvk-workspace)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ### ここまでの呼び出し（updateWorkspace で options を 1 つ変える）
 

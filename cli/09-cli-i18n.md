@@ -4,7 +4,7 @@
 
 > localize を有効にすると、アプリは 1 回だけビルドされ、出力の $localize の呼び出しに I18nInliner がワーカーでロケールごとの翻訳を差し込む行。翻訳ファイルの読み込み（xlf / json / arb）、ワーカーが polyfills の目印にロケール名とロケールのデータを差し込む行、出力のディレクトリと baseHref、extract-i18n builder がメッセージを取り出す仕組み。
 
-angular/angular-cli · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cli-i18n)
+angular/angular-cli · 読了 約 13 分 · 中核
 
 ---
 
@@ -737,7 +737,7 @@ polyfills の組み立てです。703 行目、書き換えるときは `@angula
 >
 > この章の `.ts` に、`digest.ts` の `computeMsgId`（と `fingerprint`・`hash32`・`mix`）を書き写し、`parseMessage`（185〜202 行目）とワーカーの 508〜523 行目を簡略化して再現した自作の関数です。`computeMsgId` は本物の `@angular/compiler` と同じ値になることを確かめてあります（「Bye」は 3 節の ngc の出力にある `6753586455780720856`）。上の欄はバッククォートの内側、下の欄は翻訳文（プレースホルダは `{$名前}`。空欄は「翻訳が無い」）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cli-i18n)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 7. ロケールごとの後処理：lang・baseHref・出力のフォルダ
 
@@ -898,7 +898,7 @@ polyfills の組み立てです。703 行目、書き換えるときは `@angula
 >
 > このサイトは `localize` を使っていないので、`I18nInliner` はそもそも動きません。それでも 241 行目と同じ「文字列があるか」だけで見ると、候補になるファイルがあります。このページで読んだ JS を取り直し、`$localize` を含む位置の前後を表示します。中身は `typeof $localize`（`LOCALE_ID` の既定値を決める Angular 本体のコード）や、この章の本文と引用（ソースの文字列）の文字です。どれも 396〜397 行目のタグ付きテンプレートではないので、ワーカーまで行っても 255 行目で「そのまま」になります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cli-i18n)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 呼び出しの流れ
 

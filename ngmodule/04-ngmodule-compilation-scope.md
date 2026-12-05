@@ -4,7 +4,7 @@
 
 > LocalModuleScopeRegistry.getScopeOfModuleInternal が imports → declarations → exports の順で compilation スコープと exported スコープを作る。コンポーネント側はそのスコープを directiveDefs / pipeDefs として自分の定義に閉じ込める。poisoned、remote scoping（ɵɵsetComponentScope）、.d.ts からは exports しか読まない理由。
 
-angular/angular · 読了 約 15 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-compilation-scope)
+angular/angular · 読了 約 15 分 · 中核
 
 ---
 
@@ -1184,7 +1184,7 @@ compiler 側。246〜256 行目、`declarations` が 1 つ以上あれば `ɵɵd
 >
 > JSON でモジュール木を入れると、3 節の規則（imports → declarations → exports）で各モジュールの 2 つのスコープを計算します。モジュール名に無い名前は directive / component とみなし、imports に直接書かれていれば standalone として扱います。実物の `DirectiveMeta` / .d.ts 解決は省いた写しです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-compilation-scope)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

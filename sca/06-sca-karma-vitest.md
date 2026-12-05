@@ -4,7 +4,7 @@
 
 > migrations/migrate-karma-to-vitest/\*：karma.conf.js を読んで既定と比べる analyzer と comparer、karma-processor、angular.json の test target の書き換え、残すものと捨てるもの。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sca-karma-vitest)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -995,7 +995,7 @@ angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デ�
 >
 > ボタンは、手元の記録のスクリプトが `analyzeKarmaConfig`・`compareKarmaConfigToDefault` を直に呼んだ結果と、`migrate-karma-to-vitest` を `runSchematic` で走らせた log と差分を再生します。「1」は `ng g config karma` が作った `karma.conf.js` と、analyzer が取り出した値（`key = JSON`）、「2」は既定と比べた足した・消した・変えた key、「3」は移行の log（`log 種類: 文`）とファイルの差分です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sca-karma-vitest)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ![karma.conf.js が消えるかどうかの決まり方。comparer が作る「既定」は project の名前をそのまま folderName にするので、config schematic が dasherize した名前（myApp → my-app）と食い違う。](../assets/sca-karma-vitest-1.svg)
 

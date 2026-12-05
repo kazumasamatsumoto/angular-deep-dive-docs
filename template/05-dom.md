@@ -4,7 +4,7 @@
 
 > すべての章の終着点。Angular は document を直接触らず renderer を経由する。挿入の難しさは「どこに」を決める部分にあった。
 
-angular/angular · 読了 約 11 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/dom)
+angular/angular · 読了 約 11 分 · 発展
 
 ---
 
@@ -147,7 +147,7 @@ angular/angular · 読了 約 11 分 · 発展 · [サイトで読む（デモ�
 >
 > ng-container をいくつ挟んでも、たどり着く親は同じです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/dom)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. 目印のノード
 

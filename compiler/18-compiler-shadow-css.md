@@ -4,7 +4,7 @@
 
 > ViewEncapsulation.Emulated のとき、shadow\_css.ts の ShadowCss.shimCssText がコンポーネントの CSS を読み、各セレクタに \[\_ngcontent-%COMP%\] を付け、:host を \[\_nghost-%COMP%\] に、:host-context と ::ng-deep を書き換える行。コメントと文字列の退避、@media / @supports の中身の扱い、%COMP% が実行時に platform-browser の EmulatedEncapsulationDomRenderer2 で APP\_ID と ɵcmp.id に置き換わる場所。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/compiler-shadow-css)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -793,13 +793,13 @@ CSS を「セレクタ { 中身 }」の規則に分けるのが `processRules` �
 >
 > ボタンを押したときだけ `@angular/compiler` を動的 import し、1 節 644 行目の `encapsulateStyle(css, id)` を呼びます。ID を空にすると `%COMP%` のまま（コンパイラが ɵcmp に入れる形）、入れると実行時に置き換えた後の形です。`ShadowCss` クラス自体は export されていないので、それを包むこの関数を使います（CSS 変数の `%NS%` 化は 1 節 272 行目の別の関数なので、ここでは起きません）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/compiler-shadow-css)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > **🧪 DEMO — この章の要素に付いている属性**
 >
 > このサイトの章コンポーネントも Emulated です。ボタンで、この章のホスト要素と、その中の最初の段落の属性名を読みます。`_nghost-` / `_ngcontent-` の後ろが `APP_ID` とコンポーネント ID です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/compiler-shadow-css)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

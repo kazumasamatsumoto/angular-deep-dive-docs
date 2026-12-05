@@ -4,7 +4,7 @@
 
 > incremental\_hydration\_spec の 4 つの it が、ハイドレーションのあとに &lt;div jsaction= が無いことを確かめていたが、要素は &lt;article&gt; だった件。イベントを送る行を一時的に消しても通ること（空回り）を示し、要素の名前を直すと keydown の it が落ちて、泡立たないイベントという 2 つ目の誤りが見つかった流れ。test: のコミット。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/fix-spec-assertions)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -144,7 +144,7 @@ click の it のテンプレートです。
 >
 > これは手元の複製で走らせた記録の再生です。ブラウザの中で bazel を動かしているのではありません。出力は記録から要るところだけ抜き、長い行は「…（略）」で切っています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/fix-spec-assertions)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 4. 要素の名前を直す
 

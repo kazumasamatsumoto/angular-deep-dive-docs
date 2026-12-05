@@ -6,7 +6,7 @@
 
 Angular の DI には 2 種類の注入器があります。テンプレートの要素ごとにある NodeInjector と、アプリやルートや standalone コンポーネントごとにある環境インジェクタ（R3Injector）です。inject(Foo) と書いた 1 行は、まずどちらの注入器を使うかを 2 つのグローバル変数で決め、要素の木をブルームフィルタで遡り、見つからなければ環境インジェクタの records を親へ辿ります。コンストラクタ引数がコンパイラによって ɵfac の inject 呼び出しになる手順、provider の 4 つの形が関数になる手順、循環依存の検出、self / skipSelf / host / optional の効き方、ElementRef が provider 無しで取れる理由、破棄と DestroyRef、新しい injectAsync まで、core と compiler の実際の行で 1 ステップずつ追います。
 
-全 16 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/di)
+全 16 章
 
 1. [DI の概観：NodeInjector と環境インジェクタ、2 つの木と 1 本の探索順](01-di-overview.md)  
    Injector 抽象クラスの get の形、NodeInjector（要素ごと、LView に埋め込まれた配列）と R3Injector（records の Map）の違い、トークンの 3 種類（クラス / InjectionToken / HostAttributeToken）、inject(Foo) が要素の木 → 環境インジェクタの木 → NullInjector の順に探す全体図。シリーズ全体の地図。

@@ -4,7 +4,7 @@
 
 > utils の path.ts・url.ts・source-map.ts・hash.ts・version.ts の未読の行：POSIX への正規化と中かの判定、URL の前後の / と結合、ソースマップのコメントの検出・削除・読み込み、xxHash、Angular の版の検査。
 
-angular/angular-cli · 読了 約 11 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/bcu-paths)
+angular/angular-cli · 読了 約 11 分 · 中核
 
 ---
 
@@ -944,7 +944,7 @@ xxHash（暗号向けではない、速い 64 ビットのハッシュ）は Web
 
 > **🧪 DEMO — path・url・source-map・hash・version（記録、@angular/build 22.2.7、darwin）**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bcu-paths)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ソースマップの読み込みは、ここで読んだ関数については 10 の入力の全部で 2 つの版が同じ結果でした。版の検査では、`22.3.0-next.1` は 65 行目の `includePrerelease` で範囲に入り、`23.0.0-next.0` は build の部分があるときだけ素通りしました。
 

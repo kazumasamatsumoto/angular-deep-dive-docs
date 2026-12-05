@@ -6,7 +6,7 @@
 
 HttpClient の大きな流れ（request から バックエンドまで、インターセプタの連鎖、転送キャッシュ）は、HTTP のシリーズで読みました。このシリーズでは、その章で通り過ぎた細部を読みます。HttpRequest が options を 1 つずつ写す行、HttpHeaders と HttpParams の append・set・delete が積まれてから当てられる規則、get や post の何十ものオーバーロードの型が observe と responseType で選ばれるしくみ、httpResource の型、転送キャッシュのキーを作る手書きの SHA-256 です。packages/common/http は issue と修正がとても多い場所で、2026 年だけでも細部の修正が 20 本ほど入っています。各章は、その章の行を変えた最近の修正のコミットを読み、どう直されたかを学びます。最終回は spec と、ラベル area: common/http の issue を読みます。ページの上のデモは、本物の @angular/common/http を、ネットワークに出ない差し替えのバックエンドで動かします。
 
-全 6 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/httpx)
+全 6 章
 
 1. [HttpRequest の options：1 つずつ写す行と、最近の修正](01-httpx-request-options.md)  
    HttpRequest のコンストラクタが options（headers・context・params・responseType・withCredentials・priority・keepalive・cache・credentials・mode・redirect・referrer・integrity・timeout など）を写す行が、項目ごとに !!・値があるか・typeof・!== undefined・条件なしの 5 通りに分かれていること、写さなかった欄が undefined のまま fetch に渡ること、clone が受け継ぐ行。HttpClient.request から渡る道と、referrer の空文字（cd771d3712f）・post と patch の進捗の指定（c092a002e40）・# の前に params を入れる（cb8ceb1dde6）の修正、そして addBody の { body, ...options } が options の body を優先してしまう副作用。

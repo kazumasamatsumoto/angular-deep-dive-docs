@@ -4,7 +4,7 @@
 
 > instantiateAllDirectives が directiveStart から directiveEnd まで順に new する。インスタンスは LView の EXPANDO 区画に並び、属性からの初期入力はここで流れる。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ivy-directives)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -643,7 +643,7 @@ angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモ�
 >
 > 照合結果の配列（コンポーネントは unshift で先頭）から directiveStart / directiveEnd と tView.data / lView の中身を組み立てます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ivy-directives)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

@@ -4,7 +4,7 @@
 
 > directive/src/shared.ts の後半と input\_transforms：@Input の options（alias・required・transform）、inputs 配列の文字列、@Output、@ViewChild などのデコレーターのクエリ、継承したメンバー、transform の型の取り出し。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/anx-directive-shared-io)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -905,7 +905,7 @@ DEMO の「@Output と outputs 配列」の ɵdir は `outputs: { done: "finishe
 >
 > これは記録です。npm の `@angular/compiler-cli` 22.2.7 の `NgtscProgram` で dir.ts を emit し（`declaration: true`）、出力の dir.js の `static ɵdir` と dir.d.ts を並べました。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/anx-directive-shared-io)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 「inputs 配列（文字列とオブジェクト）」で、オブジェクトの要素だけが `required` と `transform` を持てます（.d.ts の `"c": { "alias": "cAlias"; "required": true; }` と `ngAcceptInputType_c: unknown`）。
 - 「親の @Input を継承」では、Dir の ɵdir の `inputs` は `own` だけで、`features: [i0.ɵɵInheritDefinitionFeature]` が実行時に親の入力を足します。.d.ts の型引数にも `own` しか無く、親の入力は型チェックが親の .d.ts をたどって集めます（[メタデータの登録の章](../ngtsc/10-ngtsc-metadata-registry.md)）。

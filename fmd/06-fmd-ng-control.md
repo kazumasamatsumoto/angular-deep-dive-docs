@@ -4,7 +4,7 @@
 
 > directives/ng\_control.ts・abstract\_control\_directive.ts・ng\_control\_status.ts・form\_interface.ts・control\_value\_accessor.ts の未読の行：ディレクティブから control の状態を読む getter と path、ng-\* のクラスが付く順、Form インターフェース、ControlValueAccessor の説明文の例、v22 で入った「CVA の無いカスタムコントロールに \[formControl\] を付けたとき」の NgControl の道（ngControlCreate・ngControlUpdate・parse のエラー）。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/fmd-ng-control)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -1064,7 +1064,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > ボタンを押すと、`[formGroup]` の中に `formGroupName="address"` の `street`（`required`・`minLength(3)`、`'pending'` のときだけ終わらない非同期の検証）と `formArrayName="tags"` の `[formControlName]="$index"`、外に `[(ngModel)]` と、FVC に付けた `[formControl]` を 2 つ置いたコンポーネントを、文書に付けない div の上に作ります。手順は決まっていて、`input`・`blur`・`submit`・`reset` のイベントを要素に直接送り、そのたびに変更検知を回してから読みます。このページの URL・履歴・入力欄は変わりません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/fmd-ng-control)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 同じデモのファイルを Node（domino の上の JIT、signal の input を JIT に知らせる `angularJitApplicationTransform` を通したもの）で開発モードと本番の両方で走らせると、結果の JSON は完全に同じでした。この章の約束には開発モードだけの例外や警告がありません。
 

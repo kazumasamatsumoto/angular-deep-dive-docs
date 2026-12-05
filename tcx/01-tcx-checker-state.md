@@ -4,7 +4,7 @@
 
 > typecheck/src/checker.ts の TemplateTypeCheckerImpl の骨組み：state（FileTypeCheckingData と shim の記録）とクラスごとの 4 つのキャッシュ、getLatestComponentState、TCB をそろえる 3 つの入口（ensureAllShimsForAllFiles・ensureAllShimsForOneFile・ensureShimForComponent）と 3 つのホスト、maybeAdoptPriorResults による前のビルドの引き継ぎ、inline を使った記録の破棄（clearAllShimDataUsingInlines）、invalidateClass が消すものと消さないもの。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/tcx-checker-state)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -511,7 +511,7 @@ inline の TCB は、元のファイル（たとえば app.ts）そのものに�
 >
 > これは記録です。npm の `@angular/compiler-cli` 22.2.7 の `NgtscProgram` を作り、言語サービスと同じく `enableTemplateTypeChecker` を真にした `NgCompiler`（`freshCompilationTicket` の 6 つ目の引数）に差し替えて、`compiler.getTemplateTypeChecker()` を呼びました。表は、学習のために private な `state` を覗いたものです。数え（GenerateTcb など）は NgCompiler の性能の記録 `PerfRecorder` の値で、2 回目のビルドでは 0 から数え直しています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/tcx-checker-state)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から分かることです。
 

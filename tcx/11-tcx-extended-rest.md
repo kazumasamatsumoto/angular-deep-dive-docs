@@ -4,7 +4,7 @@
 
 > optional\_chain\_not\_nullable・nullish\_coalescing\_not\_nullable・unparenthesized\_nullish\_coalescing・missing\_control\_flow\_directive・missing\_structural\_directive・missing\_ngforof\_let・text\_attribute\_not\_binding・skip\_hydration\_not\_static・suffix\_not\_supported・invalid\_banana\_in\_box・unused\_let\_declaration と template\_semantics：それぞれの検出の条件と、誤検出を避ける工夫。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/tcx-extended-rest)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -617,7 +617,7 @@ JavaScript では `a ?? b || c` は括弧なしでは構文の誤りですが、
 >
 > コンパイラの option（既定に足したもの）: `{}`
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/tcx-extended-rest)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 📄 `記録のスクリプト ch11.mjs`
 

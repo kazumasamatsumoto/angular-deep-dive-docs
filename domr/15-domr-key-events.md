@@ -4,7 +4,7 @@
 
 > key\_events.ts の parseEventName が keydown.control.shift.a を「主なキー」と「修飾キー」に分けて決まった順に並べ直す行、matchEventFullKeyCode が event.key（\_keyMap で Del・Esc・Left などの古い値を直す）や event.code（keydown.code.keyA）から同じ形の文字列を作って比べる行、修飾キーの getter、eventCallback。ページの上で本物の ɵKeyEventsPlugin と EventManager にキーを押して当たるかを見るデモ。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/domr-key-events)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -264,7 +264,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > 名前は本物の `ɵKeyEventsPlugin.parseEventName`（22.2.6 の静的メソッド）でその場で読みます。「この名前で付ける」を押すと、このサイトの本物の `EventManager` に下の入力欄と名前を渡して `addEventListener` します。テンプレートの `(keydown.…)` と同じ道です。同じ入力欄には、その後ろでふつうの `keydown`・`keyup` のリスナーも付け、押したキーごとに 1 行を足します。「match」は本物の `matchEventFullKeyCode` の答え、「呼ばれた」は `EventManager` 経由のハンドラーがその同じイベントで呼ばれたか、「作った文字列」は 155〜177 行目を表示用に移植した関数の結果です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/domr-key-events)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 試すと良い組：`keydown.shift.1` で Shift と 1（作った文字列が `shift.!` になって外れる）と `keydown.code.shift.digit1`（当たる）。`keydown.del` で Delete（`delete` と比べて外れる）。`keydown.code.alt.shiftleft` で Alt を押しながら左の Shift（`code.alt.shift.shiftleft` ができて外れる。170 行目）。`keydown.shift` で Shift だけ（170 行目で `shift` になって当たる）。`keyup.enter` で Enter を押すと、keydown の行も match は `true` になります（表の match は行の種類に関係なく比べた答え）が、DOM に付いているのは keyup なので「呼ばれた」は keyup の行だけです。
 

@@ -4,7 +4,7 @@
 
 > DataSource が connect / disconnect で配列を流す Observable を渡す約束と、table・tree・仮想スクロールが配列・Observable・DataSource を 1 本の Observable にそろえて受け取る理由。SelectionModel が Set で選択を持ち、changed で差分（added / removed）を 1 回にまとめて出す行、単一選択で前の値を外す行、compareWith。\_RecycleViewRepeaterStrategy が外した行のビューを 20 個までしまって使い回す行と、\_DisposeViewRepeaterStrategy との違い。
 
-angular/components · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-collections)
+angular/components · 読了 約 13 分 · 中核
 
 ---
 
@@ -430,7 +430,7 @@ CDK の table・tree・仮想スクロールは、どれも「データの列を
 >
 > changed の履歴（新しい順）
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-collections)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 multiple を外して 2 つ目を選ぶと、1 回の通知に `added` と `removed` が両方入ります（4 節の手順）。compareWith を外したまま「別オブジェクトを select」すると、同じ id の「ぶどう」が 2 つ並びます。`Set` は参照で比べるからです。compareWith を付けると、ぶどうが選ばれていれば 268〜269 行目で既にある値に置き換わり、212 行目で止まって何も増えません。
 
@@ -704,7 +704,7 @@ multiple を外して 2 つ目を選ぶと、1 回の通知に `added` と `remo
 >
 > `connect()` で `BehaviorSubject` を返し、`connect` と `disconnect` が呼ばれた回数を数える DataSource です。呼ぶのは `CdkTable` です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-collections)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「1 行足す」は `BehaviorSubject.next` で新しい配列を流すだけで、`connect` は増えません。2 節 1248 行目の購読が受けて描き直します。「差し替える」と、2 節 1205〜1206 行目で古いソースの `disconnect`、続く描画で 1237 行目の新しいソースの `connect` が 1 回ずつ増えます。「テーブルを外す」と、テーブルの `ngOnDestroy` が `disconnect` を呼びます。
 

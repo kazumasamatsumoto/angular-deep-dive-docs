@@ -4,7 +4,7 @@
 
 > 各移行の spec（packages/core/schematics/test）が、このシリーズで読んだ約束をどこで固めているか、手元での走らせ方と結果、関係する issue の表と、このシリーズで見つけた食い違い。
 
-angular/angular · 読了 約 10 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/migx-tests-issues)
+angular/angular · 読了 約 10 分 · 基礎
 
 ---
 
@@ -251,7 +251,7 @@ signal input のゴールデンテストの期待値です。751 行目の impor
 
 > **🧪 DEMO — 食い違いと不具合を絞る**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/migx-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > [!NOTE]
 > **ポイント**

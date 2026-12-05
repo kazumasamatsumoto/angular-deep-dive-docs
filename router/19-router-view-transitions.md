@@ -4,7 +4,7 @@
 
 > createViewTransition が afterNextRender の Promise と startViewTransition を組み合わせ、パイプラインが「遷移の開始」を待って ActivateRoutes に進む流れ。skipInitialTransition、onViewTransitionCreated、hasUAVisualTransition の意味。
 
-angular/angular · 読了 約 11 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/router-view-transitions)
+angular/angular · 読了 約 11 分 · 発展
 
 ---
 
@@ -481,7 +481,7 @@ angular/angular · 読了 約 11 分 · 発展 · [サイトで読む（デモ�
 >
 > 条件を選ぶと、view\_transition.ts 71〜127 行目の `if` をどの順に通り、何を返し、パイプライン（navigation\_transition.ts 785〜787 行目）が何をするかが出ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/router-view-transitions)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

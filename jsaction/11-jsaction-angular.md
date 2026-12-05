@@ -4,7 +4,7 @@
 
 > core の event\_delegation\_utils.ts と hydration/event\_replay.ts のうち event-replay の章で読んでいない行（起動のときの守り・使わないアプリでは空の預ける口・アプリが壊れたときの片付け）、サーバーが jsaction を付ける条件（hydration/annotate.ts）、render3/view/listeners.ts と invokeListeners で本物のリスナーと再生の二重の呼び出しを防ぐ行、最近の修正（d5fd51e9569 二重の呼び出し・3583c01bf9a イベントでない値の守りと関数の同一性・30e9c62bdfb メモリリーク）と、22.2.6 で直った #71518・#66506 の形を Node の記録で確かめる。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/jsaction-angular)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -356,7 +356,7 @@ window.__jsaction_bootstrap(document.body,"ng",["click"],["load"]);
 >
 > 場面を選んで、段のボタンを押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/jsaction-angular)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることです。
 

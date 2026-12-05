@@ -4,7 +4,7 @@
 
 > 入力に値を書き込むコード、継承で上書きされる入力、getter と setter、spyOn などで使われる入力を「移行できない」と判定する仕組み（problematic\_patterns/）と、その理由（InputIncompatibilityReason・FieldIncompatibilityReason）。--best-effort-mode で無視できる理由と無視できない理由、--insert-todos で残す TODO の文。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/mig-signal-input-incompatible)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 

@@ -4,7 +4,7 @@
 
 > ChangeDetectionScheduler → ChangeDetectionSchedulerImpl、NgZone → NoopNgZone、ZONELESS\_ENABLED → true。provideZoneChangeDetection はこれを上書きしているだけ。
 
-angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/zoneless-default)
+angular/angular · 読了 約 11 分 · 中核
 
 ---
 
@@ -296,7 +296,7 @@ angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモ�
 >
 > 既定の 3 つの上に、あなたの providers が重なったあとの Map の中身です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/zoneless-default)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. ZONELESS\_ENABLED を読んでいるのは 2 か所だけ
 

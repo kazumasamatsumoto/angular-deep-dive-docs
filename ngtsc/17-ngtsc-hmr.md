@@ -4,7 +4,7 @@
 
 > NgCompiler.emitHmrUpdateModule が TraitCompiler.compileHmrUpdateCallback を呼び、extractHmrMetatadata・extractHmrDependencies がテンプレートの使う名前（ローカルの宣言と import）を集め、getHmrUpdateDeclaration が ɵɵreplaceMetadata を呼ぶ関数の宣言を作る行。CLI の側（cli-hmr）で読んだ範囲はリンク。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-hmr)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -749,7 +749,7 @@ const enum は TypeScript が使う場所に値を埋め込み（`"l" /* Size.La
 >
 > これは記録です。@angular/compiler-cli 22.1.6（TypeScript 6.0.3）を Node で動かした結果を、このページに持っています（ブラウザではコンパイラを動かさない）。入力は 3 つのファイルで、`app/cmp.ts` のコンポーネントが、同じファイルの const enum と InjectionToken、別のファイルの pipe と関数を使います。記録に使ったスクリプトの全文はこの DEMO の最後にあります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-hmr)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 「足された行だけ」の `const id = "app%2Fcmp.ts%40Cmp"` の `app/cmp.ts` は、4 節の 51〜52 行目で `rootDir` からの相対パスにしたものです。
 - `spec-directive` と `real-directive` はどちらも `null` ですが、道が違います。前者は `Component` が import されていないので（TypeScript の 2304）、Angular のデコレーターとして見つからず、2 節の 743 行目で止まります。後者は @Directive の trait があり、754 行目のメソッドが無いので止まります。

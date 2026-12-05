@@ -4,7 +4,7 @@
 
 > assets.ts の AssetGroup・PrefetchAssetGroup・LazyAssetGroup。installMode（版を入れるときに全部取るか、要るときに取るか）と updateMode（読むのは LazyAssetGroup だけ）、fetchAndCacheOnce が同じ URL を 1 回だけ取る仕組み、前の版のキャッシュからハッシュが同じファイルを写す maybeUpdate、ハッシュの無い patterns の扱い（needToRevalidate と previouslyCachedResources）。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sw-asset-groups)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -912,7 +912,7 @@ Generator は `resources.files` の glob をビルドの出力に当てて、具
 >
 > 本物の `ngsw-worker.js`（@angular/service-worker 22.2.6 の配布物）を、偽物のブラウザの上で動かします（偽物にしたものは `sw-sandbox.ts` の先頭のコメント）。グループ app（`/index.html`・`/main.js`、prefetch）と、モードを選べるグループ assets（`/assets/a〜d.svg`）。v1 → v2 で **a と c が変わり、b と d は同じ**です。v1 を入れて 6 秒進めたあと tab-1 が a と b を使い、v2 は tab-1 からの `CHECK_FOR_UPDATES` で入れます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sw-asset-groups)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 4 通りを走らせると、assets の行は次のようになります（本物のワーカーで確かめた結果）。
 

@@ -4,7 +4,7 @@
 
 > @angular/build の prerenderPages がサーバー用バンドルをメモリ上で読み込み、routes-extractor-worker でルートを取り出し、WorkerPool（Piscina）の render-worker にルートを束で配り、本番と同じ AngularServerApp.handle で描画して index.html を書き出す行。outputMode static と server の違い、マニフェスト（angular-app-manifest.mjs）の中身、getPrerenderParams による :param の展開。このサイトの「Prerendered N static routes」が出るまで。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ssr-prerender)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -1069,7 +1069,7 @@ angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモ�
 >
 > 278〜280 行目の計算：バッチの大きさ **37**、バッチの数 **28**、実際に起動するワーカー **7** 本。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ssr-prerender)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 呼び出しの連なり
 

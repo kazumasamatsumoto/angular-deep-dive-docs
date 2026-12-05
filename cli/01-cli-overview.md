@@ -4,7 +4,7 @@
 
 > ng のコマンドが「builder を呼ぶもの」（build / serve / test / extract-i18n、architect 経由）と「schematics を走らせるもの」（generate / new / add。update は独自に NodeWorkflow を作る）に分かれる全体図。@angular/build の application builder の段（コンパイル → スタイル → 最適化 → チャンク → budgets → 後処理）と、どの回がどこを扱うかの地図。登場するパッケージ（@angular/cli・@angular/build・@angular-devkit/architect・@angular-devkit/schematics・@schematics/angular）の表。
 
-angular/angular-cli · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cli-overview)
+angular/angular-cli · 読了 約 12 分 · 基礎
 
 ---
 
@@ -241,7 +241,7 @@ builder 側と違い、ここには `angular.json` のターゲットも Archite
 >
 > ボタンを押すと、このページの HTML（`location.pathname`）と、プリレンダー前の `index.csr.html` を fetch して、`<script type="module">`・`modulepreload`・`stylesheet` を並べます。最後に `performance` の記録から、ページを開いてから実際に読んだ JS のうち HTML に書かれていなかったものを数えます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cli-overview)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 聞かれそうな質問
 

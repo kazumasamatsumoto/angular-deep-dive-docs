@@ -4,7 +4,7 @@
 
 > &lt;ng-content&gt; と &lt;ng-content select="\[header\]"&gt;、既定の内容つきの枠を書いたコンポーネントと、それを使う側のテンプレートを本物のコンパイラにかけ、出てきた ngContentSelectors・ɵɵprojectionDef・ɵɵprojection と、使う側の何も変わらない出力を指さす。枠の番号は配列の位置で \* も特別扱いされないこと、命令のコメントの 2 か所が古いこと。「枠を宣言するのは中の側、ノードを作るのは外の側」という分担と、実行時に振り分け → 描画と進む地図。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/proj-what-declared)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -280,7 +280,7 @@ angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモ�
 >
 > 例を選ぶか欄を書き換えて、「コンパイルする」を押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/proj-what-declared)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 例ごとに確かめられることです（このサイトの本番ビルドで確かめました）。
 

@@ -4,7 +4,7 @@
 
 > router.ts の未読の行（import と @Service、navigated・routeReuseStrategy・currentNavigation のフィールド、url・getCurrentNavigation・lastSuccessfulNavigation、dispose、navigate / navigateByUrl の Promise の約束と validateCommands、isActive の 3 通り）と、navigation\_transition.ts の Navigation・UrlCreationOptions の型と NavigationTransitions の宣言の前半。lastSuccessfulNavigation が書ける signal のまま返ることと、dispose のあとの events.subscribe() も確かめる。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/rtl-router-class)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -548,7 +548,7 @@ import を見ると、`Router` が自分では持たないものが分かりま�
 >
 > 最初にボタンを押したとき、`createApplication` でこのサイトとは別のアプリを作り、`provideRouter` の本物の Router（@angular/router 22.2.6）を動かします。ルートは `''`・`'a'`・`'b/:id'`・`'redirect'`（canActivate が `parseUrl('/a')` を返す）です。`PlatformLocation` は「URL を配列に積むだけ」の偽物、Router が警告を書く `ɵConsole` は「記録するだけ」の物に替えているので、このページの URL・履歴・コンソールは変わりません。毎回 `'/b/1?q=x'` に戻してから始めます（その移動は表に出しません）。「dispose」のあとは、次に押したときに作り直します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/rtl-router-class)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > [!NOTE]
 > **ポイント**

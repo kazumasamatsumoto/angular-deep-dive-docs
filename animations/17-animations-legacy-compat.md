@@ -4,7 +4,7 @@
 
 > @angular/animations を入れたアプリで animate.leave を使うと、要素を消す役が旧エンジンのレンダラーに渡る。BaseAnimationRenderer.removeChild の requireSynchronousElementRemoval と、その TODO、acceptance の「legacy animations compatibility」の spec、同居で要素が残った issue。2 つのどちらが先に消すかを 1 本の流れで追う。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/animations-legacy-compat)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -281,7 +281,7 @@ outer afterEach (L60)
 >
 > これは**再現**です。このサイトには `@angular/animations` が入っていないので、2〜4 節で読んだ分岐（renderer.ts 89〜99 行目、node\_manipulation.ts 173 行目、node\_animations.ts の callback の値、async\_animation\_renderer.ts 241〜248 行目）だけを章のコードの関数で写し、通る行を並べています。DOM には触りません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/animations-legacy-compat)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「provideAnimationsAsync()」「animate.leave あり」「70332b04532 より前：はい」にすると、core が `true` を渡したのに `BaseAnimationRenderer` では `false` になり、旧エンジンに入る（左に線が付く）ことが分かります。「いいえ」に戻すと、89〜91 行目で抜けます。
 

@@ -4,7 +4,7 @@
 
 > LView のフラグと refreshView() の実装から、OnPush・markForCheck・Signal の 3 つがどう一本の仕組みに合流しているかを読み解く。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/change-detection)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 

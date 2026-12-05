@@ -4,7 +4,7 @@
 
 > withJsonpSupport が足す jsonpInterceptorFn と JsonpClientBackend。method が JSONP のリクエストだけを横取りし、コールバック名を作って script 要素を差し込み、load / error で後片付けする行、JSONP\_CALLBACK の置き換え、コールバックが呼ばれなかったときのエラー、危険な URL を拒む行。v22.1 で非推奨になったことと、使わない理由。
 
-angular/angular · 読了 約 11 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/http-jsonp)
+angular/angular · 読了 約 11 分 · 発展
 
 ---
 
@@ -536,7 +536,7 @@ JSONP は、`fetch` も XHR も使わずに、**`<script src="...">` を 1 つ�
 >
 > 章の中で `createEnvironmentInjector([provideHttpClient(withJsonpSupport()), {provide: JsonpClientBackend, useFactory: ...}])` を作り、`JsonpClientBackend` だけを `new JsonpClientBackend(callbackMap, inertDoc)` に差し替えています。`callbackMap` は `window` の代わりの空オブジェクト、`inertDoc` は `document.implementation.createHTMLDocument()` で作った**表示されない文書**です。ブラウジングコンテキスト（タブやフレーム）を持たない文書に入れた script は、読み込みも実行もされません。その代わりに「サーバーの script が実行された」ことを、ボタンでコールバックを呼び、`load` イベントを発火してまねます。URL はこのサイト自身のオリジンです。開発ビルドでは最初の 1 回で 109〜113 行目の警告がコンソールに出ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/http-jsonp)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 1. **jsonp を購読する**
 

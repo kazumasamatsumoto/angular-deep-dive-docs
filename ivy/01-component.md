@@ -4,7 +4,7 @@
 
 > LView が Array を継承していること、インスタンスが型紙の slice() で作られること、ライフサイクルフックが TView 側にあることをソースから読む。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/component)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -110,7 +110,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > 同じ番号で 2 本の配列を引くと、何が取れるかが変わります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/component)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 HEADER の大きさは固定で、定数になっています。
 

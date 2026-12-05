@@ -4,7 +4,7 @@
 
 > ビューを外すとき node\_manipulation.ts の Detach と Destroy が、すぐ removeChild せずに runLeaveAnimationsWithCallback へ「消す関数」を渡す行。leave アニメーションが無ければその場で消し、あれば待ち行列に executeLeaveAnimations を積み、すべての Promise が終わってから消す流れ。インジェクタが壊れたあとの逃げ道と、enter を取り消す行。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/animations-leave-removal)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -288,7 +288,7 @@ angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモ�
 >
 > ヘッドレスの Chromium（bazel のテストが使う chrome-headless-shell）でこのページを動かしたときの記録は次の通りでした。+15 ms 子コンポーネントの `ngOnDestroy`、+16 ms「leave なしの箱」が外れた、+33 ms `animationstart`（leave ありの箱）、+632 ms `animationend`、+633 ms「leave ありの箱」が外れた。+15 ms までの間は、zoneless のスケジューラが変更検知を始めるまでの待ちです（[setTimeout と rAF の競走](../zoneless/04-zoneless-raf-race.md)）。「leave なしの箱」は実際には 3 節の 74 行目で `ngOnDestroy` より**前**に外れていますが、`MutationObserver` の記録は microtask で届くので、ログでは後ろに並びます。「leave ありの箱」は、4 節の 182 行目から 2 節の 173 行目へ戻ってきた callback で、`animationend` の直後に外れています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/animations-leave-removal)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

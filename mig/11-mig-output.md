@@ -4,7 +4,7 @@
 
 > output-migration が @Output() と new EventEmitter() を output() に変え、.next() を .emit() に、文として単独の .complete() を消し、引数のない emit() に TODO を入れる仕組み。移行をやめる書き方（静的でない別名・式の中の .complete()・テスト以外の .pipe()。.subscribe() は調べない）と、置き換えを出力の ID ごとに採るか捨てる migrate。3 つの signal 系のマイグレーションを名前順に chain する ng-generate/signals。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/mig-output)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 

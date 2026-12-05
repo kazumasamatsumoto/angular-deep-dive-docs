@@ -4,7 +4,7 @@
 
 > テンプレートの @defer がコンパイルで ɵɵdefer とトリガーの命令になり、packages/core/src/defer/ の各ファイル（instructions・interfaces・utils・rendering・triggering・timer\_scheduler・idle\_scheduler・dom\_triggers・cleanup・registry・discovery）がどう分担して動かすか。塊が placeholder から本体に変わるまでの道筋の全体図と、各章へのリンク。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/defer-overview)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -246,7 +246,7 @@ angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモ�
 >
 > 「次の段へ」か段のボタンを押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/defer-overview)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることです。
 

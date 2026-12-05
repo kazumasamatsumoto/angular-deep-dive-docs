@@ -4,7 +4,7 @@
 
 > ɵɵdeferOnTimer と scheduleTimerTrigger、TimerScheduler が「時刻と関数」を平らな配列に並べて、いちばん早い時刻にだけ setTimeout を張り直す行（add・remove・scheduleTimer）。minimum と after もこれを使う。後片付けで予定を消す行。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/defer-timer)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -398,7 +398,7 @@ angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモ�
 >
 > 段のボタンを押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/defer-timer)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることです。
 

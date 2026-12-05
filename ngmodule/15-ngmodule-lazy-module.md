@@ -4,7 +4,7 @@
 
 > createNgModule / NgModuleFactory.create / createEnvironmentInjector / EnvironmentNgModuleRefAdapter の 4 つの入口が全部 R3Injector を作る。RouterConfigLoader が NgModuleFactory を受け取ったとき factory.create(parentInjector) し、injector.get(ROUTES, {self: true}) で forChild の routes を取り出す行。Compiler.compileModuleSync は new NgModuleFactory を返すだけ。destroy の連鎖、ViewContainerRef.createComponent の ngModuleRef / environmentInjector。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-lazy-module)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -709,7 +709,7 @@ Router 側で遅延モジュールの注入器を破棄する行です。`RouteR
 >
 > 章の .ts に `@NgModule({providers: [{provide: TINY_GREETING, useValue: '...'}]}) class TinyModule` を定義してあります。親はこのサイトのアプリ注入器（`inject(EnvironmentInjector)`）です。実物の `createNgModule`（ng\_module\_ref.ts L35）を呼びます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-lazy-module)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（loadChildren で NgModule を返したとき）
 

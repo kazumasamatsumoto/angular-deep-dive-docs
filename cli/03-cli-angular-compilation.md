@@ -4,7 +4,7 @@
 
 > compiler-plugin が AngularCompilation（AOT / JIT / 並列）を選ぶ行、ParallelCompilation がワーカー 1 本で AotCompilation を動かし、emit は待ち、diagnose は待たずにバンドルと並行させて onEnd で合流する仕組み（Atomics は Web Worker の同期要求だけ）。AotCompilation.initialize が NgtscProgram を作り、emitAffectedFiles で変わったファイルだけを出す行。angular-host はテンプレートを読むだけで、スタイルだけを esbuild 側に回すこと。
 
-angular/angular-cli · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cli-angular-compilation)
+angular/angular-cli · 読了 約 14 分 · 発展
 
 ---
 
@@ -742,7 +742,7 @@ esbuild がバンドルを終えると `onEnd` が呼ばれます。646〜648 �
 >
 > このページを開くのに読んだ JS（`performance` の resource）を fetch し、この章のセレクタ `app-chapter-cli-angular-compilation` を含むチャンクを探して、AOT が書き足した印を数えます。本番ビルドでは `@angular/core` から import した関数の名前は短く変えられるので、`ɵɵdefineComponent` という文字は残りません。プロパティ名の `ɵcmp` と `ɵfac` は残ります。本文や引用にも同じ単語が文字列として入っているので、代入や呼び出しの「コードとしての形」だけを正規表現で数えます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cli-angular-compilation)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 呼び出しの連なり
 

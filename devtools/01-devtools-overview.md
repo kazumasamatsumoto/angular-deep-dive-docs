@@ -4,7 +4,7 @@
 
 > devtools/projects の分担（shell-browser・protocol・ng-devtools-backend・ng-devtools・shared-utils・demo のアプリ）と、拡張が動く 4 つの場所（ページ・content script・background・DevTools のパネル）。バックエンドが頼る core の窓口 window.ng と、開発モードでだけそれが置かれる理由。各章へのリンク。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-overview)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -436,7 +436,7 @@ DevTools の開発者は、拡張を入れ直さなくても試せるように�
 >
 > 「次の段へ」か段のボタンを押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-overview)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることです。
 

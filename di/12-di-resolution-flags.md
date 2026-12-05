@@ -4,7 +4,7 @@
 
 > InternalInjectFlags の 4 ビットと ForPipe。NodeInjector 側（lookupTokenUsingNodeInjector の Self / SkipSelf、shouldSearchParent と @Host の境界、pipe の ForPipe）と R3Injector 側（get の Self / SkipSelf、host が無視される理由）で同じビットが違う場所で効く。デモで同じトークンを親子と環境に置き、4 つのオプションの組み合わせで何が返るかを確かめる。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/di-resolution-flags)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -344,7 +344,7 @@ angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモ�
 >
 > 親 `<app-flags-parent>`（providers: parent / viewProviders: PARENT\_VIEW）→ 子 `<app-flags-child>`（providers: self）。環境は章の imports の NgModule（env）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/di-resolution-flags)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 1) の各行が通った道は次のとおりです。
 

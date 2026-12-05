@@ -4,7 +4,7 @@
 
 > EmulatedEncapsulationDomRenderer2 が \_nghost-%COMP% と \_ngcontent-%COMP% を付ける行（shimHostAttribute・shimContentAttribute・applyToHost・createElement）、NoneEncapsulationDomRenderer の applyStyles、ShadowDomRenderer が attachShadow して SharedStylesHost の分を複製してから自分の &lt;style&gt; を shadow root に入れる行と、SharedStylesHost を渡さない ExperimentalIsolatedShadowDom。styles の無いコンポーネントが None になる行。ページの上で 4 つのモードの本物のコンポーネントを描き比べるデモ。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/domr-encapsulation)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -321,7 +321,7 @@ None のレンダラーは Emulated の親クラスでもあります。670 行�
 >
 > テンプレートは `<p class="domr-encp-text">同じテンプレート</p>`、styles は `:host { display: block; } .domr-encp-text { … color: #c3002f; … }` で 4 つとも同じです。Emulated → None → ShadowDom → ExperimentalIsolatedShadowDom の順に、このサイトの本物の DomRendererFactory2 で描き、共通部品 `domr-probe.ts` の記録係が Renderer2 への呼び出しを残します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/domr-encapsulation)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ヘッドレスの Chrome（開発ビルド、2026-11-04）で「4 つを描く」を押したときの結果です。
 

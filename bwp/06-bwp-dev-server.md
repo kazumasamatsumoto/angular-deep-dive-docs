@@ -4,7 +4,7 @@
 
 > builders/dev-server/builder.ts・options.ts・webpack-server.ts・tools/webpack/configs/dev-server.ts・plugins/hmr/\*：application builder と webpack の振り分け、webpack-dev-server の設定（proxy・historyApiFallback・headers・allowedHosts）、index.html と service worker のプラグイン、HMR を受ける側のコード。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/bwp-dev-server)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -1970,7 +1970,7 @@ live reload も HMR も切れば WebSocket のサーバーを立てません（�
 >
 > plugins：`NamedChunksPlugin``OccurrencesPlugin``DedupeModuleResolvePlugin``ProgressPlugin``CommonJsUsageWarnPlugin``DevToolsIgnorePlugin``SourceMapDevToolPlugin``AngularWebpackPlugin``AnyComponentStyleBudgetChecker``StylesWebpackPlugin``{ apply }``MiniCssExtractPlugin``SuppressExtractedTextChunksWebpackPlugin``IndexHtmlWebpackPlugin`
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bwp-dev-server)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## テストと直し方
 

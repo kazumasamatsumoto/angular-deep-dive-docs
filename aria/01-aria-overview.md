@@ -4,7 +4,7 @@
 
 > @angular/aria のエントリポイント（accordion・combobox・grid・listbox・menu・tabs・toolbar・tree と private）と、ディレクティブ → UI Pattern → Behavior の 3 層。Listbox ディレクティブが自分の input を \`...this\` で ListboxPattern に渡す行。CDK の a11y（ListKeyManager）や CDK Menu との違い、このサイトの 22.2.7（書いたときは 22.1.8）と読んでいる 22.2.0-next.5 の差。spec の置き場と、ブラウザで走る bazel のテスト。
 
-angular/components · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/aria-overview)
+angular/components · 読了 約 12 分 · 基礎
 
 ---
 
@@ -310,7 +310,7 @@ CDK の同じ役目の部品とは、作りがはっきり違います（どれ�
 >
 > これは再現ではなく本物の `ngListbox`（単一選択・`focusMode="roving"`・`selectionMode="follow"`）です。キーボードで操作できます。Tab でリストに入り、↑ ↓ で動きます。「いまの属性を読む」を押すと、`ul` と各 `li` の `tabindex`・`aria-selected`（T / f）、`[(value)]` に結んだ値、`document.activeElement` をログに出します。キーを押したりクリックしたりしたあとも、描画のあとに同じものを読みます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/aria-overview)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ページを開いてすぐに（何も操作せずに）「いまの属性を読む」を押すと、`li tabindex=[0 -1 -1 -1]`・`aria-selected=[T f f f]`・`value=["red"]` と出ます（2026-11-02 にヘッドレスの Chrome でこのページを開いて確かめました）。プリレンダーの HTML では全部 `tabindex="-1"`・`aria-selected="false"` だったので、起動したあとに先頭の `red` が `0` になり、しかも**選ばれた**ことになります。`selectionMode="follow"`（既定）のときは、`setDefaultState` が先頭をアクティブにしたあと選択もするからです（[第 9 回](09-aria-listbox.md)）。つまり `[(value)]` に結んだ signal は、利用者が触る前に `[]` から `["red"]` に書き換わります。↓ を押すと `green` が `0` になり、`value` は `["green"]` です。`ul` 自身は roving のあいだ `tabindex="-1"` のままです。
 

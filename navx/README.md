@@ -6,7 +6,7 @@
 
 ブラウザの Navigation API（window.navigation）は、history.pushState と popstate の代わりに、すべての遷移を navigate イベント 1 つで受け取り、intercept で SPA の遷移に変えられる新しい API です。Router がこれを使う道（withExperimentalPlatformNavigation）は、Router のシリーズの 1 章で読みました。このシリーズでは、その下にある部品を読みます。Angular は Navigation API の型を自分で持ち（primitives/dom-navigation）、テストのために、仕様（WHATWG HTML）の手順を 1338 行で写した FakeNavigation を持っています。FakeNavigation は v21 から TestBed の既定の土台です。各章は、その行を変えた最近の修正のコミットを git show で読みます。デモは、本物の FakeNavigation をこのページの上で動かします。
 
-全 7 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/navx)
+全 7 章
 
 1. [Navigation API の型と PlatformNavigation：Angular が型を自分で持つ理由](01-navx-api-types.md)  
    Navigation API の navigate・traverseTo・currentEntry・entries・navigate イベントと intercept の約束を、primitives/dom-navigation の navigation\_types.ts の行で読む。TypeScript の lib の型と揃えた変更（d79b3b65e95）、@angular/common の PlatformNavigation と、ブラウザの window.navigation を返す provider、precommitHandler を使えるかを示すトークン（dd58c4b667b）。

@@ -4,7 +4,7 @@
 
 > TypeScript が TCB に出した診断を、TCB に付けた位置のコメント（/\*start,end\*/、/\*D:ignore\*/、/\*T:...\*/、/\*tcb1\*/）から元のテンプレートの位置に戻す仕組み。先祖の D:ignore で捨てる 2 段の親たどり（findSourceLocation と getTypeCheckId）、番号で捨てる診断（shouldReportDiagnostic）、DirectiveSourceManager と外部テンプレートの行と列、direct・external・indirect の makeTemplateDiagnostic、TS2339 と NG 番号の出どころ、span\_comments\_spec。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-diagnostics-mapping)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -731,7 +731,7 @@ TCB はクラスの直後に置かれ、位置のコメントは `/*231,235*/` �
 >
 > 「TCB を作る」で TCB を作り、その文字列から `/*開始,終了*/` を正規表現で拾って並べます。行を選ぶと、テンプレートのその範囲を強調します。これは**再現**です。ngtsc は文字列ではなく TypeScript の構文木のノードから親へたどってコメントを読みます（3 節）。「D:ignore」は、そのコメントの直前に `/*D:ignore*/` がある（同じノードに印がある）ものです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-diagnostics-mapping)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 見るところ（2026-11-02 に Node で同じ 22.1.6 を呼んで確かめた出力です）：
 

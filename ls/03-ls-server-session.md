@@ -4,7 +4,7 @@
 
 > server.ts が引数を読み、banner の require の差し替えで決まった 1 つの TypeScript を読み込んで Session を作る順番。Session が ts.server.ProjectService を globalPlugins に Angular のプラグインを入れて作る行と ServerHost。LSP の要求（hover・completion など）を handlers/ の関数に振り分ける表、ファイルの開閉と変更（差分ごとの ScriptInfo.editContent）の伝え方、プロジェクトを読み終えたときに @angular/core を探して言語サービスを有効・無効にする流れ。version\_provider が拡張に同梱の @angular/language-service と、許可された tsdk か同梱の typescript を探す仕組み。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ls-server-session)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 

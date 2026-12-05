@@ -4,7 +4,7 @@
 
 > core の acceptance/query\_spec.ts（104 件）、authoring/signal\_queries\_spec.ts（AOT と JIT で 23 件ずつ）、linker/query\_integration\_spec.ts・query\_list\_spec.ts、render3/query\_spec.ts、コンパイラの compliance テスト（14 件）が、このシリーズの各章の約束をどこで固めているか。BUILD.bazel のターゲットと、手元で走らせた数。ラベル core: queries を中心に、開いている issue と閉じた issue の表。
 
-angular/angular · 読了 約 11 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/qry-tests-issues)
+angular/angular · 読了 約 11 分 · 基礎
 
 ---
 

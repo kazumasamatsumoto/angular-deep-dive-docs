@@ -4,7 +4,7 @@
 
 > handleRouterEvent が BeforeActivateRoutes で setBrowserUrl を呼ぶ既定（deferred）と eager の違い。ɵrouterPageId を history.state に埋める理由、キャンセル時の restoreHistory が 'replace' と 'computed' でどう戻すか、popstate の registerNonRouterCurrentEntryChangeListener、withHashLocation。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/router-browser-url)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -602,7 +602,7 @@ angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモ�
 >
 > HistoryStateManager（state\_manager.ts L168-332）の各メソッドを、配列の履歴スタックに対して同じ順・同じ条件で実行しています。最初のナビゲーション（/home、replaceUrl: true）は済んだ状態から始めます。「戻るボタン」のシナリオは /about まで進んだ後に戻ります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/router-browser-url)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. popstate からのナビゲーションが持ってくるもの
 

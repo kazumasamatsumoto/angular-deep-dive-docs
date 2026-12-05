@@ -4,7 +4,7 @@
 
 > ForeignComponent の契約がどこまで npm に出ていて、どこからが Google の中だけか（core.ts の g3-only のコメントと、4f9ee3c056a の g3-only・3p-only の印）。0a9b19454d0 の foreign view から 34817da7354 の描く時機の変更までのコミットを月ごとに並べ、22.2 の 3 つの修正も 22.1.4・22.1.5 に同じ差分で入ったことを tag と patch-id で確かめる。ページの上で、外に出ていない Symbol のキーを Proxy で受けて、本物の Angular が外の部品の何を読みに来るか（getComponentId の toString も）を記録する。
 
-angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/fgn-contract-history)
+angular/angular · 読了 約 11 分 · 中核
 
 ---
 

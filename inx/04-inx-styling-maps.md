@@ -4,7 +4,7 @@
 
 > styling.ts の後半：静的な値を集める collectStylingFromDirectives と collectStylingFromTAttrs、ホストの束縛が来たときにテンプレートの鍵から静的な値を取り上げる getTemplateHeadTStylingKey と setTemplateHeadTStylingKey、テンプレートに束縛が無いときの residual と重複の印、findStylingValue の探し方と、residual があると強いホストの値が負ける不具合。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/inx-styling-maps)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -479,7 +479,7 @@ styling.ts:997 の代入は 2020-01-26 の ee8b8f52aa6 からこの形で、8576
 >
 > 手元の記録のスクリプト rec-ch4.mjs は、7 つのコンポーネント（とホストの束縛を持つディレクティブ・コンポーネント）を dev ビルドし、静的な値を集める関数・`insertTStylingBinding`・`updateStyling`・`findStylingValue`・`applyStyling` を包みました。各操作の後に、`insertTStylingBinding` で覚えておいた要素の TData と LView を、prev が 0 の束縛から next をたどって並べ、名前の箱・生の値・直した値・重複の印と residual を書き出しています。値は `ng.getComponent`・`ng.getDirectives`（開発モードの道具）で取ったインスタンスの signal を変えて動かしました。呼び出しの行に「→」が無いものは undefined を返しています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/inx-styling-maps)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 「テンプレート・ディレクティブ・コンポーネント」の初回の DOM は `color: black; width: 1px; padding: 2px; margin: 3px` です。静的な値は作成のときに 1 回だけ書かれ（[domr-styling-overview](../domr/09-domr-styling-overview.md) の 3 節）、更新の命令は color だけを書きます。
 - ホストの束縛は「コンポーネント（42 番）→ ディレクティブ（44 番）」の順に走ります。コンポーネントは要素の最初のディレクティブだからです。リストでもこの順に弱い側に並びます。

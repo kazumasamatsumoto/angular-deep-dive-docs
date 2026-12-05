@@ -4,7 +4,7 @@
 
 > events.ts の未読の行：各イベントのクラスの toString と、withDebugTracing だけが使う stringifyEvent の 2 本の道（NavigationSkipped だけ toString が無く String(e) が \[object Object\] になる）、state を 1 行にする serializeNode、id を持たない Route 単位の 6 クラス、NavigationCancellationCode・NavigationSkippedCode の値と、reason が本番でほぼ空になる理由。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/rdir-events)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -163,7 +163,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > ボタンを押すと、このページで `@angular/router` 22.2.6 のクラスを `new` して `String(e)` します（左）。右は同じ版を Node で読み、内部の `_router-chunk.mjs` から取り出した `stringifyEvent` に同じ引数のイベントを渡した記録です（記録のスクリプトは 5 節の下）。snapshot と state は、`routeConfig.path` が `'users'` のものと、`toString` が `Route(url:'users', path:'users')` を返すものを渡しています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/rdir-events)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 16 のクラスは 2 本の道で同じ文字列になり、`NavigationSkipped` だけが違います。`Scroll` の `anchor: 'null'` は、L645（[Router.events の全種類](../router/17-router-events.md)の引用）と 756 行目が `null` を引用符の中に入れるので、文字列の `'null'` と見分けがつかない形です。
 
@@ -389,7 +389,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > 最初にボタンを押したとき、`createApplication` でこのサイトとは別のアプリを作り、`provideRouter` の本物の Router を動かします。Router が使う `NavigationTransitions`・`StateManager`・`Location` は `providedIn: 'root'` なので、`createEnvironmentInjector` の子の注入器ではこのサイトの物が使われてしまいます。別のアプリにすれば、どれも新しく作られます。`PlatformLocation` だけを「URL を配列に積むだけ」の偽物に替えているので、このページの URL と履歴は変わりません。毎回 `'/'` へ戻してから始め、その移動のイベントは表に出しません。このページは本番ビルドなので、`reason` は上の表の「本番」の列と同じになります（2026-11-19 に headless Chrome で全部のボタンを押して確かめた。`abort()` の文字列だけは Chrome が `AbortError: signal is aborted without reason` と出す）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/rdir-events)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > [!WARNING]
 > **ハマりどころ**

@@ -6,7 +6,7 @@
 
 WebMCP は、ページが document.modelContext を通して、ブラウザの中の AI のエージェントに「呼べる道具（ツール）」を渡すための、提案中の Web の仕組みです。Angular は 2026 年 4 月から core に declareExperimentalWebMcpTool と provideExperimentalWebMcpTools を、22.2 で Signal Forms にフォームをそのままツールにする provideExperimentalWebMcpForms を入れました。このシリーズでは、ツールの登録が注入器の寿命とどう結び付き、いつ取り消されるか、SSR や DOM clobbering にどう備えたか、フォームのスキーマから入力の JSON Schema をどう作るかを、約 450 行の本体と 2026 年の修正の順に読みます。
 
-全 4 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/wmcp)
+全 4 章
 
 1. [declareExperimentalWebMcpTool：1 つのツールを登録して取り消すまで](01-wmcp-declare.md)  
    types.ts の ToolDescriptor と vendor した @mcp-b/webmcp-types（5387e13b10d、API Extractor のため）の JSON Schema からの型推論、declare\_tool.ts が document.modelContext（683172b39a6 で navigator から移った）を探し、registerTool が関数かを確かめ（8cf7731468f）、execute を注入コンテキストで包み（77ec83782f2）、注入器の destroy とブラウザの取り消しを AbortSignal.any で合わせる（e041f9483e5）までを 1 行ずつ。非同期になった登録（f908140d718）と、登録の途中で壊れたときの AbortError を飲む枝（98960556a6d、spec なし）、素通しの annotations（91a2bf84250）、angular-main の公式 webmcp-types（38afab7a244）。ページの上で本物の 22.2.6 の関数を、作り物の modelContext につないで動かす。

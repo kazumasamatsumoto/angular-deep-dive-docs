@@ -4,7 +4,7 @@
 
 > types.ts の後半：PathKind（Root・Child・Item）と SchemaPathRules（Supported・Unsupported）という型だけの印、SchemaPath・CompatSchemaPath・SchemaPathTree・MaybeSchemaPathTree、Schema・SchemaFn・SchemaOrSchemaFn、LogicFn・Validator、FieldContext と RootFieldContext・ChildFieldContext・ItemFieldContext、ItemType。applyEach の中だけ index が読める理由と、実行時は 1 つの FieldNodeContext であること。手元の tsc の型エラー 13 の形。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sfty-path)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -584,7 +584,7 @@ angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモ�
 >
 > サイトの依存の `@angular/forms/signals`（22.2.6）で、ページの上に `form(signal({name: 'Ann', one: {t: 'o'}, items: [{t: 'a'}, {t: 'b'}], tags: {x: 1, y: 2}}), schema)` を作っています。スキーマは表の 1 列目の 6 か所に `validate` を付け、受け取った context を Map に置くだけです。「context を読む」で各フィールドの `errors()` を読んでルールを走らせ、置いた context の `key()`・`index()`・`pathKeys()` を try/catch で読みます。型で読めないメンバーも、実行時は同じクラスなので `ItemFieldContext` と見なして読んでいます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sfty-path)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 読んだ結果のうち、行で説明できるものです。
 

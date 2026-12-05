@@ -4,7 +4,7 @@
 
 > DeferredContentAware の contentVisible と、DeferredContent が afterRenderEffect で TemplateRef を ViewContainerRef に作る・preserveContent でなければ消す行。Accordion と Tabs のパネルが中身を遅らせて作る仕組みと、最初から作ってほしいという開いている issue。
 
-angular/components · 読了 約 10 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/aria-deferred-content)
+angular/components · 読了 約 10 分 · 中核
 
 ---
 
@@ -248,7 +248,7 @@ A のパネルには `inert` が付いていません（パネルの `visible()`
 >
 > 本物のアコーディオン（@angular/aria 22.2.7）です。どちらのパネルにも、`ngOnInit` と破棄のときにログを書く子のコンポーネント `app-dcd-child` を `<ng-template ngAccordionContent>` の中に置きました。A は `[(expanded)]` の初期値が `true`、B は `false` です。キーボードで操作できます。Tab で見出しのボタンに入り、↑↓ で移り、Enter / Space で開閉します。子の「+1」でカウンタを増やしてから閉じて開くと、状態が残るかが分かります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/aria-deferred-content)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 2026-11-02 にヘッドレスの Chrome で操作して記録したログです（番号はログの通し番号）。サイトを 22.2.7 に上げたあと（2026-11-17）に「B を開く → +1 を 2 回 → 閉じる → 開く」を押し直しても、01〜07 は同じ順で出ました（22.2.6 でアコーディオンのリスナーがトリガーに移りましたが、[第 10 回](10-aria-accordion.md)の 5 節、開閉から子のビューを作るまでは変わりません）。
 

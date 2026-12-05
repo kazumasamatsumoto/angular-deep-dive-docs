@@ -4,7 +4,7 @@
 
 > UpgradeComponent を継承したディレクティブが、UpgradeHelper で AngularJS のディレクティブの定義（name + 'Directive'）とテンプレート（template か $templateCache）を取り、ngOnInit の中で controller を作り $onChanges・$onInit・$doCheck・link・$postLink をこの順に呼ぶこと、$doCheck は $digest から・$onDestroy は ngOnDestroy から呼ばれること、= &lt; @ & の束縛の表と ngDoCheck での = の戻り、require と多スロットの transclusion の扱い。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/upg-upgrade-component)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -815,7 +815,7 @@ spec の ``'should support `templateUrl` (string) fetched from the server'``（3
 >
 > `<work>/upg-demo/a/record-upgrade.mjs` の記録です（AngularJS 1.8.3・@angular/upgrade 22.1.6・@angular/core 22.1.6・jsdom 26.1.0）。AngularJS の `ng1Card` は `bindings: {title: '<', label: '@', value: '=', onPick: '&'}`・`templateUrl: 'card.html'`（run で `$templateCache` に入れた）・`transclude: {head: '?cardHead'}`・`require: {box: '?^^ng1Box'}` です。Angular の `ng2-host`（downgrade したもの）のテンプレートに `<ng1-card [title]="t" label="L-…" [value]="v" (valueChange)="…" (onPick)="…">` を置き、継承したクラスで 5 つのフックに記録を足しました。左に寄せた行が Angular、右に寄せて線を付けた行が AngularJS のフックです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/upg-upgrade-component)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れること:
 

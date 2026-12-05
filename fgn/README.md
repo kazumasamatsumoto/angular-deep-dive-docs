@@ -6,7 +6,7 @@
 
 standalone シリーズの「foreignImports（内部向け）」では、他のフレームワークのコンポーネントを Angular のテンプレートに置く仕組みの全体を 1 章で眺めました。このシリーズでは、その中身を 2026 年 3 月から 11 月までのコミットの順に読みます。head と tail のコメントで囲む foreign view、props を渡して描かせる ɵɵforeignComponent、Angular のビューを外へ渡す @content と、その後始末、テンプレートを読んで命令を出すコンパイラと、使い方を確かめる ngtsc を、今の行と spec で追います。
 
-全 6 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/fgn)
+全 6 章
 
 1. [契約と歩み：4 つの Symbol と g3-only の印](01-fgn-contract-history.md)  
    ForeignComponent の契約がどこまで npm に出ていて、どこからが Google の中だけか（core.ts の g3-only のコメントと、4f9ee3c056a の g3-only・3p-only の印）。0a9b19454d0 の foreign view から 34817da7354 の描く時機の変更までのコミットを月ごとに並べ、22.2 の 3 つの修正も 22.1.4・22.1.5 に同じ差分で入ったことを tag と patch-id で確かめる。ページの上で、外に出ていない Symbol のキーを Proxy で受けて、本物の Angular が外の部品の何を読みに来るか（getComponentId の toString も）を記録する。

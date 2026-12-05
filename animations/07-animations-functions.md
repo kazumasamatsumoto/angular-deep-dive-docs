@@ -4,7 +4,7 @@
 
 > イベントの形で書いた (animate.enter)="fn($event)" が AnimationCallbackEvent（target と animationComplete）を受け取る仕組み、enter では animationComplete が何もしない理由、leave では呼ぶまで要素が消えず、呼び忘れたときに MAX\_ANIMATION\_TIMEOUT（既定 4000 ms）で消える行。クラス名を関数や signal で渡す AnimationClassBindingFn と getClassListFromValue。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/animations-functions)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -359,7 +359,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > 要素には `(animate.enter)="onEnter($event)"` と `(animate.leave)="onLeave($event)"` を付けています。「隠す」を押すと `@if` が false になり、leave の関数が呼ばれます。外枠に MutationObserver を張り、要素が DOM から消えた時刻を記録します（時刻は「隠す」を押したときが 0ms で、それより前の「出す」と enter の行は負の時刻で出ます）。OS の設定で動きを減らしていても、このデモは動きます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/animations-functions)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 2026-11-01 にヘッドレスの Chrome でこのページを開き、3 通りを選んで記録したログで確かめた結果です。
 
@@ -371,7 +371,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > 左は `[animate.enter]="sigClass()"`（呼んだ結果の文字列）、右は `[animate.enter]="clsFn"`（`clsFn = () => 'afn-sig-in'` という関数そのもの）。どちらも行き着く値は `'afn-sig-in'` です。「出す」を押すと、それぞれにクラスが付いたかを MutationObserver で 1 秒間見ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/animations-functions)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 サイトを 22.2.6 に上げたあと（2026-11-17）は、**左にも右にもクラスが付きます**（ヘッドレスの Chrome のログは「sigClass() に afn-sig-in が付いた」「clsFn に afn-sig-in が付いた」の 2 行）。9a06a739076 と同じ while ループが入ったからです。この章を書いたときのサイトの 22.1.6 では、左にだけクラスが付き、右には付きませんでした（ヘッドレスの Chrome で確かめた）。右の包みの関数は `ctx.clsFn`（関数）を返し、273 行目で 1 回呼んだ結果が関数のままなので、274〜280 行目のどれにも当たらず `null` になるからです。ここに signal そのもの（`[animate.enter]="sigClass"`）を書いても同じで、こちらはビルドで拡張診断 NG8109（`sigClass is a function and should be invoked`）の警告が出ます。ふつうの関数には警告が出ないので、右の書き方はビルドも通り、実行時に黙って何も起きません（このページは警告を出さないよう関数で見せています）。9a06a739076 の while ループがあれば、右の値も 2 回目の呼び出しで文字列になります。main ではその形を `it('should support function expressions, function references, and signals in [animate.enter] and [animate.leave]')` が確かめています（いまのサイトの 22.2.6 のデモの右が、その形です）。
 

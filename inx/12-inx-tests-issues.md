@@ -4,7 +4,7 @@
 
 > packages/core/test/render3 と test/acceptance の、補間・スタイル・制御フロー・要素の検証・control の spec が、このシリーズで読んだ約束をどこで固めているか、手元での走らせ方と結果、関係する issue の表と、このシリーズで見つけた食い違い。
 
-angular/angular · 読了 約 10 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/inx-tests-issues)
+angular/angular · 読了 約 10 分 · 基礎
 
 ---
 
@@ -248,7 +248,7 @@ CVA の `name` の it は、CVA 自身の signal の入力を確かめます（7
 >
 > 28 件
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/inx-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 重いものから並べると、作業木で再現と修正を確かめた不具合が 3 つです。**a11**（第 4 回）は、静的な style がある要素で 2 つのディレクティブが同じスタイルをホストで束縛すると、弱い側の値が DOM に書かれるもので、styling.ts の `findStylingValue` の残りの値（residual）の読み方が原因です。**a14**（第 6 回）は、既定の OnPush のコンポーネントで、@for の初回の描画と末尾に足した項目の重複した track の値に NG0955 が出ないもので、list\_reconciliation.ts の後片付けのループが重複を数えないことが原因です。**b8**（第 10 回）は、別名で `name` を公開したホストディレクティブを持つ CVA で、利用者の `name` が自動の名前で上書きされるもので、control.ts:204 の読む名前が原因です。どれも作業木で落ちる it を足し、直すと既存の spec も含めて通りました。
 

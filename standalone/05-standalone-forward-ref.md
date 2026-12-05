@@ -4,7 +4,7 @@
 
 > ファイル内で後ろに宣言されたコンポーネントや forwardRef(() =&gt; X) を import すると、dependencies: () =&gt; \[X\] というクロージャになる。ngtsc が synthetic な Reference で forwardRef を推定する行、DeclarationListEmitMode の Direct / Closure / ClosureResolved、JIT の getStandaloneDefFunctions が resolveForwardRef を遅延して呼ぶ理由。imports を書かずに自分自身をテンプレートに置ける再帰コンポーネント。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/standalone-forward-ref)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -535,7 +535,7 @@ A → C（444 行目、`forwardRef`）、B → A（451 行目）、C → B（458
 >
 > `ForwardRefChildDemo` が `null` なのは、テンプレートで何も使っていないため `declarations` が空になり、`compiler.ts` が `dependencies` を書かず、`ɵɵdefineComponent` が `null` を入れたからです（[第 1 回](01-standalone.md)の 355 行目）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/standalone-forward-ref)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

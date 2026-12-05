@@ -4,7 +4,7 @@
 
 > directive/src/handler.ts の未引用の行・symbol.ts、component/src/animations.ts・diagnostics.ts・foreign\_component.ts：DirectiveHandlerData とコンストラクタの引数、symbol と register の後半、host binding だけを見る typeCheck、compilePartial と compileLocal、古い animations と animate.enter の衝突（NG2027）、ShadowDom の selector の検査、外部コンポーネントの親の追跡。
 
-angular/angular · 読了 約 11 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/anx-directive-handler-rest)
+angular/angular · 読了 約 11 分 · 発展
 
 ---
 
@@ -501,7 +501,7 @@ foreign\_component.ts は、`foreignImports`（Angular でない外部のコン�
 >
 > コンパイラの option（既定に足したもの）: `{}`
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/anx-directive-handler-rest)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 見比べると、次のことが分かります。
 

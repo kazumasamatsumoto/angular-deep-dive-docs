@@ -4,7 +4,7 @@
 
 > packages/schematics/angular/ng-new/\*・workspace/\*：ng new の option が workspace・application・ai-config の 3 つの schematic にどう分かれて渡り、empty() の上で重ねて move で動かすか、空のワークスペースの雛形（angular.json・package.json・.vscode）、パッケージマネージャの版を聞く execSync、git の初期化と npm install の task。
 
-angular/angular-cli · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sgen-ng-new)
+angular/angular-cli · 読了 約 12 分 · 中核
 
 ---
 
@@ -514,7 +514,7 @@ task は Tree が書き出されたあと、ワークフローが積んだ順と
 >
 > `ng new my-app`（22.2.7）— ファイル 22 個、置き場所 `/my-app/`。既定の回と比べて 増えた と 無くなった に印。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sgen-ng-new)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 見どころは 3 つです。`--create-application=false` と `--new-project-root=libs` の回は `src/` が無く、`package.json` の `devDependencies` から `@angular/build`・`vitest`・`jsdom` も消えます（足すのは `application` の側だから）。`--test-runner=karma` の回は、2 節の 75〜76 行目の書き込みが `angular.json` の根の `schematics` に出ます。`--skip-install` と `--skip-git` の回は task が 1 つずつになります。
 

@@ -4,7 +4,7 @@
 
 > HttpClient.request が HttpRequest を作って of(req).pipe(concatMap(...)) で包み、HttpHandler（= HttpInterceptorHandler）→ インターセプタの連鎖 → HttpBackend（FetchBackend）→ HttpEvent の列 → observe / responseType に合わせた取り出し、と進む全体図。どの回がどこを扱うかの地図と、登場するクラス・トークンの表。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/http-overview)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -151,7 +151,7 @@ HttpClient の仕事は 2 方向に分かれます。行きは **`HttpRequest`**
 >
 > 章の中だけの注入器を `createEnvironmentInjector([provideHttpClient(withInterceptors([A, B])), { provide: HttpBackend, useValue: 自作 }], ...)` で作っています。`provideHttpClient` の後ろに書いた `HttpBackend` が勝つので、`FetchBackend` の代わりに自作のバックエンドが呼ばれ、`Sent` と `Response` を同期的に流します。インターセプタ A と B は、行きで 1 行、帰りでイベントごとに 1 行ログを出します（`xsrfInterceptorFn` は GET では何もしないので出てきません）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/http-overview)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 どちらのボタンでも、`get()` を呼んだ時点ではインターセプタもバックエンドも動いていません。`subscribe()` の後に、行きは A → B → backend、帰りは B → A の順にログが出ます。違いは最後の購読者です。`observe` を書かない（= `'body'`）と、`Sent` は購読者に届かず、`Response` の本文だけが 1 回届きます。`observe: 'events'` にすると、インターセプタが見たのと同じ 2 つのイベントがそのまま届きます。この振り分けの行は [第 3 回](03-http-client-request.md)で読みます。
 

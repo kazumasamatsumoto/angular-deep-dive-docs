@@ -4,7 +4,7 @@
 
 > packages/core/schematics/ng-generate/standalone-migration/index.ts・util.ts：tsconfig ごとに NgtscProgram を作る入口、path の確かめ、結果を Tree に当てる手順と standalone-bootstrap の後の prune の再帰、3 つのモードが共通で使う道具（ReferenceResolver・NodeLookup・findClassDeclaration・isClassReferenceInAngularModule・isTestCall）。22.2.7 のパッケージでは common/http と animations のクラスの判定が当たらないこと。
 
-angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/migx-standalone-modes)
+angular/angular · 読了 約 11 分 · 中核
 
 ---
 
@@ -616,7 +616,7 @@ angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモ�
 >
 > 走らせる前のファイルです。タブで各段の後に進みます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/migx-standalone-modes)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 1 段目で書き換わるのは 5 つのファイルです。`App` は `bootstrap` に入っているので触られず（[第 2 回](02-migx-to-standalone.md)）、`Hello` には `NgIf`・`Highlight`・`ShoutPipe` が直接 import されます。2 段目で `SharedModule` は中身が `imports` と `exports` だけになったので、ファイルごと消え、`AppModule` の `imports` と import 文からも外れます（[第 3 回](03-migx-prune-modules.md)）。3 段目で `main.ts` が `bootstrapApplication` になり、3 節の再帰で `app.module.ts` が消えます。`HttpClientModule` は 5 節の表のとおり `provideHttpClient` に置き換わらず、`importProvidersFrom` の中に残っています。`platformBrowser` の import も使われないまま残ります。
 

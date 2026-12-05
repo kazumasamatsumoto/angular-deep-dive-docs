@@ -4,7 +4,7 @@
 
 > ブラウザで ɵɵelementStart などの命令が、ハイドレーション中は \_locateOrCreateElementNode を通って document.createElement の代わりに locateNextRNode で既存のノードを見つける行。retrieveHydrationInfo が ngh 属性を読んで DehydratedView を作り、属性を消す行、markRNodeAsClaimedByHydration（確保の印は開発モードだけ）、テキストノードとコメント、属性やリスナーの付け方が作るときと同じになる理由。canHydrateNode と ngSkipHydration の範囲。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/hydration-claim)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -647,7 +647,7 @@ angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモ�
 >
 > ボタンを押すと、`fetch(location.pathname)` でこのページの元の HTML（プリレンダーで書かれたもの）を取り直し、`ngh` を持つ要素を集めます。同じタグ名の何番目かで今の DOM の要素と対応付け、今の `ngh`、`__ngContext__`、`__ngDebugHydrationInfo__` があるかを並べます。元の HTML にあって今は無い `ngh` は、retrieveHydrationInfoImpl の 194 行目で消されたものです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/hydration-claim)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 7. ngSkipHydration：探すのをやめる範囲
 

@@ -4,7 +4,7 @@
 
 > area: aria/\* ラベルで開いている issue と、この 1 年に閉じた issue の表。開いている issue の多くに数日のうちに外部の PR が付いていること、その PR がどの行を直しているか。developer preview が外れた変更、Material との関係、spinbutton など新しい部品の提案。
 
-angular/components · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/aria-issues)
+angular/components · 読了 約 12 分 · 基礎
 
 ---
 
@@ -145,7 +145,7 @@ PR の列は issue のタイムラインの「cross-referenced」から、angula
 >
 > 2026-11-02 に gh で取ったデータを、このページの中に持っています（通信はしない）。「直した変更」は git log の本文の `#番号`、または issue の `closedByPullRequestsReferences` から拾えたものだけで、空は「見つけていない」です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/aria-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - combobox の 12 件のうち 9 件が 2026-06〜08 に立っています（#33352・#33358・#33359・#33361・#33396・#33448・#33516・#33640・#33696）。5 月の 0ca47b4a06（#33206）で以前の combobox を消し、simple-combobox を `Combobox` にした直後です（[第 17 回](17-aria-combobox.md)の 6 節）。
 - #32603 は 2026-07-02 に閉じたあと、09-23 に外部の PR #33859（grid の CDK table との連携）が付き、PR は開いたままです。issue のタイムラインの PR と、issue を閉じた変更は、同じとは限りません。

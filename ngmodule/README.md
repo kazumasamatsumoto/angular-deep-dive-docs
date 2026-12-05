@@ -6,7 +6,7 @@
 
 v19 以降コンポーネントは standalone が既定になり、NgModule は「書かなくてよいもの」になりました。それでもライブラリの forRoot、BrowserModule、TestBed、既存アプリの中で NgModule は動き続けています。@NgModule の 7 つのフィールドは、コンパイル時（テンプレートの依存解決＝スコープ）と実行時（R3Injector）の 2 つの仕事に分かれて処理されます。どのフィールドがどちらの仕事で、どの関数が、どの順で読むのかを 1 つずつ追います。
 
-全 18 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/ngmodule)
+全 18 章
 
 1. [NgModule の概観：コンパイル時のスコープと実行時のインジェクタ、2 つの仕事](01-ngmodule.md)  
    @NgModule の 7 つのフィールド（declarations / imports / exports / providers / bootstrap / schemas / id）が、クラスに付く 3 つの静的フィールド ɵmod / ɵinj / ɵfac にどう分かれるか。NgModuleDef の形、standalone が既定になった行、シリーズ全体の地図。

@@ -4,7 +4,7 @@
 
 > primitives の BASE\_EFFECT\_NODE と runEffect が consumerBeforeComputation → fn(onCleanup) → consumerAfterComputation をどう包むか、cleanup がいつ呼ばれるか（次の実行の前と destroy）。core の effect() が injector・manualCleanup・DestroyRef をどう扱い、EffectRef.destroy が何を外すか。primitives に残る createWatch が core の effect では使われていないこと。スケジューリングは「effect はいつ走るか」の章に任せ、この章はノードと寿命を読む。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/signals-effect-node)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -442,7 +442,7 @@ view effect を自動で破棄するのはここです。LView を破棄する�
 >
 > デモの部品のフィールド初期化子で `effect()` を作っています（view effect）。ログの最初の行は `effect()` から戻った直後のもので、run #1 はその後の変更検知の中で来ます。この部品はホストに `ngSkipHydration` を付け、ブラウザで描き直しています（サーバーでの描画でも view effect は走り、ログの行数がずれるため）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/signals-effect-node)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 count を増やすと、**cleanup B → cleanup A → run** の順に並びます。B が先なのは 247 行目の `pop()`、cleanup が run より先なのは 53〜54 行目の順番です。「同じ値」を押すと何も起きません。signal の `set` が equal で止まり（[第 4 回](04-signals-set.md)）、effect に通知が届かないからです。`destroy()` を押すと、「destroy() を呼ぶ」と「destroy() から戻った」の間に cleanup B・A が出ます（298 行目）。その後 count を増やしても run は出ません（290 行目で辺が切れ、299 行目で LView から外れている）。
 

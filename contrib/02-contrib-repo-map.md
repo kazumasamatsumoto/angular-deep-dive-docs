@@ -4,7 +4,7 @@
 
 > angular/angular の最上位のディレクトリ（packages / modules / integration / adev / goldens / tools / scripts / devtools / vscode-ng-language-service / dev-app / third\_party / contributing-docs / .ng-dev / .github、AI エージェント向けの AGENTS.md と skills）の役割と、packages.bzl で決まる npm に出るパッケージの一覧、packages の中のパッケージごとの src と test の対応。このサイトで読んできた章の対象ファイルが地図のどこにあるか、変更したいときに最初に開くべき場所とテストのターゲット。CLI と Material/CDK が別リポジトリであること。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/contrib-repo-map)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -278,7 +278,7 @@ angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモ�
 >
 > 左の木は ../angular（main の 8576f161ae4）で `ls` した結果をこの章の .ts に写した静的なデータです（実際のリポジトリは読みに行きません）。下の「直したい」を選ぶと、最初に開くファイル・テストの場所・走らせるコマンドを出します。パスとターゲット名は各 BUILD.bazel の `name =` で確かめたものです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/contrib-repo-map)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 全体の流れ（「直したい」から「走らせる」まで）
 

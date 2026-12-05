@@ -4,7 +4,7 @@
 
 > control\_cva.ts と interop\_ng\_control.ts が CVA に registerOnChange・registerOnTouched・writeValue・setDisabledState をどの順で呼ぶか（標準の forms と逆の順）、writeValue の重複を減らす修正（2e9aeea0fed）とそれが生んだ debounce 中の古い書き戻しの修正（2e0cb52dbf0）、NG\_VALIDATORS を parseErrors に入れる橋（f9f24fc6699）、空でない name の input には書かない修正（38861ac41bb）とその穴、InteropNgControl に無いメンバー（#69678）、CVA の中の \[pattern\] の問題（#68246）。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sfd-cva)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -459,7 +459,7 @@ f9f24fc6699（2026-03-27、PR #67943）のときは、`NG_VALIDATORS` を `FormF
 >
 > `@for (item of f.items; track item)` の各行に、同じ CVA と、ネイティブの `<input [formField]>` を並べています。表は描画のあとに、フィールドの `name()`・CVA の `name`・DOM の `name` を読んだものです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sfd-cva)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - **開いた直後**：左は `registerOnChange` → `registerOnTouched` → `writeValue("あ")` → `setDisabledState(false)` → `name ← "demo.text"` → `pattern ← []`、右は `writeValue("あ")` → `setDisabledState(false)` → `registerOnChange` → `registerOnTouched` です（5 節の表の 1 行目）。右には `name` と `pattern` が出ません。
 - **入力欄に打つ**：両方とも `onChange` のあとに `writeValue` が来ません（左は 1 節の 44 行目）。

@@ -6,7 +6,7 @@
 
 form() が返すフィールドの木は、モデルの値を見ながら子の FieldNode を必要になったときだけ作り、配列では要素の動きを追って同じ子を使い回します。既存の signal-forms と forms-sf-\* の章が FieldNode と検証・状態のルールを読んだので、このシリーズはその下で木の形を決めている field/structure.ts を中心に読みます。子の作り方（98c5afdb021 の遅延の作成）、配列の追跡と取り除かれた要素の孤児のフィールド（3c44d7c90b2・5835a5e3a73）、f\[0\].name のような読み方を支える proxy と context、リアクティブフォームの中で Signal Forms を使う SignalFormControl と extract を順に追います。origin/main の続きも読みます。
 
-全 5 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/sft)
+全 5 章
 
 1. [子の作り方：FieldNodeStructure が値から子を作る](01-sft-structure.md)  
    field/structure.ts の FieldNodeStructure が、モデルの値のキーを見て子の FieldNode を作る手順。children と materializedChildren の違い、getChild と ensureChildrenMap が子を段ごとに必要になったときだけ作る仕組み（98c5afdb021）、computeChildrenMap が前の子を使い回す条件、Root と Child の構造の違い。掃除の effect（manager.ts）が children() でたどるため、最初の変更検知で全部の子が作られてしまうこと（#70627）も本物で確かめる。

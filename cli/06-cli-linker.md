@@ -4,7 +4,7 @@
 
 > ライブラリは ɵɵngDeclareComponent などの部分コンパイル（partial）で配布され、アプリのビルドでリンカーが完全な ɵcmp に変える。JavaScriptTransformer がリンクが要るファイルを見分ける行、OxcLinker が宣言の呼び出しを見つけて @angular/compiler-cli/linker の FileLinker に渡し、文字列の AST で置き換える行。なぜライブラリは full で配布しないのか。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cli-linker)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -754,7 +754,7 @@ Babel のリンカーは Babel の節点を作り、Babel がコードを生成�
 >
 > npm の `@angular/router`（このサイトの node\_modules）の `RouterOutlet` は `static ɵdir = i0.ɵɵngDeclareDirective({ minVersion: "17.1.0", version: "22.2.6", type: RouterOutlet, selector: "router-outlet", inputs: { name: { classPropertyName: "name", … } }, … })` です。ボタンを押すと、このページが読んだ JS を取得し、宣言の形（`minVersion:"…",version:` の空白なしの並び）と、リンク済みの定義（`static ɵcmp=` / `static ɵdir=` / `static ɵpipe=`）を数え、`router-outlet` の定義の先頭を切り出します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cli-linker)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 呼び出しの連なり
 

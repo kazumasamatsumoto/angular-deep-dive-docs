@@ -4,7 +4,7 @@
 
 > \_enableSelectorless オプションで有効になる実験的機能。テンプレートの &lt;MyCmp&gt; と @MyDir を analyzeTemplateForSelectorless が集め、SelectorlessComponentScopeReader がファイルの import 文から同名の識別子を解決してスコープにする手順。standalone でないと使えない行、imports / deferredImports と併用できない行。セレクタ照合（第 7 章）が不要になる理由。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/standalone-selectorless)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 

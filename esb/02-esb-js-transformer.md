@@ -4,7 +4,7 @@
 
 > tools/esbuild/javascript-transformer.ts と javascript-transformer-worker.ts の未読の行：最適化の候補の Buffer の見分け、TransformOptions、同時に走らせる数のセマフォ、キャッシュへの書き込みと close、ワーカー側の依存の遅延読み込み・カバレッジの計装・ソースマップのコメントの切り落としと、何も変わらなかったときに元のバイト列を返す道。
 
-angular/angular-cli · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/esb-js-transformer)
+angular/angular-cli · 読了 約 12 分 · 発展
 
 ---
 
@@ -246,7 +246,7 @@ esbuild が読み込む JavaScript は、束ねられる前に `JavaScriptTransf
 >
 > 数は Piscina の `run` を包んで、入ってから戻るまでの数を数えました。44129f66a3 は作業木の .ts を esbuild で .js にした物です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/esb-js-transformer)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 44129f66a3 では、`transformFile` は席の数の 2 で止まり、`transformData` は 8 つ全部が同時にワーカーに入りました。22.2.7 では、席の数を options の `maxConcurrency` で渡す形になり（d14bf8fe57）、`transformData` もセマフォを通り（d1b7119ff4）、compiler-plugin.ts は `maxConcurrency` に CPU の数から決めた値（`maxTransformWorkers`）を渡します（4d3c63604e）。記録の 22.2.7 は、どちらの呼び方でも 1 でした。
 
@@ -500,7 +500,7 @@ ng test のカバレッジでだけ通る道です（f9a7d52f66）。66〜67 行
 
 > **🧪 DEMO — @angular/build 22.2.7 の transformData / transformFile（記録）**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/esb-js-transformer)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「開発の設定」では、部分コンパイル済みの `@angular/common` のファイルだけがワーカーに届き、宣言 15 個が 0 個になりました。同じ中身でも、`skipLinker: true`、`@angular/core` の中のパス、`.ts` のパス（リンカーの章の 98 行目）は届きません。node\_modules のパスでは `sourceMappingURL` が 1 → 0 になり、ワークスペースの中のパスでは 1 → 1 のまま残ります（前の章の 285〜287 行目）。`async` と `for await` は、どの設定でも届きません。Zone.js のための async/await の書き換えは、このクラスではなく esbuild の `supported` がします（[1 回目](01-esb-code-bundle.md)）。時間を見ると、インスタンスごとに最初にワーカーに届いた変換だけが 50〜70 ms で、2 回目からは 0.3〜5 ms でした。
 

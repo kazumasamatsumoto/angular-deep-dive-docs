@@ -4,7 +4,7 @@
 
 > commit-message-guidelines.md の図に書かれた scope の一覧が .ng-dev/commit-message.mjs の設定と合っていない（図には bazel・packaging・changelog があり、dev-infra・language-server・vscode-extension が無い。#64492 で箇条書きだけが直された）ことを題材に、最新の main で直っていないかの確認、既存の issue と PR の検索、fork とブランチ、図の幅を揃えた変更、docs: のコミットメッセージと手元での検査、PR の説明文の下書き、レビューで言われうることまでを通しで行う。出すかどうかは読者が決める。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/contrib-first-pr)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -99,7 +99,7 @@ angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモ�
 >
 > データは自作の静的な配列です。図は guidelines の 30〜34 行目、設定は commit-message.mjs の `scopes` を、並びも含めて写しました（箇条書きも設定と同じ並び）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/contrib-first-pr)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 数は同じ 24 個なので、ぱっと見では気付きにくい食い違いです。「図にだけある」ほうは実害があります。`docs(bazel): …` のようなコミットは、[第 10 回](10-contrib-pr-flow.md)で読んだ `pr.yml` の lint ジョブのコミットメッセージの検査で落ちます。このマシンで ng-dev に渡すと、実際に次のように弾かれました。
 
@@ -255,7 +255,7 @@ diff --git a/contributing-docs/commit-message-guidelines.md b/contributing-docs/
 >
 > エディタで 30〜34 行目を選んで、これに置き換えます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/contrib-first-pr)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 1. **手順 5：docs: のコミット**
 
@@ -267,7 +267,7 @@ diff --git a/contributing-docs/commit-message-guidelines.md b/contributing-docs/
 >
 > summary は命令形・小文字始まり・末尾にピリオド無し（guidelines の Summary の節）。上の ng-dev の検査を通ることを確かめました。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/contrib-first-pr)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 📄 `手順 5（validate-range と format は pr.yml の lint ジョブと同じもの）`
 
@@ -319,7 +319,7 @@ $ git log -1 --format='%h %an %ad %s' --date=short 4739bde9fb6
 >
 > 英語は短く、事実だけ。#64492 を指せば、レビュアーは経緯を 1 クリックで確かめられます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/contrib-first-pr)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 1. **手順 7：出すと決めたら**
 

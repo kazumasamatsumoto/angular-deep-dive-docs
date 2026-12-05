@@ -4,7 +4,7 @@
 
 > packages/angular/ssr/test・ssr/node/test と packages/angular/build の server-rendering の spec が、このシリーズの各章の約束をどこで固めているか、手元での走らせ方と結果（249・42・615 件）、作業木で 1 行ずつ変えて落ちる it、@angular/ssr の開いている issue の表。
 
-angular/angular-cli · 読了 約 10 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ssrl-tests-issues)
+angular/angular-cli · 読了 約 10 分 · 基礎
 
 ---
 

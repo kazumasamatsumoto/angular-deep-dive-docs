@@ -4,7 +4,7 @@
 
 > references\_and\_rename.ts が、テンプレートの中の記号を TCB の中の位置に変えて TypeScript の getReferencesAtPosition / findRenameLocations を呼び、返ってきた TCB の位置をテンプレートの位置に戻す仕組み。全部の場所の文字が一致しなければ名前変更全体を止める判定と、それで弾かれるもの（入力の別名・要素名・selector・ディレクティブの付かない DOM 要素）、transform を経由する pipe の名前の変更、getRenameInfo と findRenameLocations、TS のファイルから名前変更したときにテンプレートも変わる理由。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ls-references-rename)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 

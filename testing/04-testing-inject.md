@@ -4,7 +4,7 @@
 
 > TestBed.inject が testModuleRef を初めて読んだときに compiler.finalize() でテストモジュールを作る遅延、そのあと configureTestingModule や override を呼ぶと assertNotInstantiated が投げるエラー。inject が テストモジュールのインジェクタ → コンパイラのインジェクタの 2 段で探す行、TestBed.inject(TestBed)、runInInjectionContext、古い inject() / withModule。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/testing-inject)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -133,7 +133,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > test\_bed.ts 830〜844 行目を再現した小さな状態機械です。エラー文は 839〜841 行目と同じ組み立て方で作っています。TestBed は動かしていません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/testing-inject)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 2. TestBed.inject の 2 段の探索
 
@@ -214,7 +214,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > test\_bed.ts 636〜643 行目の分かれ道です。トークンの置き場所は 4 節の ng test と同じにしてあり、最後の値も ng test で返った値です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/testing-inject)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 3. runInInjectionContext と execute
 

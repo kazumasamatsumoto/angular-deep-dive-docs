@@ -4,7 +4,7 @@
 
 > attribute\_completions.ts が、要素の名前・属性の名前の候補を DOM のスキーマ（DomElementSchemaRegistry）と、その場で使えるディレクティブ・コンポーネントの selector から集める仕組み。入力・出力・\[(x)\] の候補、構造ディレクティブの \*、まだ import していないコンポーネントを候補に出して import を足す仕組み。ページの上で本物の DomElementSchemaRegistry に要素の属性を尋ねるデモ。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ls-attribute-completions)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -861,7 +861,7 @@ import 文の `from '…'` に何を書くかは、`PotentialDirectiveModuleSpec
 >
 > 要素名と、いま付いている属性（空白区切り）を入れて「表を作る」を押すと、`<要素 属性… ¦>` の位置での候補を出します。DOM の分は本物の `allKnownAttributesOfElement`・`getMappedPropName`・`allKnownEventsOfElement`・`hasElement` の答えです。ディレクティブは下の 4 つを自分で書いたもので、本物はスコープと自動 import の候補から来ます。「いま付いている」の判定は本物の `getSymbolOfNode` ではなく `SelectorMatcher` で代用しています（移植です）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ls-attribute-completions)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 1. **`input` のまま押す**
 

@@ -4,7 +4,7 @@
 
 > ml\_parser/parser.ts の \_TreeBuilder がトークンを読みながら要素のスタックを積み、閉じタグの無い要素（&lt;p&gt; の中の &lt;div&gt; など）を html\_tags.ts の定義で暗黙に閉じる行、void 要素、ブロック（@if { }）とその閉じ括弧、エラーの集め方（TreeError）。html\_whitespaces.ts の WhitespaceVisitor が preserveWhitespaces: false のとき何を消し、&ngsp; と ngPreserveWhitespaces で何を残すか。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/compiler-html-parser)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -885,7 +885,7 @@ void 要素（`<input>` など）も、開始タグの時点ではいったん�
 >
 > ボタンを押すと `@angular/compiler`（このサイトにインストールされている 22.2.6）を読み込み、入力を解析して木を字下げで表示します。「HTML AST」は `new HtmlParser().parse()` の結果（この章の段）、「R3 AST」は `parseTemplate()` の結果（空白の除去の後）です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/compiler-html-parser)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 聞かれそうな質問
 

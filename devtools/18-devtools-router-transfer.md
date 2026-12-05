@@ -4,7 +4,7 @@
 
 > バックエンドの router-tree.ts が router.config を名前と印（active・lazy・aux）の木に直す行と、routerState による active の判定、sanitizeObject で data を削る行、パネルの router-tree。ɵgetTransferState がページの &lt;script id="…-state"&gt; を読む Transfer State のタブ、hydration-overlays.ts がハイドレーションの状態を要素の上に重ねて見せる仕組み。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-router-transfer)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -859,7 +859,7 @@ active の判定は cfb26f59992（2025-11-09、AleksanderBodurri、PR #65037）�
 >
 > 場面のボタンを押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-router-transfer)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることです。
 

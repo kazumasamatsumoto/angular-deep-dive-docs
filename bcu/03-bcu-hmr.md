@@ -4,7 +4,7 @@
 
 > tools/angular/compilation/hmr-candidates.ts の未読の行と typescript-printer.ts の全部：デコレーターと @Component のフィールドの比べ方、構文木の範囲を文字で比べる equalRangeText、styleUrls が対応外になる 'stylesUrl' の綴り、Angular の変換の結果をソースマップつきで印刷する内部の API。
 
-angular/angular-cli · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/bcu-hmr)
+angular/angular-cli · 読了 約 12 分 · 発展
 
 ---
 
@@ -279,7 +279,7 @@ ng serve でファイルを保存すると、`collectHmrCandidates` が「差し
 >
 > 更新モジュールの ID（updateId を decodeURIComponent した物）と文字数：`src/app/hmr.ts@Hmr`（881 文字）
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bcu-hmr)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 以下の行番号は、この章と [HMR の章](../cli/11-cli-hmr.md)の引用の行です。候補になったのは、インラインの `template` と `styles`、外部の .html と .css、`styleUrl` の値、`styles` を消す、の 6 組でした。テンプレートのファイル（36 行目）とスタイルのファイル（43 行目）は .ts を比べないので、通った行は 1 つです。.ts を変えた組は 307 行目で `Supported` が決まり、197 行目で候補に入り、64 行目でファイルの候補に足されます。クラスのフィールドの値やメソッドの中のコメントは、307 行目では `None`（フィールドは変わっていない）で、192 行目のクラスの本体の比べで外れました。「template と、コンポーネントでないファイル」は、hmr.ts では候補に入ったのに、次の service.ts で 207 行目に当たり、68 行目で全部が捨てられました。1 節の 16〜19 行目の約束のとおりです。
 
@@ -483,7 +483,7 @@ ng serve でファイルを保存すると、`collectHmrCandidates` が「差し
 >
 > `/w/src/a.ts` の 2 行に、最後の文 `mark();` を足す変換を `ts.transform` で当て、変換の結果を本物の `printSourceFileWithMap` に渡しました（[1 回目](01-bcu-aot.md)の 418〜439 行目と同じ順）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bcu-hmr)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 マップの `mappings` は 2 行分（`;` で区切られた 2 つ）だけで、変換が足した 3 行目の `mark();` には対応がありません。元の文字の場所を持たない、作られたノードだからです。AOT の emit では compiler-options.ts の 117〜118 行目（[AotCompilation の章](../cli/03-cli-angular-compilation.md)の引用）で `inlineSources` と `inlineSourceMap` が一緒に真になるので、4 つめのとおり `sourcesContent` に元の TypeScript が入ります。
 

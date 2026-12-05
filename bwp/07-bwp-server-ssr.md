@@ -4,7 +4,7 @@
 
 > builders/server/index.ts・platform-server-exports-loader.ts・builders/ssr-dev-server/\*：platform: 'server' で組む Node 向けの CommonJS の束と、renderApplication などの export を足す loader、ssr-dev-server が 2 つの target を watch で回して Node のサーバーを起動し直し、browser-sync の proxy でつなぐ仕組みと Host の扱い。
 
-angular/angular-cli · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/bwp-server-ssr)
+angular/angular-cli · 読了 約 12 分 · 発展
 
 ---
 
@@ -310,7 +310,7 @@ angular/angular-cli · 読了 約 12 分 · 発展 · [サイトで読む（デ�
 >
 > plugins の片方にだけあるもの — browser: CommonJsUsageWarnPlugin, StylesWebpackPlugin／server: ContextReplacementPlugin, DefinePlugin
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bwp-server-ssr)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 設定の差の表から読めることです。
 

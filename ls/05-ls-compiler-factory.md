@@ -4,7 +4,7 @@
 
 > CompilerFactory.getOrCreate が、プログラムが同じならそのまま、テンプレートなどのリソースだけが変わったら resourceChangeTicket、TS が変わったら incrementalFromCompilerTicket で NgCompiler を作る行。LanguageServiceAdapter が tsserver のプロジェクトを NgCompilerAdapter に見せる仕組み、言語サービス用の ProgramDriver、ensureProjectAnalyzed。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ls-compiler-factory)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -276,7 +276,7 @@ tsserver のプラグイン（[第 4 回](04-ls-ts-plugin.md)）は、プロジ�
 >
 > 編集のボタンでは getOrCreate は呼ばれません。「要求」のボタンを押したときに、compiler\_factory.ts の分かれ道を通ります。プログラムを番号で、テンプレートの版を数で表した簡略版です（本物は `ts.Program` の同一性と ScriptInfo の版の文字列を比べます）。「診断を要求」では、型チェックのために shim を書き換えて新しいプログラムができ、`NgCompiler` の現在のプログラムもそれに進みます（[第 4 回](../typecheck/04-typecheck-program-driver.md)の `NotifyingProgramDriverWrapper`）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ls-compiler-factory)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 3. LanguageServiceAdapter：tsserver のプロジェクトを NgCompiler に見せる
 

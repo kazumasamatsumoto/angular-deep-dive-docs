@@ -4,7 +4,7 @@
 
 > アプリが渡した Routes に Router が最初にすること。validateNode が弾く組み合わせ（redirectTo と children など）、standardizeConfig が component の無い親に ɵEmptyOutletComponent を差し込む理由、route.providers が EnvironmentInjector になる場所。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/router-route-config)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -715,7 +715,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > `component` / `loadComponent` / `loadChildren` はクラスや関数を JSON に書けないので、名前の文字列があれば「指定あり」として扱います。規則は 4 節の 14 個を `if` の順に適用し、最初に当たった行番号を出します。例外が出なければ `standardizeConfig` の結果（何が差し込まれるか）も出します。`assertStandalone`（204 行目）はクラスが無いので省いています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/router-route-config)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

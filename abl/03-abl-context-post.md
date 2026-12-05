@@ -4,7 +4,7 @@
 
 > tools/esbuild/bundler-context.ts の未読の行（BundleContextResult、bundleAll、増分の context と dispose、出力の種類分け）、setup-bundling.ts・execute-build.ts・execute-post-bundle.ts の残り、inject-debug-ids.ts。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/abl-context-post)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -822,7 +822,7 @@ mergeResults は 2 つを両方並べ、[前の章](02-abl-results.md)の 5 節�
 >
 > 前の章のデモと同じ watch の記録（externalRuntimeStyles: true）を、Node の cwd を変えて 2 回取りました。各回の Result の files に入った CSS のパスです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/abl-context-post)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 cwd が親のとき、「lazy.ts を足して import() する」で `../994eac42053ed9b3.css`、「import() を消す」で `../../994eac42053ed9b3.css` になりました。CSS 自体を変えた回は 696 行目で束ね直した新しいオブジェクトになるので、元に戻ります。ng は workspace の中のどのフォルダからでも動き、cwd を workspaceRoot に移しません（angular/cli の init.ts の `process.chdir` は、Windows のドライブ文字を大文字にそろえるだけ）。NG\_HMR\_CSTYLES=1 の ng serve をサブフォルダから起動すると、この形になります。
 
@@ -1106,7 +1106,7 @@ JS の側は、既に ID の行があれば置き換え（60・61 行目）、�
 >
 > BundlerContext の出力を写したものに、22.2.7 の injectDebugIds を 2 回続けて通しました。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/abl-context-post)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 2 回通すことは、watch では毎回起きます。3 節のとおり、esbuild の context が前の結果を返すと、mergeResults は**前の回に injectDebugIds が書き換えたオブジェクト**をそのまま並べ、87 行目がもう一度 injectDebugIds に渡します。前の章のデモの「public/asset.txt を書き換える」で main.js が modified になり、違う行が `//# debugId=…` だけだったのはこのためです（3 回目からは字下げが同じになり、ID は変わらなくなります）。
 
@@ -1121,7 +1121,7 @@ JS の側は、既に ID の行があれば置き換え（60・61 行目）、�
 >
 > `<ws>/src/a.ts`（b.ts・logo.png・external の `@demo/ext` を import し、lazy.ts を import() する）などを、22.2.7 の BundlerContext に当てました。esbuild の回数は、options に足した onEnd だけのプラグインで数えています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/abl-context-post)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 1 回目の bundle() は esbuild を 1 回走らせ、2 回目は同じオブジェクトを 0 ms で返しました（覚えた結果、application builder の章の bundle() の頭）。読んでいない unrelated.ts で invalidate すると false で、結果は残ります。b.ts を書き換えて invalidate すると true で、esbuild の context の rebuild() が走り、main.js の hash は変わり、遅延チャンクの hash は同じでした。出力の種類は、ブラウザでは logo.png が Media、残りが Browser、サーバー用のプラグインを足すと ServerApplication、ssrEntryBundle の印なら ServerRoot です。サーバーの context でも logo.png は Media のままでした（417 行目は印より先に見る）。
 

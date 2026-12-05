@@ -4,7 +4,7 @@
 
 > clickmod を外したコミット（2a915d1912d）が、イベントの委譲の EventDispatcher にだけ clickModSupport: false を渡し、イベントの再生の EventDispatcher に渡していなかった件。spec が別のターゲット（event\_replay\_test）にあって最初は 0 件しか走らなかったこと、domino の上で修飾キーの付いたクリックを作る書き方、1 行の直し。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/fix-event-replay-clickmod)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -260,7 +260,7 @@ contributing-docs に書かれているのは、170〜171 行目の「prettier �
 >
 > これは手元の複製で走らせた記録の再生です。「2. まず別のターゲットで」は PASSED でも 0 件、「3. 直す前に走らせる」が正しいターゲットでの失敗です。「4. 直す」の差分の 2 つ目の塊が、フックの整形で変わった行です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/fix-event-replay-clickmod)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 聞かれそうな質問
 

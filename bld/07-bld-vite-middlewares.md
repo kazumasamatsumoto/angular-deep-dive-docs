@@ -4,7 +4,7 @@
 
 > tools/vite/plugins/setup-middlewares-plugin.ts・middlewares/assets-middleware.ts・angular-memory-plugin.ts：middleware を並べる plugin と SSR の 3 つのかたち、?ngcomp= のコンポーネントのスタイルに encapsulation を付ける所、Vitest のブラウザ用のアセットの middleware、SSR のテンプレートの更新を返すメモリの plugin。
 
-angular/angular-cli · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/bld-vite-middlewares)
+angular/angular-cli · 読了 約 12 分 · 発展
 
 ---
 
@@ -457,7 +457,7 @@ middleware は「要求を受け取り、自分で返すか、`next()` で次に
 >
 > dist の `updateResultRecord` に、名前の長さだけが違う 3 つの CSS を渡し、どちらの表に入ったかを見ました。16 桁は今の外部のスタイルの名前（`calculateHash('/src/app/root.css')`）です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bld-vite-middlewares)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 どう録ったか：
 

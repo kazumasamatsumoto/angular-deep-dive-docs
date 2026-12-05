@@ -4,7 +4,7 @@
 
 > provider\_collection.ts の walkProviderTree が imports を先に深さ優先で辿り、ModuleWithProviders の providers を後回しにし、自分の providers を最後に visitor へ渡す。dedup の Set、INJECTOR\_DEF\_TYPES と ENVIRONMENT\_INITIALIZER の自動追加、R3Injector.processProvider の records.set が後勝ちになる行。「ライブラリの provider をアプリで上書きできる」理由。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-walk-provider-tree)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -529,7 +529,7 @@ angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモ�
 >
 > imports が深さ優先で先に処理され、自分の providers は最後。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-walk-provider-tree)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

@@ -4,7 +4,7 @@
 
 > サニタイズの許可リストと URL 判定の正規表現を読む。何が残り何が消えるかは全部コードに書いてある。core に置かれた経緯も面白い。
 
-angular/angular · 読了 約 9 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sanitize)
+angular/angular · 読了 約 9 分 · 基礎
 
 ---
 
@@ -92,7 +92,7 @@ angular/angular · 読了 約 9 分 · 基礎 · [サイトで読む（デモが
 >
 > 上の正規表現をそのまま使っています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sanitize)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 大文字小文字を混ぜた `JaVaScRiPt:` も弾かれます。正規表現の末尾に `i` が付いているからです。
 

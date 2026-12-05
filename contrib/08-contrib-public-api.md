@@ -4,7 +4,7 @@
 
 > goldens/public-api に、ビルドした .d.ts を API Extractor に通して作った各パッケージの公開 API の一覧が置かれ、Bazel のテスト（&lt;pkg&gt;\_api）が作り直した一覧と文字列で比べて違えば落ちる仕組み。ɵ・private・@internal が一覧に出ない理由と、コンストラクタの引数名や protected は出ること。@publicApi・@developerPreview・@experimental を読むのは golden ではなく angular.dev であること、golden を更新するコマンド（bazel run //packages/&lt;pkg&gt;:&lt;pkg&gt;\_api.accept）、golden が変わった PR に public-api グループの承認が要る理由（public-api-surface.md・.pullapprove.yml）。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/contrib-public-api)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -769,7 +769,7 @@ PullApprove（PR の変更ファイルからレビュー担当を決める仕組
 >
 > public-api-surface.md 100〜101 行目に載っている、CI が落ちた実例の差分です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/contrib-public-api)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 全体の流れ
 

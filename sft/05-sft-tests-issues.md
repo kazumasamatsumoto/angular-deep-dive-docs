@@ -4,7 +4,7 @@
 
 > packages/forms/signals/test の node と web の spec が、このシリーズの各章の約束をどこで固めているか、手元での走らせ方と結果、作業木で 1 行ずつ変えて見つけた spec の無い行、フィールドの木の issue と PR の表、origin/main の続きと、このシリーズで見つけたもの。
 
-angular/angular · 読了 約 10 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sft-tests-issues)
+angular/angular · 読了 約 10 分 · 基礎
 
 ---
 

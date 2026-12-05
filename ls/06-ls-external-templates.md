@@ -4,7 +4,7 @@
 
 > templateUrl の .html は TypeScript のプロジェクトのファイルではない。アダプタの readResource と getModifiedResourceFiles が tsserver の ScriptInfo からテンプレートを読む仕組み、.html を開いたときにどのプロジェクトに属するかを決める行、getComponentLocationsForTemplate と getTemplateLocationForComponent。solution-style の tsconfig で外部テンプレートを見失う問題の修正。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ls-external-templates)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -451,7 +451,7 @@ angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモ�
 >
 > session.ts 849 行目の置き換えをそのまま使います。2 つ目の欄に書いたファイルだけがディスクにあるものとして、586 行目の `fileExists` を判断します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ls-external-templates)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「名前の違う .html」のように、テンプレートとコンポーネントの名前がずれていると救済は効きません。そのときは、そのプロジェクトのコンポーネントの .ts を一度開いてからテンプレートを開くと、tsserver がプロジェクトを持っているので見つかります。
 

@@ -4,7 +4,7 @@
 
 > component/src/resources.ts・util.ts・metadata.ts：テンプレートとスタイルのファイルの解決と先読み（preanalyze）、インラインと外部の違い、ソースマップのための情報、styles の文字列と配列、animations の扱い。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/anx-component-resources)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -784,7 +784,7 @@ handler.ts の analyze は、868〜879 行目（[features の章](../hdi/01-hdi-
 >
 > これは記録です。npm の `@angular/compiler-cli` 22.2.7 の `NgtscProgram` で emit しました。最後の 2 つの場面だけ、host に CLI と同じく `readResource` と `transformResource`（スタイルを大文字にして前に注釈を付ける関数）を足し、同期の解析と、`loadNgStructureAsync`（preanalyze を通る非同期の解析）を比べています。analysis は学習のために `traitCompiler.recordFor` で覗いた ComponentAnalysisData の一部で、手元のパスは `<work>` にしています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/anx-component-resources)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 「styles（配列）+ &lt;style&gt; in template」の analysis の `meta.styles` には空白だけの `" "` が残っていますが、ɵcmp と ɵsetClassMetadata には出ません（前者は @angular/compiler が、後者は 623 行目が落とす）。
 - 「存在しない styleUrl」は NG2008 で ɵcmp が出ませんが、`isPoisoned` は `false` です（904〜921 行目）。「存在しない templateUrl」は `isPoisoned: true` です（第 1 回の 785 行目）。

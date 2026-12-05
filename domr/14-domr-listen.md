@@ -4,7 +4,7 @@
 
 > (window:resize) と @HostListener('document:keydown') の window: をコンパイラが切って ɵɵresolveWindow などに変え、core の listeners.ts が本物の的を取って引数 3 つで renderer.listen を呼ぶまで。DefaultDomRenderer2.listen が直接呼ばれたときの 'window'・'document'・'body' の文字列を getGlobalEventTarget で直す行、ListenerOptions（passive・capture・once）が届く道、DomEventsPlugin の addEventListener と removeEventListener、返した関数をビューの破棄で呼ぶまで、false で preventDefault。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/domr-listen)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -318,7 +318,7 @@ core 側では、2 節の 181 行目で受け取った `cleanupFn` を `storeLis
 >
 > 章の中で定義した本物のコンポーネント `domr-listen-target`（テンプレートに `(click)`、`host` に `(window:resize)`・`(document:domr-listen-ping)`・`(document:keydown.escape)`）を、共通部品 `domr-probe.ts` の記録係で包んだ**このサイトの本物の `DomRendererFactory2`** で描きます。表は記録のうち `listen` の行だけです。「イベントを送る」は `window` に `resize`、`document` に `domr-listen-ping` を `dispatchEvent` します。描いている間に Esc を押すと escape の数が増えます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/domr-listen)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 第 1 引数は `[object Window]`（記録係はノードでないものを文字にするだけ）と `#document` で、文字列の `'window'` ではありません（2 節の 170 行目）。引数の数はどれも 3 です（181 行目）。`keydown.escape` も名前のまま renderer に届いていて、ここから `KeyEventsPlugin` に回ります（[第 15 回](15-domr-key-events.md)）。ホストのリスナーと `(click)` で renderer の番号が違うのは、ホストのリスナーはホスト要素を持つ側（ここではルートのビュー）の renderer で付けるからです。destroy の記録に `removeEventListener` に当たる行が出ないのは、外す関数がプラグインの返したクロージャで、renderer を通らないからです。外れたことは、そのあと「イベントを送る」を押しても数が増えないことで確かめます。
 
@@ -326,7 +326,7 @@ core 側では、2 節の 181 行目で受け取った `cleanupFn` を `storeLis
 >
 > このサイトの本物の `RendererFactory2` から `createRenderer(null, null)`（型が無いので既定の `DefaultDomRenderer2`）を取り、`listen` を 3 通りに呼びます。`once` の確かめには下のボタンに付けて `click()` を 2 回呼びます（終わったら外します）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/domr-listen)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 1 つ目は 487 行目で `'window'` が `window` に変わり、返った関数で外れたので 1 回。2 つ目は `{ once: true }` が DOM まで届いたので 1 回。3 つ目は 489 行目の NG05102 で、開発ビルドでは文の中の的が `null` になっているのが見えます。
 

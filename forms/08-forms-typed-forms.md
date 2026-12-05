@@ -4,7 +4,7 @@
 
 > FormControl&lt;T&gt; の型引数と nonNullable（reset が初期値に戻るか null になるか）、FormGroup の値の型を作る ɵFormGroupValue・ɵRawValue などの型の計算、UntypedFormControl が any の別名であること。FormBuilder の group / control / array の引数の解釈と、NonNullableFormBuilder（fb.nonNullable）。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/forms-typed-forms)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -752,7 +752,7 @@ sanity.ts(5,12): error TS2344: Type 'false' does not satisfy the constraint 'tru
 >
 > @angular/forms 22.2.6 の本物の `FormControl` と `FormBuilder`（`inject(FormBuilder)`）です。型は見えないので、実行時の `value` だけを並べます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/forms-typed-forms)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 試すと次のことが見えます。
 

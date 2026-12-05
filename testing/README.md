@@ -6,7 +6,7 @@
 
 ng test を走らせると、spec の前後で TestBed が何かを作って壊し、fixture.detectChanges() や await fixture.whenStable() がアプリの変更検知を代わりに回します。このシリーズは @angular/core/testing を中心に、テスト環境の初期化、テストごとの後片付け、TestBed.inject、createComponent が DOM に根の要素を置いてコンポーネントを作る手順、ComponentFixture が zoneless と zone のどちらで変更検知を回すか、whenStable が何を待つか、エラーがテストの失敗になるまで、fakeAsync の偽の時計、@defer とルーターのテスト用の道具を、実際の行で 1 つずつ読みます。各章の最後に「この仕組みのテストはどこにあり、手元でどう 1 本走らせ、直すならどのファイルか」を置きます。NgModule 側のコンパイル（TestBedCompiler）は ngmodule・standalone シリーズの章へつなぎます。最終回は testing の issue と最近の変更を読みます。
 
-全 20 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/testing)
+全 20 章 · [▶ 動画で見る](https://youtu.be/fiz3UeaXKfk)
 
 1. [テストの全体像：@angular/core/testing と、テストを支えるパッケージの地図](01-testing-overview.md)  
    @angular/core/testing・platform-browser/testing・zone.js/testing・common/http/testing・router/testing・cdk/testing が何を受け持つか。test\_hooks.ts が import されただけで beforeEach / afterEach を登録する仕組みと、ng test では CLI の setup も同じフックを登録して 2 組になること。ng test（Vitest）と Angular 自身の bazel test の初期化の違い。core のテストが 4 つの shard に分かれて走るときの Ran N of M の読み方（N の合計が走った本数、M = 全 spec 数 − (filter に一致した総数 − N)）。

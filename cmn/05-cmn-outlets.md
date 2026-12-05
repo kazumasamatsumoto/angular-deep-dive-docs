@@ -4,7 +4,7 @@
 
 > NgTemplateOutlet がテンプレートか injector が変わったときだけビューを作り直し（\_shouldRecreateView）、context は作り直さずに Proxy が毎回読み直す仕組み（\_createContextForwardProxy）、2026 年 2 月に入った injector の 'outlet' の選択肢（18003a33bb0）。NgComponentOutlet が createComponent に渡すもの（injector・ngModuleRef・content・environmentInjector）と、ngDoCheck の \_applyInputStateDiff が毎回すべての入力を setInput し、消えた入力に undefined を書く行（同じ値をはじくのは ComponentRef.setInput の側）。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-outlets)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -226,7 +226,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > このサイトの本物の `NgTemplateOutlet`（@angular/common 22.2.6）で、この章で定義した 2 つの `<ng-template>`（A と B）のどちらかを描きます。テンプレートの中には小さなコンポーネント `cmn-outlets-probe` があり、作られるたびに番号（#1、#2…）が進み、壊されると記録します。ボタンを押すと値を変え、デモの部品の `detectChanges()` を 1 回だけ走らせて、番号が変わったか（＝ビューが作り直されたか）を表示します。token は probe が `inject()` で読んだ値で、どの注入器から来たかが分かります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-outlets)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 確かめられることです（2026-11-05 にこのサイトの開発ビルドで確かめました）。
 
@@ -437,7 +437,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > このサイトの本物の `NgComponentOutlet` で、この章で定義したコンポーネント `CmnOutletsTarget`（入力 `title` と `count`。setter が呼ばれるたびに記録する）を描きます。ボタンを押すと textarea の JSON から**新しいオブジェクト**を作って `inputs` に渡し、`detectChanges()` を 1 回走らせて、その回に呼ばれた setter を並べます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-outlets)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 最初の「渡す」で title・count の 2 回。同じ JSON のままもう一度「渡す」と 0 回です（新しいオブジェクトでも、中の値が `Object.is` で同じ）。
 - JSON から `"count"` を消して渡すと、`count ← undefined` の 1 回（206 行目）。次の回からは count はもう Map に無いので書きません。

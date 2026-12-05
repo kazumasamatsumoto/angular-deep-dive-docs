@@ -4,7 +4,7 @@
 
 > triage-and-labelling.md の area: ラベル（caretaker の初期仕分け）、P0〜P5 の優先度、needs clarification（設定の angular-robot.yml には needs reproduction も）、help wanted、good first issue の意味と、ロボットのマイルストーンで仕分けの 2 段が判定される仕組み。feature-request-consideration.md で機能要望が 20 票と期限で扱われる流れ。gh や GitHub の検索で自分に合う issue を探す方法と、手を付ける前に issue でひとこと伝える理由（重複・設計・同時に開く PR は 3 つまで）、最小の再現の作り方。
 
-angular/angular · 読了 約 13 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/contrib-triage)
+angular/angular · 読了 約 13 分 · 基礎
 
 ---
 
@@ -533,7 +533,7 @@ Step 4 では補足のラベルを足します。86 行目の `regression`・`ha
 >
 > P5 は選べないようにしてあります（4 節の 76 行目。コントリビューションを受け入れる予定が無い）。結果が少なすぎるときは、まず good first issue を外して help wanted だけにしてみてください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/contrib-triage)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 全体の流れ（issue が届いてから、あなたが手を付けるまで）
 

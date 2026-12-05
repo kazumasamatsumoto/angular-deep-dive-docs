@@ -4,7 +4,7 @@
 
 > pipe のインスタンスは「書いた場所 × ビュー」ごとに 1 つ。@for の各行・@if の切り替え・同じ pipe を 2 回書いたときに、いくつ作られ、いつ ngOnDestroy が呼ばれるかを、コンパイルの出力とページの上の本物で数える。pipe の中の inject() は ɵɵpipe が動いた時点の TNode から探すので、子のコンポーネントの入力に書いた pipe には、その子の providers は見え、その子の viewProviders は見えない（自分のテンプレートでは自分の viewProviders が見える）。ChangeDetectorRef は、コンストラクタで受けるか inject() で受けるかで誰のものになるかが変わる（#50952）。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/pipe-instances-lifecycle)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -389,7 +389,7 @@ inject()      : Inner value: "1" Outer value: "1"
 >
 > この章で定義した pipe `pilCount`（作られた番号を持ち、`inject()` で 2 つの token と `ChangeDetectorRef` を受け、コンストラクタでも `ChangeDetectorRef` を受ける）を、OnPush の部品 `pil-stage` の 5 か所に書きました： 同じ補間に 2 つ（A）、`@if` の中（B）、`@for (r of rows; track r.id)` の行（C）、子の `<pil-child [v]="…">` の入力（D）。`pil-stage` と `pil-child` は、どちらも providers と viewProviders に自分の名前の値を置いています。ボタンは状態を変えて `pil-stage` の `detectChanges()` を 1 回だけ走らせ、数えた結果を表にします。CDR の欄は、受け取った ViewRef の `context`（どのコンポーネントのものか）を読んで出しています。確かめるためだけの読み方です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/pipe-instances-lifecycle)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 確かめられることです（本番ビルドをヘッドレスの Chrome で開いて、ボタンを順に押して確かめました）。
 

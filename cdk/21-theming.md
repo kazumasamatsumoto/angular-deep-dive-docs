@@ -4,7 +4,7 @@
 
 > Angular Material の M3 テーマが、デザイントークン（--mat-sys-\* と部品ごとの変数）を CSS 変数として 1 回だけ出す仕組み。トークンの関数が引数の有無で「値を出す」と「変数名を返す」を切り替える行、部品の scss が var() で読む行、overrides の mixin。CDK の上に見た目を載せる層として。
 
-angular/components · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/theming)
+angular/components · 読了 約 12 分 · 発展
 
 ---
 
@@ -418,7 +418,7 @@ tooltip.scss 66 行目 `background-color: token-utils.slot(tooltip-container-col
 >
 > 「何も置かない」では両方の変数が未定義なので `var()` が解決できず、背景は透明（`rgba(0, 0, 0, 0)`）になります。Material の部品を使っていてテーマを `@include` し忘れたときと同じ状態です。document の `--mat-sys-primary` が「未定義」なのは、このサイトが Material を使っていないからです。sys を置くと `light-dark()` が color-scheme で切り替わり、overrides を足すと部品トークンが優先されます。小箱の CSS は一度も変わっていません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/theming)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. 部品ごとに上書きする：overrides の mixin
 

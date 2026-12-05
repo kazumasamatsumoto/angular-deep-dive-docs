@@ -6,7 +6,7 @@
 
 core の説明文を読む 3 回目です。packages/core/src の hydration・defer・resource・render・util には、SSR とハイドレーションや @defer のシリーズで動く行を読んだあとも、1 行も引いていない説明文（JSDoc）とコメントが残っています。ngh の書き出しの形、ハイドレーションの不一致のエラー文、@defer のトリガーの約束、resource() と httpResource の状態、Renderer2 の各メソッド、開発モードの assert と画像の警告などです。このシリーズでは説明とコメントを 1 段落ずつ読み、そこに書かれた約束を本物の @angular/core と platform-server を動かして確かめ、最後に spec と issue を読みます。
 
-全 8 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/crh)
+全 8 章
 
 1. [ハイドレーションの公開 API と型の説明文](01-crh-hydration-api.md)  
    hydration/api.ts・interfaces.ts・tokens.ts・event\_replay.ts の未読の行：withDomHydration の約束、SerializedView ほか ngh の型のコメント、トークンとイベントの再生の説明。本物の platform-server で描いた HTML と、それをハイドレートした記録と並べる。

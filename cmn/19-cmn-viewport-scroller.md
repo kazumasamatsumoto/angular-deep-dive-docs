@@ -4,7 +4,7 @@
 
 > BrowserViewportScroller の setOffset・getScrollPosition・scrollToPosition・scrollToAnchor、findAnchorFromDocument が id・name・shadow root の中を探す行（2026 年 6 月の修正 a69e56df718）、フォーカスでスクロールさせない修正（97cac1cf4d0、focus({preventScroll: true})）、setHistoryScrollRestoration、サーバーの NullViewportScroller。ルーターの RouterScroller が Scroll のイベントで呼ぶ行と、開いている issue（#48542・#55383・#69979）。ページの上で本物の scrollToAnchor を章の中の的と shadow root に向けるデモ。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-viewport-scroller)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -429,7 +429,7 @@ provideClientHydration(withIncrementalHydration()),
 >
 > 「スクロール」を押すと、`ViewportScroller.ɵprov` の factory（1 節の 29〜32 行目）をこのページの injector の中で呼んで、本物の `BrowserViewportScroller`（22.2.6）をもう 1 つ作り、`setOffset([0, 入力の値])` と `scrollToAnchor(的, {behavior})` を呼びます。ルーターが使う root の `ViewportScroller` とは別のインスタンスなので、オフセットはこのデモの中だけです。ページ全体がスクロールします。URL は変えません。「元の位置に戻る」で、最初に押す前の位置へ `scrollToPosition` で戻ります。表の「期待する位置」だけは、167〜175 行目の式をこの表のために計算したもので、的を探すのも表のための移植（2 段目の shadow root の中まで探す）です。的の箱は表より上に置いています（表の行が増えても的の位置がずれず、ブラウザのスクロールの調整（scroll anchoring）が入らないように）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-viewport-scroller)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - `cmn-vs-target-light`（DEMO の中の 1 つ目の箱、id）と `cmn-vs-target-name`（2 つ目、`<a name>`）は 180 行目で見つかります。`cmn-vs-target-shadow1` と `a"]),(*` は 1 段目の shadow root の中なので 203・204 行目で見つかります（後者は `CSS.escape` のおかげ）。
 - `cmn-vs-target-shadow2` は 2 段目の shadow root の中です。期待する位置は出ますが、本物は 214 行目で `null` を返し、位置もフォーカスも変わりません（#48542）。

@@ -4,7 +4,7 @@
 
 > AbstractFixture の constructor が ApplicationRef の allTestViews に自分のビューを登録する行と、detectChanges が zoneless なら includeAllTestViews を立てて appRef.tick()、zone なら ngZone.run の中で root effect → detectChanges → checkNoChanges を回す違い。checkNoChanges 引数、テストで ExpressionChangedAfterItHasBeenChecked が出る理由。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/testing-detect-changes)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -298,7 +298,7 @@ zoneless（既定）の `fixture.detectChanges()`：
 >
 > appRef.dirtyFlags:
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/testing-detect-changes)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「+1」→「スケジューラの \_tick」と押すと、fixture B だけが汚れたまま残り、dirtyFlags は None に戻ります。そのあと「旗あり」を押しても B は更新されません。594 行目のループが回らないからです。B を更新したいなら、汚したあと**スケジューラより先に**旗ありの tick を呼ぶ必要があります（このずれは[第 10 回](10-testing-auto-detect.md)で ng test でも確かめます）。
 

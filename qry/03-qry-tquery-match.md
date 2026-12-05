@@ -4,7 +4,7 @@
 
 > ビューの作成中に elementStart と template から呼ばれる TQueries / TQuery\_ の行。文字列の述語は参照名（#box、tNode.localNames）で、型の述語はノードの注入器のトークンで照合する matchTNode。matches に積む \[ノードの番号, 読むもの\] の組と、read が無いときに ElementRef・TemplateRef・コンポーネントのどれを返すか（createResultByTNodeType）、read: ViewContainerRef などの特別なトークン（-2）。TemplateRef の述語が @if のブロックにも合うこと、descendants: false のときに直接の子だけを見る isApplyingToNode、ng-template の中に入るときに子の TQuery を作る embeddedTView。ページの上の本物で TView の matches を読む。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/qry-tquery-match)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -691,7 +691,7 @@ DEMO の表 2 を、この読み方で読みます（このサイトの 22.2.6 �
 >
 > 「描く」を押すと、本文の最初のテンプレートの部品（`qtm-stage`）をこのページに出し、描き終わったあとで 3 つを読みます。表 1 は signal を読んだ値です。表 2 と表 3 は、`qtm-stage` が `inject(ChangeDetectorRef)` で受けた ViewRef の `_lView` から TView（LView の 1 番）を取り、`tView.queries` の TQuery の `matches` をそのまま並べたものです。`_lView`・`queries`・`matches` は公開の API ではなく、このサイトの 22.2.6 の名前を**確かめるためだけ**に読んでいます（本番ビルドでも同じ名前で残っています）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/qry-tquery-match)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 表から確かめられることです（このサイトの本番ビルドで確かめました）。
 

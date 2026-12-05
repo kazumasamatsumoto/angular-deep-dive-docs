@@ -4,7 +4,7 @@
 
 > @angular/ssr の AngularAppEngine.handle がホストを検査し、ロケールごとの入口を選んで AngularServerApp.handle に渡す行。ルート木で RenderMode を引き、Prerender のルートは作り置きの HTML を返し（無ければ本番では null）、Server のルートは renderAngular で描画し、Client のルートは index.csr.html を返す分岐。リダイレクトとステータス、重要 CSS のインライン化、プリロードのヒント、AngularNodeAppEngine が Node の req / res を Web の Request / Response に変える層。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ssr-app-engine)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -1114,7 +1114,7 @@ Server のルートは 357 行目で `ReadableStream` を本文にした `Respon
 >
 > 同じオリジンの HTML を fetch して、ヘッダーと中身の印を数えます。本番では静的ホスティングが返しますが、中身は Prerender のルート（作り置き）と Client のルート（`index.csr.html`）がそれぞれ返すものと同じです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ssr-app-engine)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「このページ」は `ng-server-context` が `ssg`（51〜55 行目の Prerender の値）で、`ngh` と `ng-state` があり、`modulepreload` が何本か付いています。`/index.csr.html` は `ngcm` 付きで、`ngh` も `ng-state` もありません。Client のルートで 299 行目が返すのはこの中身です。
 

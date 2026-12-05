@@ -4,7 +4,7 @@
 
 > bootstrapApplication の入口で assertStandaloneComponentType が NG0907 を投げる行、ApplicationRef.bootstrap のメッセージが standalone かどうかで変わる行、createComponent / ViewContainerRef で NgModule 未ロードのコンポーネントを描くと orphan として NG0981 になる verifyNotAnOrphanComponent、それを有効にする forbidOrphanComponents オプションと ɵsetClassDebugInfo、createComponent の directives オプションが standalone を要求する行。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/standalone-entry-checks)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -471,7 +471,7 @@ standalone コンポーネントを前提にした入口に、standalone でな�
 >
 > `debugInfo` は 4 節の `ɵsetClassDebugInfo` が置いたものです。開発ビルドなので `className` とソース位置が入り、`forbidOrphanRendering` は `tsconfig` に `forbidOrphanComponents` を付けていないため**フィールドそのものが無い**（r3\_class\_debug\_info\_compiler.ts 73 行目）はずです。本番ビルドでは `ɵsetClassDebugInfo` の呼び出し全体が `ngDevMode` で消えるので `debugInfo` 自体が `undefined` になります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/standalone-entry-checks)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

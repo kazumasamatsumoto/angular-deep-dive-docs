@@ -4,7 +4,7 @@
 
 > tools/sass/sass-service.ts：ワーカーのプールに代わった SassCompiler が sass-embedded（または JavaScript 版）のコンパイラを 1 つだけ作って使い回す仕組み、rebase のときに importer を包み直してロードパスを Sass に渡さない理由、ソースマップのつなぎ方、close と同じ瞬間の compile、pkg: に containingUrl が渡らないこと。
 
-angular/angular-cli · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/bld-sass-service)
+angular/angular-cli · 読了 約 12 分 · 発展
 
 ---
 
@@ -386,7 +386,7 @@ webpack の builder（`@angular-devkit/build-angular:browser` など）は、`@a
 >
 > info：`sass-embedded async-compiler`
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bld-sass-service)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 9. 包み直すと pkg: の containingUrl が渡らない
 

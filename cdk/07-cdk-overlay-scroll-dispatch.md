@@ -4,7 +4,7 @@
 
 > 開いた Overlay を、ページがスクロールしたとき位置を直す（reposition）・閉じる（close）・スクロールを止める（block）・何もしない（noop）の 4 つの戦略と、それぞれの行。ScrollDispatcher が document と cdkScrollable のスクロールだけを聞く理由、OverlayKeyboardDispatcher が Esc を一番上の Overlay にだけ渡す行、OverlayOutsideClickDispatcher が pointerdown の起点も見て外側のクリックを判定する行、複数の Overlay が重なったときの順番。
 
-angular/components · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-overlay-scroll-dispatch)
+angular/components · 読了 約 13 分 · 中核
 
 ---
 
@@ -690,7 +690,7 @@ block は `ScrollDispatcher` を使いません。CSS で止めます。50 行�
 >
 > updatePosition は開いた直後の 1 回（attach のあとの afterNextRender）を含みます。Keyboard の一覧の枚数は `OverlayKeyboardDispatcher._attachedOverlays.length` で、このページの他の章で開いている Overlay も数えます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-overlay-scroll-dispatch)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > [!NOTE]
 > **ポイント**

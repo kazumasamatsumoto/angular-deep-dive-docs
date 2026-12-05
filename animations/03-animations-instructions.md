@@ -4,7 +4,7 @@
 
 > ɵɵanimateEnter と ɵɵanimateLeave が、サーバーでの実行・getAnimations の無い環境・ANIMATIONS\_DISABLED で早く戻る行、NgZone をその場で取っておく理由、addAnimationToLView が LView の ANIMATIONS（enter / leave の Map）に TNode の index ごとに関数を積む仕組み。この時点ではまだ何も動かないこと。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/animations-instructions)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -301,7 +301,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > これは**再現**です。本物の命令は呼んでいません。animation.ts 58〜92・249〜278 行目、utils.ts 256〜267・382〜390 行目、queue.ts の手順を、ただの Map と Set で写しました。「関数」は名前の文字列で表しています。index 28 と 30 は `<p>`（スロット 0）と、その次の要素（スロット 2）のつもりです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/animations-instructions)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 試すと分かること: `ɵɵanimateEnter` を何度押しても、起きるのは Map と Set が増えることだけで、`runEnterAnimation` は呼ばれません。`ɵɵanimateLeave` は Map には積みますが、Set には入りません。「描画が終わる」を押して初めて、Set の関数が呼ばれます。index 28 の enter を 2 回押すと、Map の配列は 2 つになり、Set にも 2 つ（別の関数）入ります。index 30 を押すと、89 行目が Map 全体を入れ直しますが、Set なので index 28 の分は増えません。
 

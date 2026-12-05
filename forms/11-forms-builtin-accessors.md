@@ -4,7 +4,7 @@
 
 > CheckboxControlValueAccessor、NumberValueAccessor・RangeValueAccessor の文字列から数への変換、SelectControlValueAccessor が NgSelectOption の ngValue を自分の \_optionMap（id → 値）に登録し、compareWith で選ばれた項目を探す行、SelectMultipleControlValueAccessor、RadioControlValueAccessor が RadioControlRegistry で同じ親・同じ name のボタンをそろえる仕組み。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/forms-builtin-accessors)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -540,7 +540,7 @@ radio は、ボタン 1 つごとに accessor が 1 つ付きます。3 つの�
 >
 > 「新しいオブジェクト」のボタンでは、control の値は両方とも `{"id":2,...}` になりますが、A の DOM は `selectedIndex=-1`（何も選ばれていない）になります。B は `compareWith` で id を比べるので「みかん」が選ばれます。「同じ参照」のボタンなら両方で「ぶどう」が選ばれます。number に `'42'` を `setValue` すると、control の値は文字列のままです（変換は入力欄 → control の向きにしか無い）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/forms-builtin-accessors)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 聞かれそうな質問
 

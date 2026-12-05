@@ -4,7 +4,7 @@
 
 > @angular/ssr の i18n.ts が、URL の先頭の区切りからロケールを取り出す行と、Accept-Language の q 値で好みのロケールを選ぶ行。ロケールの無い URL を、選んだロケールへリダイレクトするときに、転送の接頭辞と Vary を付ける修正（ca6f08c6e5）。AngularAppEngine の入口の選び方は ssr-app-engine へ。
 
-angular/angular-cli · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ssrx-i18n-locale)
+angular/angular-cli · 読了 約 12 分 · 中核
 
 ---
 
@@ -292,7 +292,7 @@ i18n でロケールごとにビルドしたアプリを `@angular/ssr` で配�
 >
 > これは Node で動かした記録の再生です。ページの上では `@angular/ssr` を読みません。ボタンで入力を選ぶと、返った値と、それを作った行の注が出ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ssrx-i18n-locale)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読めることを 3 つにまとめます。
 

@@ -4,7 +4,7 @@
 
 > これらのクラスは static \_\_NG\_ELEMENT\_ID\_\_ を持ち、bloomHashBitOrFactory が数値ではなく関数を返したとき lookupTokenUsingNodeInjector がその関数を直接呼ぶ。injectElementRef / injectChangeDetectorRef / injectViewContainerRef / injectTemplateRef / createNodeInjector / injectDestroyRef が LView と TNode から何を作るかを 1 つずつ読む。環境インジェクタで ElementRef を取ろうとすると NG0201 になる理由。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/di-special-tokens)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -414,7 +414,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > `<app-st-probe>` はこのページのテンプレートで `<div class="probe-box">` の子として置いています。上の 9 段はコンポーネントの NodeInjector 側、下の 2 段は環境インジェクタで試した結果です（どれもコンストラクタ時点で実行）。`context === this` とアンカーは描画後（`afterNextRender`）に読みます。本番ビルドではアンカーのコメントが空（`<!---->`）になります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/di-special-tokens)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - **1 段目**：`APP-ST-PROBE`。enterDI がホストの TNode を今のノードにしたので、ホスト要素です。
 - **2 段目**：`probe-box`。`skipSelf` で enterDI の 610〜611 行目が起点を親要素に移しました。

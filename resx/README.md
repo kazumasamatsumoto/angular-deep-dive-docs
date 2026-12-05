@@ -6,7 +6,7 @@
 
 resource() の大筋（状態・loadEffect・set と reload・snapshot）は signals シリーズの「非同期を Signal の世界に持ち込む」で、httpResource と rxResource は「httpResource と rxResource」で読みました。resource は v20 から v22 にかけて安定版になるまでに、params から状態を返す仕組み、ほかの resource を待つ chain()、signal を遅らせる debounced()、SSR のキャッシュ、購読の漏れの修正などが次々に足されています。このシリーズでは、その新しい部品と細部を、コミットと spec と一緒に 1 つずつ読みます。
 
-全 6 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/resx)
+全 6 章
 
 1. [params から状態を返す：ResourceParamsStatus と chain()](01-resx-params-status.md)  
    params の関数が値の代わりに ResourceParamsStatus.IDLE や LOADING や Error を投げると、extRequest の catch がそれを受けて resource をその状態にする仕組み（2206efa55fc）と、LOADING やエラーでは loader を呼ばない行。params に渡される context の chain() が、ほかの resource の status() を読み、resolved と local 以外は投げて前へ伝える行（reloading も LOADING になる）。params の中で resource を作ると NG0992 になる印と、それが入れ子で下りてしまうこと。params のエラーの後に idle になると value() も hasValue() も投げる穴（#71585 の reload も同じ）。ページの上の本物で 2 段につないだ resource の状態を見る。

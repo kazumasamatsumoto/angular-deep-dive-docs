@@ -4,7 +4,7 @@
 
 > ngOption などの子が register / unregister で親に名乗り出て、SortedCollection が Set と version の signal から orderedItems を計算する仕組み。sortDirectives が compareDocumentPosition で並べる行、MutationObserver が childList の変化だけで version を進める理由、afterNextRender で見張りを始める理由。contentChildren から置き換えた変更と、その TODO。
 
-angular/components · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/aria-collection)
+angular/components · 読了 約 12 分 · 中核
 
 ---
 
@@ -223,7 +223,7 @@ angular/components · 読了 約 12 分 · 中核 · [サイトで読む（デ�
 >
 > 本物の `ngListbox`（`selectionMode="explicit"`）です。キーボードで操作できます。Tab でリストに入り、↑ ↓ で動きます。「↓ で巡る」は `gotoFirst()`（Listbox の公開メソッド）のあと、`ul` に `keydown`（ArrowDown）を `dispatchEvent` で 3 回送り、そのたびに `document.activeElement` の文字を読みます。並べ替えのボタンは、描画のあとに DOM の `li` の順をログに出します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/aria-collection)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 見るところは 3 つです（2026-11-02 にヘッドレスの Chrome でこのページを開き、ボタンを押して記録したログで確かめました）。
 

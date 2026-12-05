@@ -4,7 +4,7 @@
 
 > core/src/logger/\*・utils/\*・exception.ts・core/node/cli-logger.ts：Logger の木と level、indent と transform、PartiallyOrderedSet と PriorityQueue、deepCopy ほかの道具、例外の型。
 
-angular/angular-cli · 読了 約 10 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/dvk-logger)
+angular/angular-cli · 読了 約 10 分 · 基礎
 
 ---
 
@@ -847,7 +847,7 @@ main では 3832ab3429（2026-10-23）が 86〜101 行目と 111〜115 行目を
 >
 > ボタンは記録を再生します。1〜4 と 6 は @angular-devkit/core 22.2.7 に、表示したコードを Node で通した出力（`out(…)` の行）です。4 と 5 は子プロセスの標準出力と標準エラーを別々に取ったもので、標準エラーは左に印を付けます。ANSI の色の始まりは `[ESC]` と書き換えました。5 の schematic「say」は `context.logger` に 5 つの level と子の logger で 1 行ずつ書くだけです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/dvk-logger)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ### ここまでの呼び出し（schematic の context.logger.info が端末に出るまで）
 

@@ -4,7 +4,7 @@
 
 > instructions/control\_flow.ts の前半：ɵɵconditionalCreate と ɵɵconditionalBranchCreate が分岐ごとの TView を作る方法、ɵɵconditional が選ばれた分岐の番号を比べてビューを差し替える手順、@if の別名（as）の文脈の渡し方、ハイドレーションとの関わり。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/inx-conditional)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -219,7 +219,7 @@ angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモ�
 >
 > 手元の記録のスクリプト rec-ch5.mjs は、5 つのコンポーネントを dev ビルドし、`ɵɵconditionalCreate`・`ɵɵconditionalBranchCreate`・`declareNoDirectiveHostTemplate`・`ɵɵconditional`・`createAndRenderEmbeddedLView`・`addLViewToLContainer`・`removeLViewFromLContainer`・`destroyLView` を包みました。作られた LView には出てきた順に「ビュー#番号」を付け、`ɵɵconditional` を呼び終えた直後に、表示中のビューの `CONTEXT` を読んで `└` の行に出しています。DOM のコメントのノード（入れ物の印）は `<!---->` と表示しました。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/inx-conditional)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - どの書き方でも、「値を変えずにもう一度検査」は `bindingUpdated` の false で終わり、ビューの出し入れはありません。
 - 「n = 3 をもう一度」は記録が空です。signal の値が同じなのでビューが汚れず、`appRef.tick()` でもテンプレート関数が呼ばれません。

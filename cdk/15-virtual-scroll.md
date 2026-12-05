@@ -4,7 +4,7 @@
 
 > CdkVirtualScrollViewport が scroll を受けて表示範囲を計算し、CdkVirtualForOf が範囲内の行だけを描く流れ。FixedSizeVirtualScrollStrategy が minBufferPx と maxBufferPx で再描画の回数を抑える計算、全体の高さを出す spacer、内側の要素を transform で動かす行、ビューの使い回し。
 
-angular/components · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/virtual-scroll)
+angular/components · 読了 約 13 分 · 中核
 
 ---
 
@@ -747,7 +747,7 @@ spacer の高さは 563〜564 行目で signal に入り、1 節 12〜13 行目�
 >
 > スライダーは `itemSize`・`minBufferPx`・`maxBufferPx` 入力です（行の高さも `itemSize` にそろえます）。表示する値は、`renderedRangeStream` と `renderedContentOffset` が流れたあと、描画が終わってから DOM を読んだものです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/virtual-scroll)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ゆっくりスクロールすると、「一番上の行」は 1 行ずつ増えるのに、「範囲が変わった回数」は数行に 1 回しか増えません。5 節 4 番目の手順です。`minBufferPx` を 0 にすると毎フレーム近く範囲が変わり、`maxBufferPx` を大きくすると DOM の行が増えるかわりに回数が減ります。transform は常に「範囲の先頭 × `itemSize`」です。
 

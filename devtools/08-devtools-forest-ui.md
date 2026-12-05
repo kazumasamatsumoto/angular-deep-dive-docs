@@ -4,7 +4,7 @@
 
 > ng-devtools の directive-forest が、届いた DevToolsNode の木を平らな行の列にする ComponentDataSource、前の木との差分を取る diffing、検索の絞り込み（directive-forest-filter-fn-generator.ts）、パンくず（breadcrumbs）。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-forest-ui)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -916,7 +916,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > 検索の文字列を選んでください（2 回目の update のあとの行に当てた結果）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-forest-ui)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることです。
 

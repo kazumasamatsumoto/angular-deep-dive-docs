@@ -4,7 +4,7 @@
 
 > architect/src/jobs/\*：Job の約束（引数・入力・出力のメッセージと state）、SimpleJobRegistry と SimpleScheduler、createJobHandler、購読・stop・ping、strategy（serialize・reuse・memoize）を同時に呼んだときの回数、dispatcher、README と実装の食い違い。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/dvk-jobs)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -1064,7 +1064,7 @@ README の 300〜302 行目の strategy の一覧に `reuse()` はありませ�
 >
 > ボタンを押すと記録が出ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/dvk-jobs)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（1 回の job）
 

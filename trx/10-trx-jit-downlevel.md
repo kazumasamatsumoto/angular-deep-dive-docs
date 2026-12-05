@@ -4,7 +4,7 @@
 
 > transform/jit/src/downlevel\_decorators\_transform.ts と jit/src/index.ts：Angular のデコレーターを見分ける条件、コンストラクタの引数とメンバーのデコレーターを静的なプロパティ（ctorParameters・propDecorators）に書き下す手順（クラスのデコレーターは書き下さない）、引数の型を値の式に直す規則と値にできない型の扱い、読み手の ReflectionCapabilities、型だけの import と計算されたプロパティ名で起きること、TestBed と JIT でこの変換が要る理由。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/trx-jit-downlevel)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -826,7 +826,7 @@ JIT のコンパイラ（`compileInjectable`・`compileComponent` など）は�
 >
 > 224 行目で型の名前を entityNameToExpression に渡す。369〜375 行目で ns.Other を値の式にし、380〜394 行目で import の名前で参照する。Later は Svc より後ろで宣言されるが、ctorParameters が関数なので読み出しのときには定義済み。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/trx-jit-downlevel)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 📄 `記録のスクリプト rec-ch10.mjs`
 

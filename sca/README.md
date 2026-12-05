@@ -6,7 +6,7 @@
 
 ng generate や ng update が書き換えるコードは、@schematics/angular の utility にある小さな道具で組まれています。AST を探して import を足す関数、package.json に依存を足す規則、standalone のアプリに provider を足す規則、application builder や Vitest への移行、Jasmine のテストを Vitest の書き方に直す refactor。これまでのシリーズでは個々の schematic の入口だけを読み、約 9000 行がまだ読まれていません。このシリーズでは手元の @schematics/angular を Node で本物に動かした記録と並べて、道具を 1 つずつ読みます。
 
-全 11 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/sca)
+全 11 章
 
 1. [変更の単位とファイルの道具：Change・json-file・workspace](01-sca-change.md)  
    packages/schematics/angular/utility/change.ts・json-file.ts・workspace.ts・workspace-models.ts：InsertChange・RemoveChange・ReplaceChange と applyToUpdateRecorder、JSONFile の読み書き、updateWorkspace と getWorkspace、angular.json の型。

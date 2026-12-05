@@ -4,7 +4,7 @@
 
 > BROWSER\_MODULE\_PROVIDERS の 1 つ 1 つ、BROWSER\_MODULE\_PROVIDERS\_MARKER で二重 import を検出するコンストラクタ、INTERNAL\_BROWSER\_PLATFORM\_PROVIDERS、ApplicationModule が ApplicationRef を eager に作るだけのクラスであること、CommonModule の COMMON\_DIRECTIVES / COMMON\_PIPES。bootstrapApplication が同じ BROWSER\_MODULE\_PROVIDERS 配列を使う行。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-browser-module)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -385,13 +385,13 @@ angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモ�
 >
 > トークンを押すと役割と「bootstrapApplication にも入るか」を表示します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-browser-module)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > **🧪 DEMO 2 — このサイトの注入器から実際に get する**
 >
 > このサイトは `bootstrapApplication` で起動していて `BrowserModule` を import していません。それでも 169 行目のおかげで同じトークンが取れることを、`Injector.get` で確かめます（本番ビルドではクラス名が短縮されることがあります）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-browser-module)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. INTERNAL\_BROWSER\_PLATFORM\_PROVIDERS と ApplicationModule
 

@@ -4,7 +4,7 @@
 
 > ɵɵprojection が枠のノードを ng-content の場所に付ける行と、node\_manipulation.ts の applyProjectionRecursive・applyNodes・getProjectionNodes。ノードの持ち主は外のビューのまま、入れ子の ng-content（再投影）を外へ外へとたどる道。既定の内容（insertFallbackContent）は「枠の先頭の TNode が null か」だけで決まり、@if の子・残った空白・再投影の ng-content では出ないこと。投影されたコンポーネントが、ng-content が描かれなくても作られる理由。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/proj-render)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -467,7 +467,7 @@ angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモ�
 >
 > 「描く」を押すと、最初に見せた prr-stage をこのページに出し、描き終わったあとで 3 つを読みます。表 1 は DOM の文字、表 3 は葉の DOM の親と `inject` の結果です。表 2 は、`prr-stage` と `prr-middle` が `inject(ChangeDetectorRef)` で受けた ViewRef の `_lView` から TView を取り、ホストの TNode の `projection` と `projectionNext` をそのまま並べたものです。これらは公開の API ではなく、このサイトの 22.2.6 の名前を**確かめるためだけ**に読んでいます（本番ビルドでも同じ名前で残っています）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/proj-render)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 表から確かめられることです（このサイトの本番ビルドで確かめました）。
 

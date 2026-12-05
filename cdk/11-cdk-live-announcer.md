@@ -4,7 +4,7 @@
 
 > LiveAnnouncer が aria-live の領域を 1 つ body に作り、文字を入れ直して読み上げさせる行（いったん空にしてから時間を置いて入れる理由）、politeness（polite / assertive）。aria-modal なダイアログが開いているとき領域を aria-owns でつなぐ行。AriaDescriber が説明の要素を共有し aria-describedby を付け外しする行。
 
-angular/components · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-live-announcer)
+angular/components · 読了 約 12 分 · 中核
 
 ---
 
@@ -284,7 +284,7 @@ angular/components · 読了 約 12 分 · 中核 · [サイトで読む（デ�
 >
 > ボタンを押すと `LiveAnnouncer.announce` を呼び、body の末尾にある領域の DOM を 3 回読みます。スクリーンリーダーを有効にしていれば、実際に読み上げられます。領域は最初に押したときに作られ、root のサービスが持つので、この章を離れても残ります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-live-announcer)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ① では中身が空で、`aria-live` だけが選んだ値になっています（2 節の 106・119 行目）。② で文字が入ります（3 節の 138 行目）。同じボタンを 2 回押しても、① で毎回いったん空になるのが分かります。duration を 3000ms にすると、③ で中身が空に戻ります（144 行目）。
 
@@ -691,7 +691,7 @@ angular/components · 読了 約 12 分 · 中核 · [サイトで読む（デ�
 >
 > 2 つのボタンに同じ説明「この操作は取り消せません」を付け外しして、ボタンの属性と、body の末尾に作られるコンテナの DOM を表示します。最初に押したときにサービスが作られます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-live-announcer)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 A と B の両方に付けても、コンテナの中の説明の要素は 1 つで、2 つのボタンの `aria-describedby` が同じ id を指します（82 行目で作らない）。A だけ外しても要素は残り、B も外すと数が 0 になって要素が消え（112〜113 行目）、空になったコンテナも消えます（117〜119 行目）。
 

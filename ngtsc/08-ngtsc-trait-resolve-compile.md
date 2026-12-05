@@ -4,7 +4,7 @@
 
 > TraitCompiler.resolve が Analyzed の trait を Resolved に移し、handler の resolve の診断と data を集める行、compile が CompilationMode（FULL・PARTIAL・LOCAL）で compileFull・compilePartial・compileLocal を選んで CompileResult（ɵcmp・ɵfac などの名前・初期値・型・文）を返すまで、decoratorsFor が消すデコレーター、ConstantPool。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-trait-resolve-compile)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -360,7 +360,7 @@ resolve の答え（284〜288 行目）は、診断・`data`（compile に渡す
 >
 > これは記録です。下の src/widget.ts を、@angular/compiler-cli 22.1.6 の本物の NgtscProgram で `compilationMode` だけを変えて 3 回 emit しました。NgCompiler の private の `makeCompilation` を包んで TraitCompiler を手に入れ、`compile`・`decoratorsFor` と、handler の `compileFull`・`compilePartial`・`compileLocal` を「記録してから本物を呼ぶ」関数で包みました。ConstantPool は、compile に渡されたものに番号を付け、compile の前後で `statements` の数を比べています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-trait-resolve-compile)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 📄 `記録に使った入力 src/widget.ts`
 

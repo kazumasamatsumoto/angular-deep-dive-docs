@@ -4,7 +4,7 @@
 
 > submit() が全フィールドを touched にし、既定では invalid でなければ（pending は待たずに）action を走らせ、サーバーのエラーをフィールドに戻す流れ（api/structure.ts・field/submit.ts）。compat パッケージの compatForm がリアクティブの FormControl を Signal Forms の木に入れる仕組みと、SignalFormControl が逆に Signal Forms を AbstractControl として見せる仕組み。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/forms-sf-submit-compat)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -798,7 +798,7 @@ action は 35 行目のとおり `Promise<TreeValidationResult>` を返します
 >
 > 本物の `@angular/forms/signals`（22.2.6）です。`form(account, schema, { submission: { action, onInvalid } })` を `<form [formRoot]="f">` に付けています。username には 1.5 秒かかる `validateAsync`（常に通る）を付けてあります。action は 800 ms 待ってから、選んだモードの結果を返す擬似サーバーです（外部通信なし）。「例外を投げる」は `FormRoot` を通さず `submit(f, { action })` を直接呼び、返る Promise を try/catch で受けます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/forms-sf-submit-compat)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 空のまま送信すると、両方の `touched` が `true` になり、`required` エラーが出て、ログには `onInvalid` だけが出ます（1 節 477・490 行目）。password を入れ、最後に username を入れて**すぐ**（1.5 秒以内に）送信すると、ログの「action 開始」に `pending=true` と出ます。非同期の検証が終わっていなくても action は走ります（523 行目）。「使われている」モードでは、800 ms 後に username に `server` エラー、`fieldTree` を書かなかった 2 つ目は根の `f().errors()` に出ます（542 行目）。username を 1 文字変えると、username の `server` エラーも根のエラーも消えます。username の value が変わると根の value（model 全体）も変わるので、根の linkedSignal も空に戻るからです。「例外を投げる」は、reject がログに出て、その時点で `submitting` はもう `false` です（494 行目）。
 
@@ -808,7 +808,7 @@ action は 35 行目のとおり `Promise<TreeValidationResult>` を返します
 >
 > 上の段：`compatForm(signal({ title: '', legacy: new FormControl('旧フォーム', {validators: [required, minLength(3)]}) }))`。legacy の同じ `FormControl` を、`[formField]="mixed.legacy"` と リアクティブの `[formControl]="legacy"` の 2 つの入力欄につないでいます。下の段：`new FormGroup({ legacyName: new FormControl(...), signalName: new SignalFormControl('', (p) => { required(p); minLength(p, 2) }) })`。どちらも `@angular/forms/signals/compat`（22.2.6）です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/forms-sf-submit-compat)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 上の段の 2 つの legacy の入力欄は、どちらに打ってももう片方に反映されます。`[formField]` 側の書き込みは 6 節 93〜95 行目で `setValue` になり、`[formControl]` 側の書き込みは `valueChanges` → 82〜90 行目の `toSignal` で `mixed.legacy().value()` に届きます。legacy を 2 文字にすると `errors()` に `minlength` が出ます。Signal Forms のルールではなく、リアクティブの `Validators.minLength` の結果を写したものです（6 節 43 行目）。下の段で signalName を空にすると、`FormGroup` の status が `INVALID` になります。`SignalFormControl` の `status` getter（7 節 312〜323 行目）を、`FormGroup` がいつもどおり子の status として読んでいるだけです。
 

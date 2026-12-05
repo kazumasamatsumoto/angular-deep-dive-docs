@@ -6,7 +6,7 @@
 
 コンポーネントに viewChild('box') や @ContentChildren(Item) と 1 行書くと、コンパイラは viewQuery と contentQueries という関数を作り、実行時の Angular は「テンプレートのどのノードが、このクエリの条件に合うか」をビューを作るたびに照合し、結果を QueryList や signal に入れます。このシリーズでは、その照合と結果の集め方を、コンパイラの出力と core の render3/queries の行で 1 つずつ確かめます。signal のクエリの書き方とマイグレーションは signals と mig のシリーズにあるので、ここでは実行時の仕組みを読みます。
 
-全 7 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/qry)
+全 7 章
 
 1. [1 行の viewChild が生むもの：クエリの全体像](01-qry-what-declared.md)  
    viewChild('box')・viewChildren(Item)・contentChild(TemplateRef) と比べるための @ViewChild('box', {static: true}) を書いたコンポーネントを本物のコンパイラにかけ、出てきた viewQuery / contentQueries 関数・ɵɵviewQuerySignal と ɵɵviewQuery の連なり・ɵɵqueryAdvance(2)・述語（文字列の定数か型か）・フラグ（5 と 7）を指さす。命令が自分を返して連なる行、signal の版が同じ createViewQuery に番号を結ぶ行。実行時に TQuery が作られ、ノードと照合され、LQuery に結果が溜まり、QueryList や signal に届くまでの地図。

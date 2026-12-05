@@ -4,7 +4,7 @@
 
 > contract\_binary.ts を esbuild（event-dispatch/BUILD.bazel の contract\_bundle\_min）で束ねた 476 バイトの event-dispatch-contract.min.js と、platform-server がそれを消すか window.\_\_jsaction\_bootstrap(document.body, appId, 泡立つ種類, 捕獲の種類) の 1 行を足す行（packages/platform-server/src/utils.ts）。earlyeventcontract.ts・bootstrap\_app\_scoped.ts・bootstrap\_global.ts が window.\_ejsas\[appId\]・window.\_ejsa に貯め場所を置く行、アプリが起動したあとに取り出して片付ける関数と、Angular が &lt;body&gt; のリスナーを外さないこと（#71518）とその直し（6b257f59b42、22.2.6）・registerAppScopedDispatcher が流れを変えないこと。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/jsaction-early-contract)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -435,7 +435,7 @@ Angular の `initEventReplay` は、安定したあとに「`getAppScopedQueuedE
 >
 > これはライブです。このページが読み込んだ本物の `@angular/core/primitives/event-dispatch` の関数を、ボタンを押したときだけ呼びます。このページ自身の `window._ejsas.ng` には触らず、デモ専用の `appId`（`jsa-demo-early-contract`）で、下の点線の箱に早期の契約を置きます（HTML の 1 行の代わりに、同じ関数を直接呼びます）。段 3 は Angular の `initEventReplay` と同じ順です。片付けでは、`clear` のあとでは `window._ejsas` から引けないので、控えておいた中身を `removeAllAppScopedEventListeners` の第 2 引数（`dataContainer`）で渡して外し、デモが足した鍵も消します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/jsaction-early-contract)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ヘッドレスの Chrome（本番ビルド）で、CDP の `Input` で本物のクリックとキーを送って確かめた結果です（22.2.6 のビルドで 2026-11-17 に確かめ直しました）。
 

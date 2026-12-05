@@ -6,7 +6,7 @@
 
 @let は template シリーズや typecheck シリーズ、パイプのシリーズで少しずつ顔を出しましたが、1 つの機能として通して読んだことはありませんでした。このシリーズでは、\`@let x = expr;\` という 1 行が、字句解析で始まり・値・終わりの 3 つのトークンになり、binder がスコープを決め、テンプレートのパイプラインが ɵɵdeclareLet・ɵɵstoreLet・ɵɵreadContextLet に分け、実行時に LView の 1 つの枠に値を入れるまでを、2024 年 4 月からのコミットの順に読みます。
 
-全 6 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/letd)
+全 6 章
 
 1. [字句と構文：@let が 3 つのトークンと 1 つのノードになるまで](01-letd-syntax.md)  
    lexer が @let を LET\_START・LET\_VALUE・LET\_END の 3 トークンに切る行（62c5b66b411、名前の $ は 341a116d611）、値の終わりは引用符の外の最初の ; で括弧は数えないこと、; を忘れるとテンプレートの残りが値に飲まれること、html の AST の LetDeclaration と 3 つの span（1ae06e4fc61、span の修正 6bd17216627）、ngNonBindable の中で組み立て直すテキスト（9eef041211e）。tokenizeLet だけを切ると \_isTextEnd のせいで lexer が止まらない組み合わせを、Node の記録で示す。ページの上で本物の @angular/compiler を動的 import し、AST とエラーを、Node で記録したトークンと並べる。

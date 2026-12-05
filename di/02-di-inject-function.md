@@ -4,7 +4,7 @@
 
 > inject() は convertToBitFlags でオプションをビットにして ɵɵinject を呼ぶだけ。ɵɵinject は getInjectImplementation() があれば NodeInjector 用の ɵɵdirectiveInject、無ければ injectInjectorOnly で primitives の \_currentInjector に retrieve させる。誰がいつ 2 つのスイッチを切り替えるか（R3Injector.get、getNodeInjectable、pipe、runInInjectionContext）を行で追い、RetrievingInjector と NotFound の役割を示す。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/di-inject-function)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -515,7 +515,7 @@ pipe は `NodeInjectorFactory` に入らないので、`ɵɵpipe` が自分で�
 >
 > この章のコンポーネントは `providers: [{ provide: LOCAL_TOKEN, useValue: 'element' }, NodeSideService]` を持ちます。`LOCAL_TOKEN` は**要素の NodeInjector にしか無い**トークン、`MISSING` はどこにも無いトークンです。どの行もコンポーネントのフィールド初期化子で評価しました。`runInInjectionContext(env)` の行は、その中で 2 つのスイッチが (`R3Injector`, `undefined`) に切り替わります。throw の `name` は開発ビルドでは `ɵNotFound`（NullInjector が付けた名前のまま）、本番ビルドでは `R3Injector.get` が作り直した `RuntimeError` なので `Error` です（`code` はどちらも `-201` = NG0201）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/di-inject-function)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 最後の 2 行が 6 節の表そのものです。`providedIn: 'root'` のサービスは `R3Injector.get` の中で作られるので、フィールド初期化子の `inject()` は 341〜342 行目の状態で走り、要素の `LOCAL_TOKEN` は見えません（`null`）。同じコードのサービスでも、`@Component.providers` に置くと `getNodeInjectable` の 772〜773 行目の状態で作られ、`'element'` が見えます。
 

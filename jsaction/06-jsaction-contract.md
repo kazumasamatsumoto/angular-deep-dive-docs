@@ -4,7 +4,7 @@
 
 > EventContract の欄と、addEvent が種類ごとに EventContractContainer へリスナーを 1 つ付ける行（重複・mouseenter の戻り、ブラウザの名前が違うときの browserEventTypeToExtraEventTypes）、handleEvent が EventInfo を作り、dispatcher が無ければ再生の印を付けて queue に貯め、あれば渡す行、getEventTypesForBrowserEventType（replayEarlyEventInfos が使う）と handler、registerDispatcher（ecrd）と実行時には読まれない Restriction、cleanUp。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/jsaction-contract)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -423,7 +423,7 @@ d072791f131（2026-01-17、refactor(core): remove unused restriction parameter�
 >
 > これはライブです。このページが読み込んだ本物の `@angular/core/primitives/event-dispatch`（22.2.6）の `EventContract` と `EventContractContainer` を、ボタンを押したときだけ下の点線の箱に作ります。表は、`EventContractContainer` の private の `handlerInfos`（37 行目）と、`EventContract` の private の `eventHandlers`（89 行目）・`browserEventTypeToExtraEventTypes`（91 行目）・`queuedEventInfos`（106 行目）を、操作のたびと箱の上のイベントのたびに読み直したものです。番号はイベント（`Event`）ごとに振っています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/jsaction-contract)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ヘッドレスの Chrome（本番ビルド）で、ボタンを上から順に押し、CDP の `Input` で本物のクリック・キーを送って確かめた結果です。
 

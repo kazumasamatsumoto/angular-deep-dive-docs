@@ -4,7 +4,7 @@
 
 > tools/esbuild/cache.ts の Cache.getOrCreate・MemoryCache・createPersistentCacheStore、sqlite-cache-store.ts と lmdb-cache-store.ts、load-result-cache.ts の残りと、まだどこからも使われていない persistent-load-result-cache.ts。本物の store を Node で動かし、カウンターの ng build が .angular/cache に残すものを録る。
 
-angular/angular-cli · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/abl-cache)
+angular/angular-cli · 読了 約 12 分 · 発展
 
 ---
 
@@ -1376,7 +1376,7 @@ watch 中の無効化は L1 だけです（343〜344 行目）。L2 の古い行
 >
 > Map の上に `NamespacedCacheStore` を 4 つ作り、それぞれに 1 つ書いたあとの Map の鍵です。2 番目と 3 番目の行は、長さの接頭辞が無ければどちらも `a:b:c` になり、ぶつかっていました（44129f66a3 のコミットのメッセージの例）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/abl-cache)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 9. どう録ったか
 

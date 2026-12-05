@@ -4,7 +4,7 @@
 
 > shouldRefreshView を決める ||= の 4 行を 1 行ずつ。Global と Targeted の違い、HasChildViewsToRefresh だけが立っているときに「通り道」として降りる処理。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cd-detect-changes-in-view)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -436,7 +436,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > mode と LView\[FLAGS\] のビット、consumer の状態を選ぶと、509 / 519 / 526 / 529 行目のどれで shouldRefreshView が真になるか、540 / 542 行目のどちらに入るかが出ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cd-detect-changes-in-view)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 6. 子へ降りる 3 つの関数
 

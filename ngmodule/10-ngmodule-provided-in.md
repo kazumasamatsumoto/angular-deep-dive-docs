@@ -4,7 +4,7 @@
 
 > ɵɵdefineInjectable の providedIn が R3Injector.get の injectableDefInScope でどう判定されるか。scopes（platform / root / environment）の Set がいつ作られるか、INJECTOR\_SCOPE トークン、injectorDefTypes の由来（walkProviderTree が足す INJECTOR\_DEF\_TYPES）。providedIn: SomeModule が「そのモジュールを import した注入器」でだけ解決される仕組みと、tree-shakable provider の実体。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-provided-in)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -497,13 +497,13 @@ Record が `null`（スコープ外）か `SkipSelf`（345 行目）なら 376 �
 >
 > `providedIn` を選ぶと、5 種類の注入器それぞれで 551〜561 行目の判定がどうなり、どこでインスタンスが作られるかを出します。アプリの注入器は「`AppModule` が `SomeModule` を import している」前提です。判定ロジックの写しで、本物の注入器は使っていません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-provided-in)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > **🧪 DEMO 2 — 本物の createEnvironmentInjector で 'root' と 'any' を比べる**
 >
 > この章の .ts に `@Injectable({providedIn: 'root'}) class RootScoped` と `@Injectable({providedIn: 'any'}) class AnyScoped` を定義し（どちらも `id` を持つだけ）、`createEnvironmentInjector([], inject(EnvironmentInjector))` で子注入器を作って、親と子から `get` した `id` を比べます。子はすぐ `destroy` します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-provided-in)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

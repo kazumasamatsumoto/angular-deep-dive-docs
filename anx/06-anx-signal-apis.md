@@ -4,7 +4,7 @@
 
 > directive/src/initializer\_functions.ts・input\_function・model\_function.ts・output\_function.ts・query\_functions.ts・input\_output\_parse\_options.ts：クラスのフィールドの初期化子から input() などを見つける方法、import の別名と名前空間、options の読み取り、間違った使い方の診断。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/anx-signal-apis)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -600,7 +600,7 @@ DEMO の「そのまま import」の出力の ɵsetClassMetadata の第 4 引数
 >
 > これは記録です。npm の `@angular/compiler-cli` 22.2.7 の `NgtscProgram` で c.ts を emit しました。.d.ts は `ɵcmp` の行だけ、JS は `static ɵcmp` と ɵsetClassMetadata の呼び出しだけを抜き出しています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/anx-signal-apis)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 | 書き方 | 結果 | 決めている行 |
 | --- | --- | --- |

@@ -4,7 +4,7 @@
 
 > TsurgeBaseMigration の analyze・combine・globalMeta・stats と、Funnel（分析の段階で置き換えまで作る）と Complex（移行の段階でプログラムを作り直す）の違い。google3 の大きなリポジトリを分けて走らせるための設計と、それを 1 台で順に呼ぶ runMigrationInDevkit、同じ .ts が 2 つの tsconfig に入るときに 1 回だけ数える処理。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/mig-tsurge)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -691,7 +691,7 @@ CLI 側は並列にしないので、`synchronouslyCombineUnitData` が左から
 >
 > 1 行に「ターゲット名 tsconfig : その tsconfig に入るファイル」を書きます（行の順番は angular.json の中の順番）。「割り当てる」を押すと、`project_tsconfig_paths.ts` の振り分け（名前に test を含むか、Set で重複を除く）、`run_in_devkit.ts` 68 行目の並べ方、171〜176 行目の割り当てを、この .ts に移した**簡略版（移植）**で計算します。本物は tsconfig を TypeScript で解いてファイルを決めますが、ここでは行に書いたファイルをそのまま使い、`.d.ts` の除外や tsconfig の存在の確認はしていません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/mig-tsurge)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## テストと直し方
 

@@ -4,7 +4,7 @@
 
 > AbstractControl.events が流す ValueChangeEvent・StatusChangeEvent・PristineChangeEvent・TouchedChangeEvent・FormSubmittedEvent・FormResetEvent と、それぞれが出る行。source が「変化を起こした control」を指す仕組み（sourceControl を親へ渡す）と、disable / enable から上った値と状態のイベントだけは親自身が source になる例外。valueChanges / statusChanges との関係、emitEvent: false で止まるものと、\_updateTouched・\_updatePristine のように止まらないもの。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/forms-control-events)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -323,7 +323,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > city.setValue は source が address.city のまま、Value → Status。city.disable は source が form（4 節）、そのあと TouchedChangeEvent は source が address.city。submit は「ngSubmit の購読」の行のあとに FormSubmittedEvent（315 行目 → 316 行目）。emitEvent: false を付けて name を touched にしてから name.markAsUntouched を押すと、TouchedChangeEvent が 1 つ残ります（6 節）。form.reset も同じです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/forms-control-events)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## テストと直し方
 

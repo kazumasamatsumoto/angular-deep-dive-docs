@@ -4,7 +4,7 @@
 
 > src/command-builder/utilities/json-schema.ts・json-help.ts・normalize-options-middleware.ts・schematics-command-module.ts・architect-command-module.ts・architect-base-command-module.ts・memoize.ts：JSON schema の型（string・boolean・number・enum・array・oneOf・key=value の map）が yargs のオプションに変わる規則、default を --help のときだけ渡す理由、required が yargs に渡らないこと、x-prompt と --defaults、位置引数の並べ方、builder の project の決め方。自作の schematic と builder で確かめる。
 
-angular/angular-cli · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngx-options)
+angular/angular-cli · 読了 約 14 分 · 発展
 
 ---
 
@@ -975,7 +975,7 @@ schematic の collection を探す場所です。415〜418 行目、`./` で始�
 >
 > ボタンは、記録用のワークスペース（`demo-ws`、ローカルの @angular/cli 22.2.7）に置いた schematic（`tools/demo-schematics`）と builder（`tools/demo-builder`、同じ schema）を動かした記録を再生します。schematic も builder も、受け取った値を `OPTIONS`・`BUILDER OPTIONS` の 1 行で出すだけです。使った schema は「1」の最後の記録にあります。標準エラーは左に印を付けます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngx-options)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（ng g …:opts --help の表ができるまで）
 

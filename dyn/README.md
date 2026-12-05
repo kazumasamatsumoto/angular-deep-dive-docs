@@ -6,7 +6,7 @@
 
 ViewContainerRef が LContainer に差し込む仕組みは template シリーズの「あとからビューを差し込む場所」で、テストで bindings を渡す話は testing シリーズで、projectableNodes は投影のシリーズで読みました。このシリーズでは、テンプレートに書かずにコンポーネントを作る道そのものを読みます。createComponent 関数と ViewContainerRef.createComponent の 2 つの入口が ComponentFactory.create に集まり、注入器をつなぎ、ホストの要素を決め、directives と bindings を当てるまでを、コミットと今の行と spec の順に追います。
 
-全 6 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/dyn)
+全 6 章
 
 1. [2 つの入口：createComponent 関数と ViewContainerRef.createComponent](01-dyn-entry-points.md)  
    テンプレートの外でコンポーネントを作る 2 つの入口の引数（environmentInjector・elementInjector・hostElement と、index・injector・ngModuleRef。directives・bindings・projectableNodes・onError は共通）を golden で並べ、どちらも new ComponentFactory(def).create に集まるまで。attachView の有無で変更検知が届くかが変わることをページの上で 2 つの入口から作って確かめ、reflectComponentType の JSDoc の例が propName と templateName を逆に書いていることを記録で示す。ComponentFactoryResolver と ComponentFactory を公開 API から外し、revert して、同じ差分で入れ直した 2026 年 4 月の経緯（9d76ac82290・ecae525970a・b1f5181ffd8・df9eed4ff1d・f9b74e90e3c）と、残ったもの。

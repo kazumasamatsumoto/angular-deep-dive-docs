@@ -4,7 +4,7 @@
 
 > transform/jit/src/initializer\_api\_transforms/ の transform.ts・transform\_api.ts・input\_function.ts・model\_function.ts・output\_function.ts・query\_functions.ts：input() や viewChild() で書いたクラスのフィールドに、JIT のためのデコレーター（@Input など）を足す仕組み、それぞれの関数の見分け方と足す引数、@angular/core の名前空間の import の作り方と、ngtsc の jit: true で同じファイルに i0 が 2 つできる穴。
 
-angular/angular · 読了 約 11 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/trx-jit-initializer)
+angular/angular · 読了 約 11 分 · 発展
 
 ---
 
@@ -650,7 +650,7 @@ ngtsc は、`jit: true` のクラスがあるファイル（862〜864 行目）�
 >
 > input\_function.ts の 55〜63 行目。transform は常に undefined（実行時は input の signal が自分の transform を持つ）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/trx-jit-initializer)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 📄 `記録のスクリプト rec-ch11.mjs`
 

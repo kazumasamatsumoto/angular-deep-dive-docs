@@ -4,7 +4,7 @@
 
 > core の acceptance/content\_spec.ts（2386 行）と linker/projection\_integration\_spec.ts を中心に、投影の約束をどの it が固めているかの地図。コンパイラの compliance テストと ngtsc の診断の spec、ハイドレーションの spec。手元での走らせ方と結果。投影に関係する開いている issue と閉じた issue の表。
 
-angular/angular · 読了 約 11 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/proj-tests-issues)
+angular/angular · 読了 約 11 分 · 基礎
 
 ---
 

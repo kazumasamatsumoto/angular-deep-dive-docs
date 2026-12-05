@@ -4,7 +4,7 @@
 
 > packages/core/test や packages/forms/test の spec の書き方。spec の探し方と、describe と it の文を並べて仕様として読む方法、TestBed でコンポーネントを宣言するテスト、AGENTS.md の zoneless の「Act → Wait → Assert」（detectChanges でなく await fixture.whenStable）がなぜそうなのかを ComponentFixture の実装で確かめる。packages/private/testing の useAutoTick と timeout、zone.js の無い target で fakeAsync が使えない理由、コンパイラの compliance テスト（TEST\_CASES.json が結ぶ入力と期待する出力のファイル）。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/contrib-reading-specs)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -414,7 +414,7 @@ acceptance の spec（`packages/core/test/acceptance/`。コンポーネント�
 >
 > signal のときは「Act の直後は古い → 待つと新しい」。更新が非同期に予約されることが見えます（AGENTS.md 20 行目）。普通のプロパティは誰にも通知しないので、待っても古いままです。テストならここで落ちて、通知が無いことに気づけます。3 つ目のボタンは、同じ変更のあとに `ChangeDetectorRef.detectChanges()` で変更検知を同期に走らせます。`fixture.detectChanges()`（140〜146 行目）と同じく「通知が無くても今すぐ走らせる」ので、DOM は更新され、通知が無いことが隠れます。このあと signal のボタンを押すと、枠の描き直しのついでに普通のプロパティも新しい値になります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/contrib-reading-specs)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 7. 待たずに済ませる useAutoTick、本当に待つ timeout
 

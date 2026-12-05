@@ -6,7 +6,7 @@
 
 ng generate も ng build も、その下で動いているのは @angular-devkit の 3 つのパッケージです。core はパスと仮想ファイルシステム、JSON schema の検査、angular.json の読み書きを持ち、schematics は Tree とエンジンとワークフローを、architect は builder を jobs として呼ぶ仕組みを持っています。これまでのシリーズでは、schematic の規則や ng build の入口として少しずつ引いてきましたが、約 14000 行がまだ読まれていません。このシリーズでは手元の @angular-devkit を Node で本物に動かした記録と並べて、1 層ずつ読みます。
 
-全 12 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/dvk)
+全 12 章
 
 1. [パスと文字列：virtual-fs/path と utils/strings](01-dvk-path.md)  
    packages/angular\_devkit/core/src/virtual-fs/path.ts・utils/strings.ts・utils/template.ts：Path という印の付いた文字列、normalize・join・relative・dirname の規則、Windows のパスの扱い、dasherize・classify・camelize、テンプレートの小さな言語。

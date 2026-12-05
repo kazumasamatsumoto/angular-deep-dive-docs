@@ -4,7 +4,7 @@
 
 > validators.ts の required・minLength・pattern などが返す ValidationErrors の形、空の値を「検証しない」扱いにする行（email・pattern は isEmptyInputValue、minLength は自分の長さの判定、min は parseFloat の NaN）、compose と mergeErrors で複数の検証をまとめる行（後ろ勝ち・空なら null。単体で渡すと合成されず {} が INVALID になる）、normalizeValidators が Validator オブジェクトを関数に直す理由、hasValidator が参照の一致で探すこと。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/forms-validators)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -534,7 +534,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > 2 つ目：`{}` を返す自作の検証関数を、単体で渡すか配列で渡すか。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/forms-validators)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 試すと次のことが見えます。
 

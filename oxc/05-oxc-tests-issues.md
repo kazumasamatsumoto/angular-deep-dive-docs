@@ -4,7 +4,7 @@
 
 > tools/oxc と tools/angular/linker・transformers の spec が、このシリーズの各章の約束をどこで固めているか、手元での走らせ方と結果、作業木で行を変えて確かめた spec の無い行、関係する issue と PR の表、origin/main の続き。
 
-angular/angular-cli · 読了 約 10 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/oxc-tests-issues)
+angular/angular-cli · 読了 約 10 分 · 基礎
 
 ---
 
@@ -290,7 +290,7 @@ oxc の 4 つの最適化の spec は、どれも同じ形の `testCase` です�
 >
 > 行は 44129f66a3 で `grep -n` したもの、「it」は jasmine が数える spec の数です。spec の無いファイルも 0 として入れました。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/oxc-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 📄 `走らせたコマンド`
 
@@ -351,7 +351,7 @@ git -C ~/angular-research/angular-cli-fix worktree remove --force <work>/oxc-wt-
 >
 > 2026-11-18 に gh で読んだもの（読むだけ）。日付は開いた日、PR は merge した日です。oxc-parser の依存の更新と、oxc を使う schematics・i18n の PR は入れていません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/oxc-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 開いている issue で、このシリーズの行に一番近いのは #34198 です。後ろで宣言するクラスを、前のクラスの static の宣言（`deps` など）が名前で参照する FESM で、unit-test の builder が ReferenceError で止まるという報告で、まだ返事がありません。手元で作った同じ形（前のクラスの `ɵɵngDeclareComponent` の `dependencies` が後ろのクラスを指す）を 22.2.7 の oxc のリンカーと Babel のリンカーに通すと、どちらも `dependencies: [Parent]` を static の初期化の中に置き、評価すると両方とも ReferenceError でした。違いは、Babel が純粋関数の定数（`_c0`）をファイルの先頭に置き、oxc が IIFE の中に置くことだけで、報告の差はこの形では再現できていません（`<work>/oxc-demo/b/probe/tdz.mjs`）。
 

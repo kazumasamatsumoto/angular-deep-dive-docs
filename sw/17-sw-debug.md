@@ -4,7 +4,7 @@
 
 > ngsw/state を開くと出る文字列を作る DebugHandler（debug.ts）と、Driver の debugState・debugVersions・debugIdleState（状態と理由・版ごとのタブ・IdleScheduler の列をメモリから読む。AppVersion と IdleScheduler 自身は debug の関数を持たない）、エラーを 100 件ずつ 2 つの配列に貯める log。/ngsw/state は初期化を起こさないので起こし直した直後は空に近いこと、本番で困ったときにこのページで何が読めるか。ページの上で本物のワーカーのデバッグのページを v1 → v2 → オフラインで並べて読むデモ。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sw-debug)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -326,7 +326,7 @@ angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモ�
 >
 > 本物の `ngsw-worker.js`（`@angular/service-worker` 22.2.6 の配布物）を、偽物のブラウザの上で動かします。偽物にしたのは `self`・Cache Storage・サーバー・タブ・タイマーと時計で（sw-sandbox.ts の先頭のコメント）、時計は仮想なので「6s」はすぐに過ぎます。このページに本物の Service Worker は登録しません。ngsw-config は app（`/index.html`・`/main.js`、prefetch）と api（`/api/**`、performance、maxAge 1h）です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sw-debug)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 押して読むときの見どころです（ハッシュは ngsw.json の `timestamp` が毎回違うので、押すたびに変わります）。
 

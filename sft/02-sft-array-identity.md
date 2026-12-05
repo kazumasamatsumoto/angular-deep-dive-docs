@@ -4,7 +4,7 @@
 
 > 配列の要素のオブジェクトに書き込む TrackingKey（symbol の印）、createKeyOrOrphanSignals が親の子の表から自分の位置を探し孤児を見分ける行、maybeRemoveStaleArrayFields・maybeRemoveStaleObjectFields が消えた子を外す行（73ab88e65bf）、孤児のフィールドが落ちないようにした 3c44d7c90b2・5835a5e3a73。同じ印の要素が 1 つの子を共有する #70840 と、keyInParent が文字列の #71616 も今のコードで確かめる。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sft-array-identity)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -571,7 +571,7 @@ origin/main（ca92b968b8e、2026-11-16）までの `git log 8576f161ae4..origin/
 >
 > 「初期化」の後、ほかのボタンを好きな順に押してください。押すたびに `f[0]` から順に読み、FieldNode（`f[i]()`）に印を付けて前の操作の後と `===` で比べます。配列から外れた FieldNode は下の表に出し、`keyInParent()` と `value()` を try/catch で読みます。本番ビルドなので、エラーの文言はコード（NG01904 など）だけです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sft-array-identity)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - **逆順・先頭に挿入**：全部「使い回し（前は n）」で、`keyInParent()` は新しい位置です（2 節の 387 行目と 3 節の 256〜258 行目）。
 - **先頭を削除**：外れた 1 つが下の表に出て、両方とも投げます（5 節、3 節の 280 行目）。

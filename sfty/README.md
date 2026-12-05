@@ -6,7 +6,7 @@
 
 Signal Forms の公開の API は、関数の数より型の数のほうが多く、その大半が packages/forms/signals/src/api/types.ts の 1 ファイルに入っています。form() が返す FieldTree が呼ぶと FieldState を返す関数でもあり、プロパティで子に下りられる木でもあること、FieldState と ReadonlyFieldState の読み口、PathKind の 3 つの種類で FieldContext の形が変わること、SchemaPath にルールを付けられるかを型で禁じる SchemaPathRules を、型の定義とそれを固める spec で読みます。最後に、型だけでは足りない validateHttp と debounce の実装を読みます。
 
-全 6 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/sfty)
+全 6 章
 
 1. [FieldTree と Field：呼べて、プロパティで下りられる木の型](01-sfty-tree.md)  
    types.ts の Field・FieldTree・ReadonlyFieldTree・Subfields・ReadonlyArrayLike・MaybeFieldTree。関数の型とオブジェクトの型の交差で「f() で状態、f.name で子」を表す書き方、配列・タプル・Record・undefined を含む値の扱い、型と実行時の Proxy が食い違う所、型の spec（types.spec.ts・field\_proxy.spec.ts）で固めている行。

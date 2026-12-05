@@ -4,7 +4,7 @@
 
 > metadata/di.ts（Attribute・ContentChildren・ContentChild・ViewChildren・ViewChild）と metadata/ng\_module.ts・do\_bootstrap.ts の未読の行：selector と descendants と read と static と emitDistinctChangesOnly の約束と例、NgModule の providers の例、ModuleWithProviders の forRoot を importProvidersFrom で、ngDoBootstrap。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/crd-query-module)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -770,13 +770,13 @@ ng\_module.ts L84〜107 の `declarations` の説明（[NgModule の概観](../n
 >
 > 押すと、本物の `@angular/core`（22.2.6）で小さなコンポーネントを `createComponent` で作り（文書に付けない div の上）、`detectChanges` してクエリの結果を読み、destroy します。NgModule の行は `createEnvironmentInjector` に `importProvidersFrom` を渡して作り、読んだら destroy します。「JIT（記録）」の列は同じ関数を Node（domino の上の JIT、開発モード）で走らせた手元の記録です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/crd-query-module)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > **🧪 DEMO 2 — ngDoBootstrap の記録（Node、bootstrapModule）**
 >
 > アプリを丸ごと起動するので、このページの上では動かさず、手元の記録スクリプトの結果を並べます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/crd-query-module)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 説明文の例を ngc にかける
 

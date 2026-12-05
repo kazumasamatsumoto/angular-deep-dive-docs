@@ -4,7 +4,7 @@
 
 > inputBinding・outputBinding・twoWayBinding の値と購読がいつ入るか（入力は作るときではなく最初の変更検知、出力の購読は作るとき）、setInput と bindings を両方使うときの NG0317（本番では投げずに値が残る）、出力の購読がルートのビューの破棄で外れること、ComponentRef.destroy のフックの順と、ホストの要素を DOM から外すのが appRef.detachView であること（#62150）、hostView と changeDetectorRef。testing シリーズの章の続きとして、テストではなくアプリの中の動きを、ページの上の本物と Node の記録で確かめる。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/dyn-bindings-ref)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -423,7 +423,7 @@ issue #62150（2025-06）は「`destroy()` するとホストの要素まで消�
 >
 > ページの上に `DbrCard`（`input` の `label`、`model` の `count`、`output` の `picked`）を作ります。このページは本番ビルドなので、`setInput` は投げずに値が残ります（3 節の右の列）。開発モードの `NG0317` は 3 節の記録を見てください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/dyn-bindings-ref)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 attachView しないで作ると、親の label を変えても子は変わりません。signal はルートのビューに印を付けて通知しますが、`ApplicationRef.tick` は付いているビューしか走らないからです。`changeDetectorRef.detectChanges()` を押すと変わります。destroy のあとのログで、ホストの要素がステージに残っているか（6 節）も出します。
 

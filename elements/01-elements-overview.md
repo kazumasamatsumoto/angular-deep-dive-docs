@@ -4,7 +4,7 @@
 
 > packages/elements/src の分担（create-custom-element・component-factory-strategy・element-strategy・extract-projectable-nodes・utils）と、カスタム要素のライフサイクルの呼び出しが strategy を通ってコンポーネントに届く全体図。NgElement・NgElementStrategy・NgElementStrategyFactory の約束、公開の API（public\_api.ts）、各章へのリンク。
 
-angular/angular · 読了 約 11 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/elements-overview)
+angular/angular · 読了 約 11 分 · 基礎
 
 ---
 
@@ -355,7 +355,7 @@ angular/angular · 読了 約 11 分 · 基礎 · [サイトで読む（デモ�
 >
 > 入力 `userName = input('だれか')` と出力 `liked = output<number>()` を持つ小さなコンポーネントを、このページに入っている本物の `@angular/elements` 22.2.6 の `createCustomElement` でカスタム要素にします。最初のボタンを押したときに `@angular/elements` を読み込み、`customElements.define` します（取り消せないので、このページで 1 回だけ）。記録のために、`createCustomElement` が返したクラスを継承して、`connectedCallback` など 3 つのメソッドと strategy の getter で「呼ばれた」と書いてから `super` を呼んでいます。中身には手を入れていません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/elements-overview)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 押すと分かることです（本番ビルドをヘッドレスの Chrome で動かした結果は、章末の「テストと直し方」にあります）。
 

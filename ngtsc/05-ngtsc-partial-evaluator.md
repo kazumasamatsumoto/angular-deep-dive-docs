@@ -4,7 +4,7 @@
 
 > PartialEvaluator と StaticInterpreter が式をたどって ResolvedValue（数・文字列・Map・配列・Reference・EnumValue・DynamicValue）にする行、別のファイルの const や関数をたどる仕組み、評価できないときの DynamicValue と、その理由を診断に書く traceDynamicValue、組み込みの関数（配列の slice・concat など）と foreign function resolver。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-partial-evaluator)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -201,7 +201,7 @@ handler（@Component などを担当する部品。[第 7 回](07-ngtsc-trait-an
 >
 > これは記録です。@angular/compiler-cli 22.1.6（TypeScript 6.0.3）を Node で動かし、下の 2 つのファイルの `class A`〜`class M` の @Component の引数を `reflectObjectLiteral` で取り出して、`new PartialEvaluator(host, checker, null).evaluate(expr)` に渡した結果です。ボタンを押すまで何もしません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-partial-evaluator)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 📄 `記録に使った入力 src/shared.ts`
 
@@ -1094,7 +1094,7 @@ handler は、欲しい型でない値を受け取ると `createValueHasWrongTyp
 >
 > これは記録です。下の src/diag.ts を本物の NgtscProgram（@angular/compiler-cli 22.1.6）に通し、`getNgSemanticDiagnostics()` が返した診断のメッセージと relatedInformation を写しました。3 つとも code -991010（`ErrorCode.VALUE_HAS_WRONG_TYPE` = 1010 を `ngErrorCode` が -99 を前に付けた数にしたもの）です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-partial-evaluator)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 📄 `記録に使った入力 src/diag.ts`
 

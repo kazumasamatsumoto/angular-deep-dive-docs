@@ -4,7 +4,7 @@
 
 > createElementNode → appendChild → getParentRElement。renderer 経由で要素を作り、親を見つけて挿す。elementEnd が閉じるのは TNode の木。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ivy-create-instructions)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -504,7 +504,7 @@ state.ts 400〜401 行目、`setCurrentTNode` は `LFrame` の 2 項目を書く
 >
 > 各命令のあとの LView、appendChild の親の決まり方、LFrame の currentTNode / isParent、実 DOM。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ivy-create-instructions)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 6. ɵɵelement と ɵɵdomElementStart
 

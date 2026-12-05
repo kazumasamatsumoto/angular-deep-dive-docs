@@ -4,7 +4,7 @@
 
 > &lt;ng-template&gt; の let- 変数の型を、ディレクティブの静的メソッド ngTemplateContextGuard で決める行と、\*ngIf の型の絞り込みを ngTemplateGuard\_ で表す仕組み（invocation と binding）。applyTemplateContextGuards が偽のとき、ng-template に型引数を付けたいという長く開いている issue。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-template-guards)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -562,7 +562,7 @@ angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモ�
 >
 > ディレクティブは本物の `@angular/common` ではなく、6 節の `extractDirectiveTypeCheckMeta` が返すのと同じ `ngTemplateGuards` / `hasNgTemplateContextGuard` を持たせたデモ用のメタデータです。ボタンを押したときだけ動きます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-template-guards)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 見るところ（2026-11-02 に Node で同じ 22.1.6 を呼んで確かめた出力です）：
 

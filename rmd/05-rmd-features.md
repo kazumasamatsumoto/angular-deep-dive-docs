@@ -4,7 +4,7 @@
 
 > provide\_router.ts の未読の行：withInMemoryScrolling・withExperimentalPlatformNavigation・withPreloading・withRouterConfig・withHashLocation・withNavigationErrorHandler・withAutoCleanupInjectors・withComponentInputBinding・withViewTransitions・withRouterResources の説明文と型の別名。本物の Router で付けない / 付けるを比べ、withHashLocation の「history API の代わりに」が動きと合わないことを確かめる。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/rmd-features)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -617,7 +617,7 @@ provide\_router.ts が import しているものは、そのまま「どの `wit
 >
 > ボタンを押すと、その行の `withX` を付けないアプリと付けたアプリを `createApplication` で 1 つずつ作り、文書に付けない div に bootstrap し、決まった移動をして、読み終えたら `destroy` します。子の注入器（`createEnvironmentInjector`）ではなく別のアプリにするのは、`withPreloading` と `withInMemoryScrolling` が働き始めるのが bootstrap のとき（`getBootstrapListener`）だからです。`PlatformLocation` と `ViewportScroller` は記録するだけの偽物なので、このページの URL・履歴・スクロールは変わりません。`withDebugTracing` の行だけ、動かしている間 `console.group`・`log`・`groupEnd` を記録する関数に替え、終わったら戻します。右端の列は、同じデモのファイルを Node（domino の上の JIT、開発モード）で走らせた記録です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/rmd-features)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 このページの列と Node の列が違うのは `withDebugTracing` の行だけです（本番では provider が 0 個、[前のシリーズ](../rtl/03-rtl-provide-router.md)の 4 節）。ほかの 13 行は開発モードと本番で同じ文字列になりました。
 

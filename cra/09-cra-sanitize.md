@@ -4,7 +4,7 @@
 
 > sanitization/dom\_security\_schema.ts・bypass.ts・sanitization.ts・html\_sanitizer.ts・inert\_body.ts と platform-browser の DomSanitizer の未読の行：SecurityContext の各値がどの属性に当たるか、DomSanitizer.sanitize と bypassSecurityTrust\* が何を約束し何を約束しないか、開発モードの警告。安全な使い方の側から読む。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cra-sanitize)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -520,7 +520,7 @@ core の側の 5 つの関数（DomSanitizer の中から呼ばれる、ɵ の�
 >
 > 押すと、本物の `@angular/core` と `@angular/platform-browser`（22.2.6）で、小さなコンポーネントを `createComponent` で作り（文書に付けない div の上）、バインディングのあとに DOM に入った値を読んで destroy します。画像・動画・外部の URL は読み込ませません（iframe は文書に付けず、例外で止まる値か `null` しか入れない）。「記録」は同じ関数を Node（domino の上の JIT）で開発モードで走らせた手元の記録で、そのとき出た console.warn も下に並べます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cra-sanitize)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

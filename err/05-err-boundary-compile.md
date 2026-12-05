@@ -4,7 +4,7 @@
 
 > @boundary の塊が lexer と r3\_boundaries.ts の createBoundaryBlock で AST になり、テンプレートのパイプラインの ingest・boundary\_conditions・generate\_variables・resolve\_boundaries で ɵɵboundaryUpdate の式になるまで、型チェックの TCB（f7597cb7d93）と言語サービス（f4a5650ed9c）、書き方の誤りの診断。22.2.6 の compiler-cli で書き方を変えて出力と診断を比べ、22.1.6 のパーサの結果と並べる。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/err-boundary-compile)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -1025,7 +1025,7 @@ compiler-cli の `it('should narrowing type using condition when available')`（
 >
 > これは記録です。@angular/compiler-cli 22.2.6 / TypeScript 6.0.3（比べる 22.1.6 は @angular/compiler 22.1.6）を Node で動かし、[ngtsc の全体像](../ngtsc/01-ngtsc-overview.md)と同じ `readConfiguration` → `performCompilation` の順に、書き方を変えたコンポーネントを 1 つずつ `strictTemplates: true` でコンパイルしました。同じテンプレートを、22.2.6 と 22.1.6 の `parseTemplate` にも通しています。ブラウザでは何もコンパイルしません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/err-boundary-compile)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録の 16 件のうち、本文で使ったものを表にします（本番ビルドで再生し、16 個のボタンと 2 つの開閉を全部押して、コンソールのエラーは 0 件でした）。
 

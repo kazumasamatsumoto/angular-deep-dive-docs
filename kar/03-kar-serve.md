@@ -4,7 +4,7 @@
 
 > application\_builder.ts の execute と configureKarma・utils.ts・assets-middleware.ts・progress-reporter.ts・coverage.ts が、ビルドの出力を一時のフォルダに書いて Karma の files（basePath と 5 つのパターン）と独自の middleware で配り、テストの結果を ReadableStream で architect に返し、watch のときだけ足す reporter でビルドし直した出力を Karma に知らせ、coverage を Istanbul で計る行。stream controller が閉じたあとの守り（5914877e28）と、一時ディレクトリの後片付け（1c2d49ec73）。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/kar-serve)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -734,7 +734,7 @@ coverage を有効にすると、application builder の options の `instrument
 >
 > reporters: progress, kjhtml, angular-polyfills, coverage。端末: Statements : 100% ( 6/6 ) ／ Branches : 100% ( 0/0 ) ／ Functions : 100% ( 2/2 ) ／ Lines : 100% ( 5/5 )。書かれたファイル: 11 個（demo/app.ts.html など）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/kar-serve)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読めることを並べます。
 
@@ -754,7 +754,7 @@ coverage を有効にすると、application builder の options の `instrument
 >
 > 試す例: `chunk-5OLDK6QL.js`、`media/chunk-a.js`、`worker-x.js.map`、`/w/src/app/app.spec.ts`、`/w/node_modules/x/index.js`
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/kar-serve)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## テストと直し方
 

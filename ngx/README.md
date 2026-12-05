@@ -6,7 +6,7 @@
 
 「CLI とビルド」のシリーズでは、ng build のあとで動く @angular/build を読みました。では、ターミナルで ng と打ってから builder や schematic が呼ばれるまでには何が起きているのでしょうか。packages/angular/cli/src は、ほとんどの行がまだ引かれていません。ここには、引数を読む command-builder、JSON schema からオプションを作る仕組み、angular.json の読み書き、npm・pnpm・yarn・bun を見分けて呼ぶ層、ng add と ng update、analytics、そして AI のための MCP サーバーがあります。このシリーズでは本物の @angular/cli 22.2.7 を手元の小さなワークスペースで動かした記録と並べて、1 段ずつ読みます。
 
-全 10 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/ngx)
+全 10 章
 
 1. [ng と打ってから：bin/ng・init・command-runner](01-ngx-entry.md)  
    packages/angular/cli の bin/ng.js・bootstrap.js・lib/init.ts・lib/cli/index.ts・node-version.ts・environment-options.ts・command-runner.ts・command-module.ts：グローバルとローカルの CLI の版の比べ方（init.ts の 106 行目が文字列を数として比べ、警告が一度も出ない）、Node の版の 2 つの検査（27 が止まる）、環境変数の読み方、終了コード 1・3・127 とログのファイル、yargs の設定と、既定のコマンド '\*' のせいで打ち間違いの提案が出ないこと。

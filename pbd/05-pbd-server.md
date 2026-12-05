@@ -4,7 +4,7 @@
 
 > platform-server/src の utils.ts・provide\_server.ts・transfer\_state.ts・domino\_adapter.ts・location.ts の未読の行：renderApplication と renderModule の説明文と例、document・url・platformProviders と INITIAL\_CONFIG、TransferState の書き出しと BEFORE\_APP\_SERIALIZED の順、provideServerRendering の例、DominoAdapter の残り。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/pbd-server)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -392,7 +392,7 @@ NG05102 の文は「Unsupported event target null for event pbdping」でした�
 >
 > ボタンは、pbd-server.demo-srv.ts の関数を、Node（@angular/platform-server・core・platform-browser・compiler 22.2.6、JIT）で関数ごとに起動し直し、開発モードと本番（`ngDevMode = false`）で動かした記録を再生します。ページは platform-server を import しません。「説明と違う」の行は左に印を付けます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/pbd-server)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（renderApplication で TransferState を書き出すまで）
 

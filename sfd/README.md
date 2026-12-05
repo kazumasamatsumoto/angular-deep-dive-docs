@@ -6,7 +6,7 @@
 
 forms シリーズの Signal Forms の章は、スキーマ・検証・メタデータ・送信と、フォームの「中身」を読みました。このシリーズは、その中身を画面の要素につなぐ側、\[formField\] ディレクティブを読みます。1 つの \[formField\] が、相手がネイティブの input か、FormValueControl を実装したコンポーネントか、ControlValueAccessor かを見分け、値・状態・エラーをどの向きにどの時機で流すかを、directive/ の 9 つのファイルと 2026 年の修正（日付の input・radio・number の途中の値・CVA の重複した writeValue・debounce 中の古い書き戻しなど）の順に追います。デモはページの上の本物の @angular/forms/signals 22.2.6 です。
 
-全 6 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/sfd)
+全 6 章
 
 1. [FormField の全体：1 つのディレクティブが相手を見分けるまで](01-sfd-form-field.md)  
    コンパイラが \[formField\] に ɵɵcontrolCreate と ɵɵcontrol を足し、core が素通しと value / checked の model を調べてから、form\_field.ts の FormField が CVA → カスタムコントロール → ネイティブの要素の順に経路を決めるまで（複数の CVA から選ぶ規則を標準の forms の selectValueAccessor に揃えた de56d74da39）、bindings.ts が前回の値と比べて状態を書く行、\[type\] を束縛した input で min / max の判定を最初の更新まで遅らせた 394ad0c2a26、FormRoot とファイル名の変更（f4a5b42ebe6）。

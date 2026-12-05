@@ -6,7 +6,7 @@
 
 テンプレートに {{ d | date:"short" }} と 1 行書くと、コンパイラはそこから「このコンポーネントは DatePipe に依存する」「このビューの決まった枠に DatePipe のインスタンスを 1 つ置く」「変更検知のたびに transform を呼ぶ（pure なら引数が同じ限り呼ばない）」「型チェックでは transform の引数と戻り値の型を確かめる」という約束をまとめて作ります。このシリーズでは、その約束を 1 つずつ、コンパイラと実行時の行で確かめます。パイプの仕組みの一部は common・コンパイラ・型チェックの章にもあるので、ここではそれらを 1 本の道につなぎ、まだ読んでいない行を読みます。
 
-全 6 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/pipe)
+全 6 章
 
 1. [1 行の | が生むもの：テンプレートに書いた pipe の全体像](01-pipe-what-declared.md)  
    {{ d | date:"short" }} を本物のコンパイラ（ngtsc の記録と、ページの上の @angular/compiler）にかけ、出てきた JS と TCB の中で pipe に関係する部分を全部指さす。dependencies の DatePipe、作成のときの ɵɵpipe、更新のときの ɵɵpipeBind2、decls と vars に足される枠と箱（引数の数 + 1）、型チェックの \_pipe1.transform。「宣言」＝依存・枠・呼び出し・型の 4 つの約束が、どの段でどの行から生まれるかの地図。

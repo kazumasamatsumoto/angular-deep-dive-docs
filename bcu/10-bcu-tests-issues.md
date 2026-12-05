@@ -4,7 +4,7 @@
 
 > tools/angular と utils の \*\_spec.ts と builders の tests が、このシリーズの各章の約束をどこで固めているか、手元での走らせ方と結果、作業木で足した it、@angular/build の開いている issue のうちこのシリーズの行に当たるものの表と、見つけた食い違いと不具合。
 
-angular/angular-cli · 読了 約 10 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/bcu-tests-issues)
+angular/angular-cli · 読了 約 10 分 · 基礎
 
 ---
 
@@ -223,7 +223,7 @@ augment-index-html の it は、13 行目の共通の HTML（`<head></head>` だ
 
 > **🧪 DEMO — 開いている issue を章で絞る**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bcu-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 6. このシリーズで見つけたもの（食い違いと不具合）
 

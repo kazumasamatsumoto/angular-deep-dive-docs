@@ -4,7 +4,7 @@
 
 > inject-migration/analysis.ts・internal.ts：移すクラスを選ぶ走査（import 文と移す引数のデコレーターを数えない理由）、注入できない型の確かめ（boolean・true・false・null が当たらない穴）、引数ごとの「本体で使う・super で使う・別の引数を使う」の答え（super のコールバックの中を飛ばす 3ff48b64670 の行）、spec からしか使われない内部向けの 2 つの option が初期化子をまとめる・持ち上げる判断と、壊れる並び。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/migx-inject-analysis)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -366,7 +366,7 @@ angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモ�
 >
 > services.ts（全部の入力が import するファイル）:
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/migx-inject-analysis)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 | 入力 | 分析の答え | 書き換えの結果 |
 | --- | --- | --- |

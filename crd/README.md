@@ -6,7 +6,7 @@
 
 これまでのシリーズで、@angular/core の DI・変更検知・コンポーネントの作られ方は動く行を読みました。それでも packages/core/src の di・metadata・change\_detection には、1 行も引いていない行が六千行近く残っています。大半は、@Component の各プロパティ・inject・Provider の形・ライフサイクルのインターフェース・IterableDiffer などに付いた説明文（JSDoc）と例のコードで、これは angular.dev の API リファレンスにそのまま載ります。このシリーズでは説明文を 1 段落ずつ読み、そこに書かれた約束を本物の @angular/core を動かして確かめ、最後に spec と issue を読みます。
 
-全 10 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/crd)
+全 10 章
 
 1. [@Directive の説明文：selector・inputs・host・providers・exportAs](01-crd-directive.md)  
    metadata/directives.ts の Directive の未読の行：selector の書ける形、inputs と outputs の文字列の形、host の書き方、providers、exportAs、queries、standalone、hostDirectives の説明と例。説明の約束を本物で確かめる。

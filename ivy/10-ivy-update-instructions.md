@@ -4,7 +4,7 @@
 
 > bindingIndex が前回の値の場所を指す。Object.is で比べ、変わっていなければ NO\_CHANGE。setPropertyAndInputs が DOM かディレクティブ入力かを振り分ける。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ivy-update-instructions)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -208,7 +208,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > プリミティブは値で比べる。同じ文字列なら触らない。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ivy-update-instructions)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 4. setPropertyAndInputs：DOM か、ディレクティブの入力か
 

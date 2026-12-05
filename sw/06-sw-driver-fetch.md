@@ -4,7 +4,7 @@
 
 > onFetch が横取りしないもの（ngsw-bypass の印、SAFE\_MODE、https から http の混在コンテンツ、only-if-cached と same-origin 以外の mode）と、その前に無条件に答える /ngsw/state、横取りするときに respondWith で handleFetch を渡す行。onFetch はスコープ（オリジン）も method も見ないこと。初期化を待つ、タブに版を割り当てる、版に聞いて無ければネットワークへ、ネットワークも駄目なら safeFetch が 504 を作る戻り方。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sw-driver-fetch)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -285,7 +285,7 @@ angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモ�
 >
 > 本物の `ngsw-worker.js`（@angular/service-worker 22.2.6 の配布物）を、偽物のブラウザの上で動かします（偽物にしたものは `sw-sandbox.ts` の先頭のコメント）。アプリはグループ app（`/index.html`・`/main.js`、prefetch）とグループ assets（`/assets/data.json`、lazy）です。最初に押したときに install・activate・`settle(0)`・`settle(6000)` まで進め、app を先読みした状態から、tab-1 のリクエストを送ります。「サーバーに届いた」は、同じオリジンの GET はパスだけ、GET 以外は `POST /api/save`、別のオリジンは `https://cdn.example/lib.js` の形で出ます。偽物のサーバーは別のオリジンのファイルを持たないので、そちらは 404 です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sw-driver-fetch)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 代表の 14 件を送ると、次のことが読み取れます。
 

@@ -6,7 +6,7 @@
 
 zone.js は「ブラウザ API を書き換える」と説明されます。実際に何をどう書き換え、タスクをどう数え、Angular がそれをどう使って変更検知のタイミングを決めていたかを読みます。
 
-全 13 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/zone)
+全 13 章
 
 1. [zone.js は何をしていたのか（概観）](01-ngzone.md)  
    中心にあるのは入れ子カウンタ 1 つだけ。非同期処理を onEnter と onLeave で挟み、0 に戻ったら変更検知。zoneless で外せた理由も分かる。

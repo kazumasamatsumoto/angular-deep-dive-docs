@@ -4,7 +4,7 @@
 
 > model/form\_control.ts と form\_builder.ts の未読の行：FormControlOptions と nonNullable、defaultValue と reset、registerOnChange、FormBuilder・NonNullableFormBuilder・UntypedFormBuilder の group・control・array・record の型と例。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/fmd-control-builder)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -902,7 +902,7 @@ nullable な `fb.control('a', {})` はそのまま `new FormControl` に渡り�
 >
 > 本物の `@angular/forms`（22.2.6）で動かします。`FormBuilder`・`NonNullableFormBuilder`・`UntypedFormBuilder` は、この章のコンポーネントの注入器から `get` した本物です（説明文の例の `new FormBuilder()` はそのまま new）。例外は「例外 クラス名: message の 1 行目」で書き、合わない行を赤くします。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/fmd-control-builder)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

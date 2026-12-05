@@ -6,7 +6,7 @@
 
 ngtsc のシリーズ（ngtsc）は、デコレーターを解析して ɵcmp などの定義を作り、出力のファイルに書き込むまでの筋を読みました。けれども、コンパイラが作った出力 AST（@angular/compiler の o.Expression）を TypeScript の AST に直す translator と、その周りの変換には、まだ約 5500 行の引かれていない行があります。いちばん大きいのは、出力 AST を 1 ノードずつ直す translator.ts、それを TypeScript の節点に組む typescript\_ast\_factory.ts と、その約束の api/ast\_factory.ts、どの import を足しどれを使い回すかを決める ImportManager です。ほかに、signal に debugName を自動で足す変換、JIT（実行時のコンパイル）のためにデコレーターをクラスの静的なプロパティへ書き下す変換、signal の input・model・output・query を JIT でも動くようにする変換があります。このシリーズでは、それらを本物の @angular/compiler-cli 22.2.7 を Node で動かした記録（入力の .ts と、書き出された .js と import）と並べて読みます。最後に spec と issue を読みます。
 
-全 12 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/trx)
+全 12 章
 
 1. [出力 AST を TypeScript に直す（1）：ExpressionTranslatorVisitor と文](01-trx-translator-statements.md)  
    translator/src/translator.ts の前半：TranslatorOptions と Context、ExpressionTranslatorVisitor の作り、変数・関数の宣言・式文・return・if の文の直し方、名前の読み出しと関数の呼び出し、安全なアクセス（?.）の判定、ソースマップの範囲の付け方。

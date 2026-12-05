@@ -4,7 +4,7 @@
 
 > compiler/src/typecheck/type\_check\_block.ts の generateTypeCheckBlock が R3 AST と BoundTarget から、テンプレートの各バインディングを TypeScript の式に書き直した関数を文字列で組み立てる手順。ops の要素・入力・イベント・@if の型の絞り込み・@for、strictTemplates（v22 では書かなければ真）で変わるもの、codegen.ts が書く /\*start,end\*/ の位置コメントを compiler-cli が読んで TS のエラー位置をテンプレートに戻す仕組み。TypeCheckContext と shim ファイル。
 
-angular/angular · 読了 約 15 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/compiler-typecheck)
+angular/angular · 読了 約 15 分 · 発展
 
 ---
 

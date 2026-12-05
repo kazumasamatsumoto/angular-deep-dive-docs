@@ -4,7 +4,7 @@
 
 > parseAppUrl・$$parse・composeUrls・url()・path()・search() の 3 通り・hash()・replace()・state() が、AngularJS の $location の約束（getter と setter を兼ねる・digest の後でブラウザに書く）をどう写しているかを、本物の AngularJS 1.8.3 と同じ操作を並べた記録で確かめる。state() だけの変更がブラウザに書かれないこと、onChange（#30466・#32037）と setBrowserUrlWithFallback、hash のモードで hash が重なる #30305 と閉じた #70501。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/lshim-api)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -511,7 +511,7 @@ PR の差分を 22.1.6 の配布物の写しに当てて（make-70501.mjs）、�
 >
 > &lt;base href="/app/"&gt;、AngularJS は html5Mode(true)、$locationShim は LocationUpgradeModule.config({useHash: false, appBaseHref: "/app/"})
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/lshim-api)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 2 つのモードの全部の段で、違った値を数えると次のとおりです（記録から数えたもの）。
 

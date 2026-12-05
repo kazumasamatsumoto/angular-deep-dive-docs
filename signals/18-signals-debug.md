@@ -4,7 +4,7 @@
 
 > signal\_debug.ts の getSignalGraph が注入器からテンプレートの consumer と effect を集め、producers のリンクを辿ってノードと辺を作る手順、kind で種類を見分ける行、debugName をコンパイラが開発ビルドだけに足す変換、toggleWatchSignal。primitives の formatter.ts が Chrome DevTools のカスタムフォーマッタで Signal(1) と表示する仕組み（\[Signal: 値\] は開発モードの toString）と、ngDevMode で外れる理由。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/signals-debug)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -375,7 +375,7 @@ signal\_debug.ts の判定関数は 6 つとも `node.kind === '…'` の 1 行�
 >
 > 章コンポーネントは `count = signal(0)`、`doubled = computed(() => count() * 2)`、`count` を読む `effect` を持ち、テンプレートで `count()` と `doubled()` などを読んでいます。ボタンは `inject(Injector)`（この要素の NodeInjector）を渡して呼びます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/signals-debug)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 開発ビルドでは、#0 が `template`（テンプレートの consumer、3 節）で、その producers の先頭にこの章のクラスの `count` / `doubled` などが並び、最後に `effect` が来ます。`count` を増やしてからもう一度呼ぶと `count` と `doubled` の `epoch`（version）が上がります。表に出していないノードを見ると、`RouterLink` の `reactiveHref`（linkedSignal）や `_urlTree`（computed）が、この章にある `routerLink`（上の map と本文中のリンク）の数だけあります。`Callout` の `tone` も同じ理由で入っています。リンクの `href` はディレクティブのホストバインディングで、この章のビューの更新中に同じ template consumer の下で評価されるので、**この章のテンプレートの依存**として記録されているのです。effect の label が `''` なのは、コンストラクタの中の `effect(() => …)` が 8 節の変換の 3 つの形（変数宣言・`this.x = …`・クラスフィールド）のどれでもなく、effect.ts 187 行目の `?? ''` が入るからです。本番ビルドでは「ありません」と表示されます。
 
@@ -707,7 +707,7 @@ Chrome と Firefox の DevTools には、`globalThis.devtoolsFormatters` に置�
 >
 > 開発ビルドでは `[Signal (count): 値]` と「1 個登録されている」。本番ビルドでは `toString` が差し替えられないので getter 関数のソース文字列が、フォーマッタは「登録されていない」と出ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/signals-debug)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

@@ -4,7 +4,7 @@
 
 > バックエンドの component-tree.ts がルートの要素（get-roots.ts）から LView をたどる戦略（ltree.ts）と DOM をたどる戦略（render-tree.ts）、ng.getComponentForest があるときの道、ComponentTreeNode から送れる形の DevToolsNode を作る行、注入器の道筋（resolutionPath）を付ける行。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-component-tree)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -588,7 +588,7 @@ LView（コンポーネントのインスタンスごとの配列。[ivy-lview �
 >
 > 場面のボタンを押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-component-tree)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることです。
 

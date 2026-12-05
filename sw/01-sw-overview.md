@@ -4,7 +4,7 @@
 
 > packages/service-worker の分担（config/ は ngsw.json を作る Generator、cli/ は ngsw-config のコマンド、worker/ はブラウザの中で動く Driver、src/ はアプリの側の provideServiceWorker・SwUpdate・SwPush、testing/ と worker/testing/ はテストの偽物）。ビルドで ngsw.json ができ、ページがワーカーを登録し、ワーカーがファイルを取り込んで fetch を横取りし、新しい版を知らせるまでの流れ。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sw-overview)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -226,7 +226,7 @@ Service Worker（サービスワーカー）は、ページとは別のスレッ
 >
 > ボタンを押すたびに 1 段ずつ進めます。ワーカーは npm の配布物そのものを、`sw-sandbox.ts` の偽物の `self`（メモリの上のキャッシュとサーバー、偽物のタブ、仮想の時計）の上で動かしています。このページに本物の Service Worker は登録しません。`ngsw.json` は本物の `Generator` で作ります（ファイルは `/index.html`・`/main.js`・`/styles.css` の 3 つ、v1 と v2 で `styles.css` だけ同じ）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sw-overview)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 5 段まで進めると、次のことが読み取れます（2026-11-03 にこのページの開発ビルドで確かめた結果）。
 

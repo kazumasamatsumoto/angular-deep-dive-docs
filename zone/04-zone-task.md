@@ -4,7 +4,7 @@
 
 > ZoneTask の state は notScheduled / scheduling / scheduled / running / canceling。\_transitionTo が遷移を検査し、runCount が実行回数を数える。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/zone-task)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -512,7 +512,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > `scheduleTask`（L980）、ブラウザからの発火（L1426 → L920）、`cancelTask`（L1053）を押して、`_transitionTo` がどう動くかを見ます。不正な順で押すと L1464 のエラー文がそのまま出ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/zone-task)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > [!WARNING]
 > **ハマりどころ**

@@ -4,7 +4,7 @@
 
 > forms/signals の webmcp/registration.ts と tokens.ts、provideExperimentalWebMcpForms（1963a0eb181）がトークンを置き、form() がそれを引いて呼ぶ行、追跡の無い effect でモデルを読むのを 1 tick 遅らせる修正（9604ecfd8b5、#69262）、フィールドの木から入力の JSON Schema を作る再帰と additionalProperties: false（df77e42327c）、readOnlyHint と untrustedContentHint（6e299da8cfc）、execute がモデルを丸ごと置き換えて送信し、検証のエラーをエージェントに返す形。開いている #71271 と閉じた #70819・#70820 の指摘を今のコードで確かめ、22.2.6 を Node で動かした記録を再生する。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/wmcp-forms)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -438,7 +438,7 @@ annotations の 2 つは 6e299da8cfc（2026-08-31）で入りました。コミ�
 >
 > `<work>/wmcp-demo/b/record-forms.mjs` が、@angular/core・forms・platform-browser 22.2.6 を jsdom 26.1.0（Node v24.22.1）の上で動かした記録です。`document.modelContext` に `registerTool` を覚えるだけの作り物を置き、`createApplication({providers: [provideExperimentalWebMcpForms()]})` の注入器で `form()` を呼び、登録されたツールの `execute` を直接呼びました。ブラウザの中では何も登録しません。場面を選び、「次の段へ」で 1 段ずつ進めてください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/wmcp-forms)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - どの場面も、1 段目（`form()` が戻った直後）にはまだ `registerTool` が呼ばれず、2 段目（`whenStable` の後）で呼ばれます。3 節の effect です。
 - 「入れ子と required」の 2 段目：`address` も `additionalProperties: false` と自分の `required: ["city"]` を持ちます（5 節の 136〜141 行目が入れ子ごとに走る）。3 段目の失敗の文は `name: Name is required` と `address.city: required`（後者は message が無いので kind、82 行目）。

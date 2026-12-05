@@ -4,7 +4,7 @@
 
 > PipeDecoratorHandler の analyze・register（registerPipeMetadata）を例に、handler が解析の結果を CompoundMetadataRegistry（LocalMetadataRegistry と LocalModuleScopeRegistry に配る）に書き、CompoundMetadataReader（ローカル → .d.ts の順）でほかの部品が読む仕組み、DirectiveMeta・PipeMeta・NgModuleMeta の形（metadata/src/api.ts）、継承をたどって inputs・outputs を子が勝つ形で 1 つにまとめる flattenInheritedDirectiveMetadata（queries は合わせない・途中に登録されないクラスがあると 'dynamic' で止まる）と HostDirectivesResolver。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-metadata-registry)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -911,7 +911,7 @@ pipe の handler は `@Directive` の handler（[第 9 回](09-ngtsc-directive-h
 >
 > これは記録です。@angular/compiler-cli 22.1.6 を Node で動かした結果。「登録されたまま」は `NgCompiler.getMeta`（`CompoundMetadataReader` から読む）、「平らにしたもの」は `getTemplateTypeChecker().getDirectiveMetadata`（5 節の関数を通る）の値です。どの場面も、別のコンポーネント `User` が `<app-derived [color]="1" [size]="2" (changed)="0" />` と書いています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-metadata-registry)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることを、ソースの行に戻して確かめます。
 

@@ -4,7 +4,7 @@
 
 > debounce のルール（Debouncer：入力欄の値 → モデル）と validateHttp の debounce（core の DebounceTimer：モデル → 問い合わせ）の違い、debounce.ts の数と 'blur' の実装、待ちを取り消す 4 つの道（touched・submit で書く。cf37344a4d6）、HttpValidatorOptions の request・onSuccess・onError・options と validateAsync への下り方。偽物の XhrFactory で外部に通信しないデモ。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sfty-http-debounce)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -172,7 +172,7 @@ angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモ�
 >
 > サイトの依存の `@angular/forms/signals`（22.2.6）です。DEMO 1 は `form(signal({ms: '', blur: '', fn: ''}), …)` の 3 つの入力欄に `[formField]` を付け、それぞれ `debounce(p.ms, 800)`・`debounce(p.blur, 'blur')`・自作の Debouncer を付けています。ログの右の列は、入力のたびに読んだ `controlValue()/value()` を ms・blur・fn の順に並べたもの、「モデルに書かれた」はモデルの signal を読む effect が見た時刻です。DEMO 2 は `validateHttp` で、このデモのコンポーネントの `providers` だけで `HttpClient` と `HttpHandler` を差し替え、`HttpHandler` を「偽物の `XMLHttpRequest` を作る `XhrFactory`」を持った `HttpXhrBackend` にしています。偽物は 500 ms 後にこの場で答え、外へは通信しません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sfty-http-debounce)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 押した結果のうち、行で説明できるものです。
 

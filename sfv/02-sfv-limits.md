@@ -4,7 +4,7 @@
 
 > max.ts・min\_length.ts・max\_length.ts が上限を memo の metadata に 1 回だけ計算し、MAX\_NUMBER・MIN\_LENGTH・MAX\_LENGTH の鍵の reducer が複数のルールを厳しい方にまとめる行（エラーはルールごと）、NaN の上限を先に積むと max() と属性が NaN になる順序、getLengthOrSize が文字列・配列・Set を同じに数えるわけ、その metadata を \[formField\] が input の max・maxlength 属性に渡すところ（#69690・#69831・#70600）、組み込みのルールが使わない注入器を作っていた #71623（67e50693274）。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sfv-limits)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -368,7 +368,7 @@ $ git show 67e50693274 -- packages/forms/signals/src/field
 >
 > 本物の `@angular/forms/signals`（22.2.6）です。text に `maxLength(10)` と `maxLength(() => limit())`、tags（`string[]`）と ids（`Set<number>`）に `maxLength(3)` と `minLength(1)`、a に `max(NaN)` → `max(10)`、b に `max(10)` → `max(NaN)` の順で積んでいます。text・a・b は `[formField]` で input につないでいます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sfv-limits)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 手元の Chrome で押した結果のうち、コードの行で説明できるものです。
 

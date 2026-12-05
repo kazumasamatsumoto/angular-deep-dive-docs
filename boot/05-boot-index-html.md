@@ -4,7 +4,7 @@
 
 > IndexHtmlGenerator.process → augmentIndexHtml。あなたが書いた index.html に、&lt;script type="module"&gt; と &lt;link&gt; がどこに差し込まれるのか。
 
-angular/angular-cli · 読了 約 10 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/boot-index-html)
+angular/angular-cli · 読了 約 10 分 · 基礎 · [▶ 動画で見る](https://youtu.be/cURENEK1MTM)
 
 ---
 

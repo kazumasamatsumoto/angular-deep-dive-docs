@@ -4,7 +4,7 @@
 
 > ivyTransformFactory が TypeScript の before の変換として 2 回の訪問（IvyCompilationVisitor で TraitCompiler.compile を呼んで結果を集め、IvyTransformationVisitor でクラスに静的なフィールドを足しデコレーターを消す）を行う行、Visitor の after でクラスの直後に文を置く仕組み、ImportManager で足す import と ConstantPool の文、aliasTransformFactory。ngDevMode の条件は変換ではなく compiler が作る式の側にあること。テンプレートの出力の章（compiler-reify-emit）で読んだ範囲はリンク。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-ivy-transform)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -515,7 +515,7 @@ handler が作った `CompileResult`（[第 9 回](09-ngtsc-directive-handler.md
 >
 > これは記録です。@angular/compiler-cli 22.1.6 を Node で動かした結果。「Angular の変換の直後」は、emit の `customTransformers.beforeTs` に「受け取った構文木を printer で文字列にするだけ」の変換を足して取りました。NgtscProgram はこれを Angular の `before` の変換の後ろに並べるので、TypeScript が型やデコレーターを処理する前の形が見えます。設定は target ES2022・`experimentalDecorators: true`・`importHelpers: true`（`useDefineForClassFields` は書かず、TypeScript の既定）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-ivy-transform)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 場面ごとに、行に戻して確かめます。
 

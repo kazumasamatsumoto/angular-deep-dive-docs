@@ -4,7 +4,7 @@
 
 > v22 で既定が変わった 4 つに、前の動きを残す設定を足すマイグレーション: change-detection-eager（OnPush が既定になったので ChangeDetectionStrategy.Eager を足す）、strict-templates-default（tsconfig に strictTemplates: false）、http-xhr-backend（withXhr）、incremental-hydration（withNoIncrementalHydration）。それぞれが何を見て足し、何があれば足さないか。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/mig-v22-defaults)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -373,7 +373,7 @@ v22 で `strictTemplates` の既定が真になりました（tsconfig の値が
 >
 > index.ts の 15〜75 行目の判定を移植したものです。angular.json の tsConfig は /tsconfig.app.json だけ、とします。本物は TypeScript の `readJsonConfigFile` と `JSONFile` でコメント付きの JSON も読みますが、ここは `JSON.parse` なのでコメントは書けません。`extends` を `["./tsconfig.json"]` や `"./tsconfig"` に変えて試してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/mig-v22-defaults)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 3. http-xhr-backend：provideHttpClient() に withXhr() を足す
 

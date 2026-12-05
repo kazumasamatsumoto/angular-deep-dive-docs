@@ -4,7 +4,7 @@
 
 > createCustomElement が NgElementImpl を作り、observedAttributes を入力から決め、connectedCallback・attributeChangedCallback・disconnectedCallback を strategy に回し、入力ごとにプロパティの getter と setter を定義する行。strategy を遅れて作る理由と、つながる前に設定されたプロパティの扱い、signal の入力の getter の修正（be0455adda7）。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/elements-create)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -270,7 +270,7 @@ constructor で作らない理由は、この getter を入れたコミット e3
 >
 > デコレーターの入力 `@Input() label` と signal の入力 `count = input(0)` を持つコンポーネントを、本物の `createCustomElement` で `<el-create-counter>` にします。A・B・C の 3 通りで、同じ値を入れます。コンポーネントは `constructor`・`ngOnChanges`・`ngAfterViewChecked`（「描いた」）を記録します。記録のために `createCustomElement` が返したクラスを継承し、constructor・`connectedCallback`・strategy の getter で書いてから `super` を呼んでいます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/elements-create)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 押すと分かることです（本番ビルドをヘッドレスの Chrome で動かした結果は、章末の「テストと直し方」にあります）。
 

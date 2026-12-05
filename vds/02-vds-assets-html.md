@@ -4,7 +4,7 @@
 
 > setup-middlewares-plugin が並べる middleware の順と、assets-middleware・base-middleware・html-fallback-middleware・angular-memory-plugin の残り（Vite の client の書き換え）が、要求の URL をメモリの上の出力・アセット（/@fs/）・index.html にどう対応させるか。base href の外の要求、拡張子の無いアセット（e2ee6b3e8e）、ETag（origin/main の 0e2799d3a2）、HTML のアセット（099e52f42f）、SSR と base href（f39f7ee952）。
 
-angular/angular-cli · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/vds-assets-html)
+angular/angular-cli · 読了 約 14 分 · 発展
 
 ---
 
@@ -611,7 +611,7 @@ index.html に足された `/@vite/client` の中身も、Angular が手を入�
 >
 > index.html の &lt;base href="/"&gt; のまま。baseHref の option は無い。Vite の config.base: `/`
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/vds-assets-html)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読めることを並べます。
 
@@ -625,7 +625,7 @@ index.html に足された `/@vite/client` の中身も、Angular が手を入�
 >
 > `tools/vite/utils.ts` の 25〜43 行目と `html-fallback-middleware.ts` の 15〜59 行目を写したもの（`vds-assets-html.demo-fallback.ts`）と、Vite 8.1.5 の `viteBaseMiddleware` を同じ規則で書いたものです。`mrmime` は 17 の拡張子だけの表に置き換えたので、表に無い拡張子（たとえば `.woff`）は本物と結果が違うことがあります。アセットの表とメモリの上の出力は見ないので、「アセットにも出力にも無かった要求」として判定します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/vds-assets-html)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 10. 開いている issue と origin/main の続き
 

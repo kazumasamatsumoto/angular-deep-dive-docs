@@ -4,7 +4,7 @@
 
 > Title の getTitle・setTitle、Meta の addTag・getTag・updateTag・removeTag が属性のセレクタを作る行（parseSelector・escapeSelectorValue・META\_KEYS\_MAP の httpEquiv・on\* を拒む validateMetaDefinition）、getDOM と BrowserDomAdapter（createElement・remove・getBaseHref・getCookie）、BrowserGetTestability。ページの上で、別の Document を渡した本物の Meta と Title を動かすデモ。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/domr-title-meta)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -302,7 +302,7 @@ Angular のアプリは `<body>` の中の 1 つの要素に描かれるので�
 >
 > 最初にボタンを押したとき、`document.implementation.createHTMLDocument('最初の題')` で別の Document を作り、`createEnvironmentInjector([{ provide: DOCUMENT, useValue: その Document }, Meta, Title], …)` の小さなインジェクタから、@angular/platform-browser 22.2.6 の本物の `Meta` と `Title` を取ります（spec の `beforeEach` と同じ作り方）。下に出るのはその Document の `<head>` の outerHTML です。**このページの本物の &lt;head&gt; は変えません**（一番下に、このページの meta の数と題を出しています）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/domr-title-meta)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 「name=description」で addTag を 2 回押すと、2 回目は同じ要素が返ります（169〜170 行目）。「同じ name で content 違い」の addTag は 2 つ目を作り、updateTag は 1 つ目を書き換えます。
 - 「httpEquiv」は `http-equiv="refresh"` の属性になります（227 行目）。selector も属性の名前で書きます。

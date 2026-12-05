@@ -6,7 +6,7 @@
 
 「application builder の読み残し」「tools/esbuild の読み残し」「compilation と utils の読み残し」で @angular/build の大きな部分は埋めました。それでも、スタイルに sass を使ったとき、ng extract-i18n を走らせたとき、翻訳を差し込むとき、ng serve で Vite を立てるとき、ng test や ng-packagr の builder を呼ぶときに必ず通る行が、まだ 1 行も引かれずに残っています。sass の lexer と url を書き換える importer、sass をワーカーで動かすサービス、メッセージの抽出と翻訳ファイルの読み込み、チャンクを束ね直す最適化、dev-server の入口と Vite のサーバーの設定、アセットを返す middleware、unit-test の builder と Vitest の実行器です。このシリーズではそれを順に埋め、最後に spec と issue を読みます。デモは本物の @angular/build を Node で動かした記録を再生します。
 
-全 9 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/bld)
+全 9 章
 
 1. [sass の url を書き換える：lexer と rebasing-importer](01-bld-sass-rebase.md)  
    packages/angular/build/src/tools/sass/lexer.ts・rebasing-importer.ts：url( を探す小さな lexer（@import / @use は拾わない。前の 1 文字が空白・, ・: のときだけ）、部分ファイルの相対 url を「フォルダ||file:値」に書き換える load、部分ファイルの名前の補い方とフォルダの表、パッケージとロードパスの importer、書き換えが壊れる 4 つの書き方。

@@ -4,7 +4,7 @@
 
 > utility/standalone/\*：addRootImport と addRootProvider、app.config.ts と bootstrapApplication の探し方、CodeBlock の小さなテンプレート、app component の探し方。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sca-standalone)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -831,7 +831,7 @@ server schematic（`ng add @angular/ssr` の中）が、server 側の main で b
 >
 > ボタンは、手元の記録のスクリプトが `ng new` のファイルを写した木に `@schematics/angular` の `addRootProvider`・`addRootImport` などを走らせた記録を再生します。上の枠が変えた入力と呼んだもの、下の枠がファイルごとの差分（前後 2 行つき）です。例外になったものは、例外の文と、その時点の木の差分を並べています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sca-standalone)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ![addRootProvider が差し込み先を決める道。app config は「2 つめの引数が object」「相対パスの名前つき import の先の変数」「同じファイルの変数」の順に探し、どれでもなければ main.ts の呼び出しに引数を足すか、例外。](../assets/sca-standalone-1.svg)
 

@@ -4,7 +4,7 @@
 
 > ページに Angular があるか、開発モードか、どの版かを DOM の ng-version 属性と window.ng だけで調べる detect-angular.ts と shared-utils の angular-check、バックエンドを差し込む content script と handshake で起動する backend.ts、queryNgAvailability への返事 ngAvailability と、window.ng にある関数から使える機能を決める supportedApis（ng-debug-api.ts）。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-detect)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -672,7 +672,7 @@ background は 77 行目で印を確かめ、82〜85 行目でそのタブのポ
 >
 > 場面のボタンを押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-detect)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることです。
 

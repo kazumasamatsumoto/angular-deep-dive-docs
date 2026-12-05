@@ -4,7 +4,7 @@
 
 > Recognizer が loadChildren を見つけてから RouterConfigLoader.loadChildren が動き、\_loadedRoutes と \_loadedInjector が Route に書き込まれるまで。canLoad の位置、WeakMap キャッシュ、LOAD COMPONENTS 段、RouterPreloader と PreloadAllModules が同じ loader を使うこと。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/router-lazy-loading)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -745,7 +745,7 @@ angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモ�
 >
 > Route 木は固定です（下の表）。URL を順に押すと、recognize 段の getChildConfig（recognize.ts L494-531）、LOAD COMPONENTS 段（navigation\_transition.ts L725-748）、RouterPreloader（router\_preloader.ts L109-198）の分岐を同じ順で辿った結果を出します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/router-lazy-loading)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ![1 回のナビゲーションの中で import() が走る 2 つの位置。loadChildren は recognize 段の getChildConfig、loadComponent は resolve 後の LOAD COMPONENTS 段。RouterPreloader は NavigationEnd 後に同じ RouterConfigLoader を呼び、Route 自身のフィールドにキャッシュを残す。](../assets/router-lazy-loading-1.svg)
 

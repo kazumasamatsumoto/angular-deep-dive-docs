@@ -4,7 +4,7 @@
 
 > validateMatchingNode が期待するノードと実際のノードを比べ、describeExpectedDom / describeDomFromNode で差分のメッセージを組み立てる行。NG0500（不一致）・NG0501（兄弟が無い）・NG0502（ノードが無い）・NG0503（投影できない DOM）・NG0504（ngSkipHydration の置き場所）・NG0505（注釈が無いという警告）・NG0507（nghm が無い）が出る場面、ngSkipHydration と PRESERVE\_HOST\_CONTENT、直接 DOM を触るコードがなぜ壊すか。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/hydration-errors)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -336,7 +336,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > 本番のページで本当に不一致を起こすわけにはいかないので、`document.createElement` で **ページに入れない**サンプルの DOM を作り、2 節と 3 節の関数を TypeScript で書き直したもの（この章のコード）で文字列だけを組み立てます。例外は投げず、コンソールにも出しません。期待側の `TNode` は `type`・`value`・`attrs` だけを持つ自作の形です。コンポーネント名は架空の `ArticleCard` にしています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/hydration-errors)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 4. ノードが無い・兄弟が足りない・道順が切れた
 

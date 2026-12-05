@@ -4,7 +4,7 @@
 
 > control-flow-migration が、テンプレートの文字列を parse\_html で解析し、\*ngIf・\*ngFor・\*ngSwitch とその ng-template を見つけて、外側から順に @if・@for・@switch のブロックの文字列に組み立て直す仕組み（ifs.ts・fors.ts・switches.ts・cases.ts）。else と then の ng-template、ngFor の trackBy と index、移行できないときの理由。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/mig-control-flow)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -595,7 +595,7 @@ angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモ�
 >
 > このサイトに入っている本物の `@angular/compiler` 22.2.6 の `HtmlParser`（`parseMigHtml`）で `*ngIf` の要素を集め、`buildIfBlock` と `getMainBlock` の**簡略版**（移植）で置き換えを作り、`applyTextUpdates` で当てます。本物との違い：本物は要素を外側から 1 つずつ丸ごと作り直して `offset` を足し引きしますが、このデモは「要素の前に `@if (…) {` を入れる・属性を消す・要素の後ろに `}` を入れる」の 3 つの置き換えを、すべて元の文字列の位置で作ります（だから重なりません）。`else`・`then`・`as`・`let` のある `*ngIf`、`[ngIf]`、`i18n` 付きの `ng-template`、整形（`formatTemplate`）は扱いません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/mig-control-flow)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「README の例」は、README.md の `<div><span *ngIf="show">Content here</span></div>` です。改行が無いので `\n` は入らず、`<div>@if (show) {<span>Content here</span>}</div>` になります。README の「After」が複数行なのは、2 節の `formatTemplate` が字下げをし直すからです。「入れ子と ng-container」は、本物を `format: false` で走らせた結果（テストの節の手元の実行 1）と同じ文字列になります。`ng-container` は属性が `*ngIf` だけなので要素ごと消え、内側の `<b *ngIf>` は `@if` の中の `@if` になります。
 

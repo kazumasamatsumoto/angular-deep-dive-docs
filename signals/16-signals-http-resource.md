@@ -4,7 +4,7 @@
 
 > httpResource が request を params 関数として HttpRequest に変え、loader の中で HttpClient の Observable を購読して ResourceStreamItem を流す行、progress / headers / statusCode が signal になる理由、text / blob / arrayBuffer の版、parse と equal。rxResource が stream の Observable を同じ形に変換する行。resource() 本体の状態遷移は「非同期を Signal の世界に持ち込む」の章に任せる。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/signals-http-resource)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -561,7 +561,7 @@ angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモ�
 >
 > このサイトの `app.config.ts` には `provideHttpClient` がありません。`provideHttpClient` はコンポーネントの `providers` に置けない `EnvironmentProviders` を返すので、章の中で `createEnvironmentInjector([provideHttpClient(withInterceptors([log]))], ...)` を作り、`httpResource` の `injector` オプションに渡しています（245・450 行目）。URL 関数は最初 `undefined` を返すので、どちらも `idle` から始まり、プリレンダーでは通信しません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/signals-http-resource)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 blob 版は `resolved`、`statusCode` 200、value は `parse` で作った文字列です。`reportProgress: true` なので `progress` にも最後の途中経過が残ります。JSON 版は**同じ 200 の応答なのに `error`** です。ICO の本文は JSON として解析できず、`FetchBackend` が次の行で `HttpErrorResponse` を出すからです。
 

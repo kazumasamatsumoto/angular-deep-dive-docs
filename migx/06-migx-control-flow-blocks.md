@@ -4,7 +4,7 @@
 
 > ifs.ts・fors.ts・switches.ts・cases.ts と util.ts の書き換えの側：else・then・as・let の形ごとの @if の組み立て、\*ngFor の index などの別名と trackBy を @for の let と track に移す方法、ngSwitchCase と ngSwitchDefault、字下げ、移せない形の警告。星の無い ngSwitchCase の意味の変化と、1 行のテンプレートで壊れる ngTemplateOutlet の印。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/migx-control-flow-blocks)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -898,7 +898,7 @@ else の `ng-template` がこのテンプレートに無い（`@Input() tplA!: T
 >
 > 記録のスクリプト（`rec-cf-blocks.mjs`）が、テンプレートを 1 つ持つコンポーネント（`templateUrl`、1 つだけインラインの `template`）を作業用の場所に書き、本物の `@angular/core` 22.2.7 の `control-flow-migration` を `format: true`（既定）で走らせました（Node v24.22.1）。点線のボタンは、移せずに元のままの回と、結果に印が残った回です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/migx-control-flow-blocks)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## テストと直し方
 

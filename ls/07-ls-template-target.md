@@ -4,7 +4,7 @@
 
 > template\_target.ts の getTargetAtPosition が、テンプレートの AST と式の AST を同時にたどって、カーソルの位置にある一番深いノードとその親を探す仕組み。TargetNodeKind（要素の名前・属性の名前・属性の値・式・2 つにまたがるバインディング）、\[(x)\] のように 1 つの属性が 2 つのノードになるとき。ページの上で、テンプレートの位置を選ぶとノードが分かるデモ。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ls-template-target)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -859,7 +859,7 @@ selectorless のディレクティブ `@MyDir(foo="bar")` は、333 行目の開
 >
 > テンプレートを書き、カーソルを置いて「この位置を調べる」を押します（プリセットは ¦ の位置にカーソルを置いて調べます）。道は ls-template.ts の `findNodePath`（`getTargetAtPosition` の簡略版。このサイトの @angular/compiler 22.2.6 の `parseTemplate` を使う）、TargetNodeKind はこの章の .ts に書いた `guessTarget`（3 節の 296〜379 行目の判定の移植）です。本物との違い：名前と値の範囲や `argumentSpan` はノードからではなく属性の文字列から求めます。`[(x)]` は道に入力の側しか出ないので、`[(` で始まる書き方で判断します。薄い行は本物が道に積まないノード（742〜754 行目）です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ls-template-target)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

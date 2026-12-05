@@ -4,7 +4,7 @@
 
 > withI18nSupport を付けないと i18n を含むコンポーネントに ngSkipHydration が付いて丸ごと作り直される理由、サーバーで trySerializeI18nBlock が i18n のノードごとに DOM 上の位置を記録する行、ブラウザで prepareI18nBlockForHydration が翻訳後の構造を辿ってノードを集める行、ICU のケースの確保と後片付け。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/hydration-i18n)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -822,7 +822,7 @@ i18n のハイドレーションには**種類の違う 2 つの「オン」**�
 >
 > &lt;b&gt; を確保するのは、en では 2 歩目、ja では 1 歩目です。どちらも `i18nNodes` の同じキー 2 に入るので、後で `ɵɵelement(2, "b")` が実行されたときは、言語に関係なく正しい &lt;b&gt; が見つかります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/hydration-i18n)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 6. 命令の側：集めた Map から取り出す
 

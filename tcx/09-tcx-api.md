@@ -4,7 +4,7 @@
 
 > compiler/src/typecheck/api.ts の TypeCheckingConfig（strictTemplates と個別の strict のオプションが展開される 26 の項目）、typecheck/api の api.ts（TypeCheckableDirectiveMeta・TypeCheckBlockMetadata・FullSourceMapping）・checker.ts（TemplateTypeChecker の各メソッドの約束と、実装とずれたコメント）・index.ts、OptimizeFor。
 
-angular/angular · 読了 約 11 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/tcx-api)
+angular/angular · 読了 約 11 分 · 発展
 
 ---
 
@@ -676,7 +676,7 @@ TCB を書くときのディレクティブの情報 `TypeCheckableDirectiveMeta
 >
 > これは記録です。npm の `@angular/compiler-cli` 22.2.7 で、同じ app.ts を設定ごとに型チェックし、`TemplateTypeCheckerImpl` が受け取った `config`（private な欄）と、`getDiagnosticsForComponent(App)` の結果を写しました。表の赤い行は「何も書かない」と違う値です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/tcx-api)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から分かることです。
 

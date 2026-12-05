@@ -4,7 +4,7 @@
 
 > animate.enter="cls"・\[animate.enter\]・(animate.leave)="fn($event)" を BindingParser と template pipeline（ingest・binding\_specialization・convert\_animations・reify）がどう見分けて ɵɵanimateEnter / ɵɵanimateEnterListener / ɵɵanimateLeave / ɵɵanimateLeaveListener を出すか。名前を確かめていないので animate.entr が leave になる issue と、それを直す PR。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/animations-compile)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -468,7 +468,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > 文字列がそのまま引数になる。空白で区切った 2 つのクラスは実行時に分ける（第 7 回の getClassListFromValue）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/animations-compile)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 8. animate.entr が leave になる（#71393）
 

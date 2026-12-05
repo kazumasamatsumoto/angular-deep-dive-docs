@@ -6,7 +6,7 @@
 
 「Forms の内側」では、値と状態が伝わる流れの行を読みました。それでも packages/forms/src には、1 行も引いていない行が六千行近く残っています。大半は、AbstractControl・FormGroup・Validators・各ディレクティブに付いた説明文（JSDoc）と例のコードで、これは angular.dev の API リファレンスにそのまま載ります。説明と実装が食い違えば、フォームを書く人はみな同じ思い違いをします。このシリーズでは説明文を 1 段落ずつ読み、そこに書かれた約束を本物の @angular/forms を動かして確かめ、最後に spec と issue を読みます。
 
-全 10 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/fmd)
+全 10 章
 
 1. [AbstractControl の説明文：値・状態・イベントの約束](01-fmd-abstract-model.md)  
    model/abstract\_model.ts の未読の行：status の 4 つの値と各フラグ、validator の getter、events・valueChanges の順番の約束、markAs\*・disable・enable の onlySelf と emitEvent、get のパスの形、getError と hasError、setErrors の例。説明に書かれた約束を本物で確かめる。

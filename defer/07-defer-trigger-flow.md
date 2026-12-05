@@ -4,7 +4,7 @@
 
 > どのトリガーも最後に呼ぶ triggerDeferBlock が、shouldTriggerDeferBlock でサーバーとテストの Manual を除き、ほかのトリガーをすべて外してから、loadingState に応じて loading を出して読み込みを始める・同じ Promise を待つ・すぐ本体・すぐエラーに分かれ、読み込みの後に本体を出す（renderDeferStateAfterResourceLoading）順番。cleanup.ts がトリガーの後片付けの関数を種類ごとにしまい、本体の発火では全部、prefetch の発火では prefetch の分だけを外す行。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/defer-trigger-flow)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -250,7 +250,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > 場面のボタンを押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/defer-trigger-flow)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることです。
 

@@ -4,7 +4,7 @@
 
 > serializeDirectiveState と serialized-descriptor-factory.ts が、インスタンスのプロパティを型（prop-type.ts）ごとに Descriptor に直す行、深さの上限、signal・getter・関数・null-prototype のオブジェクトの扱い。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-state-serializer)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -602,7 +602,7 @@ signal の表示は 191 行目の `Readonly Signal(…)` と 197 行目の `Sign
 >
 > `method()` は表にありません。2 節の getKeys がメソッドを拾わないからです。`label` は `input('x')` です。JIT（実行時のコンパイル）では signal の input を見つけるのに `@Input({isSignal: true})` が要るので、Angular の TS の変換が足すものと同じものを手で書きました（core の metadata/directives.ts の `isSignal` のコメント）。値は親から渡していないので初期値の `"x"` です。`host` の preview の `HTMLUnknownElement3` は domino の要素のクラス名です。ブラウザでは `HTMLElement` などになります。`arrow` に名前が無いのは、記録のビルド（esbuild、`useDefineForClassFields: false`）でフィールドがコンストラクタの中の代入 `this.arrow = () => 1` になり、関数に名前が付かないためです。Angular CLI の既定も `useDefineForClassFields: false` です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-state-serializer)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 7. ここまでの呼び出し
 

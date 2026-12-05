@@ -4,7 +4,7 @@
 
 > サーバーで jsaction 属性を付け、ng-event-dispatch-contract のスクリプトで早期のイベント契約（EarlyEventContract）を置き、ブラウザでハイドレーション前のイベントを window.\_ejsas\[appId\].q に貯める行。withEventReplay が EventDispatcher を作り、ハイドレーション後に貯めたイベントを本物のリスナーに渡し直す行、stashEventListener、記録の対象になるイベントの種類。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/event-replay)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -964,7 +964,7 @@ SSR したページは、JS が届く前から見えていてボタンも押せ�
 >
 > ボタンを押すと、今開いている URL の HTML を同じオリジンから取り直し（`fetch(location.pathname)`）、`DOMParser` で読みます。スクリプトは実行しません。比べるために、今の DOM と `window._ejsas` も読みます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/event-replay)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

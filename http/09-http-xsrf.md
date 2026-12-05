@@ -4,7 +4,7 @@
 
 > xsrfInterceptorFn が GET / HEAD でないリクエストで、相対 URL（または同じオリジン）のときだけ HttpXsrfCookieExtractor でクッキーを読み、X-XSRF-TOKEN ヘッダーを付ける行。クッキーの解析をキャッシュする仕組み、サーバーでは読まない理由、withXsrfConfiguration と withNoXsrfProtection、別オリジンの URL に付けない理由（同じオリジンなら絶対 URL にも付く）、子の注入器ではクッキー名の設定が root から読まれる落とし穴。
 
-angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/http-xsrf)
+angular/angular · 読了 約 11 分 · 中核
 
 ---
 
@@ -313,7 +313,7 @@ Angular が手伝うのは「二重送信クッキー」と呼ばれる対策の
 >
 > 章の中で子の環境注入器を 2 つ作っています。A は `provideHttpClient()`、B は `provideHttpClient(withXsrfConfiguration({ cookieName: 'DEMO-XSRF-TOKEN', headerName: 'X-DEMO-XSRF' }))`。どちらも `HttpBackend` を「届いたヘッダーを記録して、通信せずに 200 を返す」ものに差し替えているので、`api.example.com` 宛てのリクエストも実際には送られません。クッキーは `path=/; max-age=600` で置き、この章を離れるときに消します。4 節の理由で、A のために置くクッキーは既定の名前 `XSRF-TOKEN` です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/http-xsrf)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 1. **クッキーを置かずに送る**
 

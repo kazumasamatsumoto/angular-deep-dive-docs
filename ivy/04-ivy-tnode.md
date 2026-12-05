@@ -4,7 +4,7 @@
 
 > type / index / child / next / parent / directiveStart / directiveEnd / flags / attrs。要素 1 つにつき 1 個、全インスタンスで共有される。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ivy-tnode)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -242,7 +242,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > HEADER\_OFFSET = 28 で数え直した実際の添字。クリックすると、その TNode の 4 本のポインタと、作られた瞬間の LFrame の状態を表示します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ivy-tnode)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 4. ディレクティブの位置を指す 4 つの数
 

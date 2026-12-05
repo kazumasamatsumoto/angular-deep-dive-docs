@@ -4,7 +4,7 @@
 
 > 式のパーサーが pipe を受け付ける場所と、エラーにする場所を行で確かめる。イベント・双方向のイベント側・ホストのイベント・矢印関数の本体は ParseFlags.Action で（「Cannot have a pipe in an action expression」）、ホストのプロパティは SimpleExpressionChecker で、@for の track は PipeVisitor で止まる。@let・@if・@switch・@for の of・@defer の when・i18n の ICU では書ける。| の優先順位が三項演算子より低いこと、括弧が要る書き方、矢印関数の後ろの pipe が関数そのものに掛かること。このページの上の @angular/compiler と、ngtsc にかけた記録で、エラーの文と番号（NG5001・NG5002）を見る。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/pipe-where-allowed)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -467,7 +467,7 @@ ngtsc はデコレーターを解析するときに `verifyHostBindings` を呼�
 >
 > ボタンを押すと、このサイトの `@angular/compiler`（22.2.6）をその場で読み込み、テンプレートは `parseTemplate`、ホストは `parseHostBindings` → `makeBindingParser()` の `createDirectiveHostEventAsts`・`createBoundHostProperties`（4 節の 594〜595 行目と同じ順）にかけます。木は `Pipe(名前)[左辺, 引数…]` の形で 1 行にしました。入力を書き換えて試せます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/pipe-where-allowed)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「全部を試す」で確かめられることです。
 

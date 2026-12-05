@@ -4,7 +4,7 @@
 
 > test/ の comm\_spec.ts・provider\_spec.ts・integration\_spec.ts と testing/mock.ts の MockServiceWorkerContainer、config/test/generator\_spec.ts。service-worker のテストのターゲットの表と、手元で走らせるコマンド、直したいときにどの spec に足すか。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sw-testing-app)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -523,7 +523,7 @@ Firefox: |███████████████████████�
 >
 > 2026-11-03 に ../angular（8576f161ae4）で 1 回ずつ走らせた結果を、この章の .ts に持っています（通信はしない）。フィルタは、そのとき使ったものです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sw-testing-app)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 | ターゲット | 場所 | フィルタ | 本数 | 時間 |
 | --- | --- | --- | --- | --- |

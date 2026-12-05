@@ -4,7 +4,7 @@
 
 > core の acceptance/pipe\_spec.ts（28 本の it が 43 件になる）、コンパイラの compliance テストの pipe の 20 個の test case、型チェックとパーサーの spec が、このシリーズの約束をどこで固めているか。手元で走らせた件数。題に pipe を含む開いている issue と、2025-06 以降に閉じた issue の表、どの issue がどの章の行に関係するか。
 
-angular/angular · 読了 約 11 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/pipe-tests-issues)
+angular/angular · 読了 約 11 分 · 基礎
 
 ---
 
@@ -273,7 +273,7 @@ pnpm bazel test //packages/compiler-cli/test/ngtsc:ngtsc --nocache_test_results 
 
 > **🧪 DEMO — pipe の issue（36 件）**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/pipe-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 表から読めることです。
 

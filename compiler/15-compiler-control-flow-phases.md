@@ -4,7 +4,7 @@
 
 > ingest がブロックを ConditionalOp / RepeaterCreateOp / DeferOp にした後、conditionals.ts が分岐を 1 つの条件式（どのテンプレートを出すかの番号）にまとめる行、track\_fn\_optimization.ts が track $index / $item / メソッド呼び出しを ɵɵrepeaterTrackByIndex などに置き換える行と、それ以外（track item.id）を reify が共有の矢印関数にする行、defer\_configs.ts が時間の consts を作り、resolve\_defer\_deps\_fns.ts が依存関数の名前を付け、compiler-cli の compileDeferResolverFunction が import() の関数を作る流れ。出力例で確かめる。
 
-angular/angular · 読了 約 15 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/compiler-control-flow-phases)
+angular/angular · 読了 約 15 分 · 発展
 
 ---
 
@@ -1188,7 +1188,7 @@ reify は `ng.defer(...)` に 11 個の値を渡し（390〜402 行目）、`ins
 >
 > 下の部品 `CfpDemo` のテンプレートは `@if (n() === 0) {…} @else if (n() === 1) {…} @else {…}`、`@switch (n())`、`@for (item of items(); track item.id)`、`@defer (on idle) {…} @placeholder (minimum 500ms) {…}` です。ボタンで、このサイトのビルドが生成した `CfpDemo.ɵcmp.template` と `consts` を学習用に覗きます。本番ビルドでは関数名や変数名が短縮されている（minify 済み）ことに注意してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/compiler-control-flow-phases)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 表示された関数の中に、`ɵɵconditionalCreate` の連鎖、`ɵɵconditional(… ? 数 : … ? 数 : 数)`、`ɵɵrepeaterCreate(…, 関数)`、`ɵɵdefer(…)` と `ɵɵdeferOnIdle()` を探してください。consts には `[500]`（placeholder の minimum）が入っています。`CfpDemo` は `imports` を持たない standalone コンポーネントなので DomOnly モードでコンパイルされ、要素命令は `ɵɵdomElementStart` などの DOM 専用版になっています（[standalone シリーズの章](../standalone/04-standalone-used-only.md)）。
 

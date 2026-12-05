@@ -4,7 +4,7 @@
 
 > useValue / useClass / useExisting / useFactory（と deps）、クラスそのもの。R3Injector.processProvider が providerToRecord で Record { factory, value } に変え、providerToFactory が形ごとに作る関数を 1 行ずつ読む。deps 配列の要素に \[new Optional(), Token\] と書いたときの injectArgs のビット変換、useExisting が別名になる理由、useClass と型だけの provider の違い。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/di-provider-to-factory)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -404,13 +404,13 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > 要素側も `resolveProvider` が同じ `providerToFactory` を呼ぶので、形ごとの振る舞いは環境インジェクタと同じです。「DemoLogger と同じ?」は `inject(トークン) === inject(DemoLogger)` の結果です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/di-provider-to-factory)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > **🧪 DEMO 2 — 同じ配列で Injector.create（R3Injector）から get()**
 >
 > こちらは `processProvider` → `providerToRecord` を通ります。インスタンス番号は DEMO 1 と別に数えています（別のインジェクタなので DEMO 1 のインスタンスとは別物です）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/di-provider-to-factory)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 どちらの表でも `ALIAS_LOGGER`（useExisting）だけが ① と同じで、`CLASS_LOGGER` と `STATIC_CLASS_LOGGER`（useClass）はそれぞれ別のインスタンスです。`CONFIG` と `CONFIG_BARE` は `MISSING=null`。`[new Optional(), MISSING]` が 349 行目で `flags = 8` になり、見つからなくても `null` で済んでいます。
 

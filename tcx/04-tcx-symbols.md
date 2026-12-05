@@ -4,7 +4,7 @@
 
 > template\_symbol\_builder.ts・api/symbols.ts・symbol\_util.ts と checker.ts の getTsSymbolOfSymbol：要素・ディレクティブ・入力・出力・参照・変数・@let・式・pipe の記号の種類と TCB の位置の持ち方、SymbolBuilder が TCB のコメントで節点を探す方法、位置から TypeScript の記号を引く方法、signal の判定（isSignalReference）。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/tcx-symbols)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -1395,7 +1395,7 @@ DEMO では、`@for` の `item` の TypeScript の記号は `__object`（オブ�
 >
 > これは記録です。npm の `@angular/compiler-cli` 22.2.7 で `enableTemplateTypeChecker` を真にした `NgCompiler` を作り、`getTemplate(App)` の R3 AST から節点を取り出して `getSymbolOfNode` を呼びました。位置は「ファイル:文字の位置 …手前の TCB の文字⟦その位置の字句（範囲があれば範囲）⟧」です。下に、このテンプレートの TCB の全体も載せています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/tcx-symbols)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から分かることです。
 

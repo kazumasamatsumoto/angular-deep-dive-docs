@@ -4,7 +4,7 @@
 
 > handler が投げる FatalDiagnosticError と、投げずに返す makeDiagnostic・makeRelatedInformation、ErrorCode の数が NG の番号（-99 を前に付けた TypeScript の診断の code）になる行と、ErrorCode の負の値を印にしてエラーの説明のページの URL を足す行（配布物（22.1.6・22.2.6）では URL が next を指す）。PerfPhase・PerfEvent・PerfCheckpoint と ActivePerfRecorder、tracePerformance の設定で JSON に書き出す方法。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-diagnostics-perf)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -449,7 +449,7 @@ var DOC_PAGE_BASE_URL = (() => {
 >
 > これは記録です。@angular/compiler-cli 22.1.6（TypeScript 6.0.3、Node v24.22.1）の `NgtscProgram` を Node で動かし、`getTsSyntacticDiagnostics`・`getTsSemanticDiagnostics`・`getNgStructuralDiagnostics`・`getNgSemanticDiagnostics` の順に集めた結果です。1 つの場面ごとに別のディレクトリで 1 回コンパイルしました。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-diagnostics-perf)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - **NG1001・NG2003 にだけ URL**が付きます。3 節の負の値の 2 つです。NG2003 は入れ子のメッセージなので、4 節の 688 行目のとおり一番外の段にだけ付き、その後ろに `next` の「Consider using the @Inject decorator…」が続きます。
 - NG2003 は `strictInjectionParameters: true` のときだけ出ます。付けないと、同じ入力はエラーにならず、ɵfac が `i0.ɵɵinvalidFactory()` を呼ぶ形で出力され、実行時に作ろうとしたときに例外になります（ngtsc\_spec.ts の `with strictInjectionParameters = false` の describe が、この文字列を確かめています）。
@@ -750,7 +750,7 @@ perf の README は 15 行目で「文書に書いていない設定」と断っ
 >
 > これは記録です。4 つのファイル（コンポーネント 2・pipe 1・@Injectable 1）に `tracePerformance` を付けて、上と同じ 4 つの診断を集めてから `emit()` しました。時間は記録した 1 回のもので、機械や回によって変わります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-diagnostics-perf)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 一番大きいのは `TypeScriptProgramCreate`（TypeScript のプログラムを作る、`lib.dom.d.ts` などの読み込みを含む）で、Angular 自身の段（`Analysis`・`Resolve`・`Compile`）は小さく出ます。
 - `InputDtsFile` の 265 は TypeScript の `lib` の `.d.ts`（63 個）と `@angular/core` などの `.d.ts`、`InputTsFile` の 8 は入力の 4 つと、それぞれの `*.ngtypecheck.ts` です。`EmitSourceFile` が 4 なのは、shim は emit しないからです（[第 2 回](02-ngtsc-program.md)）。

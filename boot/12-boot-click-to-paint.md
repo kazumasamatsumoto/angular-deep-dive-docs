@@ -4,7 +4,7 @@
 
 > ɵɵlistener → wrapListener → markViewDirty → scheduler.notify → setTimeout と rAF の競走 → tick → refreshView。既定の zoneless での 1 往復。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/boot-click-to-paint)
+angular/angular · 読了 約 13 分 · 中核 · [▶ 動画で見る](https://youtu.be/rzEwXEheB1I)
 
 ---
 
@@ -658,7 +658,7 @@ tick が終わると `afterTick`（85 行目）。今回はスケジューラ自
 >
 > 2 つ目のボタンでも L65 の `markViewDirty` と L40 の `notify` は呼ばれ、tick は走ります。refreshView は走りますが、バインディングの値が同じなので DOM は書き換えられません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/boot-click-to-paint)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

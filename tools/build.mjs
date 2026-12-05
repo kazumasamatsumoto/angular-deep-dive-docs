@@ -5,7 +5,8 @@ import path from 'node:path';
 import { parseDocument, DomUtils } from 'htmlparser2';
 import render from 'dom-serializer';
 
-const SITE_URL = 'https://angular-deep-dive-cyan.vercel.app';
+// サイト（Vercel）は 2026-12-06 に閉じた。読む場所はこのリポジトリ、動画は YouTube。
+const videoUrl = (id) => `https://youtu.be/${id}`;
 const siteDir = path.resolve(process.argv[2] ?? '../angular-deep-dive');
 const distDir = path.join(siteDir, 'dist/angular-deep-dive/browser');
 const outDir = process.cwd();
@@ -45,7 +46,7 @@ function linkTarget(href, fragment) {
   if ((m = href.match(/^\/chapter\/([\w-]+)/)) && fileOf.has(m[1])) return rel(fileOf.get(m[1])) + (fragment ? `#${fragment}` : '');
   if ((m = href.match(/^\/series\/([\w-]+)/)) && bySeries.has(m[1])) return rel(`${m[1]}/README.md`);
   if (href === '/chapters' || href === '/') return rel('README.md');
-  if (href.startsWith('/')) return SITE_URL + href + (fragment ? `#${fragment}` : '');
+  if (href.startsWith('/')) return null; // 用語集など、Markdown に無いページ。リンクにしない
   return href;
 }
 
@@ -70,7 +71,8 @@ function inline(n, ctx = {}) {
       const href = n.attribs.href;
       const s = inner().trim();
       if (!href) return s;
-      return `[${s}](${linkTarget(href.replace(/#.*/, ''), href.includes('#') ? href.split('#')[1] : '')})`;
+      const to = linkTarget(href.replace(/#.*/, ''), href.includes('#') ? href.split('#')[1] : '');
+      return to ? `[${s}](${to})` : s;
     }
     case 'svg': return '';
     default: return inner();
@@ -86,7 +88,6 @@ const BLOCK = new Set(['p', 'div', 'ol', 'ul', 'li', 'dl', 'dt', 'dd', 'table', 
 const isBlock = (n) => isTag(n) && (BLOCK.has(n.name) || n.name.startsWith('app-'));
 
 let figNo = 0;
-let demoUrl = '';
 
 function blocks(nodes) {
   const out = [];
@@ -191,7 +192,7 @@ function demo(n) {
   const notes = DomUtils.findAll((e) => hasCls(e, 'demo-note'), [n]);
   const head = `**🧪 ${title ? inline(title).trim() : 'デモ'}**`;
   const body = notes.map((p) => tidy(inline(p))).filter(Boolean);
-  return quote([head, ...body, `▶ [このデモはサイトで動かせます](${demoUrl})`].join('\n\n'));
+  return quote([head, ...body, '（ボタンで動かすデモです。Markdown では説明だけを載せています。）'].join('\n\n'));
 }
 
 function block(n) {
@@ -255,7 +256,7 @@ function block(n) {
       if (hasCls(n, 'demo')) return demo(n);
       return blocks(c);
     default:
-      if (n.name.startsWith('app-')) return `> ▶ [この場所の動く部品は、サイトで見られます](${demoUrl})`;
+      if (n.name.startsWith('app-')) return '> （ここには操作して動かす部品があります。Markdown では載せていません。）';
       return blocks(c);
   }
 }
@@ -293,7 +294,6 @@ for (const s of series) fs.rmSync(path.join(outDir, s.key), { recursive: true, f
 ordered.forEach((ch, idx) => {
   current = ch.slug;
   figNo = 0;
-  demoUrl = `${SITE_URL}/chapter/${ch.slug}`;
   const doc = readDist(`chapter/${ch.slug}`);
   const article = DomUtils.findOne((e) => e.name === 'article' && hasCls(e, 'chapter'), doc.children);
   const body = DomUtils.findOne((e) => e.name === 'div' && hasCls(e, 'body'), kids(article));
@@ -309,7 +309,7 @@ ordered.forEach((ch, idx) => {
     `[目次](../README.md) › [${esc(s.title)}](README.md) › 第 ${i + 1} 回 / 全 ${list.length} 回`,
     `# ${esc(ch.title)}`,
     `> ${esc(ch.summary)}`,
-    `${metaText} · [サイトで読む（デモが動きます）](${demoUrl})`,
+    [metaText, ch.video ? `[▶ 動画で見る](${videoUrl(ch.video)})` : ''].filter(Boolean).join(' · '),
     '---',
     blocks(kids(body)),
     '---',
@@ -327,8 +327,8 @@ for (const s of series) {
     `# ${esc(s.title)}`,
     `> ${esc(s.subtitle)}`,
     esc(s.intro),
-    `全 ${list.length} 章 · [サイトで読む](${SITE_URL}/series/${s.key})`,
-    list.map((c, i) => `${i + 1}. [${esc(c.title)}](${path.basename(fileOf.get(c.slug))})  \n   ${esc(c.summary)}`).join('\n'),
+    [`全 ${list.length} 章`, s.video ? `[▶ 動画で見る](${videoUrl(s.video)})` : ''].filter(Boolean).join(' · '),
+    list.map((c, i) => `${i + 1}. [${esc(c.title)}](${path.basename(fileOf.get(c.slug))})${c.video ? ` · [▶ 動画](${videoUrl(c.video)})` : ''}  \n   ${esc(c.summary)}`).join('\n'),
   ].join('\n\n');
   fs.writeFileSync(path.join(outDir, s.key, 'README.md'), md + '\n');
 }
@@ -338,7 +338,7 @@ const total = chapters.length;
 const top = [
   '# Angular Deep Dive',
   `Angular の内側（angular/angular と angular/angular-cli のソース）を、1 ステップずつ読む日本語の連載です。全 ${series.length} シリーズ・${total} 章。`,
-  `各章の Markdown は、[サイト](${SITE_URL}) の本番ビルドから \`npm run build\` で作っています。コードの引用は行番号つきで、▶ の付いた行が本文で読む行です。デモはボタンで動くので、各章の「サイトで読む」から開いてください。`,
+  '解説はこのリポジトリの Markdown で読めます。コードの引用は行番号つきで、▶ の付いた行が本文で読む行です。動画のある章には、章の頭とシリーズの目次に「▶ 動画で見る」のリンクがあります（YouTube）。ボタンで動かすデモは、Markdown では説明だけを載せています。',
   '連載の途中で見つけた本家の不具合と、手元で作った直しは [FINDINGS.md](FINDINGS.md) に集めています（本家には issue も PR も出していません）。',
   '## シリーズ',
   series.map((s, i) => `${i + 1}. [${esc(s.title)}](${s.key}/README.md)（${bySeries.get(s.key).length} 章）— ${esc(s.subtitle)}`).join('\n'),

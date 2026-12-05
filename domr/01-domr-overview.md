@@ -4,7 +4,7 @@
 
 > テンプレートの命令（ɵɵelementStart・ɵɵproperty・ɵɵclassProp・ɵɵlistener）が DOM を直接触らず、LView に入った Renderer を通して書く分担。core の dom\_node\_manipulation.ts と node\_manipulation.ts、platform-browser の dom\_renderer.ts・shared\_styles\_host.ts・events/、core の styling/ と sanitization/ の場所。ページの上で本物のコンポーネントを描いて、renderer に届いた呼び出しを順に並べるデモ。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/domr-overview)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -171,7 +171,7 @@ renderer に届く呼び出しを見るために、共通部品 `domr-probe.ts` 
 >
 > ボタンは 1 から順に押せます。4 の destroy のあとは 1 からやり直せます。表の「相手」は factory（工場）か、工場が返した renderer の番号（r1, r2, …）です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/domr-overview)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 開発ビルドを headless Chrome で 4 段とも押したときの記録（#1〜#42 の 42 回）を、段ごとに読みます。#の番号は表の左の列です。
 

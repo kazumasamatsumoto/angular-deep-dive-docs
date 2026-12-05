@@ -4,7 +4,7 @@
 
 > importProvidersFrom が返す EnvironmentProviders（ɵproviders）、internalImportProvidersFrom の checkForStandaloneCmp、makeEnvironmentProviders と isEnvironmentProviders、EnvironmentProviders をコンポーネントの providers に入れたときのエラーの行。Route.providers → createEnvironmentInjector。standalone-bootstrap 移行が RouterModule.forRoot を provideRouter に書き換える箇所。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-import-providers-from)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -800,13 +800,13 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > 3 節で読んだ順（Inner の 3 つ → Inner の providers → Outer の 3 つ → Outer の providers → withExtra の providers）になっているかを確認します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-import-providers-from)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > **🧪 DEMO 2 — createEnvironmentInjector(\[importProvidersFrom(...)\], parent) で get する**
 >
 > 親はこの章の環境注入器。作った子は値を読んだ直後に `destroy()` します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-import-providers-from)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > **🧪 DEMO 3 — standalone コンポーネントを渡す**
 >
@@ -814,7 +814,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > 開発モードのビルドでは `NG0800` の `RuntimeError`。production ビルドでは検査が無く、`walkProviderTree` の `ɵcmp` 分岐（[前章](13-ngmodule-standalone-imports.md)）が `InnerModule` の 3 + 1 件を集めます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-import-providers-from)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 聞かれそうな質問
 

@@ -4,7 +4,7 @@
 
 > animations/browser/src/render の transition\_animation\_engine.ts・timeline\_animation\_engine.ts・animation\_engine\_next.ts・animation\_renderer.ts の未読の行：トリガーの値と params だけの変化、リスナー、名前空間の並び、途中での置き換え、親子と animateChild、@.disabled、\* と ! のスタイル、AnimationBuilder の側のエンジン。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/anm-engine)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -1109,7 +1109,7 @@ keyframes の `*`（`AUTO_STYLE`）は「終わりの計算済みの値」、`!`
 >
 > ボタンを押すと、その記録の表が出ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/anm-engine)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（1 回の flush の中、この章で読んだ所）
 

@@ -4,7 +4,7 @@
 
 > angularCompilerOptions の i18n の設定（I18nOptions の 8 つ）が ngtsc の中でどこに届くか。enableI18nLegacyMessageIdFormat・i18nNormalizeLineEndingsInICUs は parseTemplate へ、i18nUseExternalIds はコンポーネントのメタデータを通って MSG\_EXTERNAL\_ の名前へ、i18nPreserveWhitespaceForLegacyExtraction は古い抽出と普通のコンパイルの両方へ。i18nInLocale は ngc が値を入れるが読む行が無いこと。compiler-cli の xi18n（ng-xi18n・MessageBundle と XLIFF・XMB の書き手）と、いまの ng extract-i18n の違い。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/loc-compiler-options)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -876,7 +876,7 @@ compiler-cli には `ngc` のほかに、`ng-xi18n` というコマンドがあ�
 >
 > 「書き出す」を押すと、`loc-compile.ts` の `extractMessages` が 6 節の `MessageBundle`（`updateFromTemplate` → `write`）を本物のまま呼びます。ロケールは `en`、ファイル名は `demo.html` です。これは **ng-xi18n の道**で、`ng extract-i18n` の出力ではありません（ID の数え方もプレースホルダーの書き方も違うことがあります。いまの道は[第 16 回](16-loc-serializers.md)のデモ）。7 節のコメントの印を使うと出る `console.warn` は、この画面に出します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/loc-compiler-options)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 最初の例で XLIFF 1.2 にすると、`@@welcome` の付いたメッセージは `id="welcome"`、付いていない文は 40 桁の sha1 の ID になり、ICU は `<x id="ICU" …/>` と別の `trans-unit` に分かれます（[第 7 回](07-loc-icu-compile.md)と同じ分け方）。XMB と XLIFF 2.0 にすると、同じ文の ID が 10 進の数になります。6 節の 74〜81 行目のとおり、ID は書き手が数えています。
 

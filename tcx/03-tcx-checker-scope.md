@@ -4,7 +4,7 @@
 
 > checker.ts の後半と api/scope.ts：テンプレートで使えるディレクティブとパイプの一覧、要素のタグと DOM のバインディングの候補、getOwningNgModule、getPotentialImportsFor（足すべき import の候補の作り方）、スコープのデータの組み立て。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/tcx-checker-scope)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -1070,7 +1070,7 @@ pipe の一覧は形が似ていますが、1212 行目の「知っている全�
 >
 > これは記録です。npm の `@angular/compiler-cli` 22.2.7 で、`enableTemplateTypeChecker` を真にした `NgCompiler` を作り、2 つのコンポーネントについて API を呼びました。`tsLs` は、型チェックのプログラムと同じ `ts.SourceFile` を使う `ts.LanguageService` です（違う `ts.SourceFile` にすると、3 節の 1391 行目でメタデータが引けず外部の候補が 0 件になったので、言語サービスと同じく共有させました）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/tcx-checker-scope)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から分かることです。
 

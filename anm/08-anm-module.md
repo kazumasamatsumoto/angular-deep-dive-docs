@@ -4,7 +4,7 @@
 
 > platform-browser/animations の module.ts・providers.ts・animations.ts と async の providers.ts、core/src/animation と render3/instructions/animation.ts の未読の行：provideAnimations・provideAnimationsAsync・provideNoopAnimations・withConfig の説明と、設定ごとに本物で起動した記録、新しい animate.enter との関係。
 
-angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/anm-module)
+angular/angular · 読了 約 11 分 · 中核
 
 ---
 
@@ -397,7 +397,7 @@ DEMO の「何も入れない」では、`RendererFactory2` は `DomRendererFact
 >
 > ボタンを押すと、その設定の時刻ごとの表が出ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/anm-module)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（設定から、最初の描画まで）
 

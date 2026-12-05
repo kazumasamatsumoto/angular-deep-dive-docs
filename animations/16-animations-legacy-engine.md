@@ -4,7 +4,7 @@
 
 > trigger() が値の変化を待ち行列に積み、removeNode が leave アニメーションの終わりまで要素を DOM に残し、flush がまとめて遷移を解いて query の要素を集め、WebAnimationsDriver が作った WebAnimationsPlayer が play のときに element.animate() を呼ぶまで。done のコールバックが呼ばれる順番と、プレイヤーを止めるとき（destroy でも done は呼ばれる）。
 
-angular/angular · 読了 約 15 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/animations-legacy-engine)
+angular/angular · 読了 約 15 分 · 発展
 
 ---
 
@@ -1094,7 +1094,7 @@ angular/angular · 読了 約 15 分 · 発展 · [サイトで読む（デモ�
 >
 > 旧エンジンは使いません（このサイトに `@angular/animations` は入っていません）。この章のコンポーネントの `DemoWebAnimationsPlayer` は、6 節の `WebAnimationsPlayer` の `init` / `play` / `finish` / `destroy` と、`'finish'` イベントで onDone を呼ぶ仕組みを写したもので、中でブラウザの本物の `element.animate()` を呼びます。keyframes は第 15 回の timeline が作るのと同じ offset つきの形、options は `web_animations_driver.ts` 71〜72 行目と同じ作り方です。比べるために、`WebAnimationsPlayer` が使っていない `animation.finished`（Promise）の解決もログに出します。OS の設定で動きを減らしていても、このデモは動きます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/animations-legacy-engine)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 headless の Chrome でボタンを押した記録（2026-11-01）では、普通に終わったとき、`animation.finished` の Promise が +610ms に解決し、その後 +611ms に `'finish'` イベントが来て、onDone が登録順に呼ばれました。「途中で destroy()」では、+201ms に `cancel()` → onDone が 2 つとも呼ばれ、`finished` の Promise は reject（cancel のため）、利用者のコールバックはその後の microtask でした。「途中で finish()」でも、6 節の 163 行目のとおり onDone が先に呼ばれ、そこから 1430 行目と同じ `destroy()` が `cancel()` するので、`finished` の Promise は reject になりました。`WebAnimationsPlayer` が `finished` ではなく `'finish'` イベントと自分の `_onFinish` で終わりを決めているので、止めたときにも done のコールバックが必ず 1 回呼ばれるわけです。
 

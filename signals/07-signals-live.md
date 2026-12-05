@@ -4,7 +4,7 @@
 
 > consumer には live（effect やテンプレートのように常に通知を受けたいもの）と non-live（読まれたときだけ計算する computed）がある。producerAddLiveConsumer が producer の consumers リストにリンクを足し、自分の producers にも再帰的に live を広げる行、consumerIsLive の判定、最後の live consumer が外れたとき producerRemoveLiveConsumerLink がリンクを切る行、consumerDestroy。non-live の computed は producer から参照されないので GC される。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/signals-live)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -372,7 +372,7 @@ live のリンクは producer の `consumers` にも入るので、producer → 
 >
 > 学習用に、getter の `[SIGNAL]` からノードを取り出し、`consumers` → `nextConsumer`、`producers` → `nextProducer` の連結リストを数えています（内部 API。アプリでは使わない）。プロパティ名はライブラリに書かれたままで、本番ビルドでも短縮されません。src と derived はテンプレートから読んでいません。effect は章コンポーネントの注入器で作るので、押し忘れても画面を離れるときに破棄されます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/signals-live)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 1. **「derived() を普通に読む」→ 0・1・0**
 

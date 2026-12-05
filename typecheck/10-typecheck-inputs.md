@@ -4,7 +4,7 @@
 
 > TcbDirectiveInputsOp が入力のバインディングを「ディレクティブのプロパティへの代入」として書く行。ngAcceptInputType と input の transform の型、input() の InputSignal が ɵINPUT\_SIGNAL\_BRAND\_WRITE\_TYPE で書き込みの型を表す仕組み、required の入力の欠落、readonly・private の入力（honorAccessModifiersForInputBindings）。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-inputs)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -565,7 +565,7 @@ TcbDirectiveInputsOp が見た `coercedInputFields`・`restrictedInputFields`・
 >
 > ボタンでディレクティブ `Chip` の入力 `size` の性質と設定を切り替えて、TCB を作ります。強調した行が代入の文です。デモ部品は、ngtsc が 6 節で作る集合（coerced・restricted など）をボタンごとに直接渡しています。inputs.ts と bindings.ts は、この章を書いたときのサイトの 22.1.6 と読んでいるソースで同じでした。いまのサイトの 22.2.6 の inputs.ts には後から入った行があり、出力が 1 行増えます（表の下）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-inputs)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 2026-11-02 に Node で同じ関数を呼んで確かめた出力です（位置と印のコメントは省いた）。
 

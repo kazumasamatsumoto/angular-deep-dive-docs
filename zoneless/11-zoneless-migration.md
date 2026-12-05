@@ -4,7 +4,7 @@
 
 > setTimeout で普通のフィールドを書き換えると画面が変わらない。signal・markForCheck・async pipe・イベントは通知を出す。provideZonelessChangeDetection の警告の意味。
 
-angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/zoneless-migration)
+angular/angular · 読了 約 11 分 · 中核
 
 ---
 
@@ -107,7 +107,7 @@ angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモ�
 >
 > 「動かない」を押して 300ms 待っても `plain` も「最後の書き換え」も変わりません。値は変わっています。そのあと「追いつかせる」を押すと、Listener 通知で tick が走り、`bindingUpdated` が差分に気づいて両方が表示されます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/zoneless-migration)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > [!WARNING]
 > **ハマりどころ**

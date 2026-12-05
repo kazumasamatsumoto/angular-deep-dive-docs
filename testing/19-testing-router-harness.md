@@ -4,7 +4,7 @@
 
 > RouterTestingHarness.create が RootCmp を createComponent し、navigateByUrl が Router.navigateByUrl を待ったあと fixture を更新し、出てきたコンポーネントの型を確かめる手順。routeDebugElement と routeNativeElement、BrowserTestingModule が入れる偽の Navigation、RouterTestingModule との違い。最新の main に入った変更も 1 つ読む。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/testing-router-harness)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -285,7 +285,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > 試してほしい順番：第 2 引数を BCmp にして `/b` → `/no`。2 回目も「BCmp のインスタンス」が返り、ガードで止まったことは戻り値からは分かりません。次に何も無い状態（クリア）で第 2 引数を ACmp にして `/no` を押すと、173 行目の「did not activate any component」になります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/testing-router-harness)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. RouterTestingModule との違い
 

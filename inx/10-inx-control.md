@@ -4,7 +4,7 @@
 
 > instructions/control.ts の未引用の部分：\[formField\] の束縛で作る ɵɵcontrolCreate、窓口 ControlDirectiveHostImpl、ネイティブの要素・カスタムのコントロール・ControlValueAccessor の 3 つの道の記録、消えた listenToDom、ホストディレクティブの入力に書くときの名前（別名で公開した name が上書きされる不具合の再現と修正）、カスタムのコントロールの入力の表とホストディレクティブの model の見つけ方。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/inx-control)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -428,7 +428,7 @@ predicate を渡すのは、いまは CVA の道の `name` だけです（forms/
 >
 > XCvaHd2 は hostDirectives: \[{directive: NameHolderAliased, inputs: \['fieldName: name'\]}\] を持つ CVA。「そのほか」の holderName は、描画のあとの NameHolderAliased.fieldName() の値。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/inx-control)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 📄 `記録のスクリプト ch10.mjs（共通部分は第 7 回の lib.mjs）`
 

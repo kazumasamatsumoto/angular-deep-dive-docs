@@ -4,7 +4,7 @@
 
 > tools/webpack/configs/common.ts・utils/helpers.ts：entry と output、resolve、loader の並び、最適化（splitChunks・minimizer）、ソースマップ、キャッシュ、AngularWebpackPlugin とのつなぎ方。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/bwp-webpack-common)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -1037,7 +1037,7 @@ watch のときの `CopyWebpackPlugin` の形です。240〜242 行目で出力�
 >
 > 上書き：`{"vendorChunk":true}` 結果：成功
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bwp-webpack-common)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## テストと直し方
 

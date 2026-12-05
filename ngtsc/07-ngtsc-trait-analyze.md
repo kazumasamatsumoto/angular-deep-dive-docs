@@ -4,7 +4,7 @@
 
 > DecoratorHandler の約束（detect・preanalyze・analyze・symbol・register）と HandlerPrecedence（PRIMARY・SHARED・WEAK。WEAK の handler は今は無い）、TraitCompiler.analyze がファイルのクラスを回して detectTraits で trait を作り、analyzeTrait で Pending から Analyzed に移す行（失敗は analysis が null の Analyzed。Skipped は adopt でしか作られない）、trait.ts の状態の移り方、非同期の preanalyze（外部のテンプレートやスタイルを読む）。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-trait-analyze)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -784,7 +784,7 @@ trait ごとに、423 行目で「analyze する関数」を作っておきま�
 >
 > これは記録です。下の src/classes.ts を、@angular/compiler-cli 22.1.6 の本物の NgtscProgram で `loadNgStructureAsync()`（非同期の analyze）しました。NgCompiler の private の `makeCompilation` を包んで TraitCompiler を手に入れ、6 つの handler の detect・preanalyze・analyze・symbol・register・resolve を「記録してから本物を呼ぶ」関数で包み、resolve の直前と直後に private の `classes` を読みました。設定の 2 つ目は `compileNonExportedClasses: false` です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-trait-analyze)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 📄 `記録に使った入力 src/classes.ts（src/cmp.html は <p>external template</p> の 1 行）`
 

@@ -4,7 +4,7 @@
 
 > instructions/value\_interpolation.ts：ɵɵinterpolate・ɵɵinterpolate1〜8・ɵɵinterpolateV が返す文字列か NO\_CHANGE を、ɵɵdomProperty・ɵɵproperty・ɵɵattribute・ɵɵclassMap がそのまま受け取る 2 段の形と、生の値と文字列を別の箱で比べる理由、{{x}} だけの補間を属性・style・class では畳む compiler の段（collapse\_singleton\_interpolations.ts）と null の扱いの違い、2025-05 に消えた …InterpolateN の命令。
 
-angular/angular · 読了 約 11 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/inx-value-interpolation)
+angular/angular · 読了 約 11 分 · 発展
 
 ---
 
@@ -205,7 +205,7 @@ angular/angular · 読了 約 11 分 · 発展 · [サイトで読む（デモ�
 >
 > 手元の記録のスクリプト rec-ch2.mjs は、補間の場所を変えた 9 つのコンポーネントを dev ビルドし、`ɵɵinterpolate…`・`ɵɵdomProperty`・`ɵɵproperty`・`ɵɵattribute`・`ɵɵclassMap`・`ɵɵstyleProp`・`bindingUpdated` と、DOM や入力に書く下請け（`setDomProperty`・`setElementAttribute`・`writeToDirectiveInput`・`applyStyling`）を包んで headless Chrome で動かしました。値を `"B"`・null・undefined・数の 1・文字の "1" の順に変えています。要素に付く `_ngcontent` の属性とコメントのノードは表示から省きました。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/inx-value-interpolation)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - ディレクティブを 1 つも import していないコンポーネントは「DOM だけ」の形でコンパイルされ、プロパティの束縛は `ɵɵproperty` ではなく `ɵɵdomProperty` になります（reify.ts の `reifyDomProperty`、入力を探す手間を省く版）。子のコンポーネントを import した「子の input に a{{x}}」だけが `ɵɵproperty` です。
 - 「class="base {{x}}"」の初回は `class="A base"` の順に付きます。`ɵɵclassMap` が文字列を名前順の配列に直してから 1 つずつ足すからです（[domr-styling-maps](../domr/12-domr-styling-maps.md)）。

@@ -4,7 +4,7 @@
 
 > createComponent や ViewContainerRef.createComponent に渡す projectableNodes が、セレクタで照合されず番号のまま枠に入る行（component\_ref.ts の projectNodes）。同じ枠の ng-content を 2 回書いたときの 3 通りの結果（最後のワイルドカード・最初のセレクタ・最後に描いた行）、@if で ng-content を切り替えても中身は作り直されず壊れないこと、条件つきで作りたいときに ng-template と ngTemplateOutlet を使う理由を、ページの上の本物で確かめる。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/proj-dynamic)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -138,7 +138,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > ボタンを押すたびに `PrdCard` を 1 つ作ります。DOM ノードは押したときに作り、どの枠に入ったかをカードの文字で見ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/proj-dynamic)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 「枠 0 を \[\] にする」で `既定の見出し`、「枠 1 を省く」で `既定の本文`、「projectableNodes なし」で両方の既定の内容が出ます。どれも枠が `null` です。
 - 「\[h\] の要素を枠 1 に」は、`h` の属性を持つ要素でも 2 つ目の配列に入れたので、`select="[h]"` の枠 0 ではなく枠 1 に出ます。`ngContentSelectors` は `["[h]","*"]` で、配列の番号はこの並びです。
@@ -183,7 +183,7 @@ DOM ノードは 1 つの場所にしか置けないので、2 か所には出�
 >
 > 「描く」で 5 つの部品を出し、それぞれの中の div の文字と、`<b>中身</b>` がまだ document に付いているか（`isConnected`）を読みます。@for の 2 つは同じ `rows` を使います。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/proj-dynamic)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 このサイトの本番ビルドで確かめた結果です。
 
@@ -222,7 +222,7 @@ DOM ノードは 1 つの場所にしか置けないので、2 か所には出�
 >
 > 葉（`prd-leaf`）は、作成・破棄・`ngDoCheck` の数を数えます。「描く」は 2 つの部品を閉じた状態で出します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/proj-dynamic)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 このサイトの本番ビルドで確かめた結果です。
 

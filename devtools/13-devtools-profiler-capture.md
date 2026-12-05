@@ -4,7 +4,7 @@
 
 > core の profiler（ProfilerEvent と setProfiler）にバックエンドが差し込むフック（profiling/profiler の native.ts・polyfill.ts・shared.ts）、変更検知のたびの記録を ProfilerFrame にまとめる capture.ts、startProfiling から profilerResults までの流れ。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-profiler-capture)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -874,7 +874,7 @@ src/defer/rendering.ts:245:  profiler(ProfilerEvent.DeferBlockStateStart);
 >
 > 「記録を再生する」を押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-profiler-capture)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることです。
 

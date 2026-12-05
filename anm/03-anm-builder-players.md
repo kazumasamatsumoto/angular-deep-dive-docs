@@ -4,7 +4,7 @@
 
 > animations/src の animation\_builder.ts・players/animation\_player.ts・players/animation\_group\_player.ts・animation\_event.ts・errors.ts の未読の行：build と create が setProperty の命令になる道、AnimationPlayer の各メソッドの約束と 3 種のプレイヤーで記録した onStart・onDone・onDestroy の順、AnimationGroupPlayer の totalTime、AnimationEvent の各値、3000 番台のエラーの番号。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/anm-builder-players)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -975,7 +975,7 @@ DEMO の「呼ばれる順」は、3 種のプレイヤーに `onStart`・`onDon
 >
 > ボタンは、記録のスクリプトがシナリオごとにページを読み直して取った結果を再生します（開発モードと本番相当の 2 回）。「説明と違う」の行は左に印を付けます。本番の欄は、開発モードと違うときだけ値を出します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/anm-builder-players)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（builder.build(…).create(el).play()）
 

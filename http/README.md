@@ -6,7 +6,7 @@
 
 HttpClient.get() は、その場では何も送りません。HttpRequest を 1 つ作り、それを流す冷たい Observable を返すだけです。購読されると HttpInterceptorHandler が、登録されたインターセプタを reduceRight で入れ子にした関数を呼び、最後に HttpBackend（v22 の既定は FetchBackend）が fetch を呼びます。返ってきたイベントの列から observe と responseType に合わせて本文を取り出し、エラーは HttpErrorResponse になります。provideHttpClient の features、不変な HttpRequest と HttpHeaders、XSRF、JSONP、SSR の転送キャッシュ、テスト用のバックエンドまで、common/http の実際の行で 1 ステップずつ追います。
 
-全 12 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/http)
+全 12 章
 
 1. [HttpClient の概観：get() から fetch() まで、関数 6 つの 1 本道](01-http-overview.md)  
    HttpClient.request が HttpRequest を作って of(req).pipe(concatMap(...)) で包み、HttpHandler（= HttpInterceptorHandler）→ インターセプタの連鎖 → HttpBackend（FetchBackend）→ HttpEvent の列 → observe / responseType に合わせた取り出し、と進む全体図。どの回がどこを扱うかの地図と、登場するクラス・トークンの表。

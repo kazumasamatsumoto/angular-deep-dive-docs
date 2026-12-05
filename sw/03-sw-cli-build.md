@@ -4,7 +4,7 @@
 
 > ng build の serviceWorker の設定で、angular-cli の augmentAppWithServiceWorker が出力のファイルを Generator に渡し、ngsw.json を書き、ngsw-worker.js と safety-worker.js を出力にコピーする行（angular-cli の utils/service-worker.ts）。単独で走らせる ngsw-config のコマンド（cli/main.ts・filesystem.ts）、ng add @angular/pwa と service-worker の schematic が足すもの。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sw-cli-build)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 

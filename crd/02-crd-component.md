@@ -4,7 +4,7 @@
 
 > metadata/directives.ts の Component と Pipe・Input・Output・HostBinding・HostListener の未読の行、view.ts と resource\_loading.ts：changeDetection（OnPush の既定とデコレーターの Eager）、viewProviders、template と templateUrl、encapsulation、preserveWhitespaces、@Input の transform と alias、@HostListener の args と返り値、JIT の resolveComponentResources。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/crd-component)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -428,7 +428,7 @@ angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモ�
 >
 > 押すと、本物の `@angular/core`（22.2.6）で小さなコンポーネントを `createComponent` で作り（文書に付けない div の上）、`detectChanges` して DOM を読み、destroy します。このページは AOT でコンパイルされています。「@HostBinding・@HostListener」は window に `resize` を 2 回、`keydown`（a と Enter）を 1 回ずつ dispatch します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/crd-component)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 6. JIT のリソースの解決：resolveComponentResources
 
@@ -640,7 +640,7 @@ angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモ�
 >
 > 押すと、手元の記録スクリプトを Node（domino の上の JIT、`@angular/core` 22.2.6）で走らせた結果を並べます。TestBed は開発モードで使うものなので、本番の列は空けています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/crd-component)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 7. @Pipe：名前と pure
 

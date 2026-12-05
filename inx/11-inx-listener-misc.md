@@ -4,7 +4,7 @@
 
 > instructions/listener.ts・two\_way.ts・arrow\_function.ts・attach\_source\_locations.ts・di.ts・write\_to\_directive\_input.ts・queries.ts・component\_instance.ts・boundary.ts・i18n.ts の未引用の部分：ɵɵlistener と ɵɵdomListener の違い、\[(x)\] の命令、テンプレートの中のアロー関数、開発モードで要素にソースの位置を付ける命令、そのほかの小さな命令。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/inx-listener-misc)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -438,7 +438,7 @@ angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモ�
 >
 > LFn は fn = input&lt;(a: number) =&gt; number&gt;() を持ち、{{ fn()(2) }} を表示する。「そのほか」の fnSame は、LFn が受け取った関数が前の段階と同じオブジェクトか。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/inx-listener-misc)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 📄 `記録のスクリプト ch11.mjs（共通部分は第 7 回の lib.mjs）`
 

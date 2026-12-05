@@ -4,7 +4,7 @@
 
 > ViewRef は \_lView を 1 本持つだけ。detectChanges は detectChangesInternal、markForCheck は markViewDirty を呼ぶ。公開 API が内部配列にどう対応するか。
 
-angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ivy-refs)
+angular/angular · 読了 約 11 分 · 中核
 
 ---
 

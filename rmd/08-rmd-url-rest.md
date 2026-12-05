@@ -4,7 +4,7 @@
 
 > create\_url\_tree.ts・url\_tree.ts・recognize.ts・router.ts・navigation\_transition.ts・url\_handling\_strategy.ts・page\_title\_strategy.ts・router\_scroller.ts・router\_config.ts・router\_resource.ts・utils の未読の行：コマンドの説明と例、UrlCreationOptions、isActive の既定値、UrlHandlingStrategy と TitleStrategy の説明、内部のコメント。例を本物で全部当てる。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/rmd-url-rest)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -822,7 +822,7 @@ preactivation.ts の `getCanActivateChild`（58〜64 行目）は、`canActivate
 >
 > ボタンを押すと、子の環境インジェクター（`INJECTOR_SCOPE = 'root'` を置き、Router などをこのサイトと共有しない）に Router を 4 回作り、それぞれの doc の例を当てて読み、`destroy` します。`LocationStrategy` は記録するだけの偽物、`Title` は `setTitle` の値を覚えるだけの偽物なので、このページの URL・履歴・タイトルは変わりません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/rmd-url-rest)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 同じデモのファイルを Node（domino の上の JIT）で開発モードと本番の両方で走らせると、20 行すべてが同じ文字列でした。
 

@@ -4,7 +4,7 @@
 
 > instructions/text\_interpolation.ts と interpolation.ts：ɵɵtextInterpolate・ɵɵtextInterpolate1〜8・ɵɵtextInterpolateV が bindingUpdated を何個ずつ調べるか、interpolation1〜8 と interpolationV が前と後ろの文字を足して NO\_CHANGE を返す条件、束縛のインデックスの進め方、引数の数で命令が分かれる理由。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/inx-interpolation)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -434,7 +434,7 @@ angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモ�
 >
 > 手元の記録のスクリプト rec-ch1.mjs は、式の個数を変えた小さなコンポーネント（1・2・3・5・8・9 個と「2 つのテキスト」）を `ng build --configuration development` で組み、出力の main.js の `ɵɵtextInterpolate…`・`interpolation…`・`bindingUpdated…`・`textBindingInternal` を「引数と戻り値を書き留めてから本物を呼ぶ関数」に差し替えて、headless Chrome で動かしました。コンポーネントは値を変えずに検査する場面のために `ChangeDetectionStrategy.Eager` にしています。開発モードでは `appRef.tick()` の後に checkNoChanges の 2 回目の検査が走るので、それも分けて載せました。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/inx-interpolation)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 「値を変えずにもう一度検査」では、どの個数でも `bindingUpdated` は式の数だけ呼ばれ、全部 false、`interpolation…` は `NO_CHANGE`、テキストノードへの書き込みは 0 回です。
 - 5 個で `v[0]` だけ変えると、`bindingUpdated4` の中の 4 回と、外の 1 回の合わせて 5 回が呼ばれ、true は 1 回です。8 個は 8 回、9 個（V）は入れ子なしで 9 回です。

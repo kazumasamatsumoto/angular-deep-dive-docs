@@ -4,7 +4,7 @@
 
 > builders/dev-server/tests の harness（setup.ts・jasmine-helpers.ts・execute-fetch.ts と BuilderHarness）が本物のビルドと Vite を port 0 で起動して止める仕組み、20 の spec が各章の約束をどこで固めているかの地図、bazel での走らせ方と結果（77 specs）、作業木で行を壊して見つけた spec の無い行、dev-server の issue と PR の表、このシリーズで見つけたもの。
 
-angular/angular-cli · 読了 約 10 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/vds-tests-issues)
+angular/angular-cli · 読了 約 10 分 · 基礎
 
 ---
 
@@ -140,7 +140,7 @@ Ran 1 of 611 specs / Ran 2 of 612 specs / Ran 1 of 611 specs / Ran 1 of 611 spec
 >
 > 行は 44129f66a3 で `grep -n` したもの、「it」は jasmine が数える spec の数です（`build-conditions_spec.ts` は 5 つの testCase で 1 つの it を 5 回作る）。パスは `tests/` から。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/vds-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 地図から分かる穴は、[第 3 回](03-vds-host-headers.md)の Chrome DevTools の JSON・SSL・`allowedHosts` の SSR の側と、[第 4 回](04-vds-hmr-ssr.md)の `hmr.ts`・`ssr-middleware.ts`・`ssr-transform-plugin.ts` を通る spec が無いことです。SSR と SSL の組み合わせは、bazel の dev-server の spec ではなく、`tests/e2e/tests/vite/ssr-with-ssl.ts` などの e2e のテストが見ています。また `prebundle_spec.ts`（14 行目のコメント: キャッシュを有効にするとテストの中の Vite が止まらない）と `serve-live-reload-proxies_spec.ts` は丸ごと止められています（[第 1 回](01-vds-config.md)）。
 
@@ -483,7 +483,7 @@ Ran 1 of 78 specs
 >
 > 2026-11-17 に gh で読んだもの（読むだけ）。日付は開いた日です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/vds-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 閉じた PR #34595 と #34399 は、どちらも外の人の PR です。#34595 は「schema を配列だけにする」という直し方が既存の `allowedHosts: true` を壊すので閉じられ、別の場所（CLI の `json-schema.ts`）で直りました。#34399 は、コミットメッセージの末尾が `PR Close #34399` の fe60e27105 として入り、GitHub の上は閉じた PR のままです。開いている issue のうち #27576・#31016・#30321 は、どれも 1 年以上開いたままです。
 

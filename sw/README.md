@@ -6,7 +6,7 @@
 
 ng add @angular/pwa をして ng build すると、出力に ngsw-worker.js と ngsw.json が入り、アプリはオフラインでも開けるようになります。ngsw.json は ngsw-config.json から Generator が作る「この版のファイルとハッシュの一覧」で、ngsw-worker.js の中の Driver はそれを読んでファイルを先に取り込み、ページからの fetch を横取りしてキャッシュから返します。新しい版が出ると、開いているタブは古い版のまま動き続け、SwUpdate で知らせを受けて切り替えます。このシリーズは、ngsw.json ができるまでから始めて、ワーカーの登録、Driver の起動と fetch の横取り、版とタブの割り当て、アセットグループとデータグループ、キャッシュの中の小さな DB、更新の確認、SwUpdate とメッセージ、アイドルの掃除、壊れたときの状態、プッシュ通知、デバッグのページ、テストの仕組みを 1 つずつ読みます。ページの上のデモは、このサイトに入っている本物の @angular/service-worker の Generator と ngsw-worker.js を、偽物のブラウザ（メモリの上のキャッシュとサーバー、仮想の時計）の中で動かします。各章の最後に、その仕組みの spec と手元での走らせ方を置きます。最終回は、開いている issue を読みます。
 
-全 20 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/sw)
+全 20 章
 
 1. [Service Worker の全体像：ngsw.json・ngsw-worker.js・SwUpdate](01-sw-overview.md)  
    packages/service-worker の分担（config/ は ngsw.json を作る Generator、cli/ は ngsw-config のコマンド、worker/ はブラウザの中で動く Driver、src/ はアプリの側の provideServiceWorker・SwUpdate・SwPush、testing/ と worker/testing/ はテストの偽物）。ビルドで ngsw.json ができ、ページがワーカーを登録し、ワーカーがファイルを取り込んで fetch を横取りし、新しい版を知らせるまでの流れ。

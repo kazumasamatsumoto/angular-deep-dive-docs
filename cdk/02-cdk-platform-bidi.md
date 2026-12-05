@@ -4,7 +4,7 @@
 
 > Platform が userAgent と機能の有無からブラウザを判定する行、サーバーで描画するときに isBrowser が false になる理由、passive なイベントや scroll の挙動を調べる features の関数。Directionality が dir 属性と DIR\_DOCUMENT から ltr / rtl を決め、Dir ディレクティブが子に向きを伝える仕組み。coercion の関数が入力を数値や真偽に直す行。
 
-angular/components · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-platform-bidi)
+angular/components · 読了 約 12 分 · 中核
 
 ---
 
@@ -281,7 +281,7 @@ passive（`{passive: true}`）は「このリスナーは `preventDefault` を�
 >
 > ブラウザで表示されると読みます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-platform-bidi)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 4. Directionality：document の dir を 1 回だけ読む
 
@@ -463,7 +463,7 @@ passive（`{passive: true}`）は「このリスナーは `preventDefault` を�
 >
 > `'auto'` を押すと、ブラウザの言語が日本語や英語なら `ltr` になります（directionality.ts 22〜23 行目）。そのとき DOM の `dir` 属性は 30 行目の host バインディングで `auto` のままです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-platform-bidi)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 6. coercion：入力を真偽や数値に直す
 
@@ -551,7 +551,7 @@ CDK 自身はもう移っています。`src/cdk` の spec 以外を grep する
 >
 > 本物の `coerceBooleanProperty`・`booleanAttribute`・`coerceNumberProperty`・`numberAttribute` を呼んだ結果です。違いが出るのは数のほうの予備の値です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-platform-bidi)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

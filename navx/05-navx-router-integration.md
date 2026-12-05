@@ -4,7 +4,7 @@
 
 > navigation\_state\_manager.ts で、Router の章が通り過ぎた行。reload を intercept しない修正（dbd50be7f71）、ネイティブの URL で比べる修正（fe721868a6e）、push と replace の時機の調整（37598cf6fe8）、新しい本家のダウンロードを intercept しない修正（e09bbed21a7）や traverse 中のリダイレクトの修正（3320da96da2）。開いている #71596（巻き戻しで再読み込みになる）を行から読む。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/navx-router-integration)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -502,7 +502,7 @@ PR #71597（同じ人、開いている）は 400 行目の `if` の中で、ret
 >
 > 操作のボタンを押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/navx-router-integration)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 📄 `record-router.mjs`
 

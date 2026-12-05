@@ -4,7 +4,7 @@
 
 > provideRouter(routes, ...features) が返す EnvironmentProviders の全要素。routerFeature がどう provider 配列を包むか、withRouterConfig / withPreloading / withHashLocation / withComponentInputBinding がそれぞれ何を上書きするか。ROUTER\_CONFIGURATION の既定値。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/router-provide-router)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -741,7 +741,7 @@ export const appConfig: ApplicationConfig = {
 >
 > 上の表は `provideRouter(routes, ...features)` が返す配列の中身（119 行目の順）、下の表は provide されていないが inject できるもの（3 節）。feature が既定を上書きするトークンは下の表で印を付けます。静的な表データで、Router は動かしていません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/router-provide-router)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ![provideRouter が置くのは ROUTES / ActivatedRoute / APP_BOOTSTRAP_LISTENER と features の配列だけ。Router 本体や既定の実装は @Service()（providedIn: 'root'）としてクラス側に宣言され、最初の inject で同じルートインジェクタに作られる。](../assets/router-provide-router-1.svg)
 

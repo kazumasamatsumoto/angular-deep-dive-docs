@@ -4,7 +4,7 @@
 
 > codefixes/ の 5 つの修正（存在しないメンバーを足す・\[(x)\] の書き間違い・import の足し忘れ・使っていない standalone の import・必須の入力の欠落）が、エラー番号から CodeActionMeta を選び、修正の編集を作る仕組み。getCodeFixesAtPosition と getCombinedCodeFix、サーバーの handlers/code\_actions.ts。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ls-code-fixes)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -1101,7 +1101,7 @@ NG8113 の診断は 2 通りの場所に付きます。配列の中の 1 つが�
 >
 > このサイトの @angular/compiler 22.2.6 の `parseTemplate`（共通部品の `parseLsTemplate`）と `CssSelector`・`SelectorMatcher` を使い、テンプレートの最初の要素について 3 つを出します（ボタンを押したときだけ）。import の候補は utils/index.ts の `getDirectiveMatchesForElementTag` の**簡略版**、残りの 2 つは 4 節の 120〜133 行目と 7 節の 66〜70・197〜220 行目の**書き写し**です。本物との違い：本物はディレクティブの一覧を `getPotentialTemplateDirectives` から、必須の入力をディレクティブのメタデータから取り、診断（NG8001・NG8101・NG8008）が出た位置でだけ動きます。ここではどちらも手で入れます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ls-code-fixes)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 「import 忘れの候補」では、`TooltipDirective` は属性 `[tooltip]` だけで当たるので外れ、`ButtonComponent` と `AddButtonDirective` の 2 つが候補になります。`appAddButton` の属性を消すと `ButtonComponent` だけになります。#68522 のコメントで報告者が「quick fix がうまくいくのは、タグに当たるのがコンポーネントだけだから」と書いているのはこの形です（[第 20 回](20-ls-issues.md)）。
 - 「(\[ngModel\]) の書き間違い」では、出力の名前が `[ngModel]` なので、`([ngModel])="name"` の `([ngModel])` の部分が `[(ngModel)]` に置き換わります。

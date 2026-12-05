@@ -4,7 +4,7 @@
 
 > ngtsc の PartialEvaluator が、初期値の無い enum のメンバーの値を「並びの番号」にしていた件。evaluator\_spec に失敗する it を足し、4 つのファイルシステム（runInEachFileSystem）で落ちるのを確かめ、前のメンバーの値に 1 を足す形に直す。周りのテストと、コミットの本文の書き方。
 
-angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/fix-enum)
+angular/angular · 読了 約 11 分 · 中核
 
 ---
 
@@ -213,7 +213,7 @@ commit-msg のフックが使う決まりは、7 行目で 1 行の長さの上�
 >
 > これは手元の複製で走らせた記録の再生です。「2. 直す前に走らせる」で同じ失敗が 4 回（4 つのファイルシステム）出ていること、「3. 直す」の差分で forEach から `index` が消えたことを見てください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/fix-enum)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 聞かれそうな質問
 

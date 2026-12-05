@@ -4,7 +4,7 @@
 
 > コンパイラが \[formField\] に ɵɵcontrolCreate と ɵɵcontrol を足し、core が素通しと value / checked の model を調べてから、form\_field.ts の FormField が CVA → カスタムコントロール → ネイティブの要素の順に経路を決めるまで（複数の CVA から選ぶ規則を標準の forms の selectValueAccessor に揃えた de56d74da39）、bindings.ts が前回の値と比べて状態を書く行、\[type\] を束縛した input で min / max の判定を最初の更新まで遅らせた 394ad0c2a26、FormRoot とファイル名の変更（f4a5b42ebe6）。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sfd-form-field)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -490,7 +490,7 @@ $ git show --stat f4a5b42ebe6   # refactor(forms): rename directive files for co
 >
 > 本物の `@angular/forms/signals`（22.2.6）です。`form(signal('angular'), p => { required(p, { when }); disabled(p, { when }) })` の 1 つのフィールドを、選んだ相手に `[formField]` でつなぎます。FVC は `value = model('')` だけの部品、CVA は `NG_VALUE_ACCESSOR` を provide する部品、「両方」は `value` の model も `NG_VALUE_ACCESSOR` も持つ部品です。部品の中の input に打つと、部品がモデルへ渡す道（`valueChange` か `onChange`）がログに出ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sfd-form-field)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 手元の Chrome（headless）で、相手ごとに「ng と打つ → モデルに set → required と disabled を切り替える → 外から調べる」を押した結果です。
 

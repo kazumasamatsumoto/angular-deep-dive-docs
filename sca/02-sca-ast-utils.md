@@ -4,7 +4,7 @@
 
 > utility/ast-utils.ts・ng-ast-utils.ts・find-module.ts：findNodes と getSourceNodes、insertImport、addSymbolToNgModuleMetadata（declarations・imports・providers）、bootstrap の呼び出しを探す、モジュールを探す順。
 
-angular/angular-cli · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sca-ast-utils)
+angular/angular-cli · 読了 約 14 分 · 発展
 
 ---
 
@@ -986,7 +986,7 @@ TypeError の 2 行は、59 行目が `findNodes(…, CloseBraceToken)[0].getSta
 >
 > ボタンは、手元の記録のスクリプトが `@schematics/angular` の `utility/ast-utils` などを直に呼んだ記録を再生します。上の枠が入力と呼んだコード、下の枠が返った `Change`（`InsertChange @位置 "足す文字列"`）と、それを当てたファイルの差分（前後 2 行つき）です。左に印のある枠は例外です。各記録の 2 行目は、どの版の結果かです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sca-ast-utils)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ### ここまでの呼び出し（ng generate module --module app で imports に足す）
 

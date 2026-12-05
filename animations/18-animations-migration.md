@@ -4,7 +4,7 @@
 
 > 旧 DSL の書き方ごとに、CSS と animate.enter / leave でどう書き直せるか（:enter / :leave、state、params、query と stagger、group）と、書き直せないもの。移行の自動化（schematic）が今あるかをソースで確かめる。v23 での削除を延ばしてほしいという issue が挙げる「足りないもの」を、ここまでの章の行に当てはめて読む。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/animations-migration)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -211,7 +211,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > 最初は何も表示していません。ボタンを押したときだけ、毎フレーム DOM を読んで記録します（3 秒で止める）。OS の設定で動きを減らしていても、このデモは動きます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/animations-migration)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「カードを消す」を押すと、`.am-out` が付いている間は要素が残り、400ms ほどあとに「DOM から外れた」が記録されます。旧 DSL では `:leave` の遷移が終わるまで旧エンジンが要素を残していました（[第 16 回](16-animations-legacy-engine.md)）。新しいほうでは、core が `.am-out` のいちばん長いアニメーションの終わりを待ってから消します（[第 9 回](09-animations-leave-removal.md)）。
 
@@ -389,7 +389,7 @@ trigger('list', [
 >
 > 各 `<li>` に `animate.enter` と `animate.leave` を書き、遅れは `[style.--i]="$index"` と `[style.--n]="items.length"` から CSS で計算しています。記録は上のデモと同じログに出ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/animations-migration)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 「リストを出す」では、`.am-item-in` が付いている `<li>` が 5 → 4 → … → 0 と、およそ 120ms おきに減っていきます（2026-11-01 に Chrome で、436・553・670・786・901ms でした）。core は各 `<li>` のいちばん長いアニメーション（遅れを含む）の終わりで、その要素の enter のクラスを外します（[第 5 回](05-animations-enter-classes.md)）。
 - 「リストを消す」では、`<ul>` には `animate.leave` が無いのに、5 つの `<li>` の leave が全部終わるまで「DOM に残っている要素: 5」のままで、最後にまとめて外れます（同じ日に Chrome で約 800ms。300ms + 4 × 120ms の遅れと合う）。`@if` のビューを外すとき、core は同じコンポーネントのテンプレートの中の `@for` のビューの leave も集めて待つからです（[第 11 回](11-animations-leave-nested.md)の `collectNestedViewAnimations`）。

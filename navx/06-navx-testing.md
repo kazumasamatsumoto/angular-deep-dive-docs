@@ -4,7 +4,7 @@
 
 > TestBed の既定の PlatformLocation が FakeNavigation の上に立つ FakeNavigationPlatformLocation になっている行、provideFakePlatformNavigation、Location と Navigation をつなぐ NavigationAdapterForLocation の残り。router の with\_platform\_navigation.spec.ts と common の navigation\_spec.ts が、FakeNavigation をどう使って振る舞いを試しているか。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/navx-testing)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -409,7 +409,7 @@ computed\_state\_restoration.spec.ts は、同じ it を 2 つの API で走ら�
 >
 > 「次の操作」を押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/navx-testing)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 📄 `record-location.mjs`
 

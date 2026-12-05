@@ -4,7 +4,7 @@
 
 > di/interface/provider.ts・interface/defs.ts・provider\_collection.ts の未読の行：各 Provider の型の説明と provider\_spec.ts の例、deps の書き方、multi、importProvidersFrom、makeEnvironmentProviders、provideEnvironmentInitializer、ɵprov の形と、開発モードだけで確かめている誤り。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/crd-provider)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -536,7 +536,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > 押すと、同じ providers で `Injector.create` と `createEnvironmentInjector`（親はこのページの EnvironmentInjector）を作って get し、すぐ destroy します。EnvironmentProviders の表は `createComponent` も使います（作れたら destroy）。「開発モード（記録）」は同じ関数を Node（domino の上の JIT、開発モード）で走らせた手元の記録の `createEnvironmentInjector` の列です。判定の「本番と開発で違う」は、エラーの番号までをそろえても結果が違う行です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/crd-provider)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. defs.ts：ɵprov と ɵinj の形
 

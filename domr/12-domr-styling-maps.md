@@ -4,7 +4,7 @@
 
 > \[class\] に文字列・配列・オブジェクト・Set、\[style\] に文字列・オブジェクトを渡したときの扱い（toStylingKeyValueArray、classStringParser・styleStringParser と styling\_parser.ts の parseClassName・parseStyle）、名前の順に並んだ KeyValueArray を前の値と 1 回なめて比べる updateStylingMap と、その順番のせいで起きる issue #37224（padding と padding-left）、静的なクラスと混ざるとき（TStylingStatic と residual）。class\_differ.ts は今は差分を取らず、セレクタの照合の classIndexOf だけであること。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/domr-styling-maps)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -695,7 +695,7 @@ angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモ�
 >
 > この章で定義した本物のコンポーネント `DomrSmTarget` の `<p class="s1 s2" style="color: gray" [class]="cls()" [style]="sty()">` を描き、`mountWithLog`（`domr-probe.ts`）でこのサイトの本物の `DomRendererFactory2` に届いた呼び出しを記録します。「渡す」を押すたびに、textarea から新しい値（新しい配列・オブジェクト・Set）を作って signal に入れ、`detectChanges()` を 1 回走らせます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/domr-styling-maps)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 デモで確かめられることです（2026-11-04 に headless Chrome で、開発ビルドと本番ビルドの両方で記録しました。違いは壊れた文字列のときだけ）。
 

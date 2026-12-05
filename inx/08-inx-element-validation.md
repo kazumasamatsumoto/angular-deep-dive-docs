@@ -4,7 +4,7 @@
 
 > instructions/element\_validation.ts・dom\_property.ts・attribute.ts・aria\_property.ts の未引用の部分：実行時の NG0304・NG0303 が JIT のコンポーネントでだけ動く理由、メッセージの組み立て（standalone か NgModule か、制御フローの案内、ハイフンの案内）、NG0303 が 1 回しか出ない理由、ng-container と CUSTOM\_ELEMENTS\_SCHEMA で JIT と AOT の答えが違うこと、strict モード、ɵɵsyntheticHostProperty と DOM のプロパティの命令の文書。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/inx-element-validation)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -457,7 +457,7 @@ angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモ�
 >
 > 記録のスクリプト ch8.mjs が、場面ごとのコンポーネントを headless Chrome で起動し、検査の関数の入口と引数、コンソールに出たエラーを記録しました。JIT の場面は、AOT のアプリの中でデコレーターを関数として呼んだコンポーネントです。仕組みは[第 7 回](07-inx-element-container-template.md)の lib.mjs と main.ts です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/inx-element-validation)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 📄 `記録のスクリプト ch8.mjs`
 

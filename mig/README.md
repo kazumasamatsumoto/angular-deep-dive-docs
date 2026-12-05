@@ -6,7 +6,7 @@
 
 ng update @angular/core を走らせると、コードが新しい書き方に自動で直ります。ng generate @angular/core:signal-input-migration は @Input を input() に、control-flow は \*ngIf を @if に書き換えます。この書き換えをしているのが @angular/core の schematics/ にある 30 近いマイグレーションです。中では TypeScript のプログラムと Angular のコンパイラ（NgCompiler とテンプレートのパーサー）を作り、コードとテンプレートを読んで、文字列の置き換え（Replacement）を集め、最後にまとめてファイルに書きます。このシリーズは、ng update がマイグレーションを見つける仕組みから始めて、新しい形の土台 Tsurge（分析・合流・移行の 3 段階）、置き換えと import の足し方、テンプレートの見つけ方を読み、signal の input・クエリ・output、制御フロー、inject()、テンプレートの書き換え、使っていない import の削除、v22 の ng update で走るマイグレーションを 1 つずつ読みます。ページの上のデモは、このサイトに入っている本物の @angular/compiler でテンプレートを解析して動きます。各章の最後に、そのマイグレーションの spec と手元での走らせ方を置きます。最終回は、開いている issue を読みます。
 
-全 20 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/mig)
+全 20 章
 
 1. [マイグレーションの全体像：ng update と ng generate](01-mig-overview.md)  
    packages/core/schematics の中身（migrations/ は ng update で走るもの、ng-generate/ は自分で選んで走らせるもの、utils/ は共通部品）。migrations.json と collection.json の違い、新しい形（Tsurge）と古い形（Tree と ChangeTracker）の 2 つの書き方の一覧、spec の置き場と走らせ方。

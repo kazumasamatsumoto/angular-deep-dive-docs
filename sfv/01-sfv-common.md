@@ -4,7 +4,7 @@
 
 > validation/util.ts の BaseValidatorConfig（message と error のどちらか一方、when）、getOption・isEmpty・normalizeErrors、email.ts と pattern.ts が validate に下りるまでの行。空文字・null・false・NaN を検証しない理由と、required だけが空を見る分担（467b37b4b42）、when が email では検証の関数、pattern では metadata の側で評価される違い（df54e6a7b2e）、g フラグの RegExp を pattern に渡すと lastIndex で結果が交互に変わること。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sfv-common)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -425,7 +425,7 @@ $ git show df54e6a7b2e -- packages/forms/signals/src/api/rules/validation/email.
 >
 > 本物の `@angular/forms/signals`（22.2.6）です。`form(signal({ mail: '', code: '', agree: false }), p => ...)` に、mail には `required({ message })` と `email({ message, when })`、code には `pattern(/^[A-Z]{3}-\d{2}$/, { when })` と `required({ when })`、agree には `required` を付けています。`when` は上のチェックボックスの signal を読みます。下の表は g フラグの記録を、この場で `form()` を作って取り直します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sfv-common)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 押した結果のうち、コードの行で説明できるものです。
 

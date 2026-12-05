@@ -6,7 +6,7 @@
 
 v19 以降、@Component は何も書かなければ standalone です。NgModule の declarations に並べる代わりに、コンポーネント自身の imports にテンプレートで使う部品を書きます。この imports は、コンパイル時に「本当に使った依存」へ絞られて ɵcmp の dependencies になり、実行時には TView の directiveRegistry / pipeRegistry と、imports 由来の providers を持つ環境インジェクタになります。forwardRef・@defer・hostDirectives・TestBed の差し替え・ローカルコンパイルといった周辺の仕組みも、この dependencies を軸に読むと 1 本につながります。各章で ngtsc（compiler-cli）、compiler、core の実際の行を追います。
 
-全 14 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/standalone)
+全 14 章
 
 1. [standalone コンポーネントの概観：imports が ɵcmp の dependencies になり、依存解決と注入器を自分で持つ](01-standalone.md)  
    @Component({ standalone }) が既定で true になる行、ComponentDef の standalone / dependencies / getStandaloneInjector / schemas の 4 フィールド、コンパイル時（imports → dependencies）と実行時（directiveRegistry と StandaloneService）の 2 つの仕事。ng generate component の既定値と bootstrapApplication の入口。シリーズ全体の地図。

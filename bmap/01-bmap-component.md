@@ -4,7 +4,7 @@
 
 > \[class.x\]・@if・ng-content を使う小さなコンポーネントを ng build（development と production）にかけ、出力の JS の ɵcmp（template 関数の命令・consts・decls と vars・inputs のフラグ・styles の \[\_ngcontent-%COMP%\]）と、ブラウザで動いたあとの DOM（\_nghost-ng-c… と \_ngcontent-ng-c… の属性、付いた class、@if の目印のコメント）を並べる。production で消えるものと残るもの、styles が \_cN の変数になる条件（定数プール）、%COMP% が APP\_ID と定義の形のハッシュ（c663675611）に置き換わることを本物の値で確かめる。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/bmap-component)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -99,7 +99,7 @@ node <work>/bmap-demo/a/tools/cdp.mjs http://127.0.0.1:8731/ <work>/bmap-demo/a/
 >
 > 印の付いた行： 行
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bmap-component)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 3. テンプレートの行は、どの命令になったか
 
@@ -423,7 +423,7 @@ app-card|[card-title],*|0||1,card,1,body|3|4|0|true|false||{"open":["open",1,nul
 >
 > この章の中に、題材と同じ形の `BmapcDemoCard`（`[class.is-open]`・`<ng-content select="[card-title]">`・`@if`・`:host` を含む styles）を置きました。このサイト自身の本番ビルドの中なので、`APP_ID` とコンポーネントの id はこのサイトの値です。ボタンを押したときだけ DOM と `ɵcmp` を読みます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bmap-component)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 2026-11-18 の本番ビルドで読むと、`APP_ID` は `ng`、`BmapcDemoCard.ɵcmp.id` は `c679275583` で、計算し直した値と一致しました。題材の `Card` と形は同じでも、セレクタが `app-bmapc-card` なので別の id です。ホストの `<app-bmapc-card>` には自分の `_nghost-ng-c679275583` と、この章のコンポーネントの `_ngcontent-ng-c…`（数字は章のテンプレートの形で決まる）の 2 つが付いていました。ホスト要素を作ったのは章のテンプレート（章のレンダラ）だからです。投影した `<span card-title>` も同じ理由で章の `_ngcontent-ng-c…` だけが付き、BmapcDemoCard の属性は付きません。7 節の題材では `App` が None だったので、どちらにも何も付きませんでした。閉じると `is-open` と `<p>` が消え、`<!---->` が残るのも題材と同じでした。
 

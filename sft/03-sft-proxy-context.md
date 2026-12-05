@@ -4,7 +4,7 @@
 
 > field/proxy.ts の FIELD\_PROXY\_HANDLER が、プロパティの読み出し・length・Symbol.iterator・ownKeys・getOwnPropertyDescriptor を子のフィールドと値のキーに変える行と、has の罠が無いので in が target の関数を見ること（#70252）、FieldNodeContext の key・index・pathKeys・valueOf・stateOf・fieldTreeOf と resolve の cache（鍵が path だけ）、di.ts・util.ts・resolution.ts、2a141847a5e の isFieldTree。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sft-proxy-context)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -493,7 +493,7 @@ $ git show 67e50693274 -- packages/forms/signals/src/field/structure.ts
 >
 > サイトの依存の `@angular/forms/signals`（22.2.6）で、ページの上に `form(signal({name: 'Ann', items: [{t: 'a'}, {t: 'b'}], age: null}), schema)` を作っています。「式を試す」は、下の式を 1 つずつ try/catch の中で評価して表にします（投げたものは画面に出すだけで、コンソールには出しません）。スキーマは各フィールドに `validate` を付けて、受け取った context を Map に取っておくだけのものです。「context を読む」で、取っておいた context の各メンバーを今の時点で読みます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sft-proxy-context)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 見どころは次のとおりです。
 
@@ -507,7 +507,7 @@ $ git show 67e50693274 -- packages/forms/signals/src/field/structure.ts
 >
 > 6 節の記録と同じスキーマを、押すたびに新しく作ります。`s = schema(p => { [A] validate(p.next, …valueOf(p.data)) ; [B] validate(p, …valueOf(p.data)) ; applyWhenValue(p.next, 非 null, s) })`、値は `{data: 'D0', next: {data: 'D1', next: null}}` で、`f.next().errors()` を読んで `next` のフィールドの 2 つのルールを走らせます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sft-proxy-context)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 9. 呼び出しの連なり：validate の中の valueOf(p.name)
 

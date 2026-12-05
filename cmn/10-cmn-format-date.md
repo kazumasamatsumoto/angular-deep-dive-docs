@@ -4,7 +4,7 @@
 
 > toDate が数・ISO 8601 の文字列・Date を Date に直す行（isoStringToDate）、getNamedFormat が 'short' や 'medium' をロケールの書式に展開してキャッシュする行、DATE\_FORMATS\_SPLIT の正規表現で書式を部品に切って 1 つずつ書く formatDate のループ。2026 年 5〜7 月の修正（書式の長さの上限 eeb03f4ea31、formatDateTime のプロトタイプ汚染 1ec125276d8、キャッシュの prototype の参照 359fb503b8f）。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-format-date)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -487,7 +487,7 @@ angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモ�
 >
 > 「書く」を押すと、このサイトの本物の `formatDate`（@angular/common 22.2.6）で全体を書きます。「名前の展開」は `getNamedFormat` の switch を移植したもの（中の `getLocaleDateFormat` などは本物）、「exec の列」「部品」は 38〜39 行目の正規表現と 100〜113 行目のループを移植したものです。部品の「出力」は、記号なら*その部品 1 つだけ*を本物の `formatDate` に渡した結果、文字なら 130〜132 行目を移植した結果です。ja だけは extra（`B`・`b` の時間帯）も `registerLocaleData` します。en-US の extra は入れていないので、`B` は `NG02303` になります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-format-date)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 👤 `formatDate(value, format, locale, timezone)` — i18n/format\_date.ts 87 — *DatePipe からも直接でも*
   - `toDate(value)` — 924 — *Date・数・yyyy-MM-dd・数字の文字列・ISO 8601・new Date*

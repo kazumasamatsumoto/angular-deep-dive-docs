@@ -4,7 +4,7 @@
 
 > document\_symbols.ts が、テンプレートの要素・@ のブロック・@let・参照をアウトライン（文書のシンボル）として返す仕組みと、outlining\_spans.ts が @if や @for のブロックの折りたたみの範囲を返す行。サーバーの handlers/document\_symbols.ts と folding.ts が、TS のシンボルとどう合わせるか。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ls-document-symbols)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -1046,7 +1046,7 @@ TS ファイルでは、49 行目の `getHTMLVirtualContent` でインライン�
 >
 > このサイトの @angular/compiler 22.2.6 の `parseTemplate` で解析し（共通部品の `parseLsTemplate`）、本物の `TmplAstRecursiveVisitor` を継承した訪問者で歩きます（ボタンを押したときだけ）。どのブロックを拾うかは 7 節の 93〜104 行目、範囲は 68〜84 行目、行は folding.ts の 38 行目、名前は 4 節の各 visit の**書き写し**です。本物との違い：本物は `NgCompiler` が型チェック用に持つテンプレートを使い、位置は TS ファイルの中の位置になります。また、この章を書いたときのサイトの 22.1.6 には `@boundary` が無く、解析できませんでした。いまの 22.2.6 では解析はできますが、このデモの訪問者は `visitBoundaryBlock` を書き写していないので、`@boundary` と `@error` は「シンボルにならない」ブロックとして出ます（本物は 533 行目のとおり `Event`）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ls-document-symbols)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 「@for と @if」では `TmplAstIfBlock` の行が無く、枝が 3 つ並びます（95〜99 行目）。`@for` の名前には `track` が入りません（238 行目）。
 - 「@switch」では `@case ('b')` と `@case ('c')` が 1 つのグループになり、`@case ('a') { A }` は始まりと終わりが同じ行です（folding.ts 38 行目の `Math.max`）。

@@ -4,7 +4,7 @@
 
 > provide\_router.ts の未読の行（RouterFeatures の union と種類、初期ナビゲーションの 2 つの feature を両方渡したときの動き、本番で provider を返さない withDebugTracing、ROUTER\_PRELOADER、withExperimentalAutoCleanupInjectors、withNavigationErrorHandler・withComponentInputBinding・withViewTransitions の doc）と router\_module.ts の残り（import と doc コメント）。provideRoutes は v22.0.0 で消えている。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/rtl-provide-router)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -527,7 +527,7 @@ disabled を後ろに書いた場合、`INITIAL_NAVIGATION` は `Disabled` な�
 >
 > 1 つ目のボタンは、9 の `withX`（`withRouterConfig` だけ引数を変えて 2 回）をその場で呼び、返ってきた `ɵkind` と `ɵproviders` を並べます（どのアプリにも入れません）。名前の無いトークン（本番では説明の文字列が `''`）は、ソースの行で読んだ名前で書きます。残りの 5 つ（`withAutoCleanupInjectors`・`withExperimentalAutoCleanupInjectors`・`withRouterResources`・`withViewTransitions`・`withExperimentalPlatformNavigation`）は、このページのデモで import すると本番ビルドの Initial total が 499.86 kB から 511.94 kB に増えたので、下の Node の記録にだけ載せています。2 つ目からは、選んだ `withX` で `provideRouter` した別のアプリを `createApplication` で作り、文書に付けない div に bootstrap して、40 ms 後に `/boom` へ移り、読み終えたら `destroy` します。`PlatformLocation` と `ViewportScroller` は記録するだけの偽物なので、このページの URL・履歴・スクロールは変わりません。`withDebugTracing` を選んだときは、起動している間だけ `console.group`・`log`・`groupEnd` を記録するだけの関数に替え、終わったら戻します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/rtl-provide-router)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > [!NOTE]
 > **ポイント**

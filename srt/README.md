@@ -6,7 +6,7 @@
 
 @angular/ssr は、アプリの Router の設定を一度サーバーで起動して読み、serverRoutes（withRoutes）の RenderMode と組み合わせて、URL ごとの扱いを決めた木（RouteTree）を作ります。既存の ssr-server-routes の章が大筋を書き、ssrx のシリーズが守りの部分を読んだので、このシリーズはその間に残った行を読みます。getRoutesFromAngularRouterConfig と traverseRoutesConfig がルートをたどる手順、getPrerenderParams とリダイレクトの置き換え、RouteTree の insert と match、manifest と renderAngular、AngularServerApp が応答を組み立てて後片付けするまでを順に追います。2026 年の修正（経路の decode・リダイレクトの引数・プラットフォームの破棄）と、origin/main の続きも読みます。
 
-全 5 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/srt)
+全 5 章
 
 1. [ルートを取り出す：サーバーで Router を起動して設定をたどる](01-srt-extract.md)  
    routes/ng-routes.ts の getRoutesFromAngularRouterConfig が、ルートコンポーネントを作らず IS\_DISCOVERING\_ROUTES を真にしてアプリを起動し、traverseRoutesConfig と handleRoute が children・loadChildren・matcher・redirectTo を 1 つずつたどって、ルートの一覧と errors を作り、baseHref を付けて RouteTree に入れる手順。0f41585a7c（発見中の印）・4a1833d842（blocking の初回ナビゲーション）・appendPreloadToMetadata と、22.2.7 に入った 0b9a52cc95（'' の子と preload）。

@@ -4,7 +4,7 @@
 
 > createModelSignal が input の signal に set と subscribe を足し、set で値を変えると listeners に emit する行。コンパイラが \[(value)\] を property と (valueChange) の 2 つに分ける行と ɵɵtwoWayProperty / ɵɵtwoWayListener。output() の OutputEmitterRef が listeners 配列を持ち、DestroyRef で破棄されたあとの subscribe は NG0953 を throw し、emit は NG0953 を warn に出すだけの違い、outputFromObservable / outputToObservable。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/signals-model-output)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -391,7 +391,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > 子は `value = model(0)` を持ち、コンストラクタで `this.value.subscribe(...)` して emit を記録します。親は `count = signal(0)` を `[(value)]="count"` で渡しています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/signals-model-output)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 子で `update` すると、2 節 83 行目の emit → `(valueChange)` → 6 行目の `ɵɵtwoWayBindingSet` で親の `count` が変わり、emit の記録にも値が足されます。親で `set` すると子の `value()` は変わりますが、**emit の記録は増えません**。2 節の warn のとおりです。
 
@@ -652,7 +652,7 @@ outputs は従来の `@Output()` と同じ「フィールド名: 公開名」で
 >
 > 子は `ping = output<number>()`。親テンプレートは `(ping)` で受けています。「subscribe」はコードから `viewChild(MoPinger)().ping.subscribe(...)` し、その `OutputEmitterRef` を取っておきます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/signals-model-output)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 子を消してから「取っておいた ping に subscribe」を押すと、6 節 52〜58 行目の NG0953 が捕まって表示されます（`code = 953`）。消す前に押せば普通に購読できます。
 

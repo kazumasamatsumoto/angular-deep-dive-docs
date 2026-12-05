@@ -4,7 +4,7 @@
 
 > @Component.foreignImports は @internal（3p-only）だが v22 のソースに実在する。ForeignComponent インターフェースの 4 つのシンボル（render / onDestroy / contentAdapter / getContext）、ngtsc が extractForeignImportsFromAst で読み analyzeForeignComponentFeatures がテンプレートの使い方を検証する手順、実行時に ɵɵforeignComponent 系の命令が描く位置、JIT では例外になる行。imports との違いを表で整理する。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/standalone-foreign-imports)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 

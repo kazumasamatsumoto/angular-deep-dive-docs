@@ -4,7 +4,7 @@
 
 > Location の path・prepareExternalUrl・normalize と、util.ts の joinWithSlash・stripTrailingSlash・normalizeQueryParams、\_stripBasePath・\_stripIndexHtml（2026 年 5 月の修正 d109bf90d50）、onUrlChange と subscribe の違い、2025 年 12 月に入った末尾のスラッシュを書くときだけ揃える LocationStrategy（8bbe6dc46c9）。読む側（normalize）と書く側（prepareExternalUrl）で規則が違うこと。ルーターの章で読んだ範囲はリンク。ページの上で、MockPlatformLocation の上に置いた本物の Location に URL を渡して正規化を見るデモ。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-location)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -587,7 +587,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > 「実行」を押すと、1 行ごとに章の中だけの小さな DI の木（`Injector.create`）を作ります。中身は、本物の `MockPlatformLocation`（`@angular/common/testing`。開始 URL は `http://example.com/`）、選んだ本物の `LocationStrategy`、本物の `Location`（22.2.6）、入れるなら `APP_BASE_HREF` です。その `Location` で `normalize`・`prepareExternalUrl` を呼び、`go` して `path()` を読み、最後に `back()` します。`MockPlatformLocation` は履歴を配列に持つだけなので、このページの URL と履歴は変わりません。空文字を試すときは `''` と書きます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-location)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - `/foo/`：書かれる URL は `/my/app/foo/`（末尾の `/` が残る）、`path()` は `/foo`。戦略を `NoTrailingSlashPathLocationStrategy` にすると書かれる URL だけが `/my/app/foo` に変わります。
 - `/my/app/bar`：`normalize` は `/bar` ですが、書かれる URL は `/my/app/my/app/bar` です（4 節）。読む側と書く側で規則が違う、の一番短い例です。

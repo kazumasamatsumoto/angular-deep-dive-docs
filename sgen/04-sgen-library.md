@@ -4,7 +4,7 @@
 
 > library/index.ts・files/\*：ng-packagr の設定、tsconfig の paths と references、public-api.ts、ワークスペースへの build と test の target の追加、最初のコンポーネント（NgModule なら module も）の生成。
 
-angular/angular-cli · 読了 約 11 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sgen-library)
+angular/angular-cli · 読了 約 11 分 · 中核
 
 ---
 
@@ -439,7 +439,7 @@ angular/angular-cli · 読了 約 11 分 · 中核 · [サイトで読む（デ�
 >
 > `ng g library my-lib` — task: node-package
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sgen-library)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「--standalone=false と exportDefault: true」の回の `my-lib-module.ts` は `import { MyLib } from './my-lib'` ですが、`my-lib.ts` は `export default class MyLib` です。手元でこの 2 つのファイルを `ngc`（`@angular/compiler-cli` 22.2.6、`strict`）に通すと `TS2614: Module '"./my-lib"' has no exported member 'MyLib'` で止まりました。standalone の回でも、`public-api.ts` の `export * from './lib/my-lib'` は default を再び出さないので、ライブラリの公開 API にコンポーネントが出ません。206〜220 行目は `type: ''` は渡しますが `exportDefault: false` を渡していないからです（`module --route` の同じ形は 02a067813b で直りました。[第 6 回](06-sgen-module.md)）。main の `entry-point` は `exportDefault: false` を渡しています。
 

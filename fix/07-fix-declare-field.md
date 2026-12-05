@@ -4,7 +4,7 @@
 
 > Angular のクラスの、ほかのデコレーターが付いた declare のフィールドが useDefineForClassFields で JS に出る件。TypeScript がパーサーの付けた内部の印でフィールドを落としていること、作り直したノードでその印が消えること、内部の API に頼る直しがビルドで落ちたこと、公開の API だけの直しで直る範囲と残る形（@Input() declare）を一時的な it で確かめたこと。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/fix-declare-field)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -154,7 +154,7 @@ Angular を通さずに、TypeScript だけで同じことが起きるかを確�
 >
 > これは手元の複製で走らせた記録の再生です。ブラウザの中で bazel を動かしているのではありません。出力は記録から要るところだけ抜き、長い行は「…（略）」で切っています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/fix-declare-field)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ### 直す前に走らせる：shard と 4 つのファイルシステム
 

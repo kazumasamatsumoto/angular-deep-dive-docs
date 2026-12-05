@@ -4,7 +4,7 @@
 
 > styling.ts の checkStylingProperty が bindingUpdated で値の変化を確かめ、normalizeSuffix で単位（.px）を付け、updateStyling が重複の印を見て findStylingValue で上の値・下の値を探し、node\_manipulation.ts の applyStyling が renderer の addClass・removeClass・setStyle・removeStyle（RendererStyleFlags2 の DashCase と Important）を呼ぶまで。「値なし」は undefined だけで、null と false は下の値があっても消すこと。スタイルの値のサニタイズは無く、開発モードの NG0318 の警告だけがあること。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/domr-styling-apply)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -400,7 +400,7 @@ angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモ�
 >
 > この章で定義した本物のコンポーネント `DomrSaTarget` の `<p>` に、低い順に 静的な `style="width: 8px"`・ディレクティブ `DomrSaDir` の host の `[style.width.px]`・テンプレートの `[style]`・テンプレートの `[style.width.px]` を重ねています。`mountWithLog`（`domr-probe.ts`）が、このサイトの本物の `DomRendererFactory2` に届いた呼び出しを記録します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/domr-styling-apply)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 デモで確かめられることです（2026-11-04 に headless Chrome の開発ビルドで記録したものと同じになります）。
 

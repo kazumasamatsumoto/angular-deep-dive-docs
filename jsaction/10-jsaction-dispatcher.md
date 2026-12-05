@@ -4,7 +4,7 @@
 
 > dispatcher.ts の Dispatcher（再生の予定を立てる scheduleEventInfoWrapperReplay・createEventReplayer。配列を空にしないので 2 回目の予定で前のイベントが再び渡る）と、Angular が使う event\_dispatcher.ts の EventDispatcher が、行き先を解決して dispatchDelegate に渡し、親へ泡立たせながら（捕獲の種類は対象の要素だけ）、イベントの stopPropagation・preventDefault・composedPath・currentTarget を差し替える（patchEventInstance、EventPhase、PROPAGATION\_STOPPED\_SYMBOL）行。書き換えられない形で貼るので、同じ Event を 2 つの EventDispatcher が配ると TypeError になること。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/jsaction-dispatcher)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -460,7 +460,7 @@ done
 >
 > 「契約を作る」を押すと、下の赤い枠を入れ物にして `new EventContract(new EventContractContainer(…))` を作り、`addEvent('click')` と `addEvent('focus')` をして、外（outer）と内（inner）に jsaction を付けます。表の 1 行は、`EventDispatcher` が受け手を 1 回呼んだことを表します。受け手の中で見た `currentTarget`・`target`・`eventPhase` をそのまま書きます。Tab でフォーカスを移すと focus の行が出ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/jsaction-dispatcher)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 試すと分かることです（本番ビルドをヘッドレスの Chrome で動かして確かめた結果は、章末の「テストと直し方」の最後にあります）。
 

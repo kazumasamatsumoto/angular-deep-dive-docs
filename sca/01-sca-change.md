@@ -4,7 +4,7 @@
 
 > packages/schematics/angular/utility/change.ts・json-file.ts・workspace.ts・workspace-models.ts：InsertChange・RemoveChange・ReplaceChange と applyToUpdateRecorder、JSONFile の読み書き、updateWorkspace と getWorkspace、angular.json の型。
 
-angular/angular-cli · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sca-change)
+angular/angular-cli · 読了 約 12 分 · 中核
 
 ---
 
@@ -680,7 +680,7 @@ angular/angular-cli · 読了 約 12 分 · 中核 · [サイトで読む（デ�
 >
 > ボタンは、手元の記録のスクリプトが `@schematics/angular` の `utility/change`・`utility/json-file`・`utility/workspace` を直に呼んだ記録を再生します。上の枠が呼んだコード（要点だけ）、下の枠が結果（ファイルは前後 2 行つきの差分、`+` が足した行、`-` が消えた行）、左に印のある枠が例外です。木は `SimpleMemoryHost` の上の `HostTree` で、ディスクには書いていません。各記録の 2 行目は、どの版の結果かです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sca-change)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ### ここまでの呼び出し（updateWorkspace で project を足す）
 

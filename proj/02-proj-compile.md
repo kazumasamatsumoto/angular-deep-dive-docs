@@ -4,7 +4,7 @@
 
 > テンプレートパイプラインの ingestContent・removeContentSelectors・generateProjectionDefs と、セレクタを配列にする parseSelectorToR3Selector。枠の番号はビューごとに数えるので @if の中の ng-content は後ろに回り、.d.ts の並びと違うこと。ngProjectAs が最初の 1 つだけ解析されて AttributeMarker.ProjectAs の後ろに入る行（空なら undefined）、既定の内容（fallback）が別のテンプレート関数になる行。@if のルートの要素が 1 つのときだけタグ名と属性が写ることと、写らないときの拡張診断 NG8011。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/proj-compile)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -693,7 +693,7 @@ reify（IR の op を ɵɵ 命令の呼び出しにするフェーズ。[compile
 >
 > 欄を書き換えて「コンパイルする」を押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/proj-compile)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 最初の値で確かめられることです（このサイトの本番ビルドで確かめました）。
 

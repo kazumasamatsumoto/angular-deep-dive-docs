@@ -4,7 +4,7 @@
 
 > createElement の名前空間（'svg'・'math' の短い名前と NAMESPACE\_URIS、URI をそのまま渡す道）がコンパイラの emitNamespaceChanges と core の ɵɵnamespaceSVG から来る道、createText・createComment、appendChild と insertBefore が &lt;template&gt; の content に入れる行、参照のノードが無いときの NG05106（1cb3d606bf5）、親を使わない removeChild、parentNode・nextSibling、destroyNode が null のとき core が省く走査。ページの上で svg・math・&lt;template&gt; を描くデモと、本物の defaultRenderer で NG05106 を起こすデモ。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/domr-default-renderer)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -386,7 +386,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 400 │   }
 ```
 
-どちらも DOM のプロパティを返すだけです。core はビューを差し込む位置を決めるときに使います。第 1 回のデモで `@if` の中身を差し込む直前に `parentNode(<!--container-->)` が呼ばれたのはそのためです（[ViewContainer の章](https://angular-deep-dive-cyan.vercel.app/chapter/ivy-view-container)）。ShadowDom の renderer はこの 2 つのうち `parentNode` を上書きして、shadow root とホスト要素を読み替えます（[第 6 回](06-domr-encapsulation.md)）。なお、この 2 つの間にある `selectRootElement`（ルートのホスト要素を探し、`preserveContent` が偽なら中身を消す）は[ApplicationRef の章](../boot/10-boot-application-ref.md)で引用しています。
+どちらも DOM のプロパティを返すだけです。core はビューを差し込む位置を決めるときに使います。第 1 回のデモで `@if` の中身を差し込む直前に `parentNode(<!--container-->)` が呼ばれたのはそのためです（ViewContainer の章）。ShadowDom の renderer はこの 2 つのうち `parentNode` を上書きして、shadow root とホスト要素を読み替えます（[第 6 回](06-domr-encapsulation.md)）。なお、この 2 つの間にある `selectRootElement`（ルートのホスト要素を探し、`preserveContent` が偽なら中身を消す）は[ApplicationRef の章](../boot/10-boot-application-ref.md)で引用しています。
 
 ## 6. デモ：名前空間と &lt;template&gt;
 
@@ -396,7 +396,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > 表の「いまの親」は描き終えたあとの `parentNode` です。`#fragment` は `<template>` の `content`。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/domr-default-renderer)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 headless Chrome の開発ビルドで押した結果です（番号は記録の通し番号）。
 
@@ -408,7 +408,7 @@ headless Chrome の開発ビルドで押した結果です（番号は記録の�
 >
 > ページに入れていない &lt;div&gt; の中で試すので、画面は変わりません。結果の文だけが出ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/domr-default-renderer)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 このデモは記録係を通さず、`RendererFactory2`（このサイトの本物の `DomRendererFactory2`）から `createRenderer(null, null)` で `defaultRenderer` を取り、ページに入れていない小さな木で試します。開発ビルドでは 3 と 4 が `RuntimeError: NG05106: Angular could not insert a node before SPAN because it is no longer a child of DIV. …` になり、1・2・5 は例外なし、最後の `parent.innerHTML` は `<u></u>` でした（`<i>` は 5 で外れ、`<em>`・`<q>` は入らない）。このページ自体は本番ビルドで配られています。本番では 363 行目の `ngDevMode` が偽で文が渡らず、core の `formatRuntimeError` は文が無いと番号だけを返すので、ここで押した結果は `RuntimeError: NG05106` の 1 語になります。
 

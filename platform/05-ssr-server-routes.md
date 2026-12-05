@@ -4,7 +4,7 @@
 
 > ServerRoute の型（renderMode: Server / Client / Prerender、getPrerenderParams、fallback、headers、status（Prerender は不可））、withRoutes と SERVER\_ROUTES\_CONFIG。getRoutesFromAngularRouterConfig がアプリをルートコンポーネント無し（ɵENABLE\_ROOT\_COMPONENT\_BOOTSTRAP = false）で起動して Router の config を辿り、遅延ルートを読み込み、サーバールートと突き合わせて RouteTree に入れる行。\*\* と :param の照合、リダイレクトの解決。このサイトの app.routes.server.ts が何を意味するか。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ssr-server-routes)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -1020,7 +1020,7 @@ App Shell（読み込み中に見せる骨組みだけのページ）です。31
 >
 > route-tree.ts の insert（121 行目の `:x` → `*`）と traverseBySegments（232〜261 行目）を数行で書き直した関数です。`@angular/ssr` は読み込んでいません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ssr-server-routes)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## このサイトの app.routes.server.ts が意味すること
 

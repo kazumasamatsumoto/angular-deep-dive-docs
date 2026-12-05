@@ -4,7 +4,7 @@
 
 > RouterStateSnapshot と RouterState の違い。createRouterState が RouteReuseStrategy.shouldReuseRoute で ActivatedRoute を使い回す判定、\_futureSnapshot、advanceActivatedRoute が params / data の BehaviorSubject に値を流す条件（変わったときだけ）。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/router-router-state)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -736,7 +736,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > Route 設定は `{path: 'team/:id'}` と `{path: 'other'}` の 2 つ。createNode（create\_router\_state.ts L42 / L61）と advanceActivatedRoute（router\_state.ts L561-575）の比較規則をそのまま使っています。data はこのデモでは常に空なので L573 は出ません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/router-router-state)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 6. Router.routerState が切り替わる瞬間と、失敗したときの後始末
 

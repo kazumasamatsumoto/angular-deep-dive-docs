@@ -4,7 +4,7 @@
 
 > slot\_allocation.ts が create 命令に 0 から順に slot 番号を振り、その合計が decls になる行、var\_counting.ts が各 update 命令の消費する変数の数を数えて vars を決める行（interpolation の引数の数、pure function など）、generate\_advance.ts が update 命令の間に advance(n) を挟む行。実際の出力と数を突き合わせて確かめる。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/compiler-slots-vars)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -793,7 +793,7 @@ reify で使う命令の組み立て関数です。267 行目、差が 1 なら�
 >
 > SvMixedSample の内訳：decls は `p`・テキスト・`span`・テキストで 4。vars は `[title]` 1、2 式の補間 2、1 式の補間 1（ここまで op の分で 4）、配列リテラル `[a(), b()]` の pure function が 1 + 2 = 3 で、合計 7。pure function の offset は 4 です。SvStyleSample は 1 要素に `[class.error]` 2 と `[style.background-color]` 2 で vars 4（var\_counting.ts 153 行目）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/compiler-slots-vars)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの流れ
 

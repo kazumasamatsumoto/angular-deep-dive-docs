@@ -4,7 +4,7 @@
 
 > src/commands/add/\*：版の指定が無いときの「入れてよい版」の探し方（latest → 各 major → 全部）、版を指定したときに package.json に書かれる範囲（~ が ^ に変わる）、確認の質問と --skip-confirmation・--dry-run・--registry、ng-add を持たないパッケージを入れてから取り除く流れと組み込みの schematic、ng add @angular/material の差分。
 
-angular/angular-cli · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngx-add)
+angular/angular-cli · 読了 約 12 分 · 中核
 
 ---
 
@@ -809,7 +809,7 @@ angular/angular-cli · 読了 約 12 分 · 中核 · [サイトで読む（デ�
 >
 > ボタンは、`demo-ws`（または `ws21`）を場面ごとに `<work>/add/*` へ写して `ng add` を走らせた記録を再生します。下の段は、走らせる前と後の `diff -ru`（`node_modules`・`package-lock.json`・`tools` を除く）と、`node_modules` に入ったパッケージの版です。listr2 の進み具合の行は TTY でないときの形です。標準エラーは左に印を付けます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngx-add)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（ng add @angular/cdk@~22.2.0）
 

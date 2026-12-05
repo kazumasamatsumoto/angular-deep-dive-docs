@@ -4,7 +4,7 @@
 
 > 同じ文と meaning から同じ ID を作る digest.ts（sha1 と fingerprint、computeMsgId と decimalDigest）。$localize の ID と、式の文字列を含む古い 2 つの ID（XLIFF 1.2 の sha1、XMB・XLIFF 2 の 10 進）の違い。@@ で自分で ID を付けたとき、meaning が ID に入り description が入らない理由、空白や改行で ID が変わる場合。古い ID を enableI18nLegacyMessageIdFormat で ␟ のあとに残す仕組みと、それを新しい ID に移す localize-migrate。ICU の行き先の ID（:ICU@@…:）がずれる #53089 の原因。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/loc-message-id)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -333,13 +333,13 @@ meaning が ID に入るのは、「同じ英語でも意味が違えば別々�
 >
 > @angular/localize 22.2.6 の `ɵcomputeMsgId` を呼びます。localize はこれを compiler の `digest.ts` から直接読み込んでいるので、6 節の関数そのものです。文は `$localize` の ID の材料の形（プレースホルダーは `{$名前}`）で書きます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/loc-message-id)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > **🧪 DEMO (2) — コンパイラの出力の $localize ごとに、3 種類の ID と ICU のつながりを並べる**
 >
 > `compileI18nTemplate`（このページの @angular/compiler 22.2.6）でコンパイルし、`$localize` の部品を `ɵparseMessage` で読みます。「$localize の ID」は実行時と `ng extract-i18n` が使う値、「goog.getMsg の名前」は `MSG_EXTERNAL_<id>$$…` の id（4 節の `Message.id`）、「古い ID」は `␟` のあとの値です。チェックを入れると `enableI18nLegacyMessageIdFormat: true` でコンパイルします。「別のメッセージを指す ID」は `:ICU@@…:` の行き先で、同じ出力の中にその ID の `$localize` があるかを調べます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/loc-message-id)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 初期値で並べると、`<p>` の ID は meaning `greeting` を混ぜた `5616321591943063107` で、goog.getMsg の名前の `826313046087710388` とは違う数です。そして `i18n_1` の `:ICU@@7817370396175218114:` は**どの `$localize` の ID とも一致しません**。ICU の `$localize`（`i18n_0`）の ID は `8666465608437518843` です。次の節で理由を読みます。
 

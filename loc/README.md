@@ -6,7 +6,7 @@
 
 テンプレートに i18n と書くと、その文がほかの言語に置き換わるようになります。このとき、コンパイラはテンプレートの文を「メッセージ」に分け、{{ name }} や &lt;b&gt; を INTERPOLATION や START\_BOLD\_TEXT のようなプレースホルダーに変え、メッセージ ID を計算して、$localize のタグ付きテンプレートを出力に書きます。実行時には ɵɵi18nStart が翻訳された文を読んで DOM を組み立てます。翻訳はビルドのあとで $localize の呼び出しに直接差し込むか（@angular/localize/tools）、起動の前に loadTranslations で読み込みます。このシリーズは、i18n の印の書き方とメッセージの形から始めて、プレースホルダーの名前、メッセージ ID、コンパイラの i18n の段、$localize の出力、ICU（plural と select）、実行時の命令、$localize のタグ関数と実行時の翻訳、メッセージの抽出と翻訳ファイルの読み書き、ビルド後の差し込み、ロケールのデータと日付や数の書式を 1 つずつ読みます。ページの上のデモは、このサイトに入っている本物の @angular/compiler と @angular/localize で動きます。各章の最後に、その仕組みの spec と手元での走らせ方を置きます。最終回は、開いている issue を読みます。
 
-全 20 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/loc)
+全 20 章
 
 1. [i18n の全体像：i18n 属性から画面の翻訳文まで](01-loc-overview.md)  
    i18n にかかわるコードの置き場（compiler の i18n/ と render3/view/i18n/ とテンプレートパイプラインの i18n の段、core の render3/i18n/ と i18n/、@angular/localize の実行時の部品と tools/、common のロケールのデータ）。翻訳をビルドで差し込む道と、実行時に loadTranslations で読む道の 2 つ。1 つのテンプレートがコンパイラの出力の $localize になり、実行時に DOM になるまでの流れ。

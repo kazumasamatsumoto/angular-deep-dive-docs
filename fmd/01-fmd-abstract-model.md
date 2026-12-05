@@ -4,7 +4,7 @@
 
 > model/abstract\_model.ts の未読の行：status の 4 つの値と各フラグ、validator の getter、events・valueChanges の順番の約束、markAs\*・disable・enable の onlySelf と emitEvent、get のパスの形、getError と hasError、setErrors の例。説明に書かれた約束を本物で確かめる。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/fmd-abstract-model)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -863,7 +863,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > 押すと、このサイトの依存の本物の `@angular/forms`（22.2.6）で、行ごとに新しい `FormControl`・`FormGroup`・`FormArray` を作って操作し、値・状態・`events` に来たイベントを文字列にします。イベントは「`子の名前:種類(中身)←発生源`」で、括弧の中はそのイベントを受け取った瞬間に読んだ親の値です。合わない行を赤くします。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/fmd-abstract-model)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

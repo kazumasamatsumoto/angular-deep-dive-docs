@@ -4,7 +4,7 @@
 
 > t2\_binder の Scope が @let を maybeDeclare で登録する行（b7fc7fdba94）、スコープを作るのは制御フローのブロックと ng-template で要素は作らないこと、lookup が親の方へだけたどるので子からは読めて親からは読めないこと、スコープを先に全部作るので宣言より前の読みも同じ宣言に結び付くこと、同じスコープの #ref・@for の変数とは先勝ちで子は親に勝つこと（パイプラインの側の修正 2a1291e942a と compliance の shadowed\_let）、this. の読み（09f589f0006・fa7cb4b87af）と代入の左辺。ページの上で本物の R3TargetBinder を動かし、名前がどの宣言に結び付くかを表にする。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/letd-scope)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -377,7 +377,7 @@ DEMO の「イベントで代入」では、`(click)="count = count + 1"` の左
 >
 > ボタンを押すと `@angular/compiler`（22.2.6）を読み込み、`new R3TargetBinder(null).bind({ template })` を呼びます（ディレクティブは照合しません）。式の中の受け手の無い読み（`PropertyRead` と `SafePropertyRead`）を `CombinedRecursiveAstVisitor` で集め、`getExpressionTarget` と `getDefinitionNodeOfSymbol` の答えを並べます。数字はテンプレートの中の位置です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/letd-scope)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > [!NOTE]
 > **ポイント**

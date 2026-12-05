@@ -4,7 +4,7 @@
 
 > animations/browser/src/dsl の animation\_ast\_builder.ts・animation\_ast.ts・animation.ts・animation\_transition\_factory.ts・animation\_transition\_instruction.ts・animation\_trigger.ts・animation\_transition\_expr.ts の未読の行：誤った DSL の検査とエラー（開発モードと本番）、働かない検査、:self の正規表現、遷移の式の照合、state のスタイルと params の既定。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/anm-ast)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -994,7 +994,7 @@ DEMO の「照合」は、12 個の式を 1 つの trigger にして本物の `b
 >
 > ボタンは、記録のスクリプトがシナリオごとにページを読み直して取った結果を再生します（開発モードと本番相当の 2 回）。「誤った DSL」は `buildAnimationAst` の errors と warnings をそのまま並べ、本番では文が消えて番号だけになります。「:self」の 2 つ目と 3 つ目は、6 節の写しで束ねたものです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/anm-ast)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（コンポーネントの animations が AST になり、遷移の命令になるまで）
 

@@ -4,7 +4,7 @@
 
 > TypeCheckContextImpl.addTemplate がコンポーネントごとに TCB を作り、型チェック用の shim ファイル（.ngtypecheck.ts）に置くか、元のファイルの中に inline で置くかを決める行。inline が要る場合（ジェネリックで型引数を外に出せない、export されていないクラス）、型コンストラクタの置き場所、pendingShimForComponent。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-context)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -577,7 +577,7 @@ TCB は「どこに書くか」で 2 通りに分かれます。ふつうは元�
 >
 > これは本物の compiler-cli を動かすものではなく、2〜5 節の行の分かれ道を条件から計算して表に出すシミュレーションです。`app.component.ts` にコンポーネントが 1 つあり、テンプレートでパイプを 1 つ、ジェネリックなディレクティブ（`my-dir.ts`）を 1 つ使っている、という想定です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-context)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 7. 本物で確かめる：このサイトを ngc に通す
 

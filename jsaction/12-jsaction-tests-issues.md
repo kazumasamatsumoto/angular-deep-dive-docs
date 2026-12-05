@@ -4,7 +4,7 @@
 
 > packages/core/primitives/event-dispatch/test/（eventcontract\_test・dispatcher\_test・event\_dispatcher\_test・event\_test）がブラウザで走る書き方と手元での走らせ方（名前の絞り込みは効かない）、platform-server の event\_replay\_test（--filter が効く）。ラベル core: event dispatch と core: event listeners の issue、ラベルの無いイベントの再生の issue、2025 年 11 月以降の修正を、このシリーズのどの章の行に関係するかで絞り込める表にする。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/jsaction-tests-issues)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -241,7 +241,7 @@ Ran 3 of 23 specs
 >
 > 章を選ぶと、3 つの表がその章に関係するものだけになります。文字を入れると、名前・要約・ラベル・ファイル名で絞り込みます。spec の表は `specmap.mjs`（下に全文）が ../angular の spec から拾った it の一覧で、issue と修正の表は 2026-11-06 に `gh` と `git show` で読んで書いたものです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/jsaction-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 📄 `work/jsa-demo/d/specmap.mjs（spec の表を作ったスクリプト。node で実行）`
 

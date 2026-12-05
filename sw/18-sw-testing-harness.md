@@ -4,7 +4,7 @@
 
 > worker/testing/ の SwTestHarness（scope.ts）・MockServerState（mock.ts）・MockCacheStorage（cache.ts）・MockClients（clients.ts）・MockRequest と MockResponse（fetch.ts）・イベント（events.ts）で、Driver を Node の中で動かす仕組み。happy\_spec.ts の書き方（サーバーを作る、版を入れる、fetch を送る、時計を進める）と、このシリーズのデモの偽物との違い。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sw-testing-harness)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 

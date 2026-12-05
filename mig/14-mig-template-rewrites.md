@@ -4,7 +4,7 @@
 
 > self-closing-tags-migration が中身の無い要素を &lt;x /&gt; に変える判定（まだ /&gt; でない・DomElementSchemaRegistry の要素名に無い・中身が無いか空白だけ）と、ngclass-to-class・ngstyle-to-style が \[ngClass\] と \[ngStyle\] をオブジェクトリテラルのときだけ \[class.x\]・\[class\]・\[style.x\]・\[style\] に変える判定、NgClass の import を消してよいかの判定。どれもテンプレート全体を 1 つの置き換えにする。ngStyle の側に残る 2 つの穴（変えられなかった \[ngStyle\] が残っても NgStyle を消す・値の " で属性が壊れる）を本物の bundle で確かめる。ページの上で本物の HtmlParser（parse\_html.ts の parseTemplate と同じオプション）を使った自己終了タグの書き換えのデモ（移植）。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/mig-template-rewrites)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -771,7 +771,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > 「判定して書き換える」を押すと、`parseMigHtml`（parse\_html.ts と同じオプションの `HtmlParser`）でテンプレートを解析し、すべての要素について 2 節の 92〜94 行目の 3 つの条件を表にします。「知っている HTML の要素か」は本物の `DomElementSchemaRegistry` で調べます。対象の要素には 56 行目と同じ正規表現を当て、長さが変わったものだけを `applyTextUpdates` で当てます。これは to-self-closing-tags.ts の **移植**で、本物は 35〜49 行目のように `changedOffset` を足しながら文字列を順に作り直します。対象の要素同士は入れ子にならないので、結果は同じです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/mig-template-rewrites)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 最初の例では `app-header`・空白だけの `app-card`・`@if` の中の `app-badge` の 3 つが書き換わり、`本文` のある `app-card`、`div`、もう `/>` の `app-icon` は残ります。SVG の `circle` は AST の名前が `:svg:circle` で、一覧にあるので飛ばされます。同じテンプレートを外部の .html にして本物の bundle を走らせた結果と、書き換えたあとの文字列が一致することを手元で確かめました（ログは `Migrated 3 components … in 1 component files.`）。
 

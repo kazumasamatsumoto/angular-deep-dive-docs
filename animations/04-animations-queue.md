@@ -4,7 +4,7 @@
 
 > ルートの環境インジェクタに 1 つだけ作られる ANIMATION\_QUEUE（Set と isScheduled）、scheduleAnimationQueue が afterNextRender で 1 回だけ流す仕組み、Set で同じ関数を 2 回走らせない理由。node\_manipulation.ts が要素を DOM に入れる直前（Create = コンテンツ投影、Insert = @if / @for）に maybeQueueEnterAnimation で enter の関数を積み直す行と、命令のところと合わせて 2 か所で積む理由。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/animations-queue)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -270,7 +270,7 @@ enter の関数を待ち行列に入れる場所は 2 つあります。1 つは
 >
 > 本物の `@if` と `animate.enter="aq-in"` / `animate.leave="aq-out"`（0.5 秒）です。押した時刻を 0 として、次のときの要素の `className` を記録します。「自分の afterNextRender」は、押したときに `EnvironmentInjector` を渡して登録したものです（ビューに属さないので、押した時点で `AfterRenderManager` に入り、`ANIMATION_QUEUE` の予約より先に並びます）。「その直後の microtask」は、その中から `queueMicrotask` したもので、同じ描画の after render のフックが全部終わったあとに走ります。OS の設定で動きを減らしていても、このデモは動きます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/animations-queue)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 1. **「自分の afterNextRender」の時点：要素はあるが、`aq-in` はまだ無い**
 

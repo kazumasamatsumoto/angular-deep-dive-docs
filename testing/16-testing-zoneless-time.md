@@ -4,7 +4,7 @@
 
 > zone.js を読み込まないとき fakeAsync と waitForAsync が返すエラー、zoneless で await fixture.whenStable() が待つ物（描画と PendingTasks）と待たない物（素の setTimeout）、TestBed.tick の役目、Vitest の vi.useFakeTimers が rAF まで偽物にして whenStable を止める理由と進め方。このサイトの ng test（Vitest + jsdom、zone.js なし）で実際に確かめた振る舞い。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/testing-zoneless-time)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -299,7 +299,7 @@ Error: PROBE {"race0":"resolved","ms0":20,"text0":"1","afterAdvance":"1","race1"
 >
 > このサイトは zone.js なしの zoneless アプリです。`fixture.whenStable()` が最後に待つ `ApplicationRef.whenStable()` を、本物の setTimeout（100ms）と一緒にページの上で呼び、何 ms で resolve したかを出します。TestBed は使っていません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/testing-zoneless-time)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

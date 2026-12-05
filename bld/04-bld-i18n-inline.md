@@ -4,7 +4,7 @@
 
 > tools/esbuild/i18n-locale-plugin.ts・builders/application/i18n.ts・i18n-translation-reader.ts：ロケールのデータを探す起点（プラグインはワークスペースの根、ワーカーは作業フォルダ）、書き換えないビルドのプラグイン、inlineI18n の結果の集め方と並べ直し、読めない翻訳ファイルのときの文、ワーカーの辞書を読む側の残り。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/bld-i18n-inline)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -414,7 +414,7 @@ polyfills の組み立て（cli-i18n の章の 3 節の 706 行目）が、`loca
 >
 > `ng build --localize`：終了コード （1204 ms）
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bld-i18n-inline)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 7. 翻訳ファイルが読めないとき
 

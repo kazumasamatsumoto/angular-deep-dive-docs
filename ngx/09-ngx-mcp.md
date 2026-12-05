@@ -4,7 +4,7 @@
 
 > src/commands/mcp/\*：MCP サーバーの起動、公開するツールとリソースの一覧と説明文、--read-only・--local-only・-E と --root、どの道までを触らせるか、list\_projects と get\_best\_practices の結果。本物を stdio で起動して記録する。
 
-angular/angular-cli · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngx-mcp)
+angular/angular-cli · 読了 約 14 分 · 発展
 
 ---
 
@@ -856,7 +856,7 @@ createRequire("<work>/ws22/").resolve("@angular/core/package.json")  -> <work>/w
 >
 > **initialize の instructions と、端末での案内・--help**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngx-mcp)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（クライアントが ng mcp を起動して list\_projects を呼ぶ）
 

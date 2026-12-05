@@ -4,7 +4,7 @@
 
 > common/upgrade の upgrade.spec.ts・params.spec.ts と upgrade\_location\_test\_module.ts・$rootScope の作り物が、このシリーズの各章の約束をどこで固めているか、手元での走らせ方と結果（64 specs）、1 行ずつ変えて落ちる spec を確かめた結果、$locationShim の issue と PR の表（#30305・APP\_BASE\_HREF の重複・閉じた外の PR）と、保守モードで入った修正と閉じた修正。
 
-angular/angular · 読了 約 10 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/lshim-tests-issues)
+angular/angular · 読了 約 10 分 · 基礎
 
 ---
 

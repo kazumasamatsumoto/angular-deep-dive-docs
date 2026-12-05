@@ -4,7 +4,7 @@
 
 > 確保するノードが兄弟の順で見つからないとき（投影されたノードなど）のために、サーバーが記録する道順。navigateBetween / calcPathForNode が親や前のノードから firstChild（f）と nextSibling（n）を並べた道順を作り、compressNodeLocation が連続を数字にまとめる行、ブラウザで decompressNodeLocation と navigateToNode が辿り直す行。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/hydration)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -683,7 +683,7 @@ angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモ�
 >
 > 上の欄の展開と再圧縮は、`decompressNodeLocation`（19・70・71 行目）と `compressNodeLocation`（34・36・43 行目）と同じ規則で**書き直した自作の関数**で計算しています。「このページの HTML を取り直す」を押すと、`fetch(location.pathname)` で取り直した HTML（ハイドレーション前の形）を `DOMParser` で解析し、この章の `<app-chapter-hydration>` の ngh が指す SerializedView から `n` の道順を取り出します。辿れる出発点は `0`（この章のテンプレートの 0 番 = `<app-chapter-shell>`）・`h`・`b` だけです。他の番号の要素を引くには実行時の LView が要るためです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/hydration)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 `n` の道順は、どれも投影された中身の先頭です。`0f2nf` は 4 節で辿ったとおり、`<app-chapter-shell>` の `div.body` に入った最初の `<p>` です。ほかの道順は `<app-callout>` や `<app-figure>` に投影した中身の先頭で、出発点はそのホスト要素の番号です。投影されない普通の要素（`<h2>` や `<app-code>`）には道順がありません。
 

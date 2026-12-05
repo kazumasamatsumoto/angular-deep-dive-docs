@@ -4,7 +4,7 @@
 
 > component/src/handler.ts の symbol・register・resolve・compile\*：ComponentResolutionData の 4 つの欄、ローカルのコンパイルでの名前付き deferredImports、全体を見ないと出せない診断（providers・deferredImports の重複）、full・partial・experimental-local の 3 つの書き出し方の違い、循環のときの setComponentScope と partial の NG3003、外部ファイルだけの変更（updateResources）。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/anx-component-resolve)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -606,7 +606,7 @@ TraitCompiler は compilationMode に合わせて `compileFull`（1586 行目〜
 >
 > これは記録です。npm の `@angular/compiler-cli` 22.2.7 の `NgtscProgram` に、下の入力を compilationMode を変えて渡し、emit しました。「resolve の結果」は、学習のために `traitCompiler.recordFor` で trait の `resolution` を覗いたものです（列挙は名前に直しています）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/anx-component-resolve)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 見比べると、次のことが分かります。
 

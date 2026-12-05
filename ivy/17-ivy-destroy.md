@@ -4,7 +4,7 @@
 
 > DOM から外し、リスナーを解除し、ngOnDestroy を呼ぶ順番。TView.cleanup と LView\[CLEANUP\] に積まれていた後始末が、ここでまとめて消費される。
 
-angular/angular · 読了 約 11 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ivy-destroy)
+angular/angular · 読了 約 11 分 · 発展
 
 ---
 

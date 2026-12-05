@@ -4,7 +4,7 @@
 
 > ɵɵdirectiveInject → getOrCreateInjectable → lookupTokenUsingNodeInjector が、自分の要素 → 親要素 → コンポーネントの境界を越えて宣言元ビューへと RelativeInjectorLocation を辿る手順。searchTokensOnInjector と locateDirectiveOrProvider が tView.data の範囲を見る行、getNodeInjectable が factory を実体に置き換える行、要素で見つからなかったときの lookupTokenUsingModuleInjector と embedded view の注入器。
 
-angular/angular · 読了 約 15 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/di-node-injector-lookup)
+angular/angular · 読了 約 15 分 · 発展
 
 ---
 
@@ -687,7 +687,7 @@ angular/angular · 読了 約 15 分 · 発展 · [サイトで読む（デモ�
 >
 > A は `<section>` の中、B は外。C と D は `<section>` の中に**書いた**`ng-template` を、`<article>` の中の `ngTemplateOutlet` で**表示**したものです。D だけ `ngTemplateOutletInjector="outlet"`。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/di-node-injector-lookup)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 | 孫 | WHERE の値 | 通った行 |
 | --- | --- | --- |

@@ -4,7 +4,7 @@
 
 > tools/angular/angular-host.ts・uri.ts・transformers/lazy-routes-transformer.ts の未読の行：SourceFile の version、モジュール解決の包みと fileReplacements、リソースの名前の解決と外部のランタイムのスタイルの ID、JIT の名前空間の URI、loadComponent / loadChildren に ɵentryName を足す相手の探し方。
 
-angular/angular-cli · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/bcu-host)
+angular/angular-cli · 読了 約 12 分 · 発展
 
 ---
 
@@ -590,7 +590,7 @@ JIT では、`styleUrl` や `templateUrl` を `import` に書き換え、esbuild
 >
 > 各行は、`<app>/src/app/routes.ts` の `export const routes = [ … ]` の 1 つめの要素です。ホストは `ts.createCompilerHost`、解決は `moduleResolution: bundler`・`preserveSymlinks` で、`ts.transform` に本物の変換だけを渡しました。`basePath` の 2 つは、44129f66a3 の compiler-plugin が渡す tsconfig の場所（ここでは `<app>/src` に置いた想定）と、22.2.7 の compiler-plugin が上書きするワークスペースの根（80c7480b4d、main の 1b893ed95b）です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bcu-host)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 `basePath` が tsconfig の場所だと `app/lazy/home.ts`、ワークスペースの根だと `src/app/lazy/home.ts` になります。SSR の modulepreload の対応表（`entryPointToBrowserMapping`）のキーはワークスペースの根からの相対なので、tsconfig がワークスペースの根に無いプロジェクトでは 44129f66a3 の形だと引けません。1b893ed95b がそれを直した物です。パッケージの specifier（`import('@angular/router')`）は、型の宣言 `node_modules/@angular/router/types/router.d.ts` に解決され、その .d.ts の相対パスが `ɵentryName` になりました。テンプレート文字列でも、式を含まなければ 133 行目（遅延チャンクの章の引用）の `isStringLiteralLike` に当たるので付きます。
 
@@ -602,7 +602,7 @@ JIT では、`styleUrl` や `templateUrl` を `import` に書き換え、esbuild
 >
 > transformStylesheet が受け取った物：`{ "data": "", "containing": "src/app/app.ts", "file": "src/app/a.css", "order": null, "className": null }``{ "data": "a { color: red; }", "containing": "src/app/app.ts", "file": "src/app/a.css", "order": 0, "className": "App" }``{ "data": "b { color: blue; }", "containing": "src/app/app.ts", "file": null, "order": 1, "className": "App" }`
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bcu-host)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 9. どう録ったか
 

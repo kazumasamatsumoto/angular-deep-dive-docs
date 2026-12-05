@@ -4,7 +4,7 @@
 
 > ɵɵelementStart(0, 'h1') には lView が渡されない。enterView / leaveView がグローバルなスタックを積み、bindingIndex と selectedIndex を持ち回る。
 
-angular/angular · 読了 約 11 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ivy-lframe)
+angular/angular · 読了 約 11 分 · 発展
 
 ---
 
@@ -617,7 +617,7 @@ angular/angular · 読了 約 11 分 · 発展 · [サイトで読む（デモ�
 >
 > App → Child → GrandChild と refreshView が再帰する様子です。instructionState.lFrame は常に先頭を指し、bindingIndex は enterView のたびに bindingStartIndex に戻ります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ivy-lframe)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

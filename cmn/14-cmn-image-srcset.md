@@ -4,7 +4,7 @@
 
 > updateSrcAndSrcset が getRewrittenSrcset（ngSrcset）・getResponsiveSrcset（sizes があるとき。config の breakpoints の幅の候補。sizes がちょうど 100vw なら VIEWPORT\_BREAKPOINT\_CUTOFF の 640 未満を捨てる）・getFixedSrcset（sizes が無いとき。DENSITY\_SRCSET\_MULTIPLIERS の 1x・2x）に分かれる行と、自動で作らない 4 つの条件、ngSrcset の書式と密度の上限、fill のときの sizes の既定、遅延読み込みの sizes="auto, …" と destroy で loading を外す修正（c1312da1832）。ページの上で、本物の NgOptimizedImage に幅と sizes を渡して srcset を見るデモ。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-image-srcset)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -439,7 +439,7 @@ angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモ�
 >
 > 「作る」を押すと、`<img [ngSrc] [width] [height] [sizes] [ngSrcset] [fill] [disableOptimizedSrcset] [loading]>` を 1 つ持つ小さなコンポーネントを `createComponent` で作り、このサイトの本物の `NgOptimizedImage`（22.2.6）に属性を書かせて読み、すぐ destroy します（画面には描きません。読み込みが始まる前に片付けるので、読み込み後の検査も通信も起きません）。`IMAGE_LOADER` は、受け取った `config` を記録して、その大きさの SVG を `data:` の URL で返す関数に差し替えています。「ローダーが受け取った config」の表は、本物のディレクティブが渡した値そのものです。「通った分かれ」だけは、入力から条件を言葉にした移植です（ディレクティブの中は覗けないため）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-image-srcset)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 試すと良い組：「sizes="50vw"」と「sizes="100vw"」で候補の数が 16 と 8 に変わります（664 行目）。「sizes に条件」は `100vw` を含んでいても 16 個です（完全一致でないため）。「width 2000（大きすぎ）」は srcset なし、「width 2000 + sizes」は幅の候補ができます（712〜714 行目）。「ngSrcset="1x, 1.5x, 2x"」はローダーの width が 400・600・800 になります（646 行目）。breakpoints に `1280, 320, 640` と入れて「sizes="50vw"」で作ると、候補は 320・640・1280 の順に並びます（792 行目の並べ替え）。どの組でも、destroy の後の loading は「なし」です（417 行目）。ローダーの config に height が入っているのは、width と height の比から `callImageLoader` が足した値です（第 15 回）。
 

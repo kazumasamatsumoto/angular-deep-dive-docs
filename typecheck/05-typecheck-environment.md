@@ -4,7 +4,7 @@
 
 > TCB の中でコンポーネント・ディレクティブ・pipe・外部の型をどう書くかを決める Environment / ReferenceEmitEnvironment と、ts の宣言を AST を持たないメタデータ（TcbDirectiveMetadata など）に移す tcb\_adapter.ts。ネイティブのプリプロセッサにつなぐための設計。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-environment)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -534,7 +534,7 @@ BoundTarget（[compiler-binder](../compiler/09-compiler-binder.md) で作られ�
 >
 > ボタンを押すと、このサイトに入っている @angular/compiler 22.2.6 の generateTypeCheckBlock が動きます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-environment)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「本物」の欄は、spec の期待値で確かめた形です。
 

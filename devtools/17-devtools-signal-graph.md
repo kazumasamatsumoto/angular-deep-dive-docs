@@ -4,7 +4,7 @@
 
 > パネルの SignalGraphManager が要素の位置で getSignalGraph を頼み、バックエンドの getSignalGraphCallback が ng.ɵgetSignalGraph の値を preview に直して返す行、値を後から開く getSignalNestedProperties と SignalGraphRef の控え、パネルの convertToDevtoolsSignalGraph が resource の塊（cluster）と塊どうしの辺を足す行、signals-visualizer が dagre-d3-es で並べる行、computed・effect にブレークポイントを置く BreakpointManager（CDP）。core の側（signals-debug）はリンク。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-signal-graph)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -782,7 +782,7 @@ DevTools の Components タブでコンポーネントを選び、signal のグ�
 >
 > 場面のボタンを押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-signal-graph)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることです。
 

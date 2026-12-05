@@ -4,7 +4,7 @@
 
 > lexer が @let を LET\_START・LET\_VALUE・LET\_END の 3 トークンに切る行（62c5b66b411、名前の $ は 341a116d611）、値の終わりは引用符の外の最初の ; で括弧は数えないこと、; を忘れるとテンプレートの残りが値に飲まれること、html の AST の LetDeclaration と 3 つの span（1ae06e4fc61、span の修正 6bd17216627）、ngNonBindable の中で組み立て直すテキスト（9eef041211e）。tokenizeLet だけを切ると \_isTextEnd のせいで lexer が止まらない組み合わせを、Node の記録で示す。ページの上で本物の @angular/compiler を動的 import し、AST とエラーを、Node で記録したトークンと並べる。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/letd-syntax)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -641,7 +641,7 @@ span の修正は 2 か所でした。lexer の側で `LET_END` の `_endToken` 
 >
 > ボタンを押すと `@angular/compiler`（22.1.6）を読み込み、入力を `new HtmlParser().parse(src, 'demo.html', {tokenizeExpansionForms: true, tokenizeBlocks: true, tokenizeLet: true})` と `parseTemplate(src, 'demo.html', {})` にかけます。前者は `parseTemplate` が中で lexer に渡す選択肢と同じです。`tokenize()` は公開されていないので、トークンの列は「例のどれかと同じ入力のとき」だけ、Node で同じ版の `tokenize()` を呼んだ記録を出します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/letd-syntax)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 確かめたこと（2026-11-16、headless Chrome で本番ビルドを開いて全部の例を押した結果と同じ）: 「基本」「文字列の中の ;」「括弧の中の ;」は、宣言・値・終わりの span がすべて記録のトークンと一致します。「名前の文字」は `$user_1` だけが宣言になり、`1st` と `合計` は名前の無い `INCOMPLETE_LET` と、後ろのテキストです。「補間の中」は、前後の空の `TEXT` にはさまれた `INTERPOLATION` 1 つで、@let として読まれません（メインループの `!this._inInterpolation`）。中身は式のパーサが `@` の所でエラーにします。「; を忘れる」の `nameSpan` は 33–45 の `total }}</p>` で、宣言の名前ではなく、飲み込んだ補間の中の `total` を指しています（6 節）。
 

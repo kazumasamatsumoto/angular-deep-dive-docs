@@ -4,7 +4,7 @@
 
 > tools/esbuild/application-code-bundle.ts の未読の行：createBrowserCodeBundleOptions・createBrowserPolyfillBundleOptions・createServerPolyfillBundleOptions・createServerMainCodeBundleOptions・createSsrEntryCodeBundleOptions と、共通の getEsBuildCommonOptions・getEsBuildCommonPolyfillsOptions。
 
-angular/angular-cli · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/esb-code-bundle)
+angular/angular-cli · 読了 約 13 分 · 中核
 
 ---
 
@@ -803,7 +803,7 @@ conditions（package.json の exports のどの枝を選ぶか）の土台です
 >
 > この束には、名前空間で中身を作る入口がありません（BundlerOptionsFactory（関数））。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/esb-code-bundle)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 見比べると、5 つの束の違いは platform・outExtension・mainFields・banner・define の ngServerMode・supported・external と、plugins の並びに集まっています。conditions と format はどの設定でも 5 つの束で同じ値で、全部が 6 節の getEsBuildCommonOptions から来るからです。packages が束によって違うのは「externalPackages: true ＋ polyfills に src/polyfills.ts」だけです（5 節の 689 行目）。記録は 22.2.7 なので、plugins には 44129f66a3 に無い Domino の 2 つのプラグインが入り、入口の import は `"` で囲まれています（5 節）。
 

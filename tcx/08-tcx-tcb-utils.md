@@ -4,7 +4,7 @@
 
 > typecheck/src/ts\_util.ts・type\_constructor.ts・type\_parameter\_emitter.ts・tcb\_util.ts（後半）・dom.ts：TCB の中のディレクティブの変数の見分け方、ジェネリックなディレクティブの型コンストラクタ（宣言・inline・any）、型引数の制約を書き出せるかの判定と typeof の見逃し、型引数の文字列化、DOM スキーマの記録係。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/tcx-tcb-utils)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -450,7 +450,7 @@ TCB の中で host の束縛を確かめる部分は、条件が `(true /*hostBi
 >
 > コンパイラの option（既定に足したもの）: `{}`
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/tcx-tcb-utils)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 📄 `記録のスクリプト ch8.mjs`
 

@@ -4,7 +4,7 @@
 
 > platformServer が INTERNAL\_SERVER\_PLATFORM\_PROVIDERS で DominoAdapter を DOM アダプタにし、INITIAL\_CONFIG の document（HTML 文字列）を parseDocument する行。ServerPlatformLocation が url から pathname・search・hash を作る行、PLATFORM\_SERVER\_PROVIDERS と SERVER\_RENDER\_PROVIDERS、v22 で非推奨になった ServerXhr、platform-server の provideServerRendering と @angular/ssr の provideServerRendering の違い。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ssr-platform-server)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -702,7 +702,7 @@ domino の `parseDocument` と `serializeDocument` がしていることを、�
 >
 > ① の文字列を `DOMParser.parseFromString(html, 'text/html')` で Document にし（`parseDocument` の役）、`app-root` があれば中身と `ng-server-context` 属性を書き込み（描画と `appendServerContextInfo` の役）、`documentElement.outerHTML` で文字列に戻します（`serializeDocument` の役）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ssr-platform-server)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 既定の入力で試すと、書いていない `<html>`・`<head>`・`<body>` が補われ、閉じていない `<p>` が閉じられて出てきます。HTML の解析器は、文字列を**仕様どおりの木**に直してから扱うということです。domino も HTML の解析器を持っていて、サーバーの描画も、この木を書き換えてから文字列に戻しています。ブラウザに届いた HTML がもう一度ブラウザで解析されたとき同じ木になることが、ハイドレーションの前提です（[第 12 回](12-hydration-errors.md)）。
 

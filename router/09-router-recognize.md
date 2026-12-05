@@ -4,7 +4,7 @@
 
 > Recognizer.match → processSegmentGroup → processChildren → processSegment → processSegmentAgainstRoute。config\_matching.ts の match が path / \*\* / 空パス / pathMatch: 'full' / matcher をどう判定するか。結果が ActivatedRouteSnapshot の木になるところ。
 
-angular/angular · 読了 約 15 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/router-recognize)
+angular/angular · 読了 約 15 分 · 中核
 
 ---
 
@@ -1189,7 +1189,7 @@ export const routes: Routes = [
 >
 > recognize.ts の processSegment（L244-267）/ matchSegmentAgainstRoute（L402-493）と config\_matching.ts の match（L82-122）、shared.ts の defaultUrlMatcher（L153-218）を骨格だけ再現しています。matrix パラメータ・クエリ・名前付き outlet・canMatch・loadChildren・絶対 redirectTo は扱いません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/router-recognize)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

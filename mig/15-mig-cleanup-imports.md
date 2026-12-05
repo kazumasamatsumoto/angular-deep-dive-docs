@@ -4,7 +4,7 @@
 
 > cleanup-unused-imports が NgCompiler の診断（NG8113 使っていない standalone の import）を集めて、imports の配列から消す仕組みと、消したあとに要らなくなった TS の import も消す行。common-to-standalone-migration が CommonModule を NgIf・AsyncPipe など使っているものだけに分ける仕組み。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/mig-cleanup-imports)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -677,7 +677,7 @@ import {UpperCasePipe} from '@angular/common';
 >
 > util.ts の 23〜58 行目の表と 60〜68 行目の `analyzeTemplateWithRegex` を、このページにそのまま写したもの（移植）です。本物はこのあとで `imports` の配列と import 文を書き換えますが、デモは「どの名前が見つかるか」までです。正規表現の中身は本物と同じです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/mig-cleanup-imports)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 📄 `angular/packages/core/schematics/ng-generate/common-to-standalone-migration/util.ts` L131–156 （▶ の行: 134, 136, 140, 145–147, 150, 152）
 

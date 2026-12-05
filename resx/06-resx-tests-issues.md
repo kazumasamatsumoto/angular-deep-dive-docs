@@ -4,7 +4,7 @@
 
 > core/test/resource の resource\_spec.ts・chain\_spec.ts・params\_status\_spec.ts・debounce\_spec.ts・resource\_snapshot\_spec.ts（70 件）、rx\_resource\_spec.ts、common/http の resource\_spec.ts が、このシリーズの各章の約束をどの it で固めているかの地図。手元での走らせ方と結果、修正の行を消しても通る it。resource に関係する開いている issue と閉じた issue の表。
 
-angular/angular · 読了 約 11 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/resx-tests-issues)
+angular/angular · 読了 約 11 分 · 基礎
 
 ---
 

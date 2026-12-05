@@ -4,7 +4,7 @@
 
 > config/index.ts・environments/index.ts・tailwind/index.ts・vitest-browser/index.ts：karma・browserslist・vitest の設定ファイル、fileReplacements の追加、tailwind の import と PostCSS の設定、Vitest のブラウザのプロバイダーの追加と 22.2.x の修正。
 
-angular/angular-cli · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sgen-config)
+angular/angular-cli · 読了 約 12 分 · 中核
 
 ---
 
@@ -871,7 +871,7 @@ $ git show 663c580c86 -- packages/schematics/angular/vitest-browser/index.ts   #
 >
 > `config` を option `{"project":"demo","type":"karma"}` で走らせた記録（22.2.7）。作られたファイル 1・書き換えられたファイル 1・予約された task 0。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sgen-config)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読めることです。
 

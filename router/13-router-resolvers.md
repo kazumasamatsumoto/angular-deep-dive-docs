@@ -4,7 +4,7 @@
 
 > resolveData → runResolve → resolveNode → getResolver。paramsInheritanceStrategy の既定が 'always' である意味と getInherited、resolver が値を出さずに complete したとき NavigationCancel(NoDataFromResolver) になる行、TitleStrategy.updateTitle が呼ばれる場所。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/router-resolvers)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -532,7 +532,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > URL `/team/3/user/7`（末尾に `path: ''` の子）に対し、getInherited（router\_state.ts L312-358）を recognize（createSnapshot L396）と resolveData（runResolve L90, L94）の 2 回、同じ条件・同じスプレッド順で適用した結果です。Route: `team/:teamId`（data: section, resolve: team, title: 'Team'）→ `user/:userId`（data: tab, title: titleResolver）→ `''`（UserHome、設定なし）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/router-resolvers)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > [!NOTE]
 > **ポイント**

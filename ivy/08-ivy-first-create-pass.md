@@ -4,7 +4,7 @@
 
 > elementStartFirstCreatePass で TNode を作り、ディレクティブを照合し、フックを登録する。2 インスタンス目は tView.data\[index\] を読むだけ。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ivy-first-create-pass)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -649,7 +649,7 @@ element.ts 171〜172 行目、`ɵɵelementEnd` も `firstCreatePass` のとき�
 >
 > &lt;app-child&gt; 1 要素ぶん。切り替えると、飛ばされる関数が消えます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ivy-first-create-pass)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 7. ɵɵtext と ɵɵdomElementStart：照合しない命令
 

@@ -4,7 +4,7 @@
 
 > resource() の 6 つの状態（内部は 4 つ）を作る linkedSignal と computed、loader を呼ぶ effect、前の読み込みを AbortController で止める行、set / reload / destroy、debounced と resourceFromSnapshots を読む。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/resource)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -666,7 +666,7 @@ signal の計算は同期です。`await` の後で読んだ signal は依存に
 >
 > `resource({ params: () => query(), loader })` を章コンポーネントのフィールド初期化子で作っています。`query` の初期値は `undefined` なので、最初は `idle` です。'a' を押してから 1.5 秒以内に 'b' を押すと、'a' の abort が記録されます。params を `'error'` にすると loader が reject します。status のログは `effect` で取っているので、1 回の変更検知の間に起きた変化は最後の値しか見えません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/resource)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 'a' → すぐ 'b' と押すと、「set('b')」の後に「abort イベント（'a'）」と「loader 開始 'b'」が出ます。abort は `set` の中ではなく、5 節の loadEffect が 428 行目を通ったときに起きます。'b' の結果が出た後に reload を押すと、`previous.status=resolved` で loader が呼ばれ、status は `reloading`、value は前の結果のままです（307〜308 行目）。読み込み中に set を押すと、382 行目で読み込みが止まり、`local` になります。
 

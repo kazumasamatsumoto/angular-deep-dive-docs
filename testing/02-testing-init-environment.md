@@ -4,7 +4,7 @@
 
 > TestBed がクラス TestBedImpl そのもので、static のメソッドが 1 つだけの TestBedImpl.INSTANCE へ委ねる作り。initTestEnvironment が platform・ngModule・最初の TestBedCompiler と static の環境オプションを持ち、2 回目を拒む行。platformBrowserTesting（platformBrowser + 印のトークン）と BrowserTestingModule（APP\_ID・偽の Navigation・DOMTestComponentRenderer）、TestEnvironmentOptions（teardown・errorOnUnknownElements・errorOnUnknownProperties）が instance ?? 環境 ?? 既定 の順で効く場所、resetTestEnvironment が戻すものと戻さないもの。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/testing-init-environment)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -306,7 +306,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > test\_bed.ts 953〜955 行目の `??` の連なりを、そのまま小さな関数にしています。TestBed は動かしていません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/testing-init-environment)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > [!NOTE]
 > **さらに深く**

@@ -4,7 +4,7 @@
 
 > node/src/request.ts が Node の IncomingMessage を Web の Request に変える行（本文、ヘッダー、URL）、Node のリクエストが中断されたら signal を中断する修正（f8576e3c8b）、本文を貯めずにヘッダーを整える修正（33169801c6）。response.ts がストリームを書き出す行、客が切断したときに終わらせる修正（b74eef889f）と、ストリームが取り消されたらプラットフォームを壊す修正（6a3446770a）。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ssrx-node-streams)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -495,7 +495,7 @@ b74eef889f（2026-07-31、#33719 を閉じる）の本文は「客が切断す�
 >
 > HTTP/1.1。GET を受けてすぐ Request に変え、200 ms の「描画」のあいだ（50 ms）に客が接続を壊す。描画が終わってから書き出す。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ssrx-node-streams)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読めることです。
 

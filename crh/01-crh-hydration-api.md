@@ -4,7 +4,7 @@
 
 > hydration/api.ts・interfaces.ts・tokens.ts・event\_replay.ts の未読の行：withDomHydration の約束、SerializedView ほか ngh の型のコメント、トークンとイベントの再生の説明。本物の platform-server で描いた HTML と、それをハイドレートした記録と並べる。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/crh-hydration-api)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -338,7 +338,7 @@ angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモ�
 > 1 つ目のボタンは、このページの文書を**読むだけ**です。このサイトの HTML はビルドのときに platform-server で描いたもの（`outputMode: "static"`）で、`ng-state` の script はハイドレーションのあとも残ります。その `__nghData__` と `__nghDeferData__` のキーを数え、interfaces.ts の説明と並べます（crh-hydration-api.demo-doc.ts）。`ngh` の属性はハイドレーションで読み終えた要素から外すので（[ノードを確保する章](../platform/10-hydration-claim.md)）、0 個になります。  
 >  2〜5 つ目は、章の初めに書いた 2 つのプロセスの記録です（crh-hydration-api.data.ts）。ページは platform-server を読み込みません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/crh-hydration-api)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. トークンの説明文
 

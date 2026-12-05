@@ -4,7 +4,7 @@
 
 > builders/unit-test/runners/karma の executor.ts が、unit-test builder の options と build の target の options を Karma の builder の options に写し、filter と coverage の threshold を transforms.karmaOptions で Karma の設定に書き、zone.js のときテスト用の polyfills を足して（385165cbc6）起動する行。webpack を使う @angular-devkit/build-angular:karma（browser\_builder.ts）との違いと、2026-10〜11 の修正（launcher と karma-coverage の要求の絞り込み、使えない options の警告、poll と progress）。
 
-angular/angular-cli · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/kar-runner)
+angular/angular-cli · 読了 約 12 分 · 発展
 
 ---
 
@@ -439,7 +439,7 @@ webpack 版の builder は、今は 2 つの道の分かれ目です（入口で
 >
 > `ng run demo:test --watch=false` — @angular/build:karma（test の target）。終了コード 1
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/kar-runner)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読めることを並べます。
 

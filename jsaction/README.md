@@ -6,7 +6,7 @@
 
 packages/core/primitives/event-dispatch/ は、JSAction と呼ばれる小さなイベント委譲のライブラリです。イベントのリスナーを要素ごとに付けず、コンテナ（ふつうは body やアプリのルート）に種類ごとに 1 つだけ付け、イベントが来たら、要素に書いた jsaction 属性（例: jsaction="click:;keydown:;"）を親へたどって行き先を決めます。行き先のコード（Angular ではハイドレーションの済んだリスナー）がまだ無ければイベントを貯めておき、あとで渡し直します。Angular はこれを 2 つの所で使っています。SSR のページで JS が来る前のクリックを失わないイベントの記録と再生（withEventReplay）と、@defer (hydrate on interaction / hover) の塊を目覚めさせる道です。このシリーズでは、jsaction 属性の書式と解析、イベントを運ぶ EventInfo の形、扱うイベントの種類、HTML の中のスクリプトで最初に置く早期の契約、EventContract と EventContractContainer、ActionResolver が行き先を探す道、キーボードの Enter や Space を click として扱う a11y の click、委譲では来ない mouseenter を作り直す仕組みとタッチ、貯めたイベントを渡す Dispatcher と EventDispatcher（stopPropagation の真似）、そして Angular の側のつながりを 1 つずつ読みます。イベントの記録と再生の概観（event-replay）と hydrate のイベント（defer-hydrate-events）はこれまでの章に書いたので、そこへリンクします。このライブラリは DOM だけで動くので、ページの上のデモは、本物の @angular/core/primitives/event-dispatch をこのページの DOM で動かします。各章の最後に、その仕組みの spec と手元での走らせ方を置きます。最終回は、spec の読み方と開いている issue を読みます。
 
-全 12 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/jsaction)
+全 12 章
 
 1. [JSAction の全体像：契約・行き先の解決・配送](01-jsaction-overview.md)  
    event-dispatch のファイルの分担（eventcontract・event\_contract\_container・earlyeventcontract・action\_resolver・event\_info・event\_type・event・dispatcher・event\_dispatcher・a11y\_click）と、イベントが「早期の契約で貯める → EventContract が受ける → ActionResolver が行き先を決める → Dispatcher が渡す」と流れる全体図。README が挙げる 2 つの問題、Angular が使う 2 つの所（イベントの記録と再生・hydrate トリガー）、公開されている入口（index.ts）と各章へのリンク。

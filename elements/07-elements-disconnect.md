@@ -4,7 +4,7 @@
 
 > disconnect が 10 ms 後に destroy する予定を立て、同じ要素がすぐつながり直したら取り消す行、壊すときに ComponentRef.destroy から ApplicationRef.detachView と destroyLView に進む行と、要素の側で出力の購読をすぐやめる行。要素を DOM の中で移動したときに作り直されない理由と、待ってから戻すと 1 回おきにしか作り直されない #38778 が v22 でも起きること、残った DOM と PRESERVE\_HOST\_CONTENT。
 
-angular/angular · 読了 約 11 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/elements-disconnect)
+angular/angular · 読了 約 11 分 · 発展
 
 ---
 
@@ -233,7 +233,7 @@ angular/angular · 読了 約 11 分 · 発展 · [サイトで読む（デモ�
 >
 > 「作ってつなぐ」を押すと、`createCustomElement(ElDisLife, { injector })` のクラスを、`connectedCallback` と `disconnectedCallback` を記録してから `super` を呼ぶだけの子クラスにして `<el-disconnect-life>` の名前で登録し、作った要素を枠 A に入れます。`ElDisLife` は constructor と `ngOnDestroy` を記録し、テンプレートに自分のインスタンスの番号を出します。「観察」の行は、操作のあと 40 ms（待って戻すときは戻してから 40 ms）で要素の中身を見た結果です。時刻はボタンを押してからのミリ秒です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/elements-disconnect)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 試すと分かることです（本番ビルドで確かめた結果は「テストと直し方」の最後にあります）。
 

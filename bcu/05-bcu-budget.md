@@ -4,7 +4,7 @@
 
 > utils/bundle-calculator.ts と stats-table.ts の未読の行：予算の計算が受け取る webpack の形の型、チャンクの大きさを足す Calculator の土台、届かない分岐の文言、ブラウザとサーバーを分ける表と private の表、列の数と幅のそろえ方と行の末尾に残る区切り。
 
-angular/angular-cli · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/bcu-budget)
+angular/angular-cli · 読了 約 12 分 · 中核
 
 ---
 
@@ -462,7 +462,7 @@ ng build の最後に出る表と、予算（angular.json の `budgets`）の警
 >
 > 出力の組は、初期の main（大きさを組ごとに変える）・polyfills 35 kB・styles 5 kB、遅延の chunk-DDDD.js 12 kB、コンポーネントのスタイル `src/app/app.css` 3 kB、画像 2 kB、main の .map 900 kB です。`checkComponentStyles` は 1 組を除いて `true`（execute-build.ts と同じ）です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bcu-budget)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「anyComponentStyle：checkComponentStyles なし」は、同じ予算でも結果が 0 件です（345〜347 行目、[budgets の章](../cli/08-cli-budgets.md)の引用）。344 行目のコメントのとおり、コンポーネントのスタイルの予算を別の係（webpack の builder の `AnyComponentStyleBudgetChecker`）に任せる呼び方のための引数で、@angular/build の中の呼び出し（execute-build.ts の 307 行目）はいつも `true` です。「all・allScript・any・anyScript」では、`any` と `anyScript` が main と polyfills について同じ文言を 2 回ずつ返しました。予算ごとに計算するので、重なる予算を書くと文言も重なります。
 
@@ -472,7 +472,7 @@ ng build の最後に出る表と、予算（angular.json の `budgets`）の警
 >
 > `generateEsbuildBuildStatsTable([browser, []], true, true, true)`
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bcu-budget)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「予算の結果つき」では、main の Raw size が赤（エラー）、Initial total の 520.00 kB が黄になりました。Initial total の色は `'bundle initial'` のラベル（206 行目、budgets の章の引用）で引くので、initial の予算の警告で付きます。ファイル名は緑、名前は dim、見積もりはシアン、区切りは dim です。「色なし」は 90〜95 行目の関数が何もしないので、文字は同じで制御文字だけがありません。
 

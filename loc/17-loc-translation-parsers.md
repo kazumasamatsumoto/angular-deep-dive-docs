@@ -4,7 +4,7 @@
 
 > TranslationLoader が、ファイルごとに並んだパーサーの analyze() に名前と中身を見せ、最初に canParse: true と答えたもので parse() する流れ（拡張子で決めるのは XTB と JSON だけ）。XLIFF 1.2・XLIFF 2・XTB・ARB・JSON のパーサーと、&lt;target&gt; の中身を ICU 込みで読み直して {$NAME} の形の部品に戻す MessageSerializer・TargetMessageRenderer、診断（Diagnostics）の warning と error、同じロケールの複数のファイルの合わせ方。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/loc-translation-parsers)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -1030,7 +1030,7 @@ ICU に出会うと、75 行目で renderer に「ICU の中に入った」と�
 >
 > `<target>` の中身を入れて「読む」を押すと、`MessageSerializer` と `TargetMessageRenderer` の動き（50〜66 行目と 52〜60 行目）を**この章の .ts に移植した関数**で部品と名前に分けます。木を作るのは compiler の `XmlParser` ではなくブラウザの `DOMParser` で、ICU の深さは `{` と `}` を数えて決めます（本物は ICU の文字を組み直すので、空白の付き方が違うことがあります）。そのあと、本物の `ɵmakeParsedTranslation`（21 行目と同じ呼び方）と、JSON のパーサーが使う本物の `ɵparseTranslation` をこのページで読み込んで呼び、2 つの結果を並べます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/loc-translation-parsers)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > [!NOTE]
 > **ポイント**

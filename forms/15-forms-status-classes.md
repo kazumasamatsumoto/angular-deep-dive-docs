@@ -4,7 +4,7 @@
 
 > NgControlStatus と NgControlStatusGroup のホストバインディングが AbstractControlStatus の getter を読み、getter が \_status・\_touched・\_pristine などの signal を読むことで、zoneless でもクラスが更新される仕組み。ng-pending、ng-submitted が form にだけ付く理由。
 
-angular/angular · 読了 約 11 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/forms-status-classes)
+angular/angular · 読了 約 11 分 · 基礎
 
 ---
 
@@ -259,7 +259,7 @@ status が `PENDING` の間は、`ng-valid` も `ng-invalid` も付きません�
 >
 > 「1 秒後に markAsTouched()」は、ボタンを押したあとフォーカスを入力欄に移さずに待ってください。1 秒後、DOM のイベントが何も無いのに `ng-untouched` が `ng-touched` に変わります（6 節）。'admin' では 800ms の間 `ng-pending` が付き、`ng-valid` と `ng-invalid` がどちらも消えます。submit で form に `ng-submitted` が付き、input には付きません（4 節）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/forms-status-classes)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

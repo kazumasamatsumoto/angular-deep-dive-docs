@@ -4,7 +4,7 @@
 
 > builders/application/options.ts の未読の行：ApplicationBuilderExtensions と schema に無い内部の options、normalizeOptions が fileReplacements・loader・outputMode・server・ssr・appShell・index・security を既定値と絶対パスにそろえる段、返す値、入口・外部依存・Tailwind・@angular/core の版を決める補助関数。getLocaleBaseHref は i18n の章が読んだので、記録で値だけを見る。
 
-angular/angular-cli · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/abl-options)
+angular/angular-cli · 読了 約 13 分 · 中核
 
 ---
 
@@ -602,7 +602,7 @@ schema.json の 504 行目（文字列）は「ファイル名を使い、出力
 >
 > カウンターのアプリを写した小さなワークスペース（`<app>`）に、@angular/build 22.2.7 の `normalizeOptions` を、options だけ変えて 14 回呼んだ記録です。「最小と比べる」を入れると、最小の設定と値が違う行を赤で示します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/abl-options)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 見どころは 3 つです。「outputMode: server ＋ ssr.entry」では、prerender を書いていないのに prerenderOptions が `{"discoverRoutes":true}` になり、呼んだ後の `options.prerender` が true に書き換わっています（server があるので、outputMode の段が prerender を true にする）。「outputMode: static ＋ server」は prerender を書いたので警告が出て、ignoreServer が true になります。「localize: true」では、i18n の `baseHref` を持つ fr だけが `/app/fr-base/` になり、ほかは `/app/<ロケール>/` でした（getLocaleBaseHref、[i18n の章](../cli/09-cli-i18n.md)の 7 節）。
 

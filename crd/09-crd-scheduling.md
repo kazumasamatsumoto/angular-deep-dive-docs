@@ -4,7 +4,7 @@
 
 > change\_detection/scheduling/ng\_zone\_scheduling.ts・zoneless\_scheduling\_impl.ts の未読の行：provideZoneChangeDetection と bootstrapModule、eventCoalescing と runCoalescing、provideZonelessChangeDetection が挙げる 7 つの API と NG0914・NG0408 の警告。小さなアプリの tick を数えた記録で確かめる。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/crd-scheduling)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -183,7 +183,7 @@ L204〜210 の例（`for` で `ngZone.run` を 10 回）を zone の外から呼
 >
 > 押すと、Node（domino の上の JIT、`@angular/core` 22.2.6）で小さなアプリを `createApplication` で作り、ルートのコンポーネントを bootstrap してから操作し、`ApplicationRef` の `_tick` が呼ばれた回数と DOM の文字を書いた記録を表にします。zone.js ありの記録は、../angular の node\_modules のブラウザー用 zone.js 0.16.2 を先に読み込みました（domino の要素のイベントにもパッチが当たるようにしてから）。使った関数は crd-scheduling.demo-sch.ts にあり、このページでは読み込みません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/crd-scheduling)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

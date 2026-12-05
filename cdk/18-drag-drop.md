@@ -4,7 +4,7 @@
 
 > pointerdown から、縦横の移動量の和がしきい値（dragStartThreshold）を超えて初めてドラッグを始める行、document へのリスナーを DragDropRegistry が押している間だけ張る行、リストの中では placeholder と popover のプレビューを作る行、位置を制限して transform だけで動かす行、dragStartDelay とタッチの扱い、離したあとに CSS の transition で元の位置へ戻る流れ。
 
-angular/components · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/drag-drop)
+angular/components · 読了 約 13 分 · 中核
 
 ---
 
@@ -857,7 +857,7 @@ input の方は 424 行目、`beforeStarted`（押されるたびに 2 節の 73
 >
 > しきい値 40px にしてゆっくり動かすと、「始まったときの |dx|+|dy|」が 40 以上になります（754 行目）。delay 600ms で押してすぐ動かすと、押した回数だけ増えて started は増えません（764〜766 行目）。軸 x で動かすと transform の y が変わらず（1307〜1310 行目）、境界ありなら枠の端で止まります（1331〜1332 行目）。2 回目のドラッグは前回の位置から続きます（805〜806 行目の `_passiveTransform`）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/drag-drop)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 8. 離す：\_endDragSequence と戻るアニメーション
 

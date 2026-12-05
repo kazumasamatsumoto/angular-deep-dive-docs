@@ -4,7 +4,7 @@
 
 > esbuild の onLoad が .js / .mjs を JavaScriptTransformer に渡し、Piscina のワーカーで変換する行。v22.1 で Babel から oxc に替わった変換（pure-toplevel-functions、adjust-static-class-members、adjust-typescript-enums、elide-angular-metadata）がそれぞれ何をして、なぜ木の揺さぶり（tree shaking）が効くようになるか。リンカーだけに残る退避路 NG\_BUILD\_BABEL\_LINKER。
 
-angular/angular-cli · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cli-javascript-transformer)
+angular/angular-cli · 読了 約 14 分 · 発展
 
 ---
 
@@ -1006,7 +1006,7 @@ TypeScript の `enum` は、41〜45 行目の 2 つの文になります。2 つ
 >
 > ボタンを押すと、このページを開くのに読んだ JS（`<script type=module>`・`modulepreload`・`performance` の記録にある同じオリジンの `.js`）を取得して、文字列を数えます。本番ビルド（`outputMode: "static"`）で配っているサイトで試してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cli-javascript-transformer)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 呼び出しの連なり
 

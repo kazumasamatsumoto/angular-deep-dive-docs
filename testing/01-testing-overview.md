@@ -4,7 +4,7 @@
 
 > @angular/core/testing・platform-browser/testing・zone.js/testing・common/http/testing・router/testing・cdk/testing が何を受け持つか。test\_hooks.ts が import されただけで beforeEach / afterEach を登録する仕組みと、ng test では CLI の setup も同じフックを登録して 2 組になること。ng test（Vitest）と Angular 自身の bazel test の初期化の違い。core のテストが 4 つの shard に分かれて走るときの Ran N of M の読み方（N の合計が走った本数、M = 全 spec 数 − (filter に一致した総数 − N)）。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/testing-overview)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -249,7 +249,7 @@ describe('env probe', () => {
 >
 > 本物の TestBed は動かしていません（ページの上で TestBed を初期化すると、このサイト自身のアプリと衝突するため）。test\_hooks.ts と test\_bed.ts の行の順番を、そのまま段にしています。「次へ」で 1 段ずつ進みます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/testing-overview)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 6. テストの地図：packages/core/test と、4 回出る Ran
 

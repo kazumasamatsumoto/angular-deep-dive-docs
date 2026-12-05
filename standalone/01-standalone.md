@@ -4,7 +4,7 @@
 
 > @Component({ standalone }) が既定で true になる行、ComponentDef の standalone / dependencies / getStandaloneInjector / schemas の 4 フィールド、コンパイル時（imports → dependencies）と実行時（directiveRegistry と StandaloneService）の 2 つの仕事。ng generate component の既定値と bootstrapApplication の入口。シリーズ全体の地図。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/standalone)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -340,7 +340,7 @@ angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモ�
 >
 > この章のコンポーネント `StandaloneChapter` は `imports: [CodeBlock, ChapterShell, Figure, RouterLink]` を持つ standalone コンポーネントです。`ɵcmp` は private API なので、学習用に読むだけにしてください。このサイトは AOT ビルドなので `dependencies` は配列で、テンプレートで使った 4 つが入っています（使っていないものを import すると NG8113 の警告が出て配列から落ちます。[第 4 回](04-standalone-used-only.md)）。本番ビルドではクラス名が短く書き換えられて表示されることがあります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/standalone)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 聞かれそうな質問
 

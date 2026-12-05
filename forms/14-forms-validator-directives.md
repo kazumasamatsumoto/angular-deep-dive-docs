@@ -4,7 +4,7 @@
 
 > RequiredValidator・MinLengthValidator・PatternValidator などが NG\_VALIDATORS に multi で自分を足し、setUpValidators で control の検証関数に合成される流れ。AbstractValidatorDirective の ngOnChanges と \_onChange（入力が変わると検証をやり直す）、enabled、自作の Validator と registerOnValidatorChange。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/forms-validator-directives)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -530,7 +530,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > `registerOnValidatorChange` は最初の描画で 1 回だけ呼ばれ、そのあと何を変えても増えません（3 節の 212 行目は setUp のときだけ）。禁止語を変えると、自作の `ngOnChanges` → 受け取った関数 → `updateValueAndValidity` → 全部の `validate`、の順にログが出ます。`[required]` や `[minlength]` を変えたときも自作の `validate` が呼ばれるのは、組み込みのディレクティブも同じ `updateValueAndValidity` を起こすからです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/forms-validator-directives)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 6. 外すとき：cleanUpValidators
 

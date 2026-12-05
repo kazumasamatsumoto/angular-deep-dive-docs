@@ -4,7 +4,7 @@
 
 > ml\_parser/lexer.ts の tokenize が \_Tokenizer で 1 文字ずつ読み、TAG\_OPEN\_START / ATTR\_NAME / TEXT / INTERPOLATION / BLOCK\_OPEN\_START / LET\_START などのトークンを作る手順。カーソル（PlainCharacterCursor / EscapedCharacterCursor）、{{ }} を TEXT の中で切り出す行、@if などのブロック構文と @let を見分ける行、&lt;script&gt; や &lt;textarea&gt; の中身を生のテキストとして読む理由。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/compiler-html-lexer)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -1027,7 +1027,7 @@ angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモ�
 >
 > `tokenize` は `@angular/compiler` の公開 API ではないためブラウザでは呼べません。ここに出すのは、angular リポジトリの `lexer.ts`（22.2.0-next.7）を束ねて Node で実際に呼んだ結果です。オプションは `parseTemplate` と同じ `tokenizeExpansionForms`・`tokenizeBlocks`・`tokenizeLet` を `true`。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/compiler-html-lexer)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 聞かれそうな質問
 

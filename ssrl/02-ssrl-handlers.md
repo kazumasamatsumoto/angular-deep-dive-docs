@@ -4,7 +4,7 @@
 
 > src/handler.ts と node/src/handler.ts が関数に付ける印、ビルド側の isSsrRequestHandler / isSsrNodeRequestHandler がそれを in で見て dev-server の中間処理の道を決める行（読むのは名前つきの reqHandler で、doc の例の export default は読まれない）、AngularNodeAppEngine の残りの行、Node の request から Web の Request を作る関数の doc の残り、attachNodeGlobalErrorHandlers がいつ何を process に付けるか。
 
-angular/angular-cli · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ssrl-handlers)
+angular/angular-cli · 読了 約 12 分 · 中核
 
 ---
 
@@ -237,7 +237,7 @@ $ grep -n "reqHandler" packages/schematics/angular/ssr/files/application-builder
 >
 > 全部のリクエストのあと、`AngularAppEngine` の静的な欄は `ɵallowStaticRouteRender = true`・`ɵdisableAllowedHostsCheck = false`（偽の設定の `allowedHosts` が配列なので）・`ɵhooks.has('html:transform:pre') = true` でした（L131〜141、[アセットと CSS の章](../ssrx/09-ssrx-assets-css.md)）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ssrl-handlers)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > [!NOTE]
 > **ポイント**
@@ -381,7 +381,7 @@ $ grep -n "reqHandler" packages/schematics/angular/ssr/files/application-builder
 >
 > 終了コード：`0`
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ssrl-handlers)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > [!WARNING]
 > **ハマりどころ**

@@ -4,7 +4,7 @@
 
 > a11y\_click.ts が ActionResolver に差し込む 3 つの関数（keydown の種類を click に書き換える updateEventInfoForA11yClick、preventDefaultForA11yClick、populateClickOnlyAction）と、event.ts の isActionKeyEvent・isValidActionKeyTarget・isSpaceKeyEvent・shouldCallPreventDefaultOnNativeHtmlControl・isNativeHTMLControl・isFocusable・IDENTIFIER\_TO\_KEY\_TRIGGER\_MAPPING が、div・button・a・input・role の要素と Enter・Space でどう分かれるか、key\_code.ts。Angular の配布物ではこの仕組みが使われていないこと。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/jsaction-a11y-click)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -664,7 +664,7 @@ Space かどうかは `which`・`keyCode` だけで見て（362・364 行目）�
 >
 > 「契約を作る」を押すまで、要素も契約も作りません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/jsaction-a11y-click)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 Chrome 156（macOS）で試すと、click の行き先に届くのは button（Enter と Space）・a（Enter）・checkbox（Space）だけで、どれも**ブラウザ自身が出した click**（`detail` が 0）です。tabindex を付けた div・role=button・role=link・role=checkbox の要素は、Enter でも Space でも keydown が来るだけで、`jsaction="click:x"` には届きません。`a11yClickKey` はいつも `false` です。
 

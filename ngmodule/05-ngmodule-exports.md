@@ -4,7 +4,7 @@
 
 > exports に書けるのは 3 種類（NgModule / 自分の compilation スコープにある directive / pipe）。NgModule を export すると相手の exported がそのまま流れる。CommonModule（imports と exports が同じ配列）と BrowserModule（exports: \[CommonModule, ApplicationModule\]）を実物で読む。JIT だけ exported が compilation にも入る行とそのコメント。
 
-angular/angular · 読了 約 11 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-exports)
+angular/angular · 読了 約 11 分 · 基礎
 
 ---
 
@@ -580,7 +580,7 @@ JIT 側の検査は `verifySemanticsOfNgModuleDef`（`ɵinj` の getter が初�
 >
 > 「FeatureModule の imports から SharedModule を外し、exports にだけ置く」と AOT と JIT の差が出ます。AOT は 479〜485 行目で exported にしか書かず、JIT は 217〜218 行目で compilation にも書くからです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-exports)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 聞かれそうな質問
 

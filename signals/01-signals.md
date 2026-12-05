@@ -4,7 +4,7 @@
 
 > signal() / computed() の中身を graph.ts から読む。バージョン番号とエポックという 2 つのカウンタだけで、無駄な再計算を止めている仕組みを追う。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/signals)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -323,7 +323,7 @@ early return が 3 段あります。上から順に、安く判定できるも�
 >
 > 試すこと：数量 2 → 3 で `isBig` が `false` → `true`（version が増える）。次に単価 1000 → 1500 にすると `subtotal` は 4500 に変わりますが `isBig` は `true` のまま。`isBig` の計算回数は増え、version は増えません（6 節の 163 行目）。「無関係」を押すとテンプレートは描き直されますが、どちらの計算回数も増えません（2 つの computed はテンプレートに読まれていて live、かつ dirty にされていないので、5 節の 310 行目で打ち切り）。同じボタンを 2 回押しても何も増えません（set の段階で止まる。[第 4 回](04-signals-set.md)）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/signals)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

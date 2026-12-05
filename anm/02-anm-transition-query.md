@@ -4,7 +4,7 @@
 
 > animation\_metadata.ts の後半の未読の行：transition の式（:enter・:leave・:increment・関数）、group と sequence、keyframes の offset、query の limit と optional、stagger、animateChild と useAnimation と animation の params。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/anm-transition-query)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -982,7 +982,7 @@ ex-stagger.ts:28:19 - error TS2322: Type 'number' is not assignable to type 'nev
 >
 > ボタンは、記録のスクリプトがシナリオごとにページを読み直して取った結果を再生します（開発モードと本番相当の 2 回）。「説明と違う」の行は左に印を付けます。本番の欄は、開発モードと違うときだけ値を出します（本番はエラーの文が番号だけになる）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/anm-transition-query)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（query と stagger の遷移が動くまで）
 

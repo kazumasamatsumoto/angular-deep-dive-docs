@@ -4,7 +4,7 @@
 
 > platform-server の url.ts の resolveUrl が、相対の URL・プロトコル相対（//example.com）・バックスラッシュ・権限部の無い http: を、どの行でどう扱うか。allowProtocolRelative と allowOriginChange、怪しい URL で投げる RuntimeError。プロトコル相対とバックスラッシュの修正（ede7c58a2aa・0b19c92d44f）、Unicode の空白（3e924cc8dbb）、権限部の無い URL（b3bb36ad873）を git show で読む。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ssrx-resolve-url)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -580,7 +580,7 @@ url.ts の歴史は短く、すべて 2026 年です。`git log -- packages/plat
 >
 > 入力 `"/deep/path?query#hash"` WHATWG（基準なし）：TypeError（解析できない）WHATWG（基準あり）：http://test.com/deep/path?query#hash
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ssrx-resolve-url)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 見どころです。
 

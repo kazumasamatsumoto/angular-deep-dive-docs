@@ -4,7 +4,7 @@
 
 > ɵɵdefineInjector が返す {providers, imports}、InjectorType と InjectorTypeWithProviders。NgModuleRef のコンストラクタが createInjectorWithoutInjectorInstances → new R3Injector で providers を records に積み、resolveInjectorInitializers で ENVIRONMENT\_INITIALIZER を流し、injector.get(ngModuleType) でモジュールクラス自身を new する順番。scopes に environment が入る行。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-injector-def)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -585,7 +585,7 @@ angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモ�
 >
 > この章の .ts に `@NgModule({ providers: [GREETING, DemoService] }) class DemoModule` を定義し、`createNgModule(DemoModule, inject(EnvironmentInjector))` で `NgModuleRef` を作ります。モジュールクラスとサービスの constructor が走った瞬間をログに出します。declarations は無く、DOM も触りません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-injector-def)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ① を押すと、`DemoModule` の constructor は `resolveInjectorInitializers` の中で走り、`DemoService` は**まだ作られません**。② で初めて `new DemoService()`、2 回目の `get` では factory が呼ばれません。③ で `DemoService.ngOnDestroy`（278〜280 行目）が `onDestroy` コールバック（92 行目）より先に呼ばれます。
 

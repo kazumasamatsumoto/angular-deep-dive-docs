@@ -4,7 +4,7 @@
 
 > utils.ts の getComponentInputs（reflectComponentType の inputs を返すだけ）・camelToDashCase・getDefaultAttributeToPropertyInputs と scheduler。HTML の属性（文字列か null）が入力の名前と値に直る道、別名（alias）を付けると属性とプロパティの名前がずれること（#58302）、transform は要素の側ではなく core の setInput の先で呼ばれ signal の入力でも効くこと。src から呼ばれなくなった isFunction・kebabToCamelCase・strictEquals。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/elements-attributes-inputs)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -295,7 +295,7 @@ utils.ts の残りの 1 つです。20 行目で `setTimeout` し、21 行目で
 >
 > observedAttributes：  （要素を作ると出ます）
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/elements-attributes-inputs)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 試すと分かることです（本番ビルドをヘッドレスの Chrome で動かした結果は章末にあります）。
 

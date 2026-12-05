@@ -4,7 +4,7 @@
 
 > FormControl・FormGroup・FormArray の共通の親 AbstractControl が持つもの（value、status、pristine / touched、errors、parent、validator）。status・pristine・touched が内部では signal で持たれ、getter は untracked で読み、\_status などの computed をテンプレートの状態クラスが読む仕組み。markAsTouched / markAsDirty が親へ伝わる順。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/forms-abstract-control)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -444,7 +444,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > onlySelf を付けずに name.markAsDirty → form も dirty。name.markAsDirty と email.markAsDirty のあとで name.markAsPristine → form は email が dirty なので dirty のまま（1734 行目）。onlySelf を付けて name.markAsDirty → form は pristine のまま（1140 行目）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/forms-abstract-control)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > **🧪 DEMO — getter は untracked、ホストバインディングは signal を読む**
 >
@@ -452,7 +452,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > 1 秒後、入力欄の枠と、子コンポーネントの中の「dirty = true」は変わります。子の view にある `NgControlStatus` のホストバインディングが `_pristine()` を読んでいるので、その view が描画し直されるからです。上の表（章の view）は古いままです。章のテンプレートは untracked の getter しか読んでいないので、signal が変わっても章の view は描画し直されません。「何もしないボタン」で表が追いつきます。effect の回数は何をしても 1 のままです（619〜621 行目と同じ形の 706〜708 行目）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/forms-abstract-control)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## テストと直し方
 

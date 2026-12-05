@@ -4,7 +4,7 @@
 
 > packages/angular/build/src/tools/sass/lexer.ts・rebasing-importer.ts：url( を探す小さな lexer（@import / @use は拾わない。前の 1 文字が空白・, ・: のときだけ）、部分ファイルの相対 url を「フォルダ||file:値」に書き換える load、部分ファイルの名前の補い方とフォルダの表、パッケージとロードパスの importer、書き換えが壊れる 4 つの書き方。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/bld-sass-rebase)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -458,7 +458,7 @@ angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デ�
 >
 > 「lexer と load」は 1 行のスタイルを `sub/_ケース.scss` に書き、入口のフォルダを 1 つ上にして `load` を呼んだ結果です。「プロジェクトを束ねる」は、部分ファイルを別のフォルダに置いた小さなプロジェクトを、`createStylesheetBundleOptions`（Sass と css-resource のプラグイン）と esbuild で束ねた出力とエラーです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bld-sass-rebase)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. canonicalize：部分ファイルの名前を補って探す
 

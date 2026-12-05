@@ -4,7 +4,7 @@
 
 > core/test の error\_handler\_spec.ts と render3/error\_boundary\_spec.ts、acceptance のリスナー・描画後・PendingTasks と render3 の effect のエラーの spec、compiler の r3\_template\_transform\_spec.ts、compiler-cli の boundary\_spec.ts と compliance、言語サービスの spec が、このシリーズの各章の約束をどこで固めているか。Bazel の target と手元で走らせた数。ErrorHandler・全体のエラー・境界に関係する開いている issue と閉じた issue の表と、数で見る傾向。
 
-angular/angular · 読了 約 11 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/err-tests-issues)
+angular/angular · 読了 約 11 分 · 基礎
 
 ---
 

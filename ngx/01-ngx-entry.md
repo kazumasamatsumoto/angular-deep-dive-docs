@@ -4,7 +4,7 @@
 
 > packages/angular/cli の bin/ng.js・bootstrap.js・lib/init.ts・lib/cli/index.ts・node-version.ts・environment-options.ts・command-runner.ts・command-module.ts：グローバルとローカルの CLI の版の比べ方（init.ts の 106 行目が文字列を数として比べ、警告が一度も出ない）、Node の版の 2 つの検査（27 が止まる）、環境変数の読み方、終了コード 1・3・127 とログのファイル、yargs の設定と、既定のコマンド '\*' のせいで打ち間違いの提案が出ないこと。
 
-angular/angular-cli · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngx-entry)
+angular/angular-cli · 読了 約 13 分 · 中核
 
 ---
 
@@ -625,7 +625,7 @@ angular/angular-cli · 読了 約 13 分 · 中核 · [サイトで読む（デ�
 >
 > ボタンは、手元で本物の `ng` を動かしたコマンド・標準出力・標準エラー・終了コードを再生します。`<work>` は記録用の場所、`<global-cli>` はグローバルの `@angular/cli` 22.2.7 です。`demo-ws` はローカルに 22.2.7、`new-cli` は 22.3.0、`old-cli` は 21.2.31、`cli17` は 17.3.8 を入れた場所です。標準エラーは左に印を付けます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngx-entry)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（ng buidl が「Unknown argument」になるまで）
 

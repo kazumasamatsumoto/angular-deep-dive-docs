@@ -4,7 +4,7 @@
 
 > renderApplication と renderModule に渡した url と document から、サーバーの document.location と ServerPlatformLocation が作られる行。allowedHosts の option（60552a73e82）、origin の末尾のスラッシュ（2a6b6fafb03）、location の origin の検査を固くした修正（cf9d7fa0f80）と、document の初期化の SSRF とパスの乗っ取りを防ぐ修正（1307ff355c9）。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ssrx-location-allowed-hosts)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -494,7 +494,7 @@ index 936c4f6a81a..0034b47a31d 100644
 >
 > これは Node で動かした記録です（v24.22.1、@angular/platform-server 22.1.6。22.1.6 の url.ts・location.ts・utils.ts・server.ts の該当の関数は 8576f161ae4 と同じ中身であることを配布物の `_server-chunk.mjs` で確かめました）。アプリは、`PlatformLocation` と `DOCUMENT` を inject して値を書き出し、`replaceState` を 3 回試すだけのコンポーネント 1 つです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ssrx-location-allowed-hosts)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 📄 `work/ssrx-demo/ssrx-location-allowed-hosts/record.ts`
 

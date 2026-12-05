@@ -4,7 +4,7 @@
 
 > HttpRequest のコンストラクタが method ごとに body を許すか決める行、clone が変更点だけを差し替えた新しいインスタンスを作る行。HttpHeaders は変更を lazyUpdate に、HttpParams は updates に積み、clone は最初のインスタンスを写し元にして、読まれたときに初めて init する仕組み、名前の大小文字の正規化、HttpUrlEncodingCodec の符号化、HttpContext と HttpContextToken（HttpContext だけは変更可能で clone 間で共有される）。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/http-request-immutable)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -597,7 +597,7 @@ number だけは 2 つのメソッドで扱いが分かれていますが、`42`
 >
 > `h0 = new HttpHeaders({ 'Content-Type': 'text/plain' })` から 3 回つなぎます。「作る」のあとと「h3 を読む」のあとで、`lazyInit`・`lazyUpdate`・`headers` を比べてください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/http-request-immutable)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「作る」の直後、h1〜h3 の `headers` は「空の Map」です（202 行目の `new HttpHeaders()` が 52 行目を通るため）。値はまだ Map に入っていません。「h3 を読む」と、h0 の関数が実行されて h0 も読める状態になり、h3 には 3 件が適用されます。`append('x-trace', ...)` は小文字で書いても `X-Trace` と同じヘッダーに足され、`keys()` は最初の書き方 `X-Trace` を返します。
 
@@ -802,7 +802,7 @@ number だけは 2 つのメソッドで扱いが分かれていますが、`42`
 >
 > `new HttpParams().set('q', 値)` を `new HttpRequest('GET', '/api/search?lang=ja#top', { params })` に渡します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/http-request-immutable)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 `urlWithParams` では、パラメータが既存の `?lang=ja` の後ろに `&` でつながり、`#top` はいちばん後ろに残ります（2 節 432〜433 行目）。最後の行は、`+` は `+` のまま、`%20` は空白に戻り、同じキー `q` の 2 つの値が配列になることを示しています。
 
@@ -810,7 +810,7 @@ number だけは 2 つのメソッドで扱いが分かれていますが、`42`
 >
 > ページを開いた時点で計算した値です（通信はしていません）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/http-request-immutable)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 同じ `{ reportProgress: true }` でも、GET では options（body は `null`・`reportProgress` は `true`）、POST では body として読まれます（2 節 309〜315 行目）。clone では `headers` は別物、`context` は同じものになっています（4 節 587・590 行目）。
 
@@ -881,7 +881,7 @@ number だけは 2 つのメソッドで扱いが分かれていますが、`42`
 >
 > 子の環境注入器に `provideHttpClient(withInterceptors([cacheInterceptor]))` と、呼ばれた回数を数える自作の `HttpBackend` を置いています（ネットワークには出ません）。`cacheInterceptor` は `USE_CACHE` が `true` で前回の応答があれば `next` を呼ばずに返し、どちらの場合も `TRACE`（既定値は空配列）に足跡を `push` します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/http-request-immutable)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 1 回目は true でもキャッシュが空なので backend に行きます。2 回目以降の true では backend の回数が増えません。そして呼び出し側が作った `context` の `TRACE` に、インターセプタの足跡が見えています。インターセプタの書き込みが呼び出し側に見える、これが「共有され、変更可能」の意味です。
 

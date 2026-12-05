@@ -4,7 +4,7 @@
 
 > NgtscProgram のコンストラクタが CompilerHost を NgCompilerHost で包み、shim（型チェック用の .ngtypecheck.ts など）を足した ts.Program を作るまで、前のプログラムを再利用する oldProgram の扱い、emit() が NgCompiler の prepareEmit から変換を受け取り TypeScript の emit に渡す流れ。tsc\_plugin.ts（tsc のプラグインとして動く形）との違い。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-program)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -797,7 +797,7 @@ shim かどうかは名前で決まります。164 行目で、コンストラ�
 >
 > 場面のボタンを押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-program)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることです。
 

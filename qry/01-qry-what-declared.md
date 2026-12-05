@@ -4,7 +4,7 @@
 
 > viewChild('box')・viewChildren(Item)・contentChild(TemplateRef) と比べるための @ViewChild('box', {static: true}) を書いたコンポーネントを本物のコンパイラにかけ、出てきた viewQuery / contentQueries 関数・ɵɵviewQuerySignal と ɵɵviewQuery の連なり・ɵɵqueryAdvance(2)・述語（文字列の定数か型か）・フラグ（5 と 7）を指さす。命令が自分を返して連なる行、signal の版が同じ createViewQuery に番号を結ぶ行。実行時に TQuery が作られ、ノードと照合され、LQuery に結果が溜まり、QueryList や signal に届くまでの地図。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/qry-what-declared)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -277,7 +277,7 @@ TView と LView の言葉を 1 つずつ。**TView** は同じテンプレート
 >
 > 例を選ぶか欄を書き換えて、「コンパイルする」を押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/qry-what-declared)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 例ごとに確かめられることです（このサイトの本番ビルドで確かめました）。
 

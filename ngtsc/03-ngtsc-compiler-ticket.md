@@ -4,7 +4,7 @@
 
 > CompilationTicket の 3 つの種類（Fresh・IncrementalTypeScript・IncrementalResource）と、それを作る 4 つの関数（freshCompilationTicket・incrementalFromCompilerTicket・incrementalFromStateTicket・resourceChangeTicket）、NgCompiler.fromTicket が new するか前のインスタンスを返すかを分ける行、遅れて作られる LazyCompilationState（ensureAnalyzed・analyzeSync・analyzeAsync）、makeCompilation が reflector・参照の書き手・評価器・メタデータの読み手・スコープ・6 つの handler・TraitCompiler を組み立てる順番と prepareEmit の変換の並び。resource-only の道が出力のテンプレートを新しくしないこと。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-compiler-ticket)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -965,7 +965,7 @@ handler の配列は Component → Directive → Pipe（1588 行目）→ Servic
 >
 > 「次のコンパイルへ」を押すと、1 回ずつ列が増えます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-compiler-ticket)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることです。
 

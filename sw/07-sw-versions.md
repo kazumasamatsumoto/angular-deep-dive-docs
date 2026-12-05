@@ -4,7 +4,7 @@
 
 > ngsw.json 1 つが 1 つの AppVersion（ハッシュで呼ぶ）になり、Driver の clientVersionMap がタブごとに使う版を覚える仕組み。ナビゲーション（新しいタブや再読み込み）は最新の版、開いているタブは今の版のまま。AppVersion.handleFetch がグループを順に聞き、ナビゲーションを index.html に向ける行（isNavigationRequest・navigationUrls・navigationRequestStrategy）。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sw-versions)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -596,7 +596,7 @@ angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモ�
 >
 > 本物の `ngsw-worker.js`（@angular/service-worker 22.2.6 の配布物）を、偽物のブラウザの上で動かします（偽物にしたものは `sw-sandbox.ts` の先頭のコメント）。アプリは `/index.html` と `/main.js` の 2 つ（prefetch）。各段のあとに `/ngsw/state` の「=== Version ===」と「Clients:」を読み、最新の版を赤で示します。偽物のブラウザでは、ナビゲーションの `resultingClientId` を自分で決めて渡します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sw-versions)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 1. **1 段目：版は 1 つで `tab-1` が乗る**
 

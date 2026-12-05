@@ -4,7 +4,7 @@
 
 > contentChildren が見るのは「ホストの要素の中に書かれたノード」で、ng-content でどこに投影されたかではないこと。createContentQuery と saveContentQueryAndDirectiveIndex、ホストのノードで contentQueries が作られて照合が始まる行。ディレクティブにもクエリが書けること、継承（InheritDefinitionFeature）でクエリ関数がつながる行。ページの上の本物で、投影の有無と descendants の違いを比べる。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/qry-content-projection)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -289,7 +289,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > 箱 `qcp-box` は、`contentChildren(QcpItem)`・`contentChildren(QcpItem, { descendants: true })`・`contentChild(QcpItem)` と、継承した `contentChildren(QcpItem, { descendants: true })` を持ち、数を自分のテンプレートで出します。⑦ は属性で付けるディレクティブ `[qcpCount]` の `contentChildren` です。チェックとボタンで、① の `@if` と `@for`、⑥b の `ngTemplateOutlet` を切り替えます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/qry-content-projection)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 本番ビルドをヘッドレスの Chrome で開いて「描く」を押したときの数です（contentChildren ／ descendants: true ／ 継承した ／ contentChild）。
 

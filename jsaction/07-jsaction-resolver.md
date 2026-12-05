@@ -4,7 +4,7 @@
 
 > resolveEventType・resolveAction・resolveParentAction が、イベントの対象の要素から親へ（入れ物の手前まで。\_\_owner と shadow root の host を通って）たどり、jsaction 属性にそのイベントの種類がある最初の要素を行き先にする populateAction・getParentNode・populateActionOnElement の行。修飾キーや中ボタンのクリックを clickmod に分ける isModifiedClickEvent・isMiddleClick と、それが Angular のイベントの再生で Shift・Cmd のクリックを渡し直さない理由。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/jsaction-resolver)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -322,7 +322,7 @@ constructor が受けるのは 2 つだけです。49 行目の `syntheticMouseE
 >
 > 「契約を作る」を押すまで、要素も契約も作りません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/jsaction-resolver)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 Chrome 156（macOS）で試すと、次のようになりました。
 

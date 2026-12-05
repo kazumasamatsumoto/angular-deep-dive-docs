@@ -4,7 +4,7 @@
 
 > NgIf の \_updateView が then と else の 2 つのテンプレートを ViewContainerRef で出し入れする行、NgSwitch が NgSwitchCase の数を数えて既定のケースを決める仕組み（SwitchView・\_matchCase・\_updateDefaultCases）と === に変わった経緯、NgPlural が NgLocalization でカテゴリを選ぶ行。@if・@switch の組み込みの制御フローとの違い。ページの上で、本物の NgSwitch・NgIf・NgPlural のビューの出し入れを記録し、ケースを \*ngIf で包むと既定のケースがずれる issue #47578 を再現するデモ。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-ng-if-switch)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -461,7 +461,7 @@ NgSwitch 自身はケースのビューを持ちません。それぞれのケ�
 >
 > この章で定義した本物のコンポーネント `CmnNisTarget` を描き、`mountWithLog`（`domr-probe.ts`）で、このサイトの本物の `DomRendererFactory2` に届いたノードの作成・挿入・取り外しを記録します。使っているディレクティブはこのサイトの `@angular/common` 22.2.6 の本物です。的は 2 つあり、違いは `'b'` のケースの置き方だけです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-ng-if-switch)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 デモで確かめられることです（2026-11-05 に headless Chrome で、開発ビルドで記録）。まず `CmnNisFlat` です。
 

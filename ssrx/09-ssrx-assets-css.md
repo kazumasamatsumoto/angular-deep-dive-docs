@@ -4,7 +4,7 @@
 
 > ServerAssets がマニフェストから HTML を取り出す行と、リクエストからアセットのパスを作るときに decode する修正（4fa81d403c）。Hooks（html:transform:pre）と、それを登録する開発サーバー。重要 CSS の計画をビルド時に作るようにした変更（23e3d44a7f）。非推奨になった CommonEngine（50b16a65b1）が public の外のファイルを読まないようにした修正（bb72145f9a）。
 
-angular/angular-cli · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ssrx-assets-css)
+angular/angular-cli · 読了 約 12 分 · 中核
 
 ---
 
@@ -596,7 +596,7 @@ angular/angular-cli · 読了 約 12 分 · 中核 · [サイトで読む（デ�
 >
 > ../angular-cli の `Hooks`。最初の `ctx.html` は `<head></head><body>foo</body>`。1 つめのフックは `<head>` の直後にスクリプトを入れ、2 つめは `foo` を `bar` にします。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ssrx-assets-css)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読めることです。
 

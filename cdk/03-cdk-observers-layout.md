@@ -4,7 +4,7 @@
 
 > ContentObserver が MutationObserver を要素ごとに 1 つにまとめ、cdkObserveContent が debounce して知らせる行。SharedResizeObserver が box の種類ごとに ResizeObserver を共有する理由。BreakpointObserver が MediaMatcher の matchMedia を組み合わせ、Breakpoints の定数（Handset など）で画面幅を判定する行と、サーバーでの扱い。
 
-angular/components · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-observers-layout)
+angular/components · 読了 約 12 分 · 中核
 
 ---
 
@@ -249,7 +249,7 @@ angular/components · 読了 約 12 分 · 中核 · [サイトで読む（デ�
 >
 > 子を足すと、要素の追加（`childList`）と、Angular がその中の文字のバインディング（`子 {{ i }}` の部分）を書く `characterData` の 2 件が記録されます。「子を 3 つ一度に足す」は 1 回の変更検知で 3 つの要素が入るので、`MutationObserver` がまとめて 1 回だけ呼ばれ、知らせも 1 回（記録は 6 件）です。ページを開いた直後にも `characterData × 2` の知らせが 1 回記録されます。箱の中の 2 つの文字のバインディングを、最初の描画で Angular が書いた記録です。「コメントだけを足す」は `<ng-container />` の目印のコメントしか DOM に入らないので、37〜48 行目で捨てられ、回数が増えません。debounce を 500ms にしてボタンを素早く何度か押すと、知らせは 1 回になり、記録は最後の 1 回分（2 件）だけです。`debounceTime` は途中の値を捨てて最後の値だけを流すからです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-observers-layout)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 3. SharedResizeObserver：box の種類ごとに 1 つを共有する
 
@@ -356,7 +356,7 @@ angular/components · 読了 約 12 分 · 中核 · [サイトで読む（デ�
 >
 > 下の箱の右下をドラッグすると幅が変わります（CSS の `resize`）。本物の `SharedResizeObserver` に同じ要素を 2 回、box を変えて頼んでいます。2 つは別の `ResizeObserver`（135〜139 行目）なので、互いの box を上書きしません。差は左右の padding（12px ずつ）と border（6px ずつ）の 36px です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-observers-layout)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 4. BreakpointObserver：matchMedia を組み合わせる
 
@@ -615,7 +615,7 @@ angular/components · 読了 約 12 分 · 中核 · [サイトで読む（デ�
 >
 > ブラウザで表示されると購読します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-observers-layout)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

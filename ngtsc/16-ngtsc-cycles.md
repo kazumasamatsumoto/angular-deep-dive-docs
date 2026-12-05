@@ -4,7 +4,7 @@
 
 > ImportGraph がファイルの import をたどり（型だけの import は飛ばす）、CycleAnalyzer.wouldCreateCycle が「コンポーネントの依存を import すると循環になるか」を判定する行、循環になるときのコンポーネントの handler の 2 つの道（setComponentScope で外から設定する remote scoping、または NG3003 のエラー）。どちらになるかは利用者の設定ではなく compilationMode だけで決まり（partial なら Error）、standalone のコンポーネントは調べないこと。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-cycles)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -580,7 +580,7 @@ resolve の中の `handleDependencyCycles` です。2100〜2102 行目、テン�
 >
 > これは記録です。@angular/compiler-cli 22.1.6 を Node で動かした結果（TypeScript 6.0.3）。`NgtscProgram` の診断と、解析が終わったあとの `ImportGraph`（private の `compiler.cycleAnalyzer.importGraph` の `importsOf`）、`writeFile` に来た .js を保存しました。.js では import の行・`dependencies`・`setComponentScope` の行を強調しています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-cycles)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - **NgModule・full**：`a.component.js` に `dependencies` も b への import も無く、`cycle.module.js` の最後に `i0.ɵɵsetComponentScope(AComponent, [BComponent], []);` が 1 行足されています。ImportGraph は利用者の import だけ（b → a）です。
 - **NgModule・partial**：NG3003（`-993003` は ngtsc の診断コードの表し方。[第 18 回](18-ngtsc-diagnostics-perf.md)）と、関連メッセージ「a.component.ts -&gt; b.component.ts -&gt; a.component.ts」。`a.component.js` は Angular の変換を受けずにデコレーターのまま出ています（`noEmitOnError` が既定の false なので emit 自体は止まらない）。

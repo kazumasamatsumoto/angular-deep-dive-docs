@@ -4,7 +4,7 @@
 
 > router\_link.ts の入力（target・queryParams・fragment・queryParamsHandling・state・info・relativeTo・preserveFragment・skipLocationChange・replaceUrl・browserUrl）が、createUrlTree の options・navigateByUrl の extras・ホストの属性のどれに効くか。a / area とそれ以外で変わる href・tabindex・クリックの扱い、修飾キーと target でブラウザに任せる分岐（今の spec では固められていない）、開発モードだけの UrlTree の検査、22.2.6 との違い。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/rdir-link-inputs)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -392,7 +392,7 @@ href が作り直されるのは「1 節の表の左の列の入力が書かれ�
 >
 > このページの中に、サイトとは別の Router を 1 つ作ります。`createEnvironmentInjector` に `provideRouter(routes)` と、履歴に書く代わりに配列へ記録するだけの `LocationStrategy` の偽物を入れました（href の先頭の `#` はこの偽物の `prepareExternalUrl` が付けたもの）。リンクは子の Router の `/team/7/user/ann` に表示される UserCmp の中にあるので、相対リンクの基準はその `ActivatedRoute` です。下の 2 つ目の表のボタンは、`<a>` に修飾キー付きの `click` イベントを送ります。ページの URL と history.length が変わらないことも表の下に出ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/rdir-link-inputs)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 デモで確かめられることを並べます。`queryParamsHandling` を `'preserve'` にすると href のクエリが今の `?page=1` になり、`'merge'` では `{page: 2}` が勝ちます。`state` を変えても href は変わらず、クリックしたときの `pushState` の第 1 引数にだけ `{"from":"rdli","navigationId":…}` が出ます。`skipLocationChange` では子の URL は変わるのに `LocationStrategy` は呼ばれず、`replaceUrl` では `replaceState` になります。Ctrl+click などの 5 種類は defaultPrevented が `false` のまま子の URL も変わらず、`<button>` の Ctrl+click だけは移動します。
 

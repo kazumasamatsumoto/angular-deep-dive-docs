@@ -4,7 +4,7 @@
 
 > packages/forms/signals/test の web（350 本）と node（539 本）の spec のうち、directive/ の約束を固めているものの地図、BUILD.bazel の target と act の読み方、手元での走らせ方と結果（Chromium・Firefox・node）、\[formField\] に関係する開いている 25 件と閉じた 38 件の issue の章ごとの表と、閉じ方の傾向。
 
-angular/angular · 読了 約 11 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sfd-tests-issues)
+angular/angular · 読了 約 11 分 · 基礎
 
 ---
 

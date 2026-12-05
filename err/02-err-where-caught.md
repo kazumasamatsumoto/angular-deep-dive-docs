@@ -4,7 +4,7 @@
 
 > テンプレートのリスナー（テンプレートで書いた output も）、コードで subscribe した output、effect と afterRender、ApplicationRef.tick（338818ce899）、PendingTasks.run（7232ce5b17c・0e16bb701f2）、async パイプ（739cadae62f）が、それぞれどの行で捕まえてどの入口に渡すかの地図。root の effect が 1 つ投げると後ろの effect が止まったまま残ること、捕まえない場所（Promise を返すリスナー、#69228）も並べる。ページの上の本物で、場所ごとにエラーを投げて届き方を表にする。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/err-where-caught)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -340,7 +340,7 @@ $ git show 0e16bb701f2 --format='%h %ad %s' --date=short -- packages/core/src/pe
 >
 > 押すたびに `createApplication` で別のアプリを作り（providers に記録するだけの ErrorHandler と `provideZonelessChangeDetection()`）、コンポーネントを 1 つ描いてから、選んだ場所でエラーを 1 回投げます。そのあとコンポーネントのカウンタのボタンを押して、画面の数が増えるか（アプリが続けて動くか）を見ます。終わったら `destroy()` します。「Promise を返す (click)」は、返った Promise をデモが同じ流れの中で catch して、window に届く前に止めています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/err-where-caught)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 2026-11-15 に本番ビルドを headless Chrome で開き、「全部を順に」を押した結果（@angular/core 22.1.6）です。コンソールの警告・エラーは 0 件でした。
 

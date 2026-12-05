@@ -4,7 +4,7 @@
 
 > 開発モードでは tick のあとに 2 回目の走査がある。bindingUpdated が CheckNoChangesMode で値の変化を見つけると例外。exhaustive モードとの違い。
 
-angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cd-check-no-changes)
+angular/angular · 読了 約 11 分 · 中核
 
 ---
 
@@ -526,7 +526,7 @@ angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモ�
 >
 > テンプレートが `{{ title }}` と読んでいるフィールドを、どこで書き換えるかを選びます。判定はこの章で読んだ行番号どおりです（プリミティブ値、zoneless 前提）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cd-check-no-changes)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > [!WARNING]
 > **ハマりどころ**

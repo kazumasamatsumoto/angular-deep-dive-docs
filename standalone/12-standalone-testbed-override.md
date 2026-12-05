@@ -4,7 +4,7 @@
 
 > overrideComponent が OverrideResolver に差分を積み pendingComponents に入れる行、standalone フラグ自体は上書きできないと投げる行、compileTypesSync が resolve した metadata を MetadataOverrider で合成し maybeStoreNgDef で元の ɵcmp を退避してから ɵcompileComponent を呼び直す手順、AOT 済みコンポーネント（デコレータ無し）の特別経路、overrideTemplateUsingTestingModule、@defer を持つコンポーネントの非同期メタデータ、resetTestingModule で ɵcmp が戻る行。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/standalone-testbed-override)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 

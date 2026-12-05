@@ -4,7 +4,7 @@
 
 > SharedStylesHost の inline と external（&lt;link&gt;）の表と使用回数、addStyles・removeStyles、addHost で shadow root にも配る仕組み、サーバーが出した &lt;style ng-app-id&gt; を再利用する addServerStyles、CSP\_NONCE。REMOVE\_STYLES\_ON\_COMPONENT\_DESTROY が true（既定）のとき最後の 1 つが消えると &lt;style&gt; も消える行。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/domr-shared-styles)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -342,7 +342,7 @@ platform-browser の中で呼ぶのは ShadowDom のレンダラーだけです�
 >
 > Emulated のコンポーネント（styles は `.domr-ssh-mark { color: #c3002f; }`）と ShadowDom のコンポーネントを、このサイトの本物の DomRendererFactory2 で描いたり破棄したりします（描くのは共通部品 `domr-probe.ts` の `mountWithLog`）。手ごとに、`document.head` と shadow root の中で `domr-ssh-mark` を含む `<style>` の数と、SharedStylesHost の private な表 `inline` の `usage` を読みます（読むだけで、書き換えません）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/domr-shared-styles)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ヘッドレスの Chrome（開発ビルド、2026-11-04）で 8 手を進めた結果です。
 

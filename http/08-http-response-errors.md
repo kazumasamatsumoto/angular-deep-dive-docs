@@ -4,7 +4,7 @@
 
 > HttpEventType の 6 種類（Sent / UploadProgress / ResponseHeader / DownloadProgress / Response / User）、HttpResponseBase の ok が 200〜299 で決まる行、HttpErrorResponse の message の作り方、ステータスコード 0 になる場面、本文の JSON 解析に失敗したときの error の形、HttpStatusCode の列挙。retry や catchError をどこに置くとどう効くか。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/http-response-errors)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -321,7 +321,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > 章の中だけの `createEnvironmentInjector([provideHttpClient(...), {provide: HttpBackend, ...}])` を作り、`HttpBackend` を「本物の `FetchBackend` を呼ぶ間だけ `globalThis.fetch` を偽物に差し替えるもの」にしています。`FetchBackend` は呼ぶたびに `globalThis.fetch` を読み直すので（第 6 回）、**Response の処理は本物のコード**で、通信だけがありません。偽の fetch は `new Response(...)` を返すか、通信失敗をまねて `TypeError` で reject します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/http-response-errors)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 1. **200 JSON**
 
@@ -341,7 +341,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 
 > **🧪 DEMO — observe: 'events' と reportProgress: true で 1 節のイベント列を見る**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/http-response-errors)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 `type=0`（Sent）→ `type=2`（ResponseHeader）→ `type=3`（DownloadProgress）→ `type=4`（Response）→ complete の順に並びます。偽の Response には `content-length` ヘッダーが無いので、`total` は `?`（`undefined`）です。`HttpProgressEvent` の `total` が省略可能（`total?: number`）なのはこのためです。
 
@@ -353,7 +353,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > インターセプタは `withInterceptors([countOuter, retryInside])` の順です。`countOuter` は呼ばれた回数を数えるだけ、`retryInside` は「中」を選んだときだけ `next(req).pipe(retry(2))` を返します。バックエンドの回数は 5 節の差し替えたバックエンドの `handle` が数えます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/http-response-errors)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 1. **retry なし：1 回 / 1 回**
 

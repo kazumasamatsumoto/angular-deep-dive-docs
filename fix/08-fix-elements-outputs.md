@@ -4,7 +4,7 @@
 
 > ComponentNgElementStrategy の eventEmitters（ReplaySubject(1)）が、壊したコンポーネントの出力を覚えたままで、つなぎ直したときの購読が NG0953 で閉じる件。strategy の単体の spec で「壊したあとに購読してもエラーにならない」を確かめ、壊すときに空の配列を流す 1 行の直し。
 
-angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/fix-elements-outputs)
+angular/angular · 読了 約 11 分 · 中核
 
 ---
 
@@ -232,7 +232,7 @@ spec を足す場所は `component-factory-strategy_spec.ts` の `describe('disc
 >
 > これは手元の複製で走らせた記録の再生です。ボタンを押すと、その手順のコマンドと出力（要るところだけ）が出ます。ページの中で bazel が走るわけではありません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/fix-elements-outputs)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ### 「2. 直す前に走らせる」
 

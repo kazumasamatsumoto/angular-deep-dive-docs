@@ -4,7 +4,7 @@
 
 > utils の environment-options.ts・i18n-options.ts・normalize-asset-patterns.ts・normalize-cache.ts・postcss-configuration.ts・load-proxy-config.ts の未読の行：NG\_ で始まる環境変数、ロケールと翻訳ファイルの読み込み、assets とキャッシュの正規化、PostCSS の設定と proxy の設定の探し方。
 
-angular/angular-cli · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/bcu-options)
+angular/angular-cli · 読了 約 13 分 · 中核
 
 ---
 
@@ -512,7 +512,7 @@ angular/angular-cli · 読了 約 13 分 · 中核 · [サイトで読む（デ�
 >
 > 2 つめのファイルは、偽の警告 1 つ・ロケール fr-CA・`bye` の翻訳を返すようにしました。警告は 3 つで、`bye` は後の「Salut」になっています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bcu-options)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. assets の文字列を glob・input・output にする
 
@@ -1133,7 +1133,7 @@ object の形は 74 行目で input がワークスペースの中かだけを�
 
 > **🧪 DEMO — utils のオプションの小道具（記録、@angular/build 22.2.7）**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bcu-options)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 environment-options と normalize-cache の「44129f66a3」の欄は、22.2.7 と違うときだけ出します（normalize-cache の版の番号の違いは除きました）。environment-options は、この章で読んだ値については 14 の入力の全部で同じでした。
 

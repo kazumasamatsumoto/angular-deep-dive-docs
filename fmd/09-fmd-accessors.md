@@ -4,7 +4,7 @@
 
 > directives の select\_control\_value\_accessor.ts・select\_multiple\_control\_value\_accessor.ts・radio\_control\_value\_accessor.ts・default\_value\_accessor.ts ほかの未読の行：compareWith、ngValue と value、radio の name、IME の合成中の扱い。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/fmd-accessors)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -925,11 +925,11 @@ reactiveSelectControl の例は、39 行目で `states[3]`（NY）を初期値�
 >
 > ボタンを押すと、2〜6 節の例と小さな部品を、文書に付けない div の上に順に作ります。select は `value` を option の値に変えて `change` を、radio は `checked` を入れて `change` を、input は `input` を、IME は `compositionstart`・`compositionend` を直接送ります。このページの URL・履歴・入力欄は変わりません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/fmd-accessors)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > **🧪 記録 — radio の name と formControlName が違うとき（Node、domino の上の JIT）**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/fmd-accessors)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 本番では `_checkName` の例外が出ず、`name` の `'drink'` がグループの名前になります。上の表のほかの結果は、Node の開発モードと本番で同じでした（Node の domino には `selectedIndex` と `selectedOptions` が無いので、select の行は表の値をこのページの結果で読んでいます）。
 

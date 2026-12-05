@@ -4,7 +4,7 @@
 
 > refactorings/ が、@Input と @ViewChild などのクエリを signal の input() や viewChild() に変えるリファクタリングを、core のマイグレーション（signal-migration）を使って言語サービスの中で動かす仕組み。getPossibleRefactorings と applyRefactoring、1 つだけ変えるかクラス全体を変えるか、変えられないときの理由。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ls-refactorings)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -955,7 +955,7 @@ best-effort は 16 行目でクラス単位の理由を全部消し、18〜22 �
 >
 > 3 つの @Input に「移行できない理由」を手で付け、1 つずつ / クラス単位、safe / best-effort を選ぶと、5 節の 74〜158 行目と best\_effort\_mode.ts の 13〜24 行目の判断で結果を出します。本物は理由を `SignalInputMigration` が TS のプログラムを解析して決めます。ここでは解析は動かしておらず、クラス単位の理由も扱っていません。文は incompatibility\_human.ts の英文のままです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ls-refactorings)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 最初の状態（count に書き込み、カーソルは count、safe）はエラーで、文の最後に「forcibly」を勧める 1 行が付きます。best-effort にすると書き込みの理由が消え、count が書き換わります。
 - カーソルを mode（get / set）にすると、best-effort でもエラーのままで、「forcibly」を勧める行も出ません。spec の「should show an error if the input is incompatible, but cannot be ignored」の形です。

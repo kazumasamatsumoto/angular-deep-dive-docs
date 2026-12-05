@@ -4,7 +4,7 @@
 
 > v21 から既定になった @angular/build:unit-test が、テストファイルを探し（test-discovery）、application builder の仕組みでテスト用にビルドし、Vitest の runner（executor / plugins / browser-provider）に渡す行。Karma の runner との違い、jsdom とブラウザモード、ng test が何を起動しているか。
 
-angular/angular-cli · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cli-unit-test)
+angular/angular-cli · 読了 約 13 分 · 中核
 
 ---
 
@@ -504,7 +504,7 @@ runner は 3 つの仕事を持ちます。61 行目で依存を確かめる、6
 >
 > 114〜134 行目と 146〜182 行目を写した自作の関数です。ワークスペースを `/ws`、プロジェクトの `src` を `/ws/src` とし、1 行に 1 つワークスペースからのパスを書きます。実物は macOS / Windows で大文字・小文字を無視してルートを外し、128 文字を超える名前はハッシュで縮めますが、このデモはその 2 点を省いています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cli-unit-test)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. テスト用の束を application builder で作る
 

@@ -4,7 +4,7 @@
 
 > VS Code 拡張（client）→ LSP サーバー（server）→ tsserver の ProjectService → Angular のプラグイン（ts\_plugin.ts）→ LanguageService → NgCompiler と TemplateTypeChecker という 4 つの層と、1 回のホバーがそれを通る順番。packages/language-service と vscode-ng-language-service の分担、spec の置き場と走らせ方。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ls-overview)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -143,7 +143,7 @@ VS Code でテンプレートの `user.name` にカーソルを乗せると型�
 >
 > テンプレートの中にカーソルを置いて「この位置で調べる」を押すと、2 つのことをします。(1) `parseTemplate` でテンプレートを解析し、カーソルを含むノードを外側からいちばん深いものまで並べます。これは `template_target.ts` の `getTargetAtPosition` の**簡略版（移植）**で、本物と違い `[(x)]` を 2 つのノードに分けるなどの扱いはありません（本物は[第 7 回](07-ls-template-target.md)）。(2) 本物の `generateTypeCheckBlock` で同じテンプレートの TCB を作り、いちばん深いノードから外へ向かって「同じ範囲の位置コメント `/*開始,終了*/`」を探して、その行を強調します。本物の `SymbolBuilder` は TypeScript の構文木を歩いてコメントを読みますが、ここでは文字列の上で探しています（考え方の再現）。TCB を作る部分は compiler-cli の `Environment` を簡単な差し替えにしているので、クラスは名前のまま、import は書かれません（[型チェック第 1 回](../typecheck/01-typecheck-overview.md)）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ls-overview)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「補間の user.name」で調べると、道筋は `TmplAstElement > TmplAstBoundText > ASTWithSource > Interpolation > PropertyRead` になり、いちばん深い `PropertyRead` の範囲は `[6, 15)`（`user.name`）です。TCB の `"" + (((((this).user /*6,10*/) /*6,10*/).name /*11,15*/) /*6,15*/);` の行に同じ `/*6,15*/` があります。本物の `SymbolBuilder` は `PropertyRead` なら名前の部分 `/*11,15*/` に絞ってから探します（[型チェック第 19 回](../typecheck/19-typecheck-template-type-checker.md)の 3 節）。「@for の中」では `item` が TCB で `_t1` という名前に変わっているのが見えます。テンプレートの名前と TCB の名前が違うので、ホバーの表示は名前を戻してから出します（[第 9 回](09-ls-quick-info.md)）。
 

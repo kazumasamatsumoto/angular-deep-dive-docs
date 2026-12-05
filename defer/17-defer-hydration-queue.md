@@ -4,7 +4,7 @@
 
 > triggerHydrationFromBlockName が DehydratedBlockRegistry から塊と親の連なり（getParentBlockHydrationQueue）を取り、triggerHydrationForBlockQueue が親の塊から 1 つずつ依存を読み込み、描画を待ち（nextRender）、子へ進む行。失敗した塊の後始末（cleanupRemainingHydrationQueue）と、ハイドレーションが済んだ塊を registry から消す行。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/defer-hydration-queue)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -483,7 +483,7 @@ angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモ�
 >
 > 場面を選んで、段のボタンを押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/defer-hydration-queue)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることです。
 

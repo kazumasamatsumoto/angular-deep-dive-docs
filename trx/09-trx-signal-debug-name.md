@@ -4,7 +4,7 @@
 
 > transform/src/implicit\_signal\_debug\_name\_transform.ts：変数の宣言・x.y = … の代入・クラスのフィールドの 3 つの形と、識別子の文字で関数の表を引く見つけ方、型チェッカーで @angular/core の名前つき import までたどる確かめ方、名前の取り方と getText() が投げたときの扱い、オプションの位置の決め方と ngDevMode の条件付きの書き換え。別名・名前空間・入れ子・jit: true の input では付かないこと。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/trx-signal-debug-name)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -571,7 +571,7 @@ ngtsc の `prepareEmit` は before の変換の**最後**にこれを置きま�
 >
 > 495 行目 isVariableDeclarationCase → 318〜347 行目。名前は 335 行目の node.name.getText()。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/trx-signal-debug-name)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 📄 `記録のスクリプト rec-ch9.mjs`
 

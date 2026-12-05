@@ -4,7 +4,7 @@
 
 > 取ってきたファイルの SHA-1 を ngsw.json の hashTable と比べ（sha1.ts）、違えば cache-bust を付けてもう一度取り、それでも違えば版を壊れたものとして扱う流れ。キャッシュから消えたファイルをもう取れないときの SwUnrecoverableStateError と、アプリ側の SwUpdate.unrecoverable。issue #45377。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sw-hash-integrity)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -349,7 +349,7 @@ angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモ�
 >
 > 本物の `ngsw-worker.js`（npm の `@angular/service-worker` 22.2.6 の配布物そのもの）を、偽物のブラウザ（`sw-sandbox.ts`。キャッシュ・サーバー・タブ・時計をメモリの上の偽物にしたもの）の上で動かします。ngsw.json も本物の Generator で作ります。外には通信せず、このページの本物の Service Worker やキャッシュには触りません。ボタンを押すたびに新しい世界を作ります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sw-hash-integrity)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 A・B・C のそれぞれで、次のように出ます（私が 2026-11-03 に Node と同じ部品で確かめた結果です）。
 

@@ -4,7 +4,7 @@
 
 > tools/babel/plugins/\*・presets/application.ts・webpack-loader.ts：adjust-static-class-members・adjust-typescript-enums・elide-angular-metadata・pure-toplevel-functions が何を書き換えて tree-shaking を助けるか、preset と loader が何を選ぶか。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/bwp-babel)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -1424,7 +1424,7 @@ Angular のコンパイラは、デコレーターの情報（テストの `Test
 >
 > アプリでも確かめました。使われない export の `enum Flags { A = globalThis.__compute(), B = 2 }` と、上の `Logger` と同じクラスを持つ `side-effects.ts` を `main.ts` から `import './app/side-effects'` し、browser builder でビルドした main.js：
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bwp-babel)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## テストと直し方
 

@@ -6,7 +6,7 @@
 
 SSR の大きな流れ（renderApplication、platformServer、AngularAppEngine、サーバールート、プリレンダー）は、SSR とハイドレーションのシリーズで読みました。このシリーズでは、その章が通り過ぎた細部を読みます。中心は、2026 年に platform-server と @angular/ssr に続けて入った「守り」の修正です。サーバーは、リクエストの Host ヘッダーや URL をもとに、自分自身へ HTTP のリクエストを送ったり、リダイレクトの先を作ったりします。そこに細工した値が来ると、内部のサーバーへのリクエスト（SSRF）や、よそのサイトへのリダイレクトが起こりえます。各章は、その行を変えた修正のコミットを git show で読み、何が破られ、どの行をどう直し、どんな spec を足したかを学びます。デモは、本物の @angular/platform-server と @angular/ssr を Node で動かした記録を再生します。
 
-全 10 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/ssrx)
+全 10 章
 
 1. [resolveUrl：サーバーで URL を解決する 1 つの関数と、SSRF の修正](01-ssrx-resolve-url.md)  
    platform-server の url.ts の resolveUrl が、相対の URL・プロトコル相対（//example.com）・バックスラッシュ・権限部の無い http: を、どの行でどう扱うか。allowProtocolRelative と allowOriginChange、怪しい URL で投げる RuntimeError。プロトコル相対とバックスラッシュの修正（ede7c58a2aa・0b19c92d44f）、Unicode の空白（3e924cc8dbb）、権限部の無い URL（b3bb36ad873）を git show で読む。

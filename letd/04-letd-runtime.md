@@ -4,7 +4,7 @@
 
 > let\_declaration.ts の 3 つの命令（ɵɵdeclareLet・ɵɵstoreLet・ɵɵreadContextLet）と UNINITIALIZED\_LET、NG0314（UNINITIALIZED\_LET\_ACCESS）が出る 2 つの道（リスナーと、作成の回の同期の detectChanges。#66824）、TNodeType.LetDeclaration を DOM をたどる 9 か所がどう飛ばすか、ハイドレーションでの @let（7dfe302f479・a752178f28b・4231e8f28ff）。利用者の値をそのまま LView の枠に入れるので、isLView・isLContainer に当たる配列が片付け（#59504・#71929）とサーバーの注釈（\['a', true\] で NG0502）で取り違えられることを、22.1.6・22.2.6 と手を入れた写しでサーバーの描画からハイドレーションまで動かして確かめる。ページの上で @let の値を変えて LView の枠を読む。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/letd-runtime)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -794,7 +794,7 @@ diff --git a/packages/core/src/hydration/cleanup.ts b/packages/core/src/hydratio
 >
 > 点線の枠の中の `letd-rt-stage` は、このサイトのビルド（AOT、compiler-cli 22.2.6）でコンパイルされた本物の `@let` です。テンプレートは次の 3 つを持ちます。`@let total = price() * qty();`（子のビューで読む）、`@let label = '個数 ' + qty();`（同じビューだけで読む）、`@let pair = [price(), mimic() ? {} : qty()];`（子のビューで読む）。「LView の枠を読む」は、`inject(ChangeDetectorRef)` の ViewRef が持つ `_lView` から、宣言の枠（`HEADER_OFFSET` 番から `bindingStartIndex` の手前まで）を読みます。`HEADER_OFFSET` は、TView の `data` で「添字と `index` が一致する最初の TNode」として求めます（22.2.6 では 28、22.1.x では 27）。`_lView` と TView の形は 22.2.6 の非公開の形で、確かめるためだけに読んでいます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/letd-runtime)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 押してみると、次のことが分かります。
 

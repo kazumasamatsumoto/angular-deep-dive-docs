@@ -4,7 +4,7 @@
 
 > @Pipe を付けたクラスに、コンパイラが static な ɵpipe（ɵɵdefinePipe）と ɵfac を足す行（r3\_pipe\_compiler.ts）。PipeDef の name・pure・standalone・factory・onDestroy の既定と読み手。JIT の compilePipe、ライブラリの部分コンパイル（ɵɵngDeclarePipe）とリンカーが同じ compilePipeFromMetadata に戻ることを記録と DEMO で確かめる。ɵfac の ɵɵdirectiveInject(…, 16) の 16（ForPipe）と、inject() にはそれが付かないこと（#50952）。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/pipe-class-def)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -840,7 +840,7 @@ npm に出すライブラリは、Angular の版が変わっても使えるよ�
 >
 > 「ɵpipe と ɵfac を読む」を押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/pipe-class-def)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 確かめられることです（このサイトの本番ビルドで確かめました）。
 
@@ -864,7 +864,7 @@ npm に出すライブラリは、Angular の版が変わっても使えるよ�
 >
 > 「呼ぶ」を押すと `@angular/compiler` をその場で読み込み、5 節の `CompilerFacadeImpl.compilePipe`（JIT の @Pipe が呼ぶもの）と、6 節の `compilePipeDeclaration`（`ɵɵngDeclarePipe` が呼ぶもの）を呼びます。どちらも JS の文字列を作って `new Function` で評価し、このページの `@angular/core` の本物の `ɵɵdefinePipe` が PipeDef を返します。評価する直前の JS の文字列も見せます。部分宣言は `isStandalone` を書かず、`version` だけを 4 通りに変えます。最後に、ngtsc が部分コンパイルで書く呼び出し（`compileDeclarePipeFromMetadata` の結果）も文字列にします（こちらは評価しません）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/pipe-class-def)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - どの入口も、評価する JS は `i0.ɵɵdefinePipe({name: …, type: …, pure: true})` の 1 行です。違うのは `standalone: false` が付くかどうかだけです。
 - `version: '18.2.0'` の部分宣言だけ `standalone: false` が足され、PipeDef も false です（util.ts 144〜146 行目）。19.0.0・22.2.6・`0.0.0-PLACEHOLDER` は true です。

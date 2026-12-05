@@ -4,7 +4,7 @@
 
 > instructions/element.ts・element\_container.ts・template.ts・text.ts の未引用の部分：ɵɵelementContainerStart と End、照合を省く ɵɵdomElementContainerStart と ɵɵdomTemplate（コンパイラが DomOnly を選ぶ条件）、ɵɵtemplate と ɵɵdomTemplate の 2 つの宣言、ローカル参照の置き方、ɵɵelementEnd のクラスとスタイルの入力、コメントのノードの作り方、DOM だけの入れ子の ng-container で閉じる命令の連鎖が通常の命令になる食い違い。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/inx-element-container-template)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -675,7 +675,7 @@ angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモ�
 >
 > 記録のスクリプト ch7.mjs が、場面ごとのコンポーネントを入れた dev ビルドを headless Chrome で開き、CDP のログポイントで命令と内部関数を記録しました。`renderView` の終わりで、そのビューの `tView.data`（TNode）と LView の中身を書き出しています。ページは記録を再生するだけです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/inx-element-container-template)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録の前に、22.2.7 の `@angular/core`（fesm2022）と 8576f161ae4 のソースを、この章の関数ごとに比べました（TypeScript を JS に直し、空白と enum の数値を揃えて比較）。違ったのはハイドレーションの `locateOrCreateElementContainerNode` の末尾（22.2.7 には null のときの NG0502 の throw がある。クライアントだけの描画では通らない）だけでした。
 

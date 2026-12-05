@@ -4,7 +4,7 @@
 
 > CdkTree が childrenAccessor か levelAccessor でデータをたどり、展開されているノードだけを平らな列にして描く行（閉じた枝の中も毎回たどる）。展開の状態を持つ仕組み（非推奨の TreeControl と、木の中の SelectionModel）、cdkTreeNodePadding が深さから字下げを出す行、cdkTreeNodeOutlet による入れ子の描画、TreeKeyManager による矢印キーでの開閉。
 
-angular/components · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-tree)
+angular/components · 読了 約 13 分 · 発展
 
 ---
 
@@ -916,7 +916,7 @@ angular/components · 読了 約 13 分 · 発展 · [サイトで読む（デ�
 >
 > ▸ をクリックするか、ノードをクリックしてから ↑↓→← キーで動かしてください。→ で開く、もう一度 → で最初の子へ、← で閉じる、閉じていれば親へ。表示は、展開の `SelectionModel` の `changed` を購読し、描画のあとで `role="treeitem"` の要素を数えたものです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-tree)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 閉じた `src` の中の 9 ノードは DOM にありません（4 節 540〜541 行目で壊されています）。開くと 3 節の列に入り、4 節 538〜539 行目で作られます。右端の `level` は 4 節 615 行目で覚えた段の数で、字下げはその 22 倍です。`expandAll()` を押すと、展開できないファイルのキーまで `SelectionModel` に入ります。登録済みのノードとその子孫のキーを区別せず全部 `select` するからです（`isExpanded` が `true` でも、`[isExpandable]` が `false` なので `aria-expanded` は付きません）。
 

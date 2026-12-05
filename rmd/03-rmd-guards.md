@@ -4,7 +4,7 @@
 
 > models.ts の LoadedRouterConfig と、CanActivate・CanActivateFn・CanActivateChild・CanDeactivate・CanMatch の説明文と例：どの引数が渡り、何を返すとどうなるか。説明文の例を本物の Router で動かす。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/rmd-guards)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -554,7 +554,7 @@ models.ts の 832〜1244 行目は、ガードの型が並ぶ区画です。`Can
 >
 > 押すたびに `createApplication` で別のアプリを作り、ルートの部品を文書に付けない div に bootstrap してから、例のルートへ移ります（CanDeactivate の 2 つは、先に `'/team/7'` か `'/user/7'` に入ってから `'/other'` へ）。「Permissions の答え」は、例の `Permissions`・`PermissionsService` のメソッドが返す値です。`loadChildren` は `import('./team')` の代わりに子の配列を返します。ネットワークは使いません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/rmd-guards)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 8 つの例で、ガードの関数・メソッドはどれも 1 回のナビゲーションで 1 回だけ呼ばれました（`children: []` の CanActivateChildFn だけ 0 回）。Permissions が `false` のとき、canActivate と canActivateChild は `NavigationCancel`（code 3）で `router.url` は `'/'` のまま、canDeactivate は元の URL に残り、canMatch は取り消さずに `'**'` へ進みます。
 

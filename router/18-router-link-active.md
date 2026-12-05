@@ -4,7 +4,7 @@
 
 > RouterLink が href を作り直すタイミング（ngOnChanges / router.events 購読）。RouterLinkActive.update が Router.isActive → containsTree → containsSegmentGroupHelper で 'exact' と 'subset' を比べる手順、exactMatchOptions / subsetMatchOptions の中身、ariaCurrentWhenActive。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/router-link-active)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -883,7 +883,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > 現在 URL とリンク URL を入れ、オプションを選ぶと、url\_tree.ts と同じ順・同じ分岐で判定が 1 行ずつ出ます。URL の解析は本物の `DefaultUrlSerializer` です（`(a//aux:b)` の副 outlet 記法も使えます）。比較部分はこのページが同じ規則で再現したものです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/router-link-active)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（NavigationEnd のあと）
 

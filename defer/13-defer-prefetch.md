@@ -4,7 +4,7 @@
 
 > prefetch on・prefetch when の命令が、triggerPrefetching で依存の読み込みだけを始める行と、そのあと本体のトリガーが来たときに読み込み済みの依存を使う流れ。scheduleDelayedPrefetching、prefetch と本体のトリガーで後片付けの関数を分けてしまう理由。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/defer-prefetch)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -556,7 +556,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > このページの上の本物の `@defer` です。中の `defer-pf-heavy` は章の隣の別のファイルで、この塊の中だけで使うので別の chunk になります。表の「loadingState」と 3 つの欄は、`ɵgetDeferBlocks`（@angular/core の内部の関数）で LView を読んだ値で、**内部の形を読んでいるだけ**です。欄の番号は `interfaces.ts` 232〜245 行目（1 = `DEFER_BLOCK_STATE`、4 = `TRIGGER_CLEANUP_FNS`、5 = `PREFETCH_TRIGGER_CLEANUP_FNS`）に従っています。chunk の行は、ブラウザの `PerformanceObserver`（resource）が知らせた `.js` の読み込みで、時刻は「塊を置く」を押したときからの ms です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/defer-prefetch)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 このページで試すと、次の順になります。
 

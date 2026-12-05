@@ -4,7 +4,7 @@
 
 > \_nesting が 0、マイクロタスクが残っていない、まだ安定と言っていない。3 条件がそろったら onMicrotaskEmpty を emit し、その後で onStable。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/zone-ngzone-stability)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -416,7 +416,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > onMicrotaskEmpty の回数: **1** / onStable の回数: **1**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/zone-ngzone-stability)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 6. onStable を PendingTasks につなぐ：ZoneStablePendingTask
 

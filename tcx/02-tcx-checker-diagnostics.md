@@ -4,7 +4,7 @@
 
 > checker.ts の getDiagnosticsForComponent・getSuggestionDiagnosticsForFile / ForComponent、CopySourceToTcb の shim の診断を絞る getGeneratedCodeRanges、非推奨の要素・入力・関数を提案として返す getDeprecatedSuggestionDiagnostics、typecheck/diagnostics の makeTemplateDiagnostic（direct・indirect・external と関連情報）と、改名前の欄を見たままの isTemplateDiagnostic。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/tcx-checker-diagnostics)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -660,7 +660,7 @@ angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモ�
 >
 > これは記録です。npm の `@angular/compiler-cli` 22.2.7 で、`enableTemplateTypeChecker` を真にした `NgCompiler` を作り、場面ごとに 3 つの関数を呼びました。提案の関数に渡す `tsLs` は、型チェックのプログラムと同じ `ts.SourceFile` を使う `ts.LanguageService` を手で作ったものです（言語サービスでは tsserver のものが渡されます）。位置は「ファイル:行:列「その範囲の文字」」です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/tcx-checker-diagnostics)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から分かることです。
 

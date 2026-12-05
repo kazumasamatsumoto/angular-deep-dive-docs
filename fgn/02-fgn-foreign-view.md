@@ -4,7 +4,7 @@
 
 > createForeignView が 3 つの枠の TView（TViewType.Foreign）を作り、head と tail のコメントを置き、切り離されたビューの根に置かれたときは DocumentFragment に入れる行。ノードを集める collect\_native\_nodes と、DOM に出し入れする node\_manipulation の applyForeignNodes が Foreign の型をどう扱うか。renderer の呼び出しの記録、foreign\_view\_spec.ts の 4 つの it、330e209c692 の開発モードの文字。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/fgn-foreign-view)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 

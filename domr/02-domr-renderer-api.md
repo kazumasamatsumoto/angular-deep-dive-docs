@@ -4,7 +4,7 @@
 
 > render/api.ts の RendererFactory2（createRenderer・begin・end・whenRenderingDone）と Renderer2 の各メソッド、RendererType2（id・encapsulation・styles・data）、RendererStyleFlags2。core の中の型 Renderer（interfaces/renderer.ts）と、LViewEnvironment に入った rendererFactory がルートから子のビューに受け継がれる行。ディレクティブに inject(Renderer2) したときに渡されるもの。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/domr-renderer-api)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -479,7 +479,7 @@ core の `render3/` は `Renderer2` ではなく、`interfaces/renderer.ts` の 
 >
 > 1 で描いてから 2〜4 を押します。1 をもう一度押すと描き直します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/domr-renderer-api)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 headless Chrome の開発ビルドで 1・2・3・4・4 と押した結果です。
 

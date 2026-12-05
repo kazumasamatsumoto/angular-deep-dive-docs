@@ -4,7 +4,7 @@
 
 > animateLeaveClassRunner が動いている enter を止め、クラスを付けて offsetWidth で再計算させ、いちばん長いアニメーションの終わりで LView に置いた resolvers を全部呼ぶ仕組み。次のフレームでアニメーションが無いと分かったときの即時の片付けと、終わりのイベントが来ないとき長さ + 50 ms で片付ける setTimeout、ng-content を持つコンポーネントのホスト要素だけクラスを外す理由（22.2.6 は af2c7e386d8 でいつも外す）。22.1.6・22.2.6 の配布物では offsetWidth の行が rollup の設定で消えていること。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/animations-leave-classes)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -295,13 +295,13 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > ヘッドレスの Chromium で動かしたときの順番は次の通りでした。4 つの箱に leave のクラスが付き（待ち行列が流れたとき）、④は次のフレームで外れました（4 節の 384〜387 行目）。②は `transitionend` が 2 回（`opacity` と `transform`）届き、①・②は約 600 ms、③は約 700 ms で外れました。③は delay の 400 ms を含めた長さを待っています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/animations-leave-classes)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > **🧪 再現 — 終わりのイベントを使わずに fallback で片付ける**
 >
 > 本物でブラウザに `animationend` を出させないようにするのは難しいので、**再現**です（Angular の関数は呼びません）。4 節の 380〜394 行目と同じ順で、クラスを付ける → 次のフレームで `getAnimations()` から長さを測る → 長さ + 50 ms の `setTimeout` で片付ける、を動かします。長さの測り方は第 6 回の `determineLongestAnimation` ではなく、`getComputedTiming().endTime` の最大を使う簡略版です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/animations-leave-classes)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

@@ -4,7 +4,7 @@
 
 > ドラッグ中の要素がどの位置に入るかを、DropListRef が各項目の ClientRect と比べて決める行。SingleAxisSortStrategy と MixedSortStrategy（折り返すリスト）の違い、cdkDropListConnectedTo で別のリストに入るときの判定、端に近づくと自動でスクロールする行、moveItemInArray と transferArrayItem。
 
-angular/components · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-drop-list)
+angular/components · 読了 約 14 分 · 発展
 
 ---
 
@@ -764,7 +764,7 @@ DOM を動かしたままにすると、`@for` が自分で置いた要素の位
 >
 > 引っ張っている間 sorted の回数は増えますが、配列 A / B は離すまで同じです（5 節 114 行目が並べ替えるのは CDK のキャッシュ）。リストの外で離すと `isPointerOverContainer=false` の行が赤枠で出ます。その場合でも index は「最後に placeholder があった場所」です（7 節）。mixed にすると折り返したリストで DOM ごと入れ替わり、離すと一度元の DOM 順に戻ってから配列の順で描き直されます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-drop-list)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 6. 端に近づくと自動でスクロールする
 

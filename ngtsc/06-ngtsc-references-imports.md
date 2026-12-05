@@ -4,7 +4,7 @@
 
 > Reference が「どこから見えるか」（bestGuessOwningModule・identifiers）を覚える仕組み、ReferenceEmitter が makeCompilation の並べた strategy（ふつうは LocalIdentifierStrategy → AbsoluteModuleStrategy → RelativePathStrategy、rootDirs があれば 3 つ目が LogicalProjectStrategy、UnifiedModulesHost なら LocalIdentifierStrategy → AliasStrategy → UnifiedModulesStrategy）を前から試して式を作る行、ImportFlags、エクスポートされていないクラスを参照したときのエラー、AliasingHost。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-references-imports)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -293,7 +293,7 @@ angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモ�
 >
 > これは記録です。@angular/compiler-cli 22.1.6 の本物の NgtscProgram を Node で作り、NgCompiler が makeCompilation で組み立てた `compilation.refEmitter` をそのまま使いました。Reference は本物の PartialEvaluator で app.ts の `FROM_APP`・`FROM_SHARED` を評価して作り（最後の 1 つだけ手で作った）、各 strategy の `emit` を「記録してから本物を呼ぶ」関数で包んで、試した順を残しました。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-references-imports)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 📄 `記録に使った入力 src/shared.ts`
 

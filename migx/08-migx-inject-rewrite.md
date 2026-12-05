@@ -4,7 +4,7 @@
 
 > inject-migration/migration.ts と index.ts：path をファイル名の先頭として絞る入口、引数ごとに 3 つの入れ物へ文字列を積んで最後に差し込む順、識別子と分割代入の引数の分かれ方、型引数の写し方とコメントが落ちる理由、indexOf で最後の引数を探す引数の消し方。backwardsCompatibleConstructors・nonNullableOptional・migrateAbstractClasses の 8 通りの記録で、どの option がどのコンパイルエラーを防ぐか。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/migx-inject-rewrite)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -574,7 +574,7 @@ path で 1 つのファイルだけを移すと、そのクラスを継承する
 >
 > option `{}`。書き換わったファイル 2 / 3。型検査（本物の @angular/core 22.2.7、strict、services.ts を含む）: 0 → 2 件。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/migx-inject-rewrite)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 | option | 型検査 | 理由 |
 | --- | --- | --- |

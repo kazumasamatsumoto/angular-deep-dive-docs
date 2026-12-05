@@ -6,7 +6,7 @@
 
 hostDirectives が standalone に限られる理由と、ɵɵHostDirectivesFeature の大筋は standalone シリーズの「hostDirectives が standalone 限定である理由」で読みました。このシリーズでは、def に貼られる features という仕組みそのものと、もう 1 つの大きな feature である継承（ɵɵInheritDefinitionFeature）、そして 2026 年に入った host directive の重複の解消や providers の修正を、コミットと spec と一緒に 1 つずつ読みます。
 
-全 6 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/hdi)
+全 6 章
 
 1. [features とは何か：コンパイラが並べ、defineComponent が順に呼ぶ](01-hdi-features-pipeline.md)  
    コンパイラの addFeatures が ProvidersFeature・HostDirectivesFeature・InheritDefinitionFeature・NgOnChangesFeature・ControlFeature・ExternalStylesFeature をどの条件でどの順に並べるか、ɵɵdefineComponent が def を作ったあとで features を 1 つずつ呼ぶ行、各 feature が def に書く欄。v22.1 の ɵɵNgOnChangesFeature は def に何も書かず、ngOnChanges の仕組みは最初の作成パスで作られること、そのために mixin の ngOnChanges が本番ビルドで落ちる再現。本物の @angular/compiler で features の配列を出し、ページの上で順を入れ替えた def を作る。

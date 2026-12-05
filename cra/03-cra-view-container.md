@@ -4,7 +4,7 @@
 
 > linker/view\_container\_ref.ts・template\_ref.ts・view\_ref.ts・element\_ref.ts の未読の行：createEmbeddedView と createComponent の options、insert・move・detach・indexOf の添字の約束、ElementRef の注意書き。本物の ViewContainerRef で例を動かす。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cra-view-container)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -705,7 +705,7 @@ options を渡さずに div の上の VCR で作ったコンポーネントは�
 > 押すと、このページ（本番ビルド）で本物の `@angular/core`（22.2.6）の `createComponent` で、文書に付けない要素の上に小さなコンポーネントを作り、その中の 2 つの VCR を操作して、表示された文字（`[n:見えた値]` の並び）を「このページ」の列に書きます。ApplicationRef には付けず、表を作り終えたらコンポーネントを destroy します。3 つ目の表の最後の 7 行は、行ごとに別のコンポーネントを作って試し、壊れてもそのまま捨てます。  
 >  「開発モード」の列は、同じ関数（cra-view-container.demo-vc.ts）を Node（domino の上の JIT）で動かした記録です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cra-view-container)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（3 つ入った入れ物で move(v0, 3)）
 

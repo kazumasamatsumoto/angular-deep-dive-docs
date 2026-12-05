@@ -4,7 +4,7 @@
 
 > core: animations のラベルで閉じた 50 件の issue を、このシリーズのどの章の仕組みの話かで分け（並べ替えと出し直しが 10 件、入れ子の leave が 7 件）、報告が 20.2 の直後に集中したこと、入れ子の leave が「入れる → 取り消す → コンポーネントの境界で入れ直す」と往復したことを追う。開いている issue と PR、この 1 年のコミット 30 件が ../angular に入っているか、#64423 の修正と spec、外から入った #69291 の修正。新しいバグの報告を手元のブラウザ版の spec で再現する手順。2026-11-01 時点のスナップショット。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/animations-issues)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -102,7 +102,7 @@ git -C ../angular-main merge-base --is-ancestor <hash> 8576f161ae4 && echo yes |
 >
 > データは章のコードに定数として埋め込んであり、GitHub には問い合わせません。番号は github.com の issue を新しいタブで開きます。「章」は主題がどの仕組みに当たるかで、原因がその回の行だと断定するものではありません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/animations-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 2. 開いている issue と PR
 
@@ -154,7 +154,7 @@ git -C ../angular-main merge-base --is-ancestor <hash> 8576f161ae4 && echo yes |
 
 > **🧪 DEMO — 30 件を type と「../angular に入っているか」で絞る**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/animations-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. issue → 修正 → spec を 1 本たどる：#64423
 

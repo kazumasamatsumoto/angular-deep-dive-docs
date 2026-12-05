@@ -4,7 +4,7 @@
 
 > packages/angular/build の utils/server-rendering の未読の行：routes-extractor-worker と render-worker が workerData で何を受け取り何を返すか（models.ts の型と RouteRenderMode）、launch-server が server.ts をワーカーの中で localhost の空いたポートで起動し、無ければ http://ng-localhost/ を土台にする理由、fetch-patch が資産をネットワークに出さずに返す行、ESM ローダーのフック、generateRedirectStaticPage、prerender.ts と manifest.ts の残り。本物の ng build を 6 通り走らせた記録つき。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ssrl-build-workers)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -252,7 +252,7 @@ server.ts が無いとき（static で ssr の入口なし、または outputMod
 >
 > 小さなアプリ（ルートは `/`・`/about`・`/extra`・`/live`・リダイレクト 2 つと withAppShell）を、@angular/build 22.2.7 で 6 通りにビルドしました。記録用の前読み（`--require`）が、WorkerPool に渡った値、`run` の引数と結果、ワーカーの中の listen と fetch を書き出しています。時刻は最初の記録からのミリ秒です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ssrl-build-workers)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読めることを書きます。
 
@@ -294,7 +294,7 @@ server.ts が無いとき（static で ssr の入口なし、または outputMod
 >
 > 44129f66a3 の utils.ts を esbuild で JS にしたものと、22.2.7 の配布物の utils.js に同じ URL を渡しました。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ssrl-build-workers)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 `/about?x="1"&y=<b>` は、44129f66a3 では `content="0; url=/about?x="1"&y=<b>"` となり、`"` で属性が途中で閉じます。`redirectTo` は開発者が書く値ですが、この形はリダイレクト先に引用符を含むルートで HTML を壊します。22.2.7 では `&quot;` などに置き換わりました。空白を含む URL は、どちらの版もそのまま埋めます（空白は文字参照の対象ではありません）。
 
@@ -478,7 +478,7 @@ server.ts が無いとき（static で ssr の入口なし、または outputMod
 >
 > initialize に `workspaceRoot: '/ws/app'` と 3 つのメモリ上のファイル（`main.server.mjs`・`chunk-A.mjs`・`server.mjs`）を渡し、nextResolve と nextLoad は「呼ばれたら引数を返す」偽物にしました。UUID は `<uuid>` に置き換えています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ssrl-build-workers)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 `@angular/core` の load の答えは `var ngServerMode=true;` で始まり、型は Buffer でした。`rxjs` のような `/@angular/` を含まない ESM と、`node:fs` は nextLoad に回りました。`node:fs` の行は context を渡さずに nextLoad を呼んでいます。次の引用の 151 行目の `nextLoad(url)` が 2 つめの引数を持たないからで、`/@angular/` を含まない ESM のときの `nextLoad(url, context)` とは呼び方が違います。
 
@@ -621,7 +621,7 @@ server.ts が無いとき（static で ssr の入口なし、または outputMod
 >
 > `workerData.assetFiles` に 3 つ（{"/data.json":"&lt;work&gt;/fx/data.json","/日本語.txt":"&lt;work&gt;/fx/jp.txt","/base/style.css":"&lt;work&gt;/fx/style.css"}）を入れたワーカーで、元の fetch を「呼ばれたら覚えて 599 を返す」偽物にしてから、`patchFetchToLoadInMemoryAssets(new URL('http://localhost:4321/'))` を呼びました。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ssrl-build-workers)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読めることを 3 つ書きます。
 

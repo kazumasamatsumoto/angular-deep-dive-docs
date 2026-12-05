@@ -4,7 +4,7 @@
 
 > テンプレートの外でコンポーネントを作る 2 つの入口の引数（environmentInjector・elementInjector・hostElement と、index・injector・ngModuleRef。directives・bindings・projectableNodes・onError は共通）を golden で並べ、どちらも new ComponentFactory(def).create に集まるまで。attachView の有無で変更検知が届くかが変わることをページの上で 2 つの入口から作って確かめ、reflectComponentType の JSDoc の例が propName と templateName を逆に書いていることを記録で示す。ComponentFactoryResolver と ComponentFactory を公開 API から外し、revert して、同じ差分で入れ直した 2026 年 4 月の経緯（9d76ac82290・ecae525970a・b1f5181ffd8・df9eed4ff1d・f9b74e90e3c）と、残ったもの。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/dyn-entry-points)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -138,7 +138,7 @@ ViewContainerRef の方も、最後は同じ `new ComponentFactory(...)` の `cr
 >
 > appRef.viewCount =
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/dyn-entry-points)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 1. **A：attachView したものは、どのボタンでも表示が追いつく**
 

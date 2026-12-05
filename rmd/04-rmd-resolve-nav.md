@@ -4,7 +4,7 @@
 
 > models.ts の後半（PartialMatchRouteSnapshot、Resolve と ResolveFn、CanLoad、NavigationBehaviorOptions）と utils/type\_guards.ts：resolver の例、onSameUrlNavigation・skipLocationChange・replaceUrl・state・info・browserUrl の約束。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/rmd-resolve-nav)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -517,7 +517,7 @@ models.ts の最後の区画は、resolver の型（`Resolve` と `ResolveFn`）
 >
 > 押すたびに別のアプリを作り、`'/a'` に入ってから表の呼び出しをします。移動先のルートには記録用の `canActivate` があり、ナビゲーションの途中の `router.currentNavigation()` の `extras` と `finalUrl`、非推奨の `getCurrentNavigation()` が同じ物を返すかを写します。偽物の `PlatformLocation` は、`pushState` / `replaceState` を「操作・URL・state」の形で積むだけです。`INFO` は `{via: 'gallery'}` のオブジェクトです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/rmd-resolve-nav)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - **skipLocationChange**: 操作は 0 回で、偽物の並びは `/ , /a` のまま、`router.url` は `'/b'` です。L1562（[navigateByUrl の章](../router/07-router-navigation-request.md)が引く）の「履歴に新しい state を積まない」のとおりです。
 - **replaceUrl**: `replace /b` で、並びは `/ , /b` になります。
@@ -590,7 +590,7 @@ models.ts の最後の区画は、resolver の型（`Resolve` と `ResolveFn`）
 >
 > 1 つのアプリに、`heroResolver`（1384 行）・`HeroResolver`（1272 行）・失敗して `RedirectCommand` を返す resolver（1423 行）・1442〜1455 行目の順の例・3 種類の古い形のガードを並べ、順に移ります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/rmd-resolve-nav)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

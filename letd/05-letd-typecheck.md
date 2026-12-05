@@ -4,7 +4,7 @@
 
 > 型チェックのブロックで @let が const になる行（695126453e5・59965029210）、宣言より前の読み（NG8016、4bcec1ca95a・d7ab5c3a7bc）、代入（NG8015）と双方向バインディング（cb165923e02。code が NG998005 と表示される）、名前の衝突（NG8017、9aea8a0576a・4d18c5bfd54）、使われない @let の警告（NG8112、c76b440ac00 と revert と 6c2fbda6942・d4ff6bc0b20）、signal を呼ばずに読む検査（NG8109、faafd18a4c0）、#69619 の結末、言語サービスが TCB の const を探す行。compiler-cli 22.1.6 と 22.2.6 で 22 のテンプレートを型チェックした TCB と診断を再生する。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/letd-typecheck)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -849,7 +849,7 @@ diff --git a/vscode-ng-language-service/syntaxes/src/template.ts b/vscode-ng-lan
 >
 > 手元の作業フォルダの `tc-record.mjs` が、本物の `@angular/compiler-cli` の `NgtscProgram`（`strictTemplates: true`）で 1 つずつコンパイルし、`TemplateTypeChecker.getTypeCheckBlock` の本文と、TS・NG・拡張診断を記録しました。表示は 22.1.6 の記録で、22.2.6 でも全部の場面で同じ記録でした（TypeScript 6.0.3）。code は `ng build` と同じ `formatDiagnostics` で整形した値です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/letd-typecheck)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 | 場面 | code（22.1.6） |
 | --- | --- |

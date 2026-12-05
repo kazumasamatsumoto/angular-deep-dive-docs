@@ -4,7 +4,7 @@
 
 > packages/platform-browser・platform-server・platform-browser-dynamic の test の spec が、このシリーズで読んだ説明文の約束をどこで固めているか、手元での走らせ方と結果、issue の表と、このシリーズで見つけた食い違い。
 
-angular/angular · 読了 約 10 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/pbd-tests-issues)
+angular/angular · 読了 約 10 分 · 基礎
 
 ---
 

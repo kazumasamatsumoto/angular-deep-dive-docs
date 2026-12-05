@@ -4,7 +4,7 @@
 
 > interfaces.ts の TDeferBlockDetails（loadingState・dependencyResolverFn・loadingPromise・各テンプレートの番号・placeholderBlockConfig・loadingBlockConfig・flags）と LDeferBlockDetails（今の状態・トリガーの後片付け・state の予定）、DeferBlockState と DeferBlockInternalState の違い、utils.ts の getTemplateIndexForState・getMinimumDurationForState などの読み出し。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/defer-details)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -354,7 +354,7 @@ LView の側の記録は、名前つきのオブジェクトではなく**配列
 >
 > 「次の段へ」か段のボタンを押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/defer-details)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることです。
 

@@ -4,7 +4,7 @@
 
 > $locationShim の constructor と initialize が、Location.onUrlChange → ReplaySubject の読む道と、$rootScope.$watch → $evalAsync → pushState の書く道をどうつなぎ、$locationChangeStart の preventDefault・browserUrl・cacheState が履歴の URL と state をどう扱うか。AngularJS 本来の $location と並べた記録で見える 3 つの食い違いと、root scope が壊れたときの後片付けの修正（7bd4be0fa58・36b60a97059）。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/lshim-sync)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -575,7 +575,7 @@ $ git show 5064dc75acb -- packages/common/upgrade/src   # (#32037)、2019-08-07�
 >
 > `<work>/lshim-demo/a/record-sync.mjs` が、@angular/common 22.1.6・@angular/upgrade 22.1.6・AngularJS 1.8.3・zone.js 0.16.3 を jsdom 26.1.0 の上で起動し、`history.pushState` を包んで記録したものです。ブラウザの中では何も起動せず、このページの URL も変えません。「次の段へ」で 1 段ずつ進めてください。赤い値は、ブラウザと `$location` が食い違っているところです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/lshim-sync)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「$locationShim」の段を、ここまでの行と結び付けます。
 

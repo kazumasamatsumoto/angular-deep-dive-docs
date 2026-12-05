@@ -4,7 +4,7 @@
 
 > MenuPattern・MenuBarPattern・MenuTriggerPattern（private/menu/menu.ts、883 行）が、サブメニューを開く・閉じる・ホバーで移る・頭文字で移るを受け持つ行。項目が後から来てもフォーカスを中へ移す修正、サブメニューの中の DOM が変わるとたたまれていた問題。22.1.8・いまのサイトの 22.2.7 との差と、CDK Menu（cdk-menu）との違い。
 
-angular/components · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/aria-menu)
+angular/components · 読了 約 14 分 · 発展
 
 ---
 
@@ -1013,7 +1013,7 @@ angular/components · 読了 約 14 分 · 発展 · [サイトで読む（デ�
 >
 > Tab でメニューバーに入り、左右の矢印で「File」「Edit」を移り、ArrowDown か Enter で開きます。開いたメニューの中は上下の矢印、「Export」で ArrowRight を押すとサブメニュー、ArrowLeft で戻り、Escape で全部閉じます。頭文字（N・O・E・P など）でも移れます（項目に `searchTerm` を渡しています）。マウスでは、クリックで開き、開いたあとは「File」と「Edit」の間をホバーで移れます。「Export」にマウスを乗せると、下で選んだ時間のあとにサブメニューが開きます。キー・クリック・ホバー（乗った項目が変わったときだけ）のときを 0ms として、`aria-expanded` が変わった時刻と、250ms 後に開いている項目・フォーカスのある項目を出します。Aria のキーのハンドラは伝わりを止めるので、ログは外側の要素で捕捉段階（`addEventListener(..., true)`）で聞いています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/aria-menu)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 2026-11-02 にヘッドレスの Chrome（156）でこのページの開発ビルドを開き、CDP で本物のキーとマウスを送って記録した結果です。
 

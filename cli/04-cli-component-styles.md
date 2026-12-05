@@ -4,7 +4,7 @@
 
 > コンパイラが styleUrl や styles を見つけると angular-host の transformResource が呼ばれ、ComponentStylesheetBundler が 1 つのスタイルを独立した esbuild の束として処理する行。stylesheet-plugin-factory が Sass / Less / CSS の言語ごとの読み込みと PostCSS（Tailwind）を差し込む行、css-resource-plugin が url() の画像やフォントを出力に足す行、キャッシュの鍵。
 
-angular/angular-cli · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cli-component-styles)
+angular/angular-cli · 読了 約 13 分 · 中核
 
 ---
 
@@ -1144,7 +1144,7 @@ Sass の `process` は 53〜66 行目で「Sass が `@use` の先を探すため
 >
 > ボタンを押すと、`document.head` の `<style>` を 1 つずつ見て、中の `_ngcontent-…` の ID、`{…}` の規則の数、その ID の `_nghost-…` 属性を持つ要素のタグ名を表示します。`ng-app-id` が残っていないこと（78 行目で外れた）も確かめます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cli-component-styles)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 呼び出しの連なり
 

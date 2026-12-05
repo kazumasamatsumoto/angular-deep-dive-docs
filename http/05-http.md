@@ -4,7 +4,7 @@
 
 > reduceRight の 1 行で登録順の入れ子を作り、各段を runInInjectionContext で呼ぶ。xsrf が先頭、クラスのインターセプタは withInterceptorsFromDi の位置に 1 つの関数として入る。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/http)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -345,7 +345,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > 章の中だけの子の環境注入器に `provideHttpClient` と、すぐ 200 を返す自作の `HttpBackend` を置いています（ネットワークには出ません）。関数インターセプタ a・b・c とクラスのインターセプタ 1 つが前処理と後処理でログを出します。a は `inject(WHERE)` の結果も出します。`WHERE` はコンポーネントの `providers` と子の環境注入器の両方に別の値で置いてあります。`HttpXsrfTokenExtractor` は cookie を読まずに固定の値を返すものに差し替えています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/http)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 見てほしい点は 4 つです。
 

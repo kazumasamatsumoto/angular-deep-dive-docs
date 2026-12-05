@@ -4,7 +4,7 @@
 
 > change\_detection/differs/\*（default\_iterable\_differ.ts・default\_keyvalue\_differ.ts・iterable\_differs.ts・keyvalue\_differs.ts）の未読の行：diff の約束、forEach\* の順と添字、TrackByFunction、extend の例。本物の differ に配列と Map を通す。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/crd-differs)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -626,7 +626,7 @@ DEMO 2 の extend の表で、`Injector.create({providers: [IterableDiffers.exte
 >
 > 押すと、このページ（本番ビルド）で章の注入器から `IterableDiffers`・`KeyValueDiffers` を取り、`find(...).create()` で differ を作って、左の一覧を `diff` してから右の一覧を `diff` し、2 回目の変化を書きます。`NgForOf` などの common のクラスは使いません。「開発モード（記録）」の列は、同じ関数（crd-differs.demo-diff.ts）を Node（domino の上の JIT）で開発モードで実行した記録です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/crd-differs)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 この章のデモは本番ビルドの最初に読む JS（Initial total）を増やしませんでした（この章を雛形に戻したビルドと、ほかは同じ中身で続けて 2 回ビルドして比べた値）。`DefaultIterableDiffer`・`DefaultKeyValueDiffer` とその 2 つの `Differs` は、サイトの最初の chunk（core の共有の chunk）にもともと入っていて、ほかの章の遅延 chunk にも渡している物なので、この章が使っても最初の chunk の中身も export の数も変わりませんでした（初期の 4 つの chunk の合計は 2 つのビルドとも 513,395 バイト）。
 

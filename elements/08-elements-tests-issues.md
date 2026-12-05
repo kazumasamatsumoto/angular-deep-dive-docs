@@ -4,7 +4,7 @@
 
 > packages/elements/test の 6 つの spec（64 件、うち xit 5 件）の地図と、xit が止められている理由、ng\_web\_test\_suite で Chromium と Firefox のブラウザで走る書き方と手元での走らせ方（名前の絞り込みは効かない）。ラベル area: elements の開いている 36 件と 2025 年以降に閉じた 23 件、2024 年 6 月からの修正を、このシリーズのどの章の行に関係するかで絞り込める表にする。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/elements-tests-issues)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -211,7 +211,7 @@ Chromium: |██████████| 1/1 test files | 59 passed, 0 failed,
 >
 > 章を選ぶと、3 つの表がその章に関係する行だけになります。言葉で絞ると、spec は describe と it の名前、issue は番号・要約・ラベル・「今の版では」の欄、修正はハッシュと要約から探します。データは下のスクリプト（spec）と、2026-11-06 に `gh` と `git show` で読んだ結果（issue・修正）から生成したものです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/elements-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 6. 表から読み取れること
 

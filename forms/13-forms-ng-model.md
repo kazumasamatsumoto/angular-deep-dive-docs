@@ -4,7 +4,7 @@
 
 > NgModel が自分で値 null の FormControl を作り、NgForm への登録（addControl）と値の書き込み（\_updateValue）をどちらも resolvedPromise.then で 1 拍遅らせる仕組み。遅らせる理由（#m="ngModel" をテンプレートの前で読む式に、markForCheck でもう 1 回の変更検知を届ける。ng\_model.ts のコメント）と、そのせいで ngOnInit で form.value が空・writeValue が null で 1 回多く呼ばれること。ngModelChange が viewToModelUpdate から出る行、name と ngModelOptions（standalone・name・updateOn）、NgModelGroup、\_checkForErrors のエラーと子コンポーネントの警告。リアクティブとの違いを同じ入力で比べる。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/forms-ng-model)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -565,7 +565,7 @@ angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモ�
 >
 > standalone がオフなら、ngModel の `writeValue` は 2 回とも「microtask 以降」、`null` が先です（5 節の 233 行目 → 4 節の 427 行目）。probe の `ngOnInit` ではキーが 0 個です。オンにすると 1 回目の `writeValue(null)` が「同期」に移り（388 行目）、`NgForm` には登録されません。リアクティブは `writeValue("Alice")` が 1 回だけ、「同期」です。（この並びは、同じコンポーネントを vitest + jsdom で動かして確かめました。）
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/forms-ng-model)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 6. 入力したとき：viewToModelUpdate → ngModelChange
 
@@ -705,7 +705,7 @@ angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモ�
 >
 > `<form><input [(ngModel)]="value" /></form>` を `createComponent` で作り、`detectChanges()` を try/catch で囲みます。このページは `isDevMode()` = **false** で動いています。420 行目の確認は開発モードだけなので、本番ビルドでは何も投げません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/forms-ng-model)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 8. submit
 

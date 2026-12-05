@@ -4,7 +4,7 @@
 
 > handleSSGRoute と handlePrerenderParamsReplacement が getPrerenderParams の値で :id と \*\* を置き換え、fallback の 1 件を決める行と、resolveRedirectTo が相対のリダイレクトを解く行。0fdcde5426（正規表現の状態）・0bd22dae09 と、その後の b3bbada1ef・f2cd8c8cf7・97ed36ec4f・8aa16b6f9f・92033cea10・bf1602a916（22.2.7 に入っている）・267064ca74 の違い。
 
-angular/angular-cli · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/srt-prerender-params)
+angular/angular-cli · 読了 約 12 分 · 発展
 
 ---
 
@@ -743,13 +743,13 @@ index 63313b875d..915d7c2b9a 100644
 >
 > product/:id（Prerender、fallback は書かない）。getPrerenderParams は inject(ProductService) から 2 つの id を返す
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/srt-prerender-params)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > **🧪 DEMO 2 — 値の置き換えをページの上で**
 >
 > 44129f66a3 の ng-routes.ts 512〜530 行目（と 74・84 行目の正規表現）、22.2.7 の ssr.mjs の 772〜794 行目を写した関数で、472・473 行目と同じ 2 回の `replace` をします。エラーの文だけ短くしています。@angular/ssr は読み込んでいません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/srt-prerender-params)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 呼び出しの連なり
 

@@ -4,7 +4,7 @@
 
 > git clone --local で複製を作り、pnpm install と bazel test を手元で走らせるまで。テストのターゲットの探し方（BUILD.bazel の名前、別のターゲットに分かれた spec）、--test\_arg=--filter が効くものと効かないもの（Node の jasmine とブラウザの web test runner）、shard、1 つの不具合に 1 つの枝、コミットのときに動くフック（ng-dev format staged と commit-message の検査）。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/fix-overview)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -200,7 +200,7 @@ spec（`describe` と `it` でテストを書いた `*_spec.ts`）を足した�
 >
 > これは手元の複製で走らせた記録の再生です。ボタンを押すと、そのときのコマンドと出力（要るところだけ）が出ます。「4. 絞り込みで 0 件」は、PASSED なのに 1 件も走っていない記録です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/fix-overview)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 第 2 回からは、どの回も同じ形の記録です。「spec を足す」→「直す前に走らせる」（落ちる）→「直す」→「直したあと」→「周りのテスト」→「コミット」。この形を、手順として 1 本に並べると次のようになります。
 

@@ -4,7 +4,7 @@
 
 > SignalInputMigration の analyze が入力を見つけ（1）、参照を探し（2）、移行できない書き方を調べ（3・4）、migrate が TS の参照・宣言・テンプレート・ホストバインディング・型の参照を書き換えて（5〜9）、import を直す（10）まで、passes/ を呼ぶ順番と各段階の入出力。KnownInputs と InputDescriptor（ファイルをまたいで入力を 1 つに数える鍵）、tsconfig ごとに分けて走らせたときに合わせるデータ（batch/）。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/mig-signal-input-passes)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -418,7 +418,7 @@ angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモ�
 >
 > `utils/input_id.ts` の `getInputDescriptor` と、`utils/tsurge/project_paths.ts` の `projectFile` の**簡略版（移植）**です。本物は `ts.SourceFile` とファイルシステムの部品を使いますが、ここでは文字列だけで計算します。rootDirs を長い順に並べ、ファイルを含む最初のものからの相対パスを id にします。どれにも入らなければ projectRoot からの相対パスです。比べるために、signal クエリの移行の鍵（`field_tracking.ts`。`-` でつなぐ）も並べます。「ソースの .ts」と「別の出力先の .d.ts」を続けて押すと、同じ鍵になることが分かります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/mig-signal-input-passes)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. 移行の段：phase\_migrate.ts と 10 の段階の表
 

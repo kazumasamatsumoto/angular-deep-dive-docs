@@ -4,7 +4,7 @@
 
 > KeyValuePipe が KeyValueDiffers で入力の変化を確かめ、変わったときだけ配列を作り直して compareFn で並べる行、defaultComparator が数・文字列・それ以外をどう比べるか、compareFn に null を渡したときの並び（手元の木では途中で null に変えても並びが戻らないこと、22.2.6 の fb705aad90 で入力の順に戻るようになったこと）、2026 年 8 月の型の修正（46d2cb7ff04）と signal を渡したときの警告（97ed3d9e859）。ページの上で本物の KeyValuePipe に値を渡すデモ。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-keyvalue-pipe)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -274,7 +274,7 @@ const key: 'a' | 'b' = result[0].key;
 >
 > このサイトの本物の `KeyValuePipe`（@angular/common 22.2.6）を、このサイトの本物の `KeyValueDiffers` で `new KeyValuePipe(differs)` して、ボタンを押したときに transform を直接呼びます。上の表は compareFn ごとに新しい pipe で 1 回ずつ、下の表は**1 つの pipe**に順に渡して、返った配列が前の回と同じオブジェクト（`===`）かを見ます。逆順の compareFn だけはこの章で書いたもの（鍵を文字列にして逆に比べる）です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-keyvalue-pipe)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 既定のオブジェクトの例：既定は `["10", "2", "_z", "a", "b"]`（文字列の比べ。`_` は `a` より前）、`null` は `["2", "10", "b", "a", "_z"]`（`Object.keys` の順）。
 - Map の例：数の `2` と `10` は数の順、`false` は `true` より前、`null` は最後。`null` の compareFn なら入れた順のまま。

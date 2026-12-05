@@ -4,7 +4,7 @@
 
 > NgForOf の ngDoCheck が IterableDiffers で differ を選び、diff の結果を \_applyChanges の forEachOperation で ViewContainerRef の createEmbeddedView・move・remove に直す行、trackBy と NgForOfContext（index・count・first・last・even・odd）、core の DefaultIterableDiffer の仕組み。@for との違い。ページの上で、本物の differ に一覧を渡して操作の列を見るデモ。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-ng-for-of)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -772,7 +772,7 @@ deprecated の文言は 2026-04 の commit 28d38b582cc（refactor(common): updat
 >
 > このページの本物の `IterableDiffers`（`@angular/core` 22.2.6）から `find(前の一覧).create(trackBy)` で differ を作り、前の一覧と次の一覧を順に `diff` させて、`forEachOperation` が渡す値を表にします。「画面の並び」の列は、`NgForOf._applyChanges` と同じ分け方（作る・消す・動かす）で配列を 1 手ずつ書き換えたものです（この部分はデモのための移植です）。要素は空白かカンマで区切ります。「: の前」で追うと `1:red` の `1` を鍵にします。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-ng-for-of)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 デモで確かめられることです（2026-11-05 に headless Chrome で、開発ビルドで記録）。
 

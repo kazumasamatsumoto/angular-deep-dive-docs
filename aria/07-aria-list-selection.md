@@ -4,7 +4,7 @@
 
 > ListSelection の select / deselect / toggle / selectOne / selectAll / selectRange が value の WritableSignalLike を書き換える行。multi のとき Shift で範囲を選ぶための rangeStartIndex / rangeEndIndex と ListFocus.prevActiveIndex、無効な項目と readonly の扱い。selectionMode は入力にあるが ListSelection は読まず、follow / explicit は ListboxPattern のキーの表（selectOne を付けて動くか）で分かれること。
 
-angular/components · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/aria-list-selection)
+angular/components · 読了 約 13 分 · 中核
 
 ---
 
@@ -382,7 +382,7 @@ Listbox の `[(value)]` に入る「選ばれた値の配列」を書き換え�
 >
 > 本物の `ngListbox`（@angular/aria 22.2.7）で、`[(value)]` の中身を操作のたびに下へ出します（新しい行が上）。「c」は `[disabled]="true"`（softDisabled は既定の true なので止まれる）。Tab でリストに入り、矢印・Space・Enter・Shift+矢印・Ctrl（Mac は ⌘）+A・クリック・Shift+クリックを試してください。点線の枠が今の項目、塗りと ✓ が選ばれた項目です。multi を外すときは、開発モードの検査（単一選択なのに値が 2 つ以上だと `console.warn`。private/listbox/listbox.ts:213）に引っかからないよう、デモの側で先に value を 1 つに減らしています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/aria-list-selection)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - explicit + multi で「a」で Space、Shift+↓ を 3 回押すと、「c」（無効）を飛ばして `["a","b","d"]` になります（189 行目の `select` が 54 行目で返る）。続けて Shift+↑ で戻ると、外れた分が 185 行目で外れます。
 - follow + 単一で下へ動くと、動くたびに value が入れ替わります（`selectOne`）。「c」に止まると value は前の値のまま（153〜154 行目）。

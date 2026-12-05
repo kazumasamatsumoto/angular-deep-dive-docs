@@ -4,7 +4,7 @@
 
 > ssr/index.ts・tty.ts・files/\*：server.ts の雛形（@angular/ssr/node と CommonEngine）、outputMode・ssr.entry・allowedHosts の書き換え、outputPath の形と script、ssr の option と依存、builder の種類による分かれ道、使われていない tty.ts。
 
-angular/angular-cli · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sgen-ssr)
+angular/angular-cli · 読了 約 12 分 · 発展
 
 ---
 
@@ -760,7 +760,7 @@ application builder では 127 行目で `serve:ssr:<project>` を 1 つ足し�
 >
 > `ssr` を option `{"project":"demo"}` で走らせた記録（22.2.7）。作られたファイル 4・書き換えられたファイル 4・予約された task 1。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sgen-ssr)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読めることです。
 

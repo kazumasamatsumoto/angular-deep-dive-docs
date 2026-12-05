@@ -4,7 +4,7 @@
 
 > fixture.debugElement が getDebugNode で DOM の節に DebugElement を 1 つだけ作って貼る仕組み、query / queryAll が TNode の木・子コンポーネントのビュー・DOM の子孫の順に歩くことと By.css・By.directive（providers のトークンにも一致）・By.all の述語、injector・componentInstance・properties・attributes が LView から読まれ、styles・classes は DOM だけを読む行、triggerEventHandler が DOM イベントを出さずに cleanup に記録されたリスナーを呼ぶこと。nativeElement との使い分け。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/testing-debug-element)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -666,7 +666,7 @@ f.debugElement.queryAll(By.directive(LocalService));   // providers のトーク
 >
 > 下の箱は `TdeBox` というコンポーネントで、ボタンにテンプレートの `(click)` と、`addEventListener` で直接付けたリスナーの 2 つがあります。`getDebugNode`（`@angular/core`）と `By.css`（`@angular/platform-browser`）は公開 API なので、テストの外でもそのまま動きます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/testing-debug-element)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

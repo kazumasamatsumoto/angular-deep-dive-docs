@@ -4,7 +4,7 @@
 
 > core/test/acceptance の host\_directives\_spec.ts と inherit\_definition\_feature\_spec.ts、compiler の binding\_spec.ts、compiler-cli の ngtsc の spec と compliance が、このシリーズの各章の約束をどこで固めているか。手元での走らせ方と結果。hostDirectives と継承に関係する開いている issue と閉じた issue の表と、数で見る傾向。
 
-angular/angular · 読了 約 11 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/hdi-tests-issues)
+angular/angular · 読了 約 11 分 · 基礎
 
 ---
 

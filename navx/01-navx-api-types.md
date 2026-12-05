@@ -4,7 +4,7 @@
 
 > Navigation API の navigate・traverseTo・currentEntry・entries・navigate イベントと intercept の約束を、primitives/dom-navigation の navigation\_types.ts の行で読む。TypeScript の lib の型と揃えた変更（d79b3b65e95）、@angular/common の PlatformNavigation と、ブラウザの window.navigation を返す provider、precommitHandler を使えるかを示すトークン（dd58c4b667b）。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/navx-api-types)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -603,7 +603,7 @@ lib.dom の `NavigationInterceptOptions` には `precommitHandler` があり（1
 >
 > ボタンを押すと、このページで、配布物（`@angular/core` 22.1.6 の `fesm2022/testing.mjs`）の `FakeNavigation` の範囲を 1 文字も変えずに写したファイル（`navx-fake-navigation.vendor.ts`）を読み込み、`new ɵFakeNavigation(document.implementation.createHTMLDocument(''), location.href)` を 1 つ作って、ブラウザの `window.navigation` と同じ欄を読みます。ブラウザの側は値を読むだけで、navigate もリスナーの登録もしません。このページの URL と履歴は変わりません。`@angular/core/testing` をそのまま読み込まないのは、そのモジュールが読み込み時に `beforeEach` と `afterEach` を登録する行（このサイトの 22.2.6 の testing.mjs では 2659〜2660 行目）から TestBed と JIT の部品が引き込まれ、このサイトの最初に読む JS が 60 kB ほど増えるからです。動くコードは 22.1.6 の配布物と同じです。写しの元は 22.1.6 です。このサイトの今の依存 22.2.6 の `fesm2022/testing.mjs` の `FakeNavigation` は、a8233232f5a（v22.2.0 から）で仕様に合わせて書き換わっているので、写しは前の形のままにしてあります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/navx-api-types)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 見てほしいところは 4 つです。
 

@@ -4,7 +4,7 @@
 
 > enterView → テンプレート Update → preOrder フック → view effect → 埋め込みビュー → content フック → host binding → 子コンポーネント → view フック → フラグの後始末。順番に理由がある。
 
-angular/angular · 読了 約 15 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cd-refresh-view)
+angular/angular · 読了 約 15 分 · 中核
 
 ---
 
@@ -830,7 +830,7 @@ angular/angular · 読了 約 15 分 · 中核 · [サイトで読む（デモ�
 >
 > refreshView の try / finally の各ステップが、「初回の Update パス」「2 回目以降」「checkNoChanges パス」で 実行されるかどうかを、ソースの if 条件（isInCheckNoChangesPass / hooksInitPhaseCompleted）どおりに並べます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cd-refresh-view)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

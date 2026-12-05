@@ -4,7 +4,7 @@
 
 > ng generate が collection.json から component の schematic を探し、schema.json で引数を検証して、component/index.ts の Rule を走らせる流れ。プロジェクトとパスの決め方、ファイルのテンプレート（\_\_name@dasherize\_\_ など）、standalone が既定のときと NgModule に declarations を足すとき（ast-utils）の違い、--dry-run の出力。
 
-angular/angular-cli · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/schematics-component)
+angular/angular-cli · 読了 約 13 分 · 中核
 
 ---
 
@@ -607,7 +607,7 @@ __name@dasherize@if-flat__/
 >
 > parseName → name `user-card`・path `/src/app`／ selector `app-user-card`／クラス名 `UserCard`
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/schematics-component)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 7. standalone でないときだけ：NgModule の declarations に足す
 

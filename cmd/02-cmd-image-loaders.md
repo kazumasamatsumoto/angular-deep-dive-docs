@@ -4,7 +4,7 @@
 
 > image\_loaders/\*（cloudflare・cloudinary・imagekit・imgix・netlify・image\_loader）、preconnect\_link\_checker.ts・preload-link-creator.ts・lcp\_image\_observer.ts の未読の行：path の形の例と例外の文（Cloudflare の例は画像の URL の形）、本物のローダーでできる URL（Imgix は src の ? を捨てる）、preload と LCP の説明の食い違い。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cmd-image-loaders)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -242,7 +242,7 @@ placeholder を頼まれたとき（`isPlaceholder: true`）の品質 `'20'` で
 >
 > 各行で `provideXxxLoader(path)` を呼び、返った配列の `useValue` の関数に config を渡します。どちらもこのサイトの本物（`@angular/common` 22.2.6）です。できた URL は表に出すだけで、読み込みません。config の形は、ディレクティブが渡す形（`src` だけ・`width` と `height`・`isPlaceholder`・`loaderParams`）です。「開発モード（記録）」は同じファイルを Node で開発モードのまま走らせた記録の再生です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmd-image-loaders)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 見どころは 3 つです。ix-4 の `hero.jpg?crop=faces` は、`?crop=faces` が消えて `?auto=format&w=400` だけになります。Imgix のローダーは `new URL(path/src)` を作ったあと `url.search` を自分の params で丸ごと置き換えるからです（`createImgixUrl` の最後の 2 行。画像のローダーの章の 4 節）。Cloudflare と Cloudinary は src を文字のままつなぐので `?` は残ります。ik-4 の空白と `é` は ImageKit が `new URL` を通すので `%20`・`%C3%A9` になり、Cloudflare・Cloudinary では元の文字のままです。nf-4 の `transform` は Netlify では使えない引数で、開発モードだけ `console.warn` が出ます。
 

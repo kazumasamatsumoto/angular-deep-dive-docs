@@ -4,7 +4,7 @@
 
 > translator.ts の後半：ExternalExpr を ImportGenerator で import に直す道、条件式・動的 import・否定・関数とアロー関数、二項演算子の対応表、プロパティとキーの読み出し、配列と Map のリテラル、typeof・void・単項演算子・括弧、タグ付きテンプレートと $localize の書き出し。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/trx-translator-expressions)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -543,7 +543,7 @@ i18n のメッセージ（`LocalizedString`）は、235〜247 行目のコメン
 >
 > 記録のスクリプト rec-ch2.mjs が式の出力 AST を組み、`translateExpression`（文は `translateStatement`）に ngtsc と同じ設定の `ImportManager` を渡して直しました。共通部分 lib.mjs は[第 1 回](01-trx-translator-statements.md)に載せました。例外を投げた場面は、その文言を載せています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/trx-translator-expressions)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 「同じモジュールから 2 つ・別のモジュールから 1 つ」で、`@angular/core` の 2 つは同じ `i0` を使い、`@angular/common` は `i1` です。
 - 「名前が null」では、式は `i0` そのもので、`import * as i0 from "./lazy"` が足されます。

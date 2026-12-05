@@ -4,7 +4,7 @@
 
 > change\_detection/lifecycle\_hooks.ts・simple\_change.ts・change\_detector\_ref.ts・constants.ts の未読の行：各フックの呼ばれる時と例（OnPush の子の ngDoCheck・ngAfterViewChecked）、SimpleChange の previousValue と firstChange、markForCheck・detach・detectChanges・reattach の約束、既定が OnPush になったことと公開 API から消えた checkNoChanges。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/crd-lifecycle)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -32,7 +32,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > 押すと、このページ（本番ビルド）で親を `createComponent` で作り（文書に付けない div の上。`ApplicationRef` には付けません）、`ChangeDetectorRef.detectChanges` を 1 回ずつ呼びながら、呼ばれたフックを順に書きます。最後に destroy します。下の 1〜8 節は、この表の行を指して説明します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/crd-lifecycle)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 1. OnChanges：signal の入力も入る
 
@@ -628,7 +628,7 @@ DEMO 2 の 1 つ目の表で、63〜69 行目・77〜82 行目・91〜92 行目�
 >
 > 押すと、このページ（本番ビルド）で小さなコンポーネントを `createComponent` で作り、表の上から順に操作して、そのあとの DOM の文字か結果を「このページ」の列に書きます。「開発モード（記録）」の列は、同じ関数（crd-lifecycle.demo-lc.ts）を Node（domino の上の JIT）で開発モードで実行した記録です。最後の 2 行（checkNoChanges）だけが開発モードと本番で違います。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/crd-lifecycle)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

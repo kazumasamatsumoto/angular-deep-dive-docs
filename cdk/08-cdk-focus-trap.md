@@ -4,7 +4,7 @@
 
 > FocusTrap が中身の前後に tabindex=0 の番兵要素を置き、番兵にフォーカスが来たら反対側の端に戻す行。InteractivityChecker が要素の可視性・無効・tabindex からフォーカスできるかを判定する行、cdkFocusInitial と cdkFocusRegionStart の探し方。クリックでの脱出まで止める ConfigurableFocusTrap（document の capture の focus で引き戻す inert 戦略）と、重なった罠の一番上だけを有効にする FocusTrapManager。
 
-angular/components · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-focus-trap)
+angular/components · 読了 約 13 分 · 中核
 
 ---
 
@@ -488,7 +488,7 @@ angular/components · 読了 約 13 分 · 中核 · [サイトで読む（デ�
 >
 > 枠の前後にある番兵の DOM（罠を切り替えると tabindex が付け外しされる）
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-focus-trap)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ボタン C で Tab を押すと、記録に「終了側の番兵」が出た直後に「ボタン A」が来ます。3 節の 53 行目が走った跡です。罠をオフにすると、番兵の DOM から `tabindex` が消えます（2 節の 358 行目）。この状態では番兵に Tab が止まらないので、記録にも出ず、そのまま枠の外へ出ていきます。
 

@@ -4,7 +4,7 @@
 
 > ngtsc の NgModuleDecoratorHandler.analyze が各フィールドを読む順、compileNgModule（compiler）が出す 3 つの static フィールド、R3SelectorScopeMode（Inline / SideEffect / Omit）の違いと ngJitMode ガード、ランタイム側の ɵɵdefineNgModule と ɵɵsetNgModuleScope が受け取るもの。実際の出力例を行ごとに読む。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-aot-output)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -1112,7 +1112,7 @@ fixture で省略されている `ɵɵsetNgModuleScope` の実際の形は、ngt
 >
 > 全体コンパイル（Global / SideEffect）の規則で、ɵfac / ɵmod / ɵinj と付随する文を組み立てます。5〜6 節の規則を写した静的なロジックで、コンパイラは動かしていません。exports のうち名前が `Module` で終わるものを NgModule とみなします（デモ上の約束。実物は 3 節 883 行目で型を見ます）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-aot-output)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

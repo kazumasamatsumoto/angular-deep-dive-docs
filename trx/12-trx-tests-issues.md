@@ -4,7 +4,7 @@
 
 > translator の spec（typescript\_ast\_factory\_spec・import\_manager\_spec）、transform の spec（downlevel\_decorators・initializer API・debugName の変換）と packages/compiler-cli/test/ngtsc の関係するテストが、このシリーズで読んだ約束をどこで固めているか、手元での走らせ方と結果、関係する issue の表と、このシリーズで見つけた食い違い。
 
-angular/angular · 読了 約 10 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/trx-tests-issues)
+angular/angular · 読了 約 10 分 · 基礎
 
 ---
 
@@ -284,7 +284,7 @@ Executed 3 out of 3 tests: 3 tests pass.
 >
 > 29 件
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/trx-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 第 1〜6 回の translator の側では、.d.ts に書けない型を analyze が素通りして emit で例外になる A1 と、typeof の型の import が抜けて壊れた .d.ts になる A2 が重く、どちらもライブラリの利用者に届きます。読む人のいない設定や道（A6 の Context.isStatement、A7 の createThrowStatement、A11 の入れ物）と、spec が直接見ていない訪問者（A13）も目立ちます。行を並べると、同じ形がいくつかの章から見つかっています。別々の変換が同じファイルを触るとき、それぞれが「元のソース」だけを見て判断する形は、i0 の重複（B1）と、jit: true の input の debugName（B7、本家で直った）です。TypeScript の消す判断と食い違う形は、型だけの import を値で参照する B2 です（使い回した import を emit resolver の上書きで残す仕掛けが、import type には効かない）。診断を捨てる・黙って諦める形は、計算されたプロパティ名の入力が消える B3 と、getText() の失敗を握りつぶす B7 です。重いものから並べると、.js が構文の誤りになる B1、JIT のテストで DI が ReferenceError になる B2、入力が黙って消える B3、確かめていない spec の B4 です。
 

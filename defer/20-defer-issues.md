@@ -4,7 +4,7 @@
 
 > area: core の @defer とインクリメンタルハイドレーションに関わる開いている issue と、この 1 年に閉じた issue の表。どの issue がこのシリーズのどの章の行に関係するか、最近入った修正の読み方と、その修正に付いた spec。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/defer-issues)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -72,7 +72,7 @@ git log --oneline HEAD..origin/main -- packages/core/src/defer packages/core/src
 >
 > 2026-11-06 に gh で取ったデータを、このページの中に持っています（通信はしない）。開いているものの日付は立った日、閉じたものは閉じた日です。「ラベル」の ● は `core: defer` か `core: incremental hydration` が付いているものです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/defer-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 📄 `手元の作業フォルダの make-issues-data.mjs（表のデータを作る。NOTES が書き手の付けた要約と章）`
 

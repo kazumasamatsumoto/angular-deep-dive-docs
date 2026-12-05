@@ -4,7 +4,7 @@
 
 > tools/esbuild の external-packages・virtual-module・rxjs-esm-resolution・loader-import-attribute・wasm・sourcemap-ignorelist・server-bundle-metadata・localize-init-warning の各プラグインが何を拾い何を返すかと、global-scripts・commonjs-checker・license-extractor。本物の esbuild に 1 つずつ差して録る。
 
-angular/angular-cli · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/abl-plugins)
+angular/angular-cli · 読了 約 12 分 · 中核
 
 ---
 
@@ -1541,7 +1541,7 @@ angular.json の `scripts` に並べた .js は、import でつながったモ�
 >
 > 上の段でプラグインを、下の段で条件を選びます。値は下のスクリプトが書き出した JSON そのままです（パスは &lt;work&gt; と &lt;node\_modules&gt; に置き換え）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/abl-plugins)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 11. どう録ったか
 

@@ -4,7 +4,7 @@
 
 > render/web\_animations/\*・animation\_driver.ts・special\_cased\_styles.ts・shared.ts・util.ts・style\_normalization・error\_helpers.ts の未読の行：AnimationDriver の約束、Web Animations で動かせるプロパティ、単位の補い、display と position の扱い、WebAnimationsPlayer の reset、エラーの文。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/anm-driver)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -1177,7 +1177,7 @@ init のあと、89 行目のコメント「すぐに動き出さないように
 >
 > ボタンを押すと、その記録の表が出ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/anm-driver)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（エンジンがプレイヤーを 1 つ作って動かすまで）
 

@@ -4,7 +4,7 @@
 
 > directives/reactive\_directives の form\_group\_name.ts・abstract\_form.directive.ts・form\_control\_name.ts・form\_control\_directive.ts と form\_providers.ts の未読の行：formGroupName・formArrayName・formControlName・\[formControl\]・\[formArray\] の説明文と例のアプリ、ReactiveFormsModule.withConfig、disabled 属性と ngModel の警告がいつ何回出るか。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/fmd-reactive-dirs)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -1175,7 +1175,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > `[formControl]="c1" [disabled]="true"` の input を 1 つと、`[formControl]` に `[(ngModel)]` を一緒に書いた input を 2 つ置いたコンポーネントを、設定を替えて 4 回作ったときの警告の 1 行目です。このページ（本番ビルド）では警告が出ないので、記録を見せます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/fmd-reactive-dirs)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 `disabled` の警告は、`FormControlName` の 121〜130 行目（[forms の issue](../forms/20-forms-issues.md)の引用）と `FormControlDirective` の 96〜105 行目（[リアクティブのディレクティブ](../forms/12-forms-reactive-directives.md)の引用）の setter が、入力の値を見ずに `console.warn` するだけなので、`[disabled]="false"` でも出ます。`ngModel` の警告は、`'once'` と設定なしで 2 つの input に 1 回、`'always'` で 2 回、`'never'` で 0 回でした。本番ではどれも 0 個です。
 
@@ -1185,7 +1185,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > ボタンを押すと、3 節の 4 つの例（テンプレートはそのまま、`console.log` だけ記録に替えたもの）と、4〜5 節の小さな部品を、文書に付けない div の上に順に作ります。input には `input` イベントを、form には `submit` と `reset` のイベントを直接送り、ボタンは `click()` します。このページの URL・履歴・入力欄は変わりません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/fmd-reactive-dirs)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 同じデモのファイルを Node（domino の上の JIT）で開発モードと本番の両方で走らせると、この表の結果は完全に同じでした。違うのは 5 節の警告の数だけです。
 

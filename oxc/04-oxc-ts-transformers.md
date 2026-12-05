@@ -4,7 +4,7 @@
 
 > tools/angular/transformers の createJitResourceTransformer・replaceBootstrap・createWorkerTransformer が、TypeScript の emit の途中で templateUrl と styles・styleUrl(s) を import に、platformBrowserDynamic を platformBrowser に（elideImports で使われない import を消す）、new Worker(new URL(...)) を束ねた出力の場所に書き換える行。どのコンパイル（AOT / JIT）で、どの順に差し込まれるか。origin/main の 174eb34540。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/oxc-ts-transformers)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -1109,7 +1109,7 @@ origin/main の 174eb34540（10-29）は、消す関数を import の宣言・im
 >
 > `createJitResourceTransformer`：JIT の emit の before の 1 番目（jit-compilation.ts 147 行目）として createJitResourceTransformer だけを渡した
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/oxc-ts-transformers)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 呼び出しの連なり
 

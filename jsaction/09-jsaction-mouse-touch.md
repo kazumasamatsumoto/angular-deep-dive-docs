@@ -4,7 +4,7 @@
 
 > mouseenter・mouseleave・pointerenter・pointerleave は泡立たないので、mouseover・mouseout から作り直す isMouseSpecialEvent・createMouseSpecialEvent の行（ActionResolver の syntheticMouseEventSupport）、タッチの touchend を click の形に作り直す getTouchData・recreateTouchEventAsClick、作り直したイベントの preventDefault・stopPropagation、getTarget。Angular の配布物ではどちらの作り直しも動いていないことをページの上で確かめる（isModifiedClickEvent・isMiddleClick は第 7 回）。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/jsaction-mouse-touch)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -384,7 +384,7 @@ JSAction は、要素ごとにリスナーを付けず、入れ物（コンテ�
 >
 > 「契約を作る」を押すまで、要素も契約も作りません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/jsaction-mouse-touch)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 Chrome 156（macOS）で試すと、次のようになりました。
 

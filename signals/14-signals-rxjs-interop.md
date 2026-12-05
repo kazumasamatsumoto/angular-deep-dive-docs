@@ -4,7 +4,7 @@
 
 > toSignal が subscribe して状態を signal に入れ（Value / Error / NoValue の 3 種類）、computed で読み出すときにエラーを投げる仕組み、requireSync の NG0601、initialValue、DestroyRef で unsubscribe する行、manualCleanup。toObservable が effect の中で source を読み ReplaySubject に next する行と、その値が届くタイミング（同期ではない）。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/signals-rxjs-interop)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -270,13 +270,13 @@ Observable は「値が**時間に沿って届く**」もので、購読（`subs
 >
 > 子コンポーネントは `toSignal(source, { initialValue: 0 })` を持ちます。`source` は `setInterval` で値を出す Observable で、subscribe と unsubscribe のときにログを書きます。「隠す」で子が破棄されると、199 行目で登録した `sub.unsubscribe` が呼ばれて止まります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/signals-rxjs-interop)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > **🧪 DEMO (2) — requireSync と、エラーを出す Observable**
 >
 > ボタンを押すと 3 つの `toSignal` を作って結果を表に出します。(b) の NG0601 と (c) のエラーは `try/catch` で捕まえているので、コンソールには出ません。本番ビルドではメッセージの文が消え、`code` だけが残ります（193〜194 行目の `ngDevMode`）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/signals-rxjs-interop)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 (a) の `BehaviorSubject` は 177 行目の `subscribe` の中で 178 行目が走るので、190 行目の時点で `Value` です。(b) の `of(1).pipe(delay(0))` は値を `setTimeout` の後で出すので、190 行目ではまだ `NoValue` で、`code = 601` が投げられます。(c) は `toSignal` 自体は成功し、**読んだときに** 210 行目で元の `Error` が投げられます。
 
@@ -358,7 +358,7 @@ Observable は「値が**時間に沿って届く**」もので、購読（`subs
 >
 > 章コンポーネントのコンストラクタで `toObservable(this.count).subscribe(...)` しています。ボタンを押すと、クリックハンドラの中で `count.set` を 3 回続けて呼び、最後に `queueMicrotask` を 1 つ予約します。番号は実行された順です。ページを開いた直後の 1 行は、effect の最初の実行で届いた初期値です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/signals-rxjs-interop)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ログは「set、set、set、ハンドラの最後、microtask」の後に、**受け取りが 1 回だけ**、最後の値で並びます。3 回の `set` はどれも effect を dirty にして変更検知を予約するだけで、66 行目の `next` は変更検知の中で effect が走ったときに 1 回だけ呼ばれます。zoneless の変更検知はクリックの後 `setTimeout` と `requestAnimationFrame` の早い方で走るので（[zoneless-raf-race](../zoneless/04-zoneless-raf-race.md)）、microtask の方が先に出ます。
 

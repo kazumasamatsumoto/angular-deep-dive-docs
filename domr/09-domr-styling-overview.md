@@ -4,7 +4,7 @@
 
 > \[class.a\]・\[style.width.px\]・\[class\]・\[style\] がコンパイルで ɵɵclassProp・ɵɵstyleProp・ɵɵclassMap・ɵɵstyleMap になる対応と、class="x" や style="..." の静的な値を最初に集める static\_styling.ts（computeStaticStyling）。テンプレート・ホストのバインディング・ディレクティブのホストのバインディングが同じ要素に書くときの優先順位。ページの上で本物のコンポーネントにぶつかるバインディングを置いて結果を見るデモ。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/domr-styling-overview)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -322,7 +322,7 @@ hostBindings: function Box_HostBindings(rf, ctx) {
 >
 > この章の中で定義した本物のコンポーネント `DomrSoBox`（host に静的な `cmp-static`・`width: 2px` と `[class.a]`・`[style.width.px]`）と ディレクティブ `DomrSoDir`（host に `dir-static`・`width: 4px` と同じ 2 つ）を、ステージのテンプレートの 1 つの要素に重ねて描きます。描くのは共通部品 `domr-probe.ts` の `mountWithLog` で、このサイトの本物の `DomRendererFactory2` を記録係で包んでいます。下の「呼び出し」は、本物の renderer に届いた呼び出しのうち class・style・属性に関係するものです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/domr-styling-overview)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 デモで確かめられることを、押す順に並べます（2026-11-04 に headless Chrome の開発ビルドで記録したものと同じになります）。
 

@@ -6,7 +6,7 @@
 
 「animations」のシリーズでは、新しい animate.enter・animate.leave と、古い @angular/animations の大筋を読みました。それでも @angular/animations には、1 行も引いていない行が七千行以上残っています。trigger や transition の JSDoc と例（angular.dev の API リファレンスにそのまま載る）、AnimationBuilder とプレイヤーの約束、DSL を AST とタイムラインに変える行、遷移のエンジン、Web Animations のドライバーです。このシリーズでは説明文とコメントを 1 段落ずつ読み、本物の @angular/animations 22.2.6 を動かして確かめ、最後に spec と issue を読みます。
 
-全 9 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/anm)
+全 9 章
 
 1. [trigger・state・style・animate の説明文](01-anm-trigger-state.md)  
    animations/src/animation\_metadata.ts の前半の未読の行：AnimationMetadataType、trigger と state と style と animate の説明と例、timings の文字列の形、AUTO\_STYLE と「\*」。説明に書かれた約束を本物で確かめる。

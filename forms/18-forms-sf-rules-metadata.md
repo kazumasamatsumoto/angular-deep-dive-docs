@@ -4,7 +4,7 @@
 
 > disabled・hidden・readonly が LogicNodeBuilder にルールを足し、FieldNode の状態（state.ts）が親の状態と合わせて computed で決まる仕組みと、3 つが検証・touched・dirty を止める行。metadata と createMetadataKey で required や min のような情報を入力欄（\[formField\]）に渡す流れ、debounce ルール。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/forms-sf-rules-metadata)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -838,7 +838,7 @@ reducer は 68 行目の `reduce` と 70 行目の `getInitial` の組です。�
 >
 > 本物の `@angular/forms/signals`（22.2.6）です。根に `disabled(p, {when})`、nickname に `hidden`、note に `readonly`、name と nickname に `required`、age に `min(18)`・`max(120)`。自作のキーは 2 つ：`PLACEHOLDER = createMetadataKey<string>()` と `HINTS = createMetadataKey(MetadataReducer.list<string>())`。入力欄の `placeholder` は `[formField]` ではなく、テンプレートで `f.name().metadata(PLACEHOLDER)?.()` を読んで付けています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/forms-sf-rules-metadata)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「根を disabled」を入れると、全行の `disabled` が `true` になり、`disabledReasons` に根の「ロック中です」が並び、エラーが消えて `valid` が `true` になります（3 節 111 行目、4 節 369 行目）。name に何か打ってから入れると、name の `dirty` が `false` に変わり、外すと `true` に戻ります。印は消えず、4 節 79 行目で無視されているだけです。nickname を hidden にすると入力欄が消え（`@if`）、`required` エラーも消えます。そのまま `markAsTouched()` を押しても nickname の `touched` は `false` です。`HINTS` は 2 つのルールの値を `list` reducer で集め、lockAll が偽の間は 2 つ目が `undefined` なので捨てられます（5 節 76 行目）。age の入力欄には `min="18"` と `max="120"` の属性が付いています（8 節 423〜425 行目。開発者ツールで確かめられます）。
 

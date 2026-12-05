@@ -4,7 +4,7 @@
 
 > builders/extract-i18n/builder.ts・options.ts・application-extraction.ts：ビルドの前に確かめること、format の別名と出力のパスの正規化、重複メッセージの扱いと schema.json の説明、6 つの書き手の作り方、MessageExtractor に見せる仮のファイルシステム、AOT を強制していなかったこと。
 
-angular/angular-cli · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/bld-extract-i18n)
+angular/angular-cli · 読了 約 12 分 · 中核
 
 ---
 
@@ -629,7 +629,7 @@ cli-i18n の章の 8 節で読んだ 42〜52 行目は、最適化・ソース�
 >
 > 引数：`ng extract-i18n `（1494 ms、終了コード 0）
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bld-extract-i18n)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 呼び出しの連なり
 

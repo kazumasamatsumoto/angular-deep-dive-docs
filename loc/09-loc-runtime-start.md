@@ -4,7 +4,7 @@
 
 > ɵɵi18nStart が consts から翻訳された文を取り出し、初回だけ i18n\_parse.ts で �0� や �#2� の印を読み、作る命令（I18nCreateOpCodes）と更新の命令（I18nUpdateOpCodes）を TView に作る流れ。ng-template の中の部分を切り出す getTranslationForTemplate（�\*1:1� の印）、ɵɵi18nPostprocess。命令のビットの詰め方は template シリーズの i18n の章へ。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/loc-runtime-start)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -529,7 +529,7 @@ var def = ɵɵdefineComponent({type: Demo, selectors: [['app-demo']], decls: 4, 
 >
 > 「コンパイルして読む」を押すと、テンプレートをこのページの `@angular/compiler` 22.2.6 で JS にし（`compileI18nTemplate`）、その `consts` の関数を本物の `$localize`・`ɵmakeTemplateObject`・`ɵɵi18nPostprocess` で評価して、`ɵɵi18nStart` に渡る文字列を取り出します。そのあとの「切り出し」（4 節）は getTranslationForTemplate の写しで、「割り方」（5 節）は `PH_REGEXP` と波かっこの深さ 0 の切り方だけを写した**移植**です（TNode や命令の配列は作りません）。ICU を試すなら `<p i18n>{count, plural, =0 {none} other {{{count}} items}}</p>` のように書きます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/loc-runtime-start)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 8. ɵɵi18nPostprocess：同じ名前の印を、出てくる順に 1 つに決める
 

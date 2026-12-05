@@ -6,7 +6,7 @@
 
 テンプレートに {{ user.nmae }} と書き間違えると、ng build が TS2339 のエラーを出し、テンプレートの行を指します。TypeScript はテンプレートを読めないのに、なぜそうなるのか。Angular のコンパイラ（ngtsc）は、テンプレートを「型チェックブロック」（TCB）という、実行されない TypeScript の関数に書き直し、それを足した ts.Program を TypeScript に型チェックさせ、出てきたエラーをテンプレートの位置に戻しています。このシリーズは、その流れを設定・TCB を置く場所・式・要素・ディレクティブ・入力・出力・制御フロー・参照と pipe の順に 1 つずつ読み、診断の対応付け、TypeScript では見つけられない「帯域外の診断」、拡張診断、言語サービスが使う TemplateTypeChecker まで進みます。ページの上のデモは、このサイトに入っている本物の @angular/compiler の generateTypeCheckBlock で、入力したテンプレートの TCB をその場で生成します。各章の最後に、その仕組みを確かめている spec と、手元での走らせ方を置きます。最終回は、開いている issue と、それに付いた PR を読みます。
 
-全 20 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/typecheck)
+全 20 章
 
 1. [テンプレート型チェックの全体像：TCB を作って TypeScript に任せる](01-typecheck-overview.md)  
    typecheck の README が書く 5 つの手順（解析 → TCB の生成 → 派生 ts.Program → 診断 → テンプレートへの対応付け）と、compiler パッケージ（TCB の生成）と compiler-cli（置き場所・プログラム・診断）の分担。ページの上で本物の generateTypeCheckBlock を動かし、テンプレートから TCB を作る。spec の置き場と、type\_check\_block\_spec が使う tcb() という助け。

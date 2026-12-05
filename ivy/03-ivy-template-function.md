@@ -4,7 +4,7 @@
 
 > rf & 1 のブロックは DOM を作り、rf & 2 のブロックは値を流す。executeTemplate がどう呼び分け、ɵɵadvance が「今どの要素か」を進めるか。
 
-angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ivy-template-function)
+angular/angular · 読了 約 11 分 · 中核
 
 ---
 
@@ -86,7 +86,7 @@ angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモ�
 >
 > compiler 章の Demo コンポーネント（decls: 7, vars: 4）の生成コード。右端のコメントは LView の添字（28 + index）です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ivy-template-function)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 2. executeTemplate：関数を呼ぶ唯一の場所
 
@@ -432,7 +432,7 @@ angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモ�
 >
 > compiler 章の Demo コンポーネント。executeTemplate が先に 28 を選び、advance() のたびに 1 つ進む。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ivy-template-function)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > [!WARNING]
 > **ハマりどころ**

@@ -4,7 +4,7 @@
 
 > devtools の spec を Chromium と Firefox で走らせる zoneless\_web\_test\_suite（wtr\_test が 1 つの :test を 2 つにする）、バックエンドの spec がアプリを作らずに window.ng の偽物と DOM で木を作る書き方、パネルの spec の TestBed と MessageBus の偽物、開発用のサーバー（devtools:devserver）と拡張のビルド（prodapp・flag\_browser）、CI の cypress の e2e、DevTools の不具合を spec の形で再現するときの手順とどの spec に足すかの表。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-test-build)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -527,7 +527,7 @@ e2e は `devtools/cypress/integration/*.e2e.js` の 10 ファイルで、15 行�
 >
 > 回のボタンを押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-test-build)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることです。
 

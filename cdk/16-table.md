@@ -4,7 +4,7 @@
 
 > CdkTable が cdkColumnDef・cdkHeaderRowDef・cdkRowDef を集め、データの差分（IterableDiffer）に合わせて行を足し引きし、各行に列ごとのセルを差し込む流れ。CdkCellOutlet.mostRecentCellOutlet という静的プロパティで行とセルを受け渡す理由、sticky の行と列を StickyStyler が置く行、trackBy。
 
-angular/components · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/table)
+angular/components · 読了 約 14 分 · 発展
 
 ---
 
@@ -903,7 +903,7 @@ angular/components · 読了 約 14 分 · 発展 · [サイトで読む（デ�
 >
 > `<tr cdk-row>` に目印の指示子を付け、そのコンストラクタが走った回数（＝行のビューが新しく作られた回数）を数えます。`id` 列は `sticky`、`score` 列は `stickyEnd`、ヘッダー行は `sticky: true` です。箱を縦横にスクロールしてみてください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/table)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 | 操作 | trackBy なし | trackBy: id | 理由 |
 | --- | --- | --- | --- |

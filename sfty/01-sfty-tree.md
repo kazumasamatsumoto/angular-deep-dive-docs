@@ -4,7 +4,7 @@
 
 > types.ts の Field・FieldTree・ReadonlyFieldTree・Subfields・ReadonlyArrayLike・MaybeFieldTree。関数の型とオブジェクトの型の交差で「f() で状態、f.name で子」を表す書き方、配列・タプル・Record・undefined を含む値の扱い、型と実行時の Proxy が食い違う所、型の spec（types.spec.ts・field\_proxy.spec.ts）で固めている行。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sfty-tree)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -332,7 +332,7 @@ TypeScript の型が通らないので、型を守っていれば起きません
 >
 > モデルは `{name, address: {city, zip}, items: [{title, qty}, …], profile: {bio} | undefined}`。1 を押してから 2〜4 で値を変えると、表を読み直します。5 は、型が禁じる子の付け替えを、使い捨ての form で型を外して実行します（6 節）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sfty-tree)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - **1 の直後**：`typeof f` は `"function"`、`Object.keys(f)` はモデルのキー、`f.items[0] === f.items[0]` は `true`（同じキーの子は同じ `FieldTree`。[sft-structure](../sft/01-sft-structure.md) の 4 節）です。`Object.keys(f())` の数は、`FieldNode` が自分で持つ欄の数で、`FieldState` の型には無い内部の部品も入ります（[次の章](02-sfty-state.md)）。
 - **2**：`f.items.length` と `[...f.items].length` が 3 になり、`f.items[1]().keyInParent()` は文字列の `"1"` のままです。

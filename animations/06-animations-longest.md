@@ -4,7 +4,7 @@
 
 > determineLongestAnimation が element.getAnimations() から、それが空なら getComputedStyle の animation-duration・transition-duration・delay から長さを計算する行（繰り返しの回数は掛けない）、longestAnimations の WeakMap、isLongestAnimation が終わったイベントの Animation の長さを 1 ms の誤差で比べ、無ければ名前で照らし合わせる仕組み、無限に繰り返すアニメーションの扱い（#67350）。core/test/animation/longest\_animation\_spec.ts。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/animations-longest)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -428,7 +428,7 @@ angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモ�
 >
 > 要素は本物の `animate.enter="alg-in"` です。`.alg-in` には `alg-fade`（長さと回数を選べる）、`alg-slide`（500ms、delay を選べる）、`outline-color` の transition（`@starting-style` で始まる。長さを選べる）が付いています。クラスが付いたのを MutationObserver で見つけた時刻を 0ms とし、次のフレームで本物の `el.getAnimations()` と `getComputedStyle(el)` を読みます。「判定」の 2 行は、このコンポーネントの中に書いた **longest\_animation.ts の再現**（L133-168 と L11-56・L95-110 を写した関数）に、読んだ本物の値を入れた結果です。OS の設定で動きを減らしていても、このデモは動きます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/animations-longest)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 試すと分かること（2026-11-01 にヘッドレスの Chrome でこのページを開き、下の 5 通りを選んで記録したログで確かめました。時刻は環境で数 ms〜十数 ms ずれます）：
 

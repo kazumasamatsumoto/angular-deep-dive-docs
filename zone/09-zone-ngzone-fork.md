@@ -4,7 +4,7 @@
 
 > constructor で Zone.current を \_outer に取り、fork した子を \_inner にする。forkInnerZoneWithAngularBehavior が渡す 4 つのフックと isAngularZone プロパティ。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/zone-ngzone-fork)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -325,7 +325,7 @@ spec には `onInvokeTask`（438 行目）、`onInvoke`（465 行目）、`onHas
 >
 > 条件を切り替えると、`_inner` が最終的にどの zone を指すかが変わります。`_outer` は変わりません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/zone-ngzone-fork)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 6. run / runTask / runOutsideAngular が選ぶ zone
 

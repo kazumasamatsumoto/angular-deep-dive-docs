@@ -4,7 +4,7 @@
 
 > builders/extract-i18n/\*（webpack の側）・utils/i18n-webpack.ts・i18n-inlining.ts・process-bundle.ts ほか：出力を書かない webpack のビルドの最後の loader で $localize を集める仕組み、一時のフォルダに 1 回束ねた後にワーカーでロケールごとに翻訳を差し込む処理。
 
-angular/angular-cli · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/bwp-i18n)
+angular/angular-cli · 読了 約 12 分 · 発展
 
 ---
 
@@ -1426,7 +1426,7 @@ $ cd dist/server-assets && find . -name "*.txt"
 >
 > `ng run demo:extract-i18n` — 終了コード 0（2360 ms）。ivy-extract-loader が呼ばれたファイル 111（うち src の 8: src/main.ts, src/app/app.ts, src/app/app.config.ts, src/app/routes.ts, src/app/home.ts, src/app/about.ts, src/app/item.ts, src/app/shell.ts）
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bwp-i18n)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 差し込んだ後の `i18n_0 = "このデモについて";` は、差し込む前の `` $localize`:@@aboutTitle␟…␟…:About this demo` `` の位置を 261 行目で置き換えたものです。`␟` の後ろの 2 つは、コンパイラが付けた ID の別の形（[メッセージ ID の章](../loc/04-loc-message-id.md)）です。`goog.getMsg` の側（Closure Compiler 向けの枝）は `$localize` ではないので、そのまま残っています。`missingTranslation: error` では、同じ 3 つの文がエラーになり、「Localized bundle generation failed.」で終了コード 1 でした。
 

@@ -4,7 +4,7 @@
 
 > Injector 抽象クラスの get の形、NodeInjector（要素ごと、LView に埋め込まれた配列）と R3Injector（records の Map）の違い、トークンの 3 種類（クラス / InjectionToken / HostAttributeToken）、inject(Foo) が要素の木 → 環境インジェクタの木 → NullInjector の順に探す全体図。シリーズ全体の地図。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/di-overview)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -418,13 +418,13 @@ injector.ts 132 行目、`Injector.__NG_ELEMENT_ID__` は `InjectorMarkers.Injec
 >
 > 章コンポーネントのフィールド初期化子で取った値です。本番ビルドではクラス名が短縮されるので、名前ではなく `instanceof` と `toString` で判定しています。`ɵR3Injector` は `@angular/core` が内部向けに export しているクラスで、ここでは学習用に使っています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/di-overview)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > **🧪 DEMO 2 — 環境インジェクタの parent を終点まで辿る**
 >
 > `inject(EnvironmentInjector)` から `parent` を、`R3Injector` でなくなるまで辿ります（`parent` と `scopes` は内部のフィールドを学習用に覗いています）。最後の 1 つにはどこにも provide していない `PROBE` トークンを頼み、`NullInjector` の振る舞い（notFoundValue を返す / NG0201 を投げる）を確かめます。この章を `/chapter/di-overview` で開いたときと、シリーズを 1 ページで読む画面（`@defer` の中）とで、1 段目が変わることがあります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/di-overview)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 聞かれそうな質問
 

@@ -6,7 +6,7 @@
 
 @angular/common/upgrade は、AngularJS と Angular を 1 つのページで動かす移行の途中で、AngularJS の $location を Angular の Location の上に作り直した部品（$locationShim）を入れるためのパッケージです。2 つのフレームワークが別々に URL を見張ると、履歴が二重に積まれたり、片方の変更をもう片方が見落としたりします。このシリーズでは、LocationUpgradeModule.config() が何を差し替えるか、$locationShim がブラウザの URL・$rootScope の digest・Location の変更通知をどう 1 本にまとめるか、URL をどう分けて組み立て直すか（UrlCodec）を、約 1300 行の本体と spec の順に読みます。
 
-全 5 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/lshim)
+全 5 章
 
 1. [LocationUpgradeModule：$location を差し替える provider の組み立て](01-lshim-module.md)  
    location\_upgrade\_module.ts の LocationUpgradeModule.config() が返す 6 つの provider（設定・UrlCodec・APP\_BASE\_HREF\_RESOLVED・LocationStrategy・Location・$locationShim）と、5 つの設定のうち実際に読まれる 3 つ（hashPrefix と serverBaseHref は読まれない）。base href が appBaseHref → APP\_BASE\_HREF → '' の順で決まり &lt;base&gt; を読まないこと、$locationShimProvider が $locationProvider の形だけを持って throw すること、utils.ts の 3 つの関数、AngularJS の側の factory('$location', downgradeInjectable($locationShim)) での差し替えまで。

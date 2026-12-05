@@ -4,7 +4,7 @@
 
 > core の fakeAsync・tick・flush・flushMicrotasks が Zone\[\_\_symbol\_\_("fakeAsyncTest")\] に委ねるだけの薄い包みであること。zone.js 側の fakeAsync が新しいゾーンを作らず ProxyZone の delegate を FakeAsyncTestZoneSpec に差し替えて fn を同期で呼び、終わりに flush（既定）して戻す手順。残ったタイマーをエラーにするのは flush: false のときだけであること、入れ子の禁止、Date の差し替え。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/testing-fake-async)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -328,7 +328,7 @@ angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモ�
 >
 > zone.js は読み込まず、fake-async-test.ts 951〜1010 行目の分岐だけを再現しています。オプションと本体を選び、「次へ」で 1 ステップずつ進めます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/testing-fake-async)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. tick と flush の窓口：ProxyZone を探さない
 

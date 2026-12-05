@@ -4,7 +4,7 @@
 
 > DtsTransformRegistry と IvyDeclarationDtsTransform が、TraitCompiler の CompileResult の type から .d.ts のクラスに static ɵcmp・ɵfac の宣言を足す行、declarationTransformFactory、型の中の参照を import に直す仕組み。ライブラリを配るとき .d.ts の型が DtsMetadataReader に読まれる、往復の関係。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-dts-transform)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -717,7 +717,7 @@ NgModule の handler は、宣言の参照を `ReferenceEmitter` で先に式（
 >
 > これは記録です。@angular/compiler-cli 22.1.6 を Node で動かした結果（TypeScript 6.0.3）。同じ入力を `ts.createProgram` と `NgtscProgram` で emit し、`writeFile` に来た .d.ts を保存しました。ngtsc の出力では、TypeScript だけの出力に無い行を強調しています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-dts-transform)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - どの場面でも、足されるのは `import * as i0`（と i1・i2）と `static` の行だけで、TypeScript が作った行は 1 行も変わりません（6 節の 193 行目）。
 - full と partial の .d.ts は全場面で同じでした。partial（ライブラリ用）でも handler は同じ `type` を返すので、配る .d.ts の形は変わりません。JS の側の違いは [cli-linker](../cli/06-cli-linker.md) です。

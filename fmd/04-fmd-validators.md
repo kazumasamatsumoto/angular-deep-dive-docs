@@ -4,7 +4,7 @@
 
 > validators.ts と directives/validators.ts の未読の行：NG\_VALIDATORS の例、required・requiredTrue・min・max・email・minLength・maxLength・pattern・compose の説明と例を境界の入力で試し、required・minlength・max・pattern・email のディレクティブが属性をどう読むかを本物で確かめる。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/fmd-validators)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -988,13 +988,13 @@ directives/validators.ts の `AsyncValidator` の例は、307 行目で `of` だ
 >
 > 押すと、本物の `@angular/forms`（22.2.6）で、入力ごとに `new FormControl(入力, 検証関数)` を作って `errors` を書きます。2 つ目のボタンは `g` フラグの `pattern` を 3 回続けて検証するものと、`compose` です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/fmd-validators)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > **🧪 DEMO 2 — ディレクティブの属性の値の受け方**
 >
 > 押すと、このサイトとは別のアプリ（`createApplication`）を作り、下の表の 15 個の `<input>` を並べたコンポーネントを、文書に付けない div に bootstrap します。`ngModel` は値を 1 拍遅れて入れるので、`whenStable` を待ってから各 `NgModel` の `errors` と、DOM の属性を読みます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/fmd-validators)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

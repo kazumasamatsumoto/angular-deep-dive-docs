@@ -4,7 +4,7 @@
 
 > import\_manager/reuse\_source\_file\_imports.ts・reuse\_generated\_imports.ts・check\_unique\_identifier\_name.ts・import\_typescript\_transform.ts と translator/index.ts：ソースにもともとある import を探して使う条件、同じ実行で作った import をまとめる方法、識別子の名前が空いているかの調べ方、finalize の結果を ts の変換としてファイルに当てる手順。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/trx-import-reuse)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -631,7 +631,7 @@ ngtsc の出力が `import {Component}` を使わずに `i0` を足すのは、�
 >
 > reuse\_source\_file\_imports.ts の 94〜116 行目。もとの ElementRef をそのまま返す。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/trx-import-reuse)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 📄 `記録のスクリプト rec-ch7.mjs`
 

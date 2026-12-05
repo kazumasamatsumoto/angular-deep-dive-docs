@@ -4,7 +4,7 @@
 
 > getQuickInfoAtPosition が、カーソルのノードから TemplateTypeChecker.getSymbolOfNode で記号を得て、その種類（入力・出力・要素・変数・@let・参照・DOM の束縛・pipe・ディレクティブ・selectorless・式）ごとに TCB の位置で TypeScript に尋ねるか型の文字列から組み立てる quick\_info.ts の行。display\_parts.ts の書式、@defer とトリガー・@empty・track の組み込みのホバー（quick\_info\_built\_ins.ts。@if・@switch・@boundary の言葉には出ない）、サーバーの hover.ts と text\_render.ts が Markdown に直す行。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ls-quick-info)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -803,7 +803,7 @@ DomBinding（DOM のプロパティへの束縛。`[title]` など）は、234�
 >
 > テンプレートの好きな位置にカーソルを置いて、ボタンを押してください（押したときだけ動きます）。カーソルの下のノードは ls-template.ts の `findNodePath`（getTargetAtPosition の簡略版）で探し、このサイトの @angular/compiler 22.2.6 で解析します。一番深いノードが組み込みなら、quick\_info\_built\_ins.ts の 103〜158 行目と同じ順で span を選び、表を引きます（表の文は本物の写し）。本物との違い：組み込みでないノードは本物なら getSymbolOfNode に進みますが、ここでは扱いません。また、この章を書いたときのサイトの 22.1.6 には `@boundary` がありませんでした（いまの 22.2.6 は解析できますが、組み込みのホバーの表は `@boundary` の言葉を扱いません）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ls-quick-info)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - テンプレートの最初の行の `prefetch` の上で押すと `(keyword) prefetch`、`idle` の上で `(trigger) idle`。同じ `IdleDeferredTrigger` でも、104 行目と 113 行目のどちらの span に入るかで変わります。
 - `never` の上で押すと、3 節の注意のとおり 147 行目で止まることが出ます。

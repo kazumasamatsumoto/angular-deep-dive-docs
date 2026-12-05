@@ -4,7 +4,7 @@
 
 > HttpXhrBackend.handle が XMLHttpRequest を開いてヘッダーを付け、load / error / timeout / abort / progress / upload.progress のリスナーを登録する行、ヘッダー文字列の解析、JSON の XSSI 接頭辞（)\]}'）を剥がす行、reportProgress、購読解除で abort してリスナーを外す行。FetchBackend との違い（アップロードの進捗が取れるかなど）を表にする。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/http-backend-xhr)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -789,7 +789,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > HttpXhrBackend が XMLHttpRequest に呼んだもの（自作 XhrFactory の記録）
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/http-backend-xhr)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 1 つ目では、fetch 側は `Sent` → `ResponseHeader` → `DownloadProgress` …、XHR 側も `Sent` → `ResponseHeader` → `DownloadProgress` … と同じ形になりますが、XHR の `ResponseHeader` は最初の `progress` と同時（351〜354 行目）です。記録には `open` → `setRequestHeader(Accept, …)` → `addEventListener` × 5 → `send(null)` が並び、`responseType='blob'` が見えます。complete のあとにも teardown が走るので `removeEventListener` が並びますが、`readyState` が 4 なので `abort()` は呼ばれません。2 つ目では fetch 側だけが `NG02824` の error になり、XHR 側は通信が成功します。記録に `xhr.upload.addEventListener` が無いのは、GET で本文が `null` だからです（415 行目）。3 つ目はどちらも接頭辞が剥がれて `{"ok":true}` になり、記録の `send` の行で XHR には `responseType='text'` で頼んでいる（194 行目）のが見えます。4 つ目はどちらも status 200 の error ですが、`error` の形が違います。fetch は `SyntaxError`、XHR は接頭辞付きの `text` を持つ `{ error, text }` です（278 行目）。5 つ目は `Sent` のあと、記録に `removeEventListener` が 5 回並び、最後に `xhr.abort()` が来ます（426〜441 行目）。
 

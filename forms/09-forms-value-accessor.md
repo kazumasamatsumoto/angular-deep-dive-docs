@@ -4,7 +4,7 @@
 
 > writeValue・registerOnChange・registerOnTouched・setDisabledState の 4 つの約束、NG\_VALUE\_ACCESSOR トークン、BaseControlValueAccessor と BuiltInControlValueAccessor、DefaultValueAccessor が input イベントと IME の compositionstart / compositionend を扱う行。selectValueAccessor が「組み込み・既定・自作」の中から 1 つを選ぶ順番。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/forms-value-accessor)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -389,13 +389,13 @@ accessor は「通訳」です。`FormControl` は値を JavaScript の値（文
 >
 > `setValue(3)` では `writeValue(3)` が `valueChanges` より先に出ます。`FormControl.setValue` が、値を入れた直後に登録済みの関数（その先が `writeValue`）を呼び、そのあとで `updateValueAndValidity` から `valueChanges` を流すためです（第 10 回の 3 節）。★ を押したときは `writeValue` が出ません。入力欄から来た値を入力欄に書き戻さないようにしているからです（同じく第 10 回）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/forms-value-accessor)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > **🧪 DEMO 2 — IME の変換中は control に届かない（本物の DefaultValueAccessor）**
 >
 > ただの `<input [formControl]>` です。日本語入力をオンにして「にほんご」などと打ち、変換してから確定してください。DOM のイベント（この章のテンプレートで聞いたもの）と、`control.valueChanges` を順に積みます。Android 以外では、確定するまで `valueChanges` が出ません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/forms-value-accessor)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 6. どの accessor を使うか：selectValueAccessor
 

@@ -4,7 +4,7 @@
 
 > R3Injector では multi の provider が multiRecord の配列に積まれ、hydrate で injectArgs により全部を作って配列で返す。NodeInjector では di\_setup.ts の multiFactory が providers と viewProviders の分を別々に持ち、コンポーネントのビューから見えるかどうかで返す配列が変わる。multi と非 multi を混ぜたときの挙動（開発ビルドではコード無しの Error、本番では順番次第で TypeError か上書き）と、受け取る側が配列でないと気づいたときの NG0209、HTTP\_INTERCEPTORS・APP\_INITIALIZER など実在の multi トークン。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/di-multi-providers)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -545,7 +545,7 @@ forms の `NG_VALIDATORS` は要素側の multi です。`RequiredValidator` デ
 >
 > 章コンポーネントは `providers: [{provide: PLUGINS, useValue: '章の providers', multi: true}]`。その中の `<app-multi-host appMultiExtra>` は providers と viewProviders に 1 つずつ、`appMultiExtra` ディレクティブは providers に 1 つ、PLUGINS の multi を持ちます。host のテンプレートに `<app-multi-reader>` を 1 つ置き、章のテンプレートから `<ng-content>` にもう 1 つ投影しています。どの子も `inject(PLUGINS, {optional: true})` を表示するだけです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/di-multi-providers)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「app-multi-host 自身」と「テンプレート内の子」は 220 行目の並び、「同じ要素の appMultiExtra」と「投影された子」は 219 行目の並びになります。どれにも `'章の providers'` は入りません。章のノードまで登る前に host のノードで multi factory が見つかり、そこで探索が終わるからです。
 
@@ -555,13 +555,13 @@ forms の `NG_VALIDATORS` は要素側の multi です。`RequiredValidator` デ
 >
 > 最後の 3 行は Angular 内部のトークンで、順に `INJECTOR`（コンストラクタが自分自身を値として入れる）、`INJECTOR_DEF_TYPES` と `ENVIRONMENT_INITIALIZER`（コンストラクタと初期化処理が `{self: true}` で get して見つからず、[第 8 回](08-di-r3-injector-get.md) 3 節のとおり `null` を記録したもの）です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/di-multi-providers)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > **🧪 DEMO 3 — multi と非 multi を混ぜる（try/catch で捕まえて表示）**
 >
 > このサイトは本番ビルドなので、2 節の箇条書きのとおり開発用のチェックは動きません。`ng serve` で開くと両方とも「Cannot mix multi providers and regular providers」になります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/di-multi-providers)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

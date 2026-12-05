@@ -4,7 +4,7 @@
 
 > v22.2 で入ったエラーの境界の実行時（f6afb807c1e・54ed62d2405、main に入ったのは 2026-09-09）。boundary.ts の ɵɵboundaryUpdate が本体のビューの LView\[ON\_ERROR\] に置く関数で、更新のときのエラーを受けて本体を消し @error に切り替える行と、作るときのエラーを受ける自分の catch の違い、どの @error にも合わないときの BoundaryError、ErrorBoundaryWrappedError、境界に届かないエラー（リスナー・描画後・投影・公開 API の作るとき）。22.2.6 を Node で動かした記録で、場面ごとの HTML と ErrorHandler に届いたものを見る。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/err-boundary-runtime)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -515,7 +515,7 @@ DEMO の記録から、境界が**切り替わらなかった**ものを抜き�
 >
 > これは記録です。@angular/core 22.2.6 / Node v24.22.1 で、domino の DOM の上に `createApplication` で場面ごとに別のアプリを作り、`@boundary` を使うコンポーネントを JIT でコンパイルして描きました。HTML はホストの `innerHTML` からコメントを除いたもの、「届いたもの」は自作の ErrorHandler（`handleError` と `onViewError` を持つ）の記録です。記録を取ったときのこのサイトの依存 22.1.6 には `@boundary` が無かったので、ブラウザでは何も動かしません（今の依存の 22.2.6 には `@boundary` があります）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/err-boundary-runtime)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることを表にします（本番ビルドで再生し、場面を全部選んで最後まで進め、コンソールのエラーは 0 件でした）。
 

@@ -4,7 +4,7 @@
 
 > テンプレートの {{ d | date:'short' }} がコンパイルで ɵɵpipe と ɵɵpipeBind2 になり、pure な pipe は pureFunction の仕組みで引数が同じなら transform を呼ばない行（core の pipe.ts と pure\_function.ts）、pure: false の pipe が毎回呼ばれる理由、pipe のインスタンスがいつ作られ ngOnDestroy がいつ呼ばれるか。common の invalidPipeArgumentError と、signal を渡したときの警告。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-pipe-mechanism)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -364,7 +364,7 @@ reify（中間表現を出力の式にする phase）は PipeBinding をここ�
 >
 > この章で定義した 2 つの pipe（`cmnPmPure` と `pure: false` の `cmnPmImpure`。どちらも `list.join(sep)` を返し、呼ばれた回数を数える）を、本物のテンプレート `{{ list | cmnPmPure: sep }}`・`{{ list | cmnPmImpure: sep }}`（AOT でコンパイル済み）で使う OnPush の部品 `cmn-pm-host` を描きます。ボタンを押すと値を変え、その部品の `ChangeDetectorRef.detectChanges()` を**ちょうど 1 回**走らせて、その回に transform が何回呼ばれたかと、画面の文字を表にします。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-pipe-mechanism)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 確かめられることです（このサイトの開発ビルドで確かめました）。
 

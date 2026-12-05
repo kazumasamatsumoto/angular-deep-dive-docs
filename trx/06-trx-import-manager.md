@@ -4,7 +4,7 @@
 
 > translator/src/import\_manager/import\_manager.ts：ImportManagerConfig と名前空間の import を強いる preset、addImport の流れ（前に作った import・元のソースの import・新しい import）と名前つきの import の別名の決め方、finalize が書き換え・削除・新しい import の 3 つの集合を作るまで。import の書き方ごとの ngtsc の出力と、1 つの ImportManager を 2 つのファイルに使ったときに名前空間の使い回しがファイルをまたぐこと。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/trx-import-manager)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -552,7 +552,7 @@ angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモ�
 >
 > 記録のスクリプト rec-ch6.mjs が、import の書き方を変えた a.ts を `NgtscProgram` で emit し、書き出された a.js を取りました（ngtsc の設定は名前空間を強いる preset）。同じ a.ts の `ts.SourceFile` に、**既定の設定**の `ImportManager` で 5 つの頼みを出した結果も並べています。最後の組は、1 つの ImportManager で 2 つのファイルに頼んだ場面です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/trx-import-manager)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 | 入力の import | ngtsc の a.js | 既定の設定での `Component` の頼み |
 | --- | --- | --- |

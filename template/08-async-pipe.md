@@ -4,7 +4,7 @@
 
 > 購読・解除・変更検知。毎回新しい Observable を渡すと購読し直しになる理由と、同期的な値では通知しない工夫を読む。
 
-angular/angular · 読了 約 9 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/async-pipe)
+angular/angular · 読了 約 9 分 · 基礎
 
 ---
 
@@ -55,7 +55,7 @@ angular/angular · 読了 約 9 分 · 基礎 · [サイトで読む（デモが
 >
 > 同じものを渡し続ければ購読は 1 回きりです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/async-pipe)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 2. 値が来たら変更検知を起こす
 

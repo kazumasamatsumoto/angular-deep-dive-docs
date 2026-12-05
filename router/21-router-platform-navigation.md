@@ -4,7 +4,7 @@
 
 > NavigationStateManager が history.pushState の代わりに navigation.navigate を使い、navigate イベントを handleNavigate で intercept し、precommitHandler で URL 確定を遅らせる手順。HistoryStateManager との差分と、Router の外から来た遷移の扱い。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/router-platform-navigation)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -974,7 +974,7 @@ Router が起こした navigate も、素の `<a href>` も、戻るボタンも
 >
 > navigate イベントの出どころと `PRECOMMIT_HANDLER_SUPPORTED` を選ぶと、navigation\_state\_manager.ts 389〜527 行目をどう通るか、そのあと Router 側で何が起きるかが出ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/router-platform-navigation)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（Router 発、precommitHandler 対応、'deferred'）
 

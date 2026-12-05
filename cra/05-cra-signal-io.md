@@ -4,7 +4,7 @@
 
 > authoring/input/\*・model/\*・output/\* の未読の行：required と alias と transform、model の双方向の約束、output と outputFromObservable・OutputEmitterRef の destroy の後の emit。説明文の例を strictTemplates に通し、本物で動かす。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cra-signal-io)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -641,7 +641,7 @@ DEMO の 5 つ目の表（記録）で、66 行目と 69 行目のとおり、`o
 > 押すと、このページ（本番ビルド）で、親と子の小さなコンポーネントを文書に付けない要素の上に `createComponent` で作り、親のテンプレート（AOT でコンパイル済み）で束ねて試し、結果を「このページ」の列に書きます。ApplicationRef には付けず、表を作り終えたら destroy します。  
 >  console に何かを書く操作（壊したあとの `emit`、例外を投げる listener、input でない名前の `setInput`）は、ページでは動かさず、本番の記録を「（記録）」として入れます。5 つ目の表（cra-signal-io.demo-ox.ts）も記録の再生です。`outputFromObservable`・`outputToObservable` をこのページで使うと、サイトがもともと最初に読んでいる `@angular/core/rxjs-interop` の中で新しく使う分が入り、最初に読む JS（Initial total）が 0.05 kB 増えたためです。「開発モード」の列は、同じ関数（cra-signal-io.demo-io.ts）を Node（domino の上の JIT）で動かした記録です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cra-signal-io)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（親が v を変えたとき、子が set したとき）
 

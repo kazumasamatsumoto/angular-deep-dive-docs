@@ -4,7 +4,7 @@
 
 > ɵɵdeferOnInteraction・ɵɵdeferOnHover が registerDomTrigger で、placeholder の中や親のビューにあるトリガーの要素（getTriggerLView・getTriggerElement と walkUpTimes）を探し、要素が描かれるのを待ってから primitives/defer の onInteraction・onHover（click と keydown、mouseenter・mouseover・focusin）を付ける行。同じ要素に付いた複数の塊がリスナーを共有する WeakMap。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/defer-dom-triggers)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -469,7 +469,7 @@ angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモ�
 >
 > 「塊を描く」を押すと、4 つの塊が placeholder の状態で現れます。ページを開いただけでは何も描きません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/defer-dom-triggers)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 試すと分かることです。
 

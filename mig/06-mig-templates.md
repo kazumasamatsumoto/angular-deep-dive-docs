@@ -4,7 +4,7 @@
 
 > マイグレーションがコンポーネントのテンプレートを見つける仕組み（インラインの template の文字列と templateUrl の .html）、ng\_component\_template.ts・parse\_html.ts・template\_ast\_visitor.ts。テンプレートの中の位置をファイルの中の位置に直す計算と、行と列に直す line\_mappings.ts。NgCompiler の TemplateTypeChecker を使うマイグレーションとの違い。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/mig-templates)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -527,7 +527,7 @@ signal input の移行（[第 8 回](08-mig-signal-input-references.md)）は、
 >
 > テンプレートを入れて「解析する」を押すと、`parse_html.ts` の `parseTemplate` と同じ 3 つのオプション（66〜69 行目）で `HtmlParser` を呼び、ノードを外側から順に表にします。「テンプレートの開始位置」は `ResolvedTemplate.start` のつもりの数です（外部テンプレートなら 0）。表の「ファイルの中」は、テンプレートの中の位置にこれを足したものです。行と列は `line_mappings.ts` の **移植**で、テンプレートの中の行と列です（インラインのときの本物は 95〜96 行目のとおり .ts 全体の行と列を TypeScript に聞きます）。Attribute と BlockParameter は親の子として 1 段下げて出します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/mig-templates)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 最初の例では、`div` の Element が 0 から始まり、その下に `*ngIf` の Attribute、さらに `user-card` の Element とその `[ngClass]` の Attribute が並びます。`@if` は `Block`（名前 `@if`）になり、その下に `items.length` の BlockParameter が出ます。`{{ items.length }} 件` は 1 つの `Text` のままで、補間が式のノードに分かれないことが分かります（4 節の 59〜63 行目のコメント）。要素と要素の間の改行も `Text` になります。閉じタグを 1 つ消すと解析エラーになり、本物ならそのテンプレートは移行されません。
 

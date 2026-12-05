@@ -6,7 +6,7 @@
 
 @angular/upgrade は、AngularJS（1.x）のアプリを少しずつ Angular に移すために、2 つのフレームワークを同じページで動かす部品です。このシリーズではまだ 1 度も読んでいなかったこのパッケージ（約 3500 行）を、UpgradeModule がどの順で 2 つを起動するか、AngularJS のディレクティブの中に Angular のコンポーネントを作る downgradeComponent、その逆の UpgradeComponent、注入器と変更検知の橋、遅延で読む downgradeModule の順に読みます。signal の input や model()、zoneless への対応、2026 年の修正まで、今も手が入っている場所を、本物の @angular/upgrade と AngularJS 1.8 を Node で動かした記録と一緒に追います。
 
-全 6 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/upg)
+全 6 章
 
 1. [全体と起動：UpgradeModule.bootstrap が 2 つを順に起こす](01-upg-bootstrap.md)  
    パッケージの形（3 つの入口と、static が ɵ の名前空間で使う src/common）、AngularJS を window.angular から 1 つの変数に取る angular1.ts、UpgradeModule の constructor と bootstrap が AngularJS のモジュールを 2 つ作り angular.bootstrap を NgZone の中で呼ぶ順、angular1\_providers の一時変数で $injector を Angular の注入器へ渡す橋と、早く引いたときの NG0200、消えた UpgradeAdapter（f86846555bb）と export から外れた getAngularLib（01a179577b5）。AngularJS 1.8.3 と @angular/upgrade 22.1.6 を Node で起動した記録を 1 段ずつ再生する。

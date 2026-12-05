@@ -4,7 +4,7 @@
 
 > ngtsc・部分コンパイル・リンカー・JIT が usesInheritance を「extends がある」だけで決める行、飾りのない親が Angular の機能を使うときの NG2007 と、findInheritedCtor が親のコンストラクタをたどって NG2006 を出す行、子にコンストラクタが無いときの ɵfac、JIT が飾りのない親に def を付ける addDirectiveDefToUndecoratedParents と、新しい本家の修正 2adfdf0f73b（作業木で前後を走らせる）。compiler-cli 22.1.6 で 9 つの書き方をコンパイルした記録を再生する。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/hdi-inherit-compile)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -531,7 +531,7 @@ JIT（`TestBed` や、AOT を使わないビルド）では、`@Directive` の�
 >
 > 「記録を再生する」を押すと、書き方ごとのボタンが出ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/hdi-inherit-compile)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録の 9 つを表にまとめます（本番ビルドで再生し、9 つのボタンを全部押して、コンソールのエラーは 0 件でした）。
 

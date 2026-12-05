@@ -4,7 +4,7 @@
 
 > acceptance の create\_component・view\_container\_ref・security・query の spec と、core の直下の test\_bed・application\_ref の spec が、このシリーズの各章の約束をどこで固めているか（render3 の component\_ref\_spec.ts は 2026-04 の df9eed4ff1d で消えた）。手元での走らせ方と結果、動的コンポーネントの開いている issue と閉じた issue の表と傾向。
 
-angular/angular · 読了 約 11 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/dyn-tests-issues)
+angular/angular · 読了 約 11 分 · 基礎
 
 ---
 

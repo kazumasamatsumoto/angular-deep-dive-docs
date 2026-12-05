@@ -4,7 +4,7 @@
 
 > annotations の spec（各 test フォルダー）と packages/compiler-cli/test/ngtsc の関係するテストが、このシリーズで読んだ約束をどこで固めているか、手元での走らせ方と結果、関係する issue の表と、このシリーズで見つけた食い違い。
 
-angular/angular · 読了 約 10 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/anx-tests-issues)
+angular/angular · 読了 約 10 分 · 基礎
 
 ---
 
@@ -271,7 +271,7 @@ Angular でないデコレーターを `ɵsetClassMetadata` に入れない spec
 >
 > 29 件
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/anx-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 gh の検索では、この表のどの行にも、同じ内容の開いた issue と PR は見つかりませんでした（検索語は「animate.leave legacy animations」「has no selector, please add it」「ModuleWithProviders intersection」「emitDeclarationOnly spread」「relativeContextFilePath」など）。閉じた issue があるのは A6 だけで、#26729（同じイベントの @HostListener を 2 つ書くと 1 つだけ残る）は 2026-01-08 に Not planned で閉じられています。
 

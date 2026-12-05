@@ -4,7 +4,7 @@
 
 > params の関数が値の代わりに ResourceParamsStatus.IDLE や LOADING や Error を投げると、extRequest の catch がそれを受けて resource をその状態にする仕組み（2206efa55fc）と、LOADING やエラーでは loader を呼ばない行。params に渡される context の chain() が、ほかの resource の status() を読み、resolved と local 以外は投げて前へ伝える行（reloading も LOADING になる）。params の中で resource を作ると NG0992 になる印と、それが入れ子で下りてしまうこと。params のエラーの後に idle になると value() も hasValue() も投げる穴（#71585 の reload も同じ）。ページの上の本物で 2 段につないだ resource の状態を見る。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/resx-params-status)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -387,7 +387,7 @@ params が `Error` を投げて `error` になった resource に `reload()` す
 >
 > このページの `@angular/core` 22.2.6 の本物の `resource()` です。22.2.6 には 9 節の 5c4b6a48679 が入っているので（22.2 系の fe02c34c3ce、v22.2.4 から）、同じ id を入れ直したときと、偽になる値を投げたときは、5 節・4 節の記録（22.1.6）と違う動きになります。loader は通信せず、`setTimeout` で遅らせた Promise を返します（abort が来たら止めて数えます）。orders の params は既定で `({ chain }) => chain(this.user)?.id` です（user の値の型が `RpsUser | undefined` なので `?.` を付けています。`resolved` と `local` では必ず値があります）。下の表は 2 つの `status()` を読む `effect` で 1 行ずつ足しているので、1 回の変更検知の間の途中の状態は見えません。orders の値は `snapshot()` から出しています（error でも投げないため。ただし 7 節の idle では投げるので、`try` で読んでいます）。「orders.value() を読むと」の欄だけ、`value()` を `try` で読んでいます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/resx-params-status)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 試すとよい順番です。
 

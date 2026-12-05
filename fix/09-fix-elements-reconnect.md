@@ -4,7 +4,7 @@
 
 > 2020 年から開いている #38778（つなぎ直すとコンポーネントが作られない）を、手元では 1 行で直せた。そのうえで、閉じた PR #38816 と #58586 のレビューを読み、メンテナーが「壊して作り直すこと自体」を疑い、#64229 と #64228 に設計の話を移したことを確かめる。直す前に読むべきもの。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/fix-elements-reconnect)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -107,7 +107,7 @@ angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモ�
 >
 > これは手元の複製で走らせた記録の再生です。ボタンを押すと、その手順のコマンドと出力（要るところだけ）が出ます。ページの中で bazel が走るわけではありません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/fix-elements-reconnect)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - **「2. 直す前に走らせる」**：`//packages/elements/test:test` の Chromium・Firefox とも FAILED。Chromium は「59 passed, 1 failed, 5 skipped」で、メッセージは「Expected null not to be null.」（2 回目の connect のあとも null）でした。
 - **「3. 直す」**：145 行目の予定の関数の先頭に `this.scheduledDestroyFn = null;` を足しました。タイマーが発火した時点で、取り消す関数はもう意味がないからです。`if` の前に置いたので、`componentRef` が既に null のときも戻ります。

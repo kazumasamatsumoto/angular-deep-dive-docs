@@ -4,7 +4,7 @@
 
 > コンパイラの addFeatures が ProvidersFeature・HostDirectivesFeature・InheritDefinitionFeature・NgOnChangesFeature・ControlFeature・ExternalStylesFeature をどの条件でどの順に並べるか、ɵɵdefineComponent が def を作ったあとで features を 1 つずつ呼ぶ行、各 feature が def に書く欄。v22.1 の ɵɵNgOnChangesFeature は def に何も書かず、ngOnChanges の仕組みは最初の作成パスで作られること、そのために mixin の ngOnChanges が本番ビルドで落ちる再現。本物の @angular/compiler で features の配列を出し、ページの上で順を入れ替えた def を作る。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/hdi-features-pipeline)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -530,7 +530,7 @@ export class Other {
 >
 > 「コンパイルする」を押したときに `@angular/compiler`（このサイトの 22.2.6）を読み込み、選んだ書き方のメタデータを `compileComponentFromMetadata` / `compileDirectiveFromMetadata` に渡します。中で 1 節の `addFeatures` が動きます。出てきた式は文字列にするだけで、評価はしません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/hdi-features-pipeline)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > **🧪 DEMO ② — このページの本物の def を読み、順を入れ替えて def を作る**
 >
@@ -540,7 +540,7 @@ export class Other {
 >
 > 最後に、`FpChild` を `createComponent`（`@angular/core` の関数）で本当に作り、`setInput` してから変更検知を 1 回走らせます。作る前と後で `FpChild.ɵcmp.setInput` を読みます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/hdi-features-pipeline)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 本番ビルドをヘッドレスの Chrome で開き、全部のボタンを押した結果は次のとおりです（2026-11-15）。① の初期値（@Component・providers・\[Tooltip\]・extends・ngOnChanges）では `ɵɵProvidersFeature([Svc])`・`ɵɵHostDirectivesFeature([Tooltip])`・`ɵɵInheritDefinitionFeature`・`ɵɵNgOnChangesFeature` の 4 つがこの順に出ます。② の表では、`ɵɵNgOnChangesFeature` を当てても何も書き換わらず（戻り値は関数）、コンパイラの順の def は `[FpHostA, FpHostB]`、逆の順の def は `[FpHostB, FpHostA]` になり、どちらも `setInput` は `null` です。「FpChild を作る」を押すと、`FpChild.ɵcmp.setInput` が `null` から関数に変わります。
 

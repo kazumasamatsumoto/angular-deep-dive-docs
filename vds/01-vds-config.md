@@ -4,7 +4,7 @@
 
 > builders/dev-server の options.ts・vite/index.ts・vite/server.ts と tools/vite/utils.ts が、dev-server の options と 1 回目のビルドの結果から Vite の設定（server・optimizeDeps・ssr・cacheDir・base）を作る行。PORT が --port より優先する順（fe720cab64）、port 0 と checkPort と strictPort（5d21812aae、origin/main の 3123cf2e99）、prebundle が esbuild の packages: 'external' と updateExternalMetadata を経て optimizeDeps.include になる流れ（JSON を外す 3124d165de）、Rolldown への移行と target（a583431e14・3e9fed9a6a）、worktree のキャッシュ（dfa7f03a93）。
 
-angular/angular-cli · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/vds-config)
+angular/angular-cli · 読了 約 13 分 · 中核
 
 ---
 
@@ -712,7 +712,7 @@ SSR が無ければ 216〜217 行目で `ssr` 自体を `undefined` にします
 >
 > port を決めて起動。prebundle は既定の true、キャッシュは有効。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/vds-config)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読めることを並べます。
 

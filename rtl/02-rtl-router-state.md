@@ -4,7 +4,7 @@
 
 > router\_state.ts の未読の行：RouterState・RouterStateSnapshot・ActivatedRouteSnapshot・ActivatedRoute の toString と serializeNode、createEmptyState と createEmptyStateSnapshot（根の url の食い違い）、ActivatedRoute の title・paramMap の作り方、ActivatedRouteSnapshot の root・parent・firstChild・children・pathFromRoot と equalParamsAndUrlSegments、paramsInheritanceStrategy の既定値と古いままの getInherited の doc コメント、doc コメントの例。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/rtl-router-state)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -480,7 +480,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > ボタンを押すと、`createApplication` でこのサイトとは別のアプリを作り、`provideRouter` に次のルートを渡します。`{path: 'org/:org', component?, title: 'Org', data: {from: 'org'}, children: [{path: 'item/:id', data: {from: 'item', leaf: true}}, {path: '', data: {empty: true}}]}`。`PlatformLocation` は URL を配列に積むだけの偽物で、このページの URL と履歴は変わりません。移動の前・`/org/acme/item/7?tab=a&tab=b#top`・`/org/acme/item/8?…`・`/org/acme` の 4 回、根から `firstChild` をたどって各ノードの Observable の今の値（購読してすぐ外す）と snapshot を表にし、終わったら `destroy` します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/rtl-router-state)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > [!NOTE]
 > **ポイント**

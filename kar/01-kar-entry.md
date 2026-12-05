@@ -4,7 +4,7 @@
 
 > builders/karma の index.ts・options.ts・find-tests.ts・karma-config.ts が、builder の options を正規化し、include / exclude からテストのファイルを探し（先頭の「/」を落とす古い書き方と、絶対パスが見つからないこと）、karmaConfig が無ければ既定の設定から、あれば空から Karma の設定を作るまで。既定の設定の frameworks・plugins・reporters・browsers と、karma.conf.js を読んだあとに builder の値（basePath・singleRun・clearContext・CLI の browsers と reporters）がもう一度上書きする順（#30956）。
 
-angular/angular-cli · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/kar-entry)
+angular/angular-cli · 読了 約 12 分 · 中核
 
 ---
 
@@ -528,7 +528,7 @@ $ git show 683d0e09e5 -- …/builders/karma/find-tests.ts             # 同じ�
 >
 > karmaConfig を書かない（builder の既定の設定）
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/kar-entry)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読めることを並べます。
 
@@ -542,7 +542,7 @@ $ git show 683d0e09e5 -- …/builders/karma/find-tests.ts             # 同じ�
 >
 > `options.ts` の 27〜37 行目と 52 行目、`find-tests.ts` の 15〜17 行目を写した関数です（写した中身は変えていません）。reporters は、空白で区切ったものを `--reporters` を何回か書いたときの配列とみなします。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/kar-entry)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 8. origin/main での違い
 

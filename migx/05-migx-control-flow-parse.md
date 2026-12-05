@@ -4,7 +4,7 @@
 
 > control-flow-migration/types.ts・util.ts（解析の側）・identifier-lookup.ts・migration.ts：テンプレートと import の範囲を拾う analyze、ElementToMigrate と 3 つの Collector、入れ子の段の数え方、ng-template の使われた回数の数え方（部分一致の癖）、CommonModule と import を消してよいかの判定。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/migx-control-flow-parse)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -895,7 +895,7 @@ import 文は、範囲の `remove` が立っていて、「`CommonModule` を消
 >
 > 22.2.7 の bundle の結果と一致。`removeCommonModule`：true。コンポーネントの .ts の差：
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/migx-control-flow-parse)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## テストと直し方
 

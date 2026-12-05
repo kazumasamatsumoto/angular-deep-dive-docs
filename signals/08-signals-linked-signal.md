@@ -4,7 +4,7 @@
 
 > LINKED\_SIGNAL\_NODE が COMPUTED\_NODE と同じ producerRecomputeValue の形を持ちつつ、source の値と previous（前回の source と value）を computation に渡す行、linkedSignalSetFn が自分の value を直接書き換えて version を進める行、source が変わると書いた値が捨てられる理由。core の linkedSignal() が短い形（関数 1 つ）と長い形（{source, computation}）をどう振り分けるか。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/signals-linked-signal)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -468,7 +468,7 @@ getter の 82 行目が呼ぶ `producerUpdateValueVersion` の、計算し直す
 >
 > computation は「`previous.value` と同じ id が新しいリストにあればそれ、無ければ先頭」。ボタンを押すたびに、処理の中で `selected()` を読み、そのとき computation が呼ばれたかを記録します。computation の中では signal を書けないので（2 節）、呼ばれた記録は普通の変数に残し、ボタンの処理の中でログに移しています。version は学習用に `selected[ɵSIGNAL].version` を覗いた値です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/signals-linked-signal)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 試す順番の例：「みかん」を押す → リスト B → リスト C。「みかん」の行は computation が**呼ばれず**、version だけ 1 つ進みます（4 節の 91〜93 行目）。リスト B の行は computation が呼ばれ、previous が `{ source: [りんご, みかん, ぶどう], value: みかん }`。B にも id 2 があるので「みかん」が残ります。B のみかんは A のみかんとは別のオブジェクトなので、173 行目の `Object.is` は偽、version は進みます。リスト C には id 2 が無いので先頭の「なし」になります。同じリストのボタンをもう一度押すと、`options` の `set` が同じ配列で equal になって通知が出ないので、computation は呼ばれず version も変わりません。
 

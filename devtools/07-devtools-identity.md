@@ -4,7 +4,7 @@
 
 > identity-tracker.ts が、描画し直しのたびに集め直した木のノードに同じ id を付け、新しいノードと消えたノードを見分ける行。消えたディレクティブの記録を片付ける修正（33b001d478e）と preservation のモード、WeakRef で注入器を持つ idToInjector（84d757446bf）。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-identity)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -367,7 +367,7 @@ angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモ�
 >
 > idToInjector の記録（最後の段のあと、1 本目の木の `resolutionPath` と、最初の `app-row` の要素の注入器）：
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-identity)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることです。
 

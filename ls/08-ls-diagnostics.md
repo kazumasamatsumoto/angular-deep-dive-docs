@@ -4,7 +4,7 @@
 
 > getSemanticDiagnostics がファイルの種類（TS か外部テンプレートか）でコンポーネントを探し、NgCompiler の診断（型チェック・帯域外・拡張診断）を集めて filterNgDiagnosticsForFile で絞る行と、番号で消す 2 つの仕組み（利用者の suppressAngularDiagnosticCodes と、google3 に写すときだけ有効になる固定の一覧）。getSuggestionDiagnostics と getCompilerOptionsDiagnostics（strictTemplates の提案）、サーバーが診断を計算して送る時機（300ms の予約、diagnostic.ts の変換、プロジェクトを読み終えたときの ensureProjectAnalyzed）。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ls-diagnostics)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -463,7 +463,7 @@ tsserver がプロジェクトを読み終え、そのプロジェクトに `@an
 >
 > ボタンを素早く何回か押してから止めてください。押すたびに前の `setTimeout` を消し、最後に押してから 300 ミリ秒で 1 回だけ診断が走ります。開いているファイルは cart.ts・cart.html・list.ts の 3 つとしています。本物は 1 ファイル送るごとに `setImmediate` で次の入力の処理に譲ります（下の 507〜513 行目）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ls-diagnostics)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ### 計算して送る
 

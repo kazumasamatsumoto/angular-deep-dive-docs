@@ -4,7 +4,7 @@
 
 > createOrReusePlatformInjector が作る土台と、R3Injector が作るアプリ用の層。PLATFORM\_INITIALIZER で DOM アダプタが差し込まれる瞬間。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/boot-injectors)
+angular/angular · 読了 約 12 分 · 中核 · [▶ 動画で見る](https://youtu.be/cxMcnlXMCD0)
 
 ---
 
@@ -462,7 +462,7 @@ v22 のフレームワーク内部のサービスは `@Service()` で宣言さ�
 >
 > 環境インジェクタの `get()` から始めて、347 行目（records）→ 352 行目（providedIn とスコープ）→ 383 行目（親へ）の順にたどった結果です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/boot-injectors)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

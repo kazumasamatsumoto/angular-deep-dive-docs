@@ -4,7 +4,7 @@
 
 > completions.ts の CompletionBuilder が、カーソルのノードの種類で補完の種類を選ぶ表と、式の補完（コンポーネントのメンバー・テンプレートの変数・プロパティ読みの後ろ）を TemplateTypeChecker.getGlobalCompletions と TCB の位置での TS の補完から作る行。getCompletionEntryDetails、pipe の補完、@ のブロックの補完。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ls-completions)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -981,7 +981,7 @@ resolve では 92 行目で印を読み、105 行目で 6 節の `getCompletionE
 >
 > テンプレートの好きな位置にカーソルを置いて、ボタンを押してください（押したときだけ動きます）。カーソルの下のノードは ls-template.ts の `findNodePath`（getTargetAtPosition の簡略版）で、このサイトの @angular/compiler 22.2.6 で解析します。そのノードを completions.ts の 193〜217 行目と同じ順で判定し、どの分岐に入るかを示します。本物との違い：nodeContext（TargetNodeKind）を作らないので、要素の名前と属性は区別しません。また TypeScript を動かさないので、候補そのものは出ません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ls-completions)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - `user.na` の `na` の上は 3 節（TCB の 1 か所）、`user` の上や `ti` の上は 4 節（受け手が無い）です。同じ PropertyRead でも受け手で分かれます。
 - `cur` の上は pipe、`'dr'` の上は文字列、`@c` の上は SwitchBlock でブロックの補完、最後の行の `@` の直後はテキストの正規表現（225 行目）でブロックの補完です。

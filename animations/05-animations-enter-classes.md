@@ -4,7 +4,7 @@
 
 > runEnterAnimation がクラスを addClass し、animationstart / transitionstart を受けてから animationend / transitionend を聞く 2 段の仕組み、子の要素から泡立ってきたイベントを target で弾く行、次のフレームでアニメーションが無いと分かったらすぐクラスを外す requestAnimationFrame、enterClassMap に後片付けの関数を持つ理由。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/animations-enter-classes)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -321,7 +321,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > これは再現ではなく本物です。親の `div` に `[animate.enter]="enterClass()"`、子の `span` には常に CSS アニメーション `aec-pop` が付いています。「出す」を押すと、外枠（stage）に MutationObserver と、`animationstart` / `animationend` / `animationcancel` のリスナーを capture（捕獲）と bubble（泡立ち）の 2 段で張り、3 秒間だけ記録します。OS の設定で動きを減らしていても、このデモは動きます（[第 8 回](08-animations-disabled.md)）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/animations-enter-classes)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 見るところは 4 つです（どれも 2026-11-01 にヘッドレスの Chrome でこのページを開き、ボタンを押して記録したログで確かめました。時刻は数 ms〜十数 ms ずれます）。
 

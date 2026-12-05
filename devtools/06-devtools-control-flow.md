@@ -4,7 +4,7 @@
 
 > ng.ɵgetControlFlowBlocks（core の control\_flow.ts）が LView から @for と @defer の塊だけを返し（@if は塊の種類に無いので木に出ない）、directive-forest/utils/control-flow.ts と render-tree.ts が DOM をたどる途中でその中身を合成したノードに束ねる行、HTML だけの中身を静的なノード（&lt;html\_content&gt;）として足す行、ハイドレーションの状態（hydration）を付ける行。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-control-flow)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -616,7 +616,7 @@ core が「塊」として返すのは 14〜15 行目の `Defer` と `For` の 2
 >
 > 段のボタンを押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-control-flow)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることです。
 

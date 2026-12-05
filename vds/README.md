@@ -6,7 +6,7 @@
 
 ng serve は、@angular/build が esbuild で作ったファイルを、メモリの上に置いたまま Vite の開発サーバーで配ります。ブラウザからの 1 つの要求は、Angular が足した middleware（アセット・base href・index.html・HTML への fallback・Host の検査・ヘッダー・コンポーネントの HMR・SSR）と plugin（メモリの上のファイル・id の接頭辞・SSR の変換・SSL）を順に通ります。CLI と起動のシリーズで大筋を読んだ dev-server の、まだ読んでいない約 1500 行を、2025〜2026 年の修正（Host の検査・拡張子の無いアセット・Rolldown への移行など）の順に読みます。
 
-全 5 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/vds)
+全 5 章 · [▶ 動画で見る](https://youtu.be/RZ0TKWN7cS0)
 
 1. [Vite の設定を組み立てる：server.ts と prebundle と外部の依存](01-vds-config.md)  
    builders/dev-server の options.ts・vite/index.ts・vite/server.ts と tools/vite/utils.ts が、dev-server の options と 1 回目のビルドの結果から Vite の設定（server・optimizeDeps・ssr・cacheDir・base）を作る行。PORT が --port より優先する順（fe720cab64）、port 0 と checkPort と strictPort（5d21812aae、origin/main の 3123cf2e99）、prebundle が esbuild の packages: 'external' と updateExternalMetadata を経て optimizeDeps.include になる流れ（JSON を外す 3124d165de）、Rolldown への移行と target（a583431e14・3e9fed9a6a）、worktree のキャッシュ（dfa7f03a93）。

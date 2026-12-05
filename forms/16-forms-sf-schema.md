@@ -4,7 +4,7 @@
 
 > form(model, schemaFn) に渡した関数が schema / path を通して何を記録するか。FieldPathNode と LogicNode（schema/logic\_node.ts・path\_node.ts）がルールを木として持ち、apply・applyEach・applyWhen・applyWhenValue が子や条件付きのロジックを継ぎ足す仕組み、値の木（FieldNode）とロジックの木が出会う場所。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/forms-sf-schema)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -1075,7 +1075,7 @@ path が値を持たない理由はここにあります。同じ `p.name` と�
 >
 > `applyWhen(p, ({value}) => value().needAddress, (w) => required(w.address))` と `applyEach(p.items, (item) => required(item.name))` です（本物の `@angular/forms/signals` 22.2.6）。schema 関数と applyEach に渡した関数の中で、呼ばれた回数を数えています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/forms-sf-schema)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 チェックを入れると、`f.address().required()` が `true` になり、address の入力欄に `required` 属性が付き、空なら `required` エラーが出ます。`required` が登録した metadata と検証の両方が、3 節 102 行目で条件に包まれているからです。条件を外すと 241 行目で `IGNORED` になり、どちらも消えます。「行を足す」と、新しい行にもすぐ `required` エラーが付きますが、2 つの回数は 1 のままです。新しい行の `FieldNode` が 8 節 494 行目で DYNAMIC の記録を受け取るだけで、schema 関数は呼ばれません。
 

@@ -4,7 +4,7 @@
 
 > prune-modules.ts：消してよい NgModule の条件、参照を配列・import・export・それ以外に分けて消す方法、standalone コンポーネントとテストの imports を exports で置き換える処理、ファイルと barrel の削除と TODO。残る NgModule が export する NgModule の判定がファイルの順で変わること、配列リテラルでない providers を持つ NgModule が消えること。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/migx-prune-modules)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -794,7 +794,7 @@ import の名前を消して何も残らなければ、既定の import（`impor
 >
 > 記録のスクリプト（`rec-prune.mjs`）が、形を変えた 7 つの小さなプロジェクトに、本物の `@angular/core` 22.2.7 の `standalone-migration` を `mode: 'prune-ng-modules'` で走らせました（Node v24.22.1）。最後の 3 つの回は、前と後のファイルを npm の `@angular/compiler-cli` 22.2.7 の `ngc --noEmit`（`strictTemplates`）にかけた結果も記録しています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/migx-prune-modules)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > [!WARNING]
 > **ハマりどころ**

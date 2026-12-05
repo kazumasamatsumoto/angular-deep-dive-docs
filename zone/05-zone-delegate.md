@@ -4,7 +4,7 @@
 
 > fork したときに渡した onInvokeTask などの ZoneSpec は、ZoneDelegate の鎖に組み込まれる。自分にないフックは親の delegate に委ねる。Angular はこの鎖の 1 段。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/zone-delegate)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -278,7 +278,7 @@ Angular の zone（`onInvokeTask` あり、親は root）なら `_invokeTaskZS =
 >
 > root → angular → child の 3 段です。angular / child の ZoneSpec に入れるフックを切り替えると、各 delegate のフィールド（`_xxxZS` / `_xxxDlgt` / `_xxxCurrZone`）がどう決まるかを表にします。初期値は Angular の `NgZone` が渡す 4 つ（`onInvoke` / `onInvokeTask` / `onHasTask` / `onHandleError`）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/zone-delegate)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 4. メソッド：フックがあれば呼ぶ、無ければ素の処理
 

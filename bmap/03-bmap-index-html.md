@@ -4,7 +4,7 @@
 
 > 書いた index.html と、development・production（CSR）・開いたあとの DOM・プリレンダーの index.html を並べ、足されたものを 1 つずつたどる。プラグインの列と htmlRewritingStream、inline-critical-css.ts の beasties の設定が &lt;style&gt;・media="print"・noscript・media を戻す script になる行、CSR では .page-title が埋め込まれずプリレンダーでは埋め込まれる理由、inline-fonts.ts が Google Fonts の link を style にする行、nonce の写し方と fonts.inline による違い、valid-self-closing-tags が &lt;style/&gt; を通してしまうこと、auto-csp の仕組み。このシリーズで見つけたもの。
 
-angular/angular-cli · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/bmap-index-html)
+angular/angular-cli · 読了 約 13 分 · 中核
 
 ---
 
@@ -24,7 +24,7 @@ angular/angular-cli · 読了 約 13 分 · 中核 · [サイトで読む（デ�
 >
 > ブラウザの上では何もビルドしません。印は、ひとつ前の段に無い行です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bmap-index-html)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 production の出力で足されたものを、1 つずつ表にします。
 
@@ -218,7 +218,7 @@ development に足されたのは `<link>` と `<script>` の 2 つだけで、`
 >
 > 共有の題材を自分の場所に複製し、1 か所だけ変えてビルドした記録です。印は、比べる相手（各ボタンの説明に書いたもの）に無い行です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bmap-index-html)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 4. プリレンダーを足すと .page-title は埋め込まれるか
 

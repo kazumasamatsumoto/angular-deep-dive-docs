@@ -4,7 +4,7 @@
 
 > pipes/async\_pipe.ts・slice\_pipe.ts・keyvalue\_pipe.ts・case\_conversion\_pipes.ts・json\_pipe.ts・pipes/index.ts の未読の行：購読と解除の約束、負の index、並べ方の比較関数、titlecase の区切り、例の出力。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cmd-pipes)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -488,7 +488,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > SlicePipe・大文字小文字・JsonPipe はクラスを `new` して `transform` を呼びます。KeyValuePipe はこのページの `KeyValueDiffers` を渡して `new` します。AsyncPipe は下のテンプレートのコンポーネントを `createComponent` で作り（文書に付けない div の上）、値を替えて `detectChanges` します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmd-pipes)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 📄 `AsyncPipe の表のテンプレート`
 
@@ -500,7 +500,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > 押すと、このページ（本番ビルド）で 3 つの誤った値を渡します。左の 2 列は Node（domino の上の JIT）の記録で、signal を渡す 2 行は開発モードで警告を出すので記録だけです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmd-pipes)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

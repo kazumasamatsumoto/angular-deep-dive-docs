@@ -4,7 +4,7 @@
 
 > ngclass-to-class-migration・ngstyle-to-style-migration の util と本体、common-to-standalone-migration：オブジェクトのリテラルを \[class.x\] と \[style.x\] に分ける条件、移せない形、CommonModule を NgIf などの個別の import に置き換える流れ。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/migx-ngclass-ngstyle)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -694,7 +694,7 @@ import 文の側は 200・201 行目の「いつも NgStyle を消す」です�
 >
 > `ngclass-to-class-migration`（option `{}`）:  書き換えられました。ログ「-&gt; Migrated 1 ngClass to class in 1 files.」
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/migx-ngclass-ngstyle)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 | 入力 | 結果（22.2.7） | 行 |
 | --- | --- | --- |

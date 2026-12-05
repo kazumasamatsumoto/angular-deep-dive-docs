@@ -4,7 +4,7 @@
 
 > tools/oxc/oxc-transform.ts の transform が、oxc-parser で読んだ AST を 1 回たどる間に、linker の呼び出し・pure の印・メタデータの削除・静的メンバーと enum の包み直しを、どの判定（tslib と babel のヘルパー名、isPure、canWrapProperty、analyzeClassStaticProperties）で決め、magic-string に書くか。enum と隣り合うクラスで構文が壊れた件の直し（bad31421cb・199a864df9・abd8ec9f3e）、source map の作り方（87551ad5c5・18e4b93a9f）、Bun が // コメントの中の pure の注釈を読んだ件（675f1f5274）。
 
-angular/angular-cli · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/oxc-transform-pass)
+angular/angular-cli · 読了 約 13 分 · 中核
 
 ---
 
@@ -169,7 +169,7 @@ angular/angular-cli · 読了 約 13 分 · 中核 · [サイトで読む（デ�
 >
 > （例: `__decorate$1`・`__decorate$foo`・`__assign$1$2`・`_defineProperty`・`_defineProperty2`）
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/oxc-transform-pass)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 3. isPure と canWrapProperty：包んでよい値
 
@@ -849,7 +849,7 @@ when its return value is unused.
 >
 > ワーカーが node\_modules/@angular/ かつ sideEffects: false のファイルに渡す options（topLevelSafeMode: false）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/oxc-transform-pass)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## テストと直し方
 

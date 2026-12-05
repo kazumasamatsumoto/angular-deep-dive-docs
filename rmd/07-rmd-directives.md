@@ -4,7 +4,7 @@
 
 > directives/router\_link.ts・router\_link\_active.ts・router\_outlet.ts の未読の行：RouterLink の説明と例（差分の URL、相対パス、query、state、custom element）、入力と RouterLinkWithHref、RouterLinkActive と RouterOutlet の説明の残り。説明文の例を本物に入れて href と active を読む。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/rmd-directives)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -447,7 +447,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > ボタンを押すと、子の環境インジェクター（`INJECTOR_SCOPE = 'root'` を置き、Router などをこのサイトと共有しない）に Router を作り、根のコンポーネントを文書に付けない div の上に `createComponent` で作ります。7 つの「今の URL」に順に移り、そのたびに自分で変更検知を回して、各 `<a>` の `href` 属性と `class`・`aria-current` を読みます。`LocationStrategy` は記録するだけの偽物で、このページの URL と履歴は変わりません。u で始まる行は、URL に合った `UserCmp`（`user/:name`）の中に置いたリンクで、`UserCmp` が表示されない URL では空です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/rmd-directives)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 同じデモのファイルを Node（domino の上の JIT）で開発モードと本番の両方で走らせると、7 つの URL の `href` と active は全部同じで、違ったのは UrlTree の行の例外の数（開発モード 1 回、本番 0 回）だけでした。
 

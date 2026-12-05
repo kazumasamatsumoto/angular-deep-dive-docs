@@ -4,7 +4,7 @@
 
 > ɵɵforeignComponent の形が 6981cd782a1 の空の命令から 34817da7354 までどう変わったか。props の関数と外の render を、作成の回ではなく更新の回のビューの effect の中で 1 回だけ呼ぶ行と、render を囲む setActiveConsumer(null) が守るもの（外すと NG0602）。再利用のときの currentTNode（0c07356c5c9）、JIT で断る行（915a03ae856）。22.1.4・22.1.6・22.2.6 を並べて動かした記録。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/fgn-instruction)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 

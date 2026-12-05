@@ -4,7 +4,7 @@
 
 > platform-server の spec（url\_spec・platform\_location\_spec・render\_spec など）と @angular/ssr の spec の分け方と手元での走らせ方（angular は ../angular、angular-cli は練習用の複製で bazel test）。angular のラベル area: server と angular-cli のラベル area: @angular/ssr の issue の表、どの issue がこのシリーズのどの章の行に関係するか、2026 年の守りの修正の傾向。
 
-angular/angular-cli · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ssrx-tests-issues)
+angular/angular-cli · 読了 約 12 分 · 基礎
 
 ---
 
@@ -344,7 +344,7 @@ angular の `area: server` で開いている 19 件と 2025-09-01 以降に閉�
 
 > **🧪 DEMO — SSR の issue（129 件）**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ssrx-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 表から読めることです。
 

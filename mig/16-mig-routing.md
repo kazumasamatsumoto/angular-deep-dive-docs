@@ -4,7 +4,7 @@
 
 > route-lazy-loading が、ルートの component: X を loadComponent: () =&gt; import(...) に変える仕組み（ルートの配列を見つける 5 つの形、standalone のコンポーネントだけ、同じファイルに無いものだけ、NgModule のものだけを報告する）。router-testing-module-migration が .spec.ts の RouterTestingModule を RouterModule（routes があれば RouterModule.forRoot）に変え、SpyLocation.urlChanges を使うときだけ provideLocationMocks() を足す仕組み。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/mig-routing)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -571,7 +571,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > to-lazy-routes.ts の 227〜331 行目の分岐だけを移植したものです。本物は型チェッカーでクラスを探し、import 宣言の AST を見ますが、ここでは選んだ答えをそのまま使います。例外になる組み合わせは、本物のバンドルで確かめたものです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/mig-routing)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. router-testing-module-migration の入口：.spec.ts だけ
 

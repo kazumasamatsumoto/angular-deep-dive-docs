@@ -4,7 +4,7 @@
 
 > $localize\`...\` が呼ばれたときの処理（localize.ts）。メッセージの文字列から meaning・description・id とプレースホルダーの名前を取り出す parseMessage と parseMetadata・splitBlock・findEndOfBlock（messages.ts）、:の escape。globalThis.$localize を置く @angular/localize/init と、それを polyfills と tsconfig の types に入れる ng add @angular/localize。ページの上で本物の $localize を呼ぶデモ。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/loc-localize-tag)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -481,7 +481,7 @@ i18n_0 = $localize `:site header|greeting@@hello␟7ffe9ccb64c53a1adf905246978b2
 >
 > バッククォートの**内側**を書いてください。この章の `.ts` の `splitTemplateLiteral`（簡略版。`\u` などのコードは扱わない）が、JS エンジンと同じように cooked・raw・式に分け、本物の `ɵmakeTemplateObject` で `TemplateStringsArray` にして、本物の `ɵparseMessage` と `ɵ$localize` に渡します。式は評価せず、値の代わりに `‹式›` という文字列を渡します。翻訳は載せません（`clearTranslations()` のあとで呼ぶ）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/loc-localize-tag)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 6. @angular/localize/init：グローバルに置くだけ
 

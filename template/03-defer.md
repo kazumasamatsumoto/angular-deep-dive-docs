@@ -4,7 +4,7 @@
 
 > 8 種類のトリガーと 4 つの状態。on hover に focusin が入っている理由や、スピナーのちらつきを防ぐ 2 つの時間指定を読む。
 
-angular/angular · 読了 約 10 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/defer)
+angular/angular · 読了 約 10 分 · 中核
 
 ---
 
@@ -41,7 +41,7 @@ angular/angular · 読了 約 10 分 · 中核 · [サイトで読む（デモ�
 >
 > 読み込みが速ければ 1 を飛ばして 0 から 2 へ進むこともあります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/defer)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 2. 読み込みの状態は別に持つ
 

@@ -4,7 +4,7 @@
 
 > ModuleWithProviders は {ngModule, providers} のただのオブジェクト。RouterModule.forRoot / forChild の実物、ROUTER\_FORROOT\_GUARD が二重 forRoot を検出する仕組み、walkProviderTree の processInjectorTypesWithProviders、コンパイラ側 createModuleWithProvidersResolver が静的に ngModule を取り出す方法、maybeUnwrapModuleWithProviders。HttpClientModule が deprecated で provideHttpClient に置き換わった経緯。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-module-with-providers)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -561,7 +561,7 @@ AOT は `imports: [RouterModule.forRoot(routes)]` を見て、スコープ計算
 >
 > 3 節の規則（`RouterModule` クラスは dedup で 1 回、`ModuleWithProviders` の providers は毎回）と 4 節の `provideForRootGuard`（親に `Router` がいるか）を、注入器ごとに表にします。本物の Router は動かしていません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-module-with-providers)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

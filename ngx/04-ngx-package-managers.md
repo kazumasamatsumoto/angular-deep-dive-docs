@@ -4,7 +4,7 @@
 
 > src/package-managers/\* と command-runner.ts の getConfiguredPackageManager：packageManager 欄・angular.json・lockfile（上へたどる、.git で止まる、pnpm → yarn → bun → npm）からの決め方、yarn の 1 系の見分け方、descriptor が組み立てるコマンドの文字列、出力の parsers が「無い」（E404）と「失敗」を分ける方法、dryRun でレジストリも読まないこと。本物の 4 種類 5 通りで確かめる。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngx-package-managers)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -1170,7 +1170,7 @@ yarn 1.22.22 は違う形で同じ穴を持っています。生の `yarn info -
 >
 > 「1」は `package.json`・`angular.json`・lockfile の組み合わせごとに場所を作り直し、`NG_DEBUG=1 ng version` の debug の行と表の Package Manager の行を抜き出したものです。「2」「3」は `PackageManager` を直接呼ぶ記録の道具（`pm-drive.cjs`）の出力で、`dist` は 22.2.7、`base` は 44129f66a3 の実装です。「3」はレジストリを本当に読み、→ の右が戻り値（manifest は名前・版・peer の数などに縮めた）です。標準エラーは左に印を付けます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngx-package-managers)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（pnpm-lock.yaml のあるワークスペースで ng add の版を調べるまで）
 

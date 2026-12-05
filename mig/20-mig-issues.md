@@ -4,7 +4,7 @@
 
 > area: migrations のラベルで開いている issue と、この 1 年に閉じた issue の表。マイグレーションが 2 回走る、制御フローの移行で ng-content や i18n が壊れる、standalone の移行が長い、など。どの issue がこのシリーズのどの章の行に関係するか。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/mig-issues)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -68,7 +68,7 @@ git -C ../angular log --format='%h %ad %s' --date=short -F --grep=68500 -- packa
 >
 > 2026-11-03 に gh で取ったデータを、このページの中に持っています（通信はしない）。「章」の列は、その issue を読むときに開いておくとよい章です（シリーズの外の章もあります）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/mig-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 開いている 6 件のうち 4 件は 2025-08 より前に立っています。いちばん古いのは #49193（2023-02-24、standalone の移行）です。
 - 閉じた 27 件のうち NOT\_PLANNED が 6 件、DUPLICATE が 3 件です。v22 の更新（2026-05〜07）のころに立ったものが多く、#69174・#69527 の rootDir、#68500 の重複、#69274 の不要な書き換え、#69837 の Angular でない tsconfig がそれです。

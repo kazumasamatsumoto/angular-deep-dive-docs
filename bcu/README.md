@@ -6,7 +6,7 @@
 
 「application builder の読み残し」と「tools/esbuild の読み残し」で、builder の入口と esbuild のプラグインの周りを埋めました。それでも @angular/build には、ng build のたびに必ず通るのに 1 行も引いていない行が、2 つの場所にまとまって残っています。1 つは tools/angular の下で、AOT コンパイルの残り、ワーカーに逃がす並列コンパイル、HMR で差し替えてよいコンポーネントを見分ける hmr-candidates、TypeScript のホストと遅延ルートの書き換えです。もう 1 つは utils の下で、予算の計算と出力の表、index.html の仕上げ、自動 CSP、オプションの正規化、パスと URL とソースマップの小道具です。このシリーズではそれを順に埋め、最後に spec と issue を読みます。デモは本物の @angular/build を Node で動かした記録を再生します。
 
-全 10 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/bcu)
+全 10 章
 
 1. [AotCompilation の残り：プログラムの作り直し・診断・出力の書き出し](01-bcu-aot.md)  
    tools/angular/compilation/aot-compilation.ts の未読の行と、angular-compilation.ts（AngularCompilation の土台）・compiler-options.ts・diagnostics.ts：tsconfig の読み込みと上書き、差分の再コンパイル、診断の集め方と esbuild のメッセージへの変換、emitAffectedFiles。

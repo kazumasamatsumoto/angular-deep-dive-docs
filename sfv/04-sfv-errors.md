@@ -4,7 +4,7 @@
 
 > validation\_errors.ts の requiredError・minError・emailError など 10 の作り手（fieldTree を渡す形・渡さない形の型と new の 1 行）、kind ごとのクラス（RequiredValidationError ほか）と options の Object.assign を子のフィールドが上書きする順番、message と fieldTree の付き方（addDefaultField がオブジェクトに書き込む）、\[formField\] の parse エラーが展開でクラスを失い instanceof NgValidationError が偽になること、compat/validation\_errors.ts が Reactive Forms のエラーと行き来する行（#71634）。既定のエラーの名前を書いた 45125306905。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sfv-errors)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -624,7 +624,7 @@ $ git show 45125306905 -- packages/forms/signals/src/api/rules/validation/min_da
 
 ページの上で `@angular/forms/signals`（22.2.6）の `form()` を作り、組み込みの検証を 8 つのフィールドに付けました。表はフィールドごとの `errors()` をそのまま読んだものです。クラスの名前は本番ビルドで縮むので、`constructor.name` ではなく、11 のクラスを順に `instanceof` で調べて出しています。
 
-> ▶ [この場所の動く部品は、サイトで見られます](https://angular-deep-dive-cyan.vercel.app/chapter/sfv-errors)
+> （ここには操作して動かす部品があります。Markdown では載せていません。）
 
 - age は `min(p.age, 18, {message: '18 歳以上'})`。`MinValidationError` に `min: 18` と message が入ります（2 節）。
 - code の設定を「error（関数）」にすると、クラスは「ただのオブジェクト」、`instanceof NgValidationError` は偽になり、kind も `digitsOnly` に変わります。`error` は既定のエラーを**置き換える**ので、`PatternValidationError` はもう作られません。

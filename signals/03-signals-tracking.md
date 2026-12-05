@@ -4,7 +4,7 @@
 
 > 「いま誰が読んでいるか」を表すグローバル変数 activeConsumer と setActiveConsumer。producerAccessed が既存のリンクを再利用するか新しい ReactiveLink を作るかを決める行、consumerBeforeComputation / finalizeConsumerAfterComputation が「前回の依存のうち今回読まなかったもの」を切る手順、untracked が activeConsumer を null にして戻すだけの実装。条件分岐で依存が変わる例をデモで見せる。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/signals-tracking)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -389,7 +389,7 @@ angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモ�
 >
 > 試すこと：flag が `true` のとき「b + 1」を押しても回数は増えません（b へのリンクが無い）。flag を切り替えると producers が `[flag, a]` ↔ `[flag, b]` と入れ替わり、今度は a を押しても増えません（5 節で a のリンクが切られた）。c はいつ押しても回数が増えず、producers にも現れません。ただし次に再計算されたときには c の新しい値が足されます（読んではいるが、依存にはしていない）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/signals-tracking)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

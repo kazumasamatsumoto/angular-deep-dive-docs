@@ -4,7 +4,7 @@
 
 > 起動の前に loadTranslations で読んだ翻訳が $localize.translate と $localize.TRANSLATIONS に入り、$localize の呼び出しのたびに translate（translations.ts）で文の部品と式を並べ替える流れ。parseTranslation、翻訳が無いときの MissingTranslationError と元の文への戻り方、consts の関数が 1 回しか呼ばれないので、起動のあとで翻訳を変えても画面が変わらない理由。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/loc-runtime-translations)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -355,7 +355,7 @@ fetch(`/i18n/messages.${locale}.json`)
 >
 > 下の JSON（ID → 翻訳）を `loc-compile.ts` の `withTranslations` で本物の `loadTranslations` に渡し、固定の 4 つの呼び出しを本物の `$localize`（と `$localize.translate`）で評価します。終わったら必ず `clearTranslations` します。translate.ts 108 行目の `console.warn` は、呼んでいる間だけ横取りして下に表示します。`Good morning` の ID を JSON に足すと、翻訳されるようになります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/loc-runtime-translations)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. なぜ起動の前に読むのか
 

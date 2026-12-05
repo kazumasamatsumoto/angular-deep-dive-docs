@@ -6,7 +6,7 @@
 
 「Router の内側」は 1 本のパイプラインを、「Router のディレクティブとイベントの残り」はテンプレートに書く部品とイベントを読みました。それでも packages/router/src には、まだ 1 行も引いていない行がまとまって残っています。UrlTree・UrlSegment・ParamMap とそれを支える木の小道具、ActivatedRoute の Observable と params の継承、provideRouter の withX と RouterModule の残り、Router クラスの公開メソッドと Navigation の型、そしてルートの読み込み・事前読み込み・再利用・関数ガードの小さな関数です。このシリーズではそれを順に埋め、最後に spec と issue を読みます。デモは本物の @angular/router を、ブラウザの URL を変えない子の Router で動かします。
 
-全 6 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/rtl)
+全 6 章
 
 1. [UrlTree・UrlSegment・ParamMap：URL の木の公開 API と、木の小道具](01-rtl-url-tree.md)  
    url\_tree.ts の未読の行（queryParamMap と parameterMap のキャッシュ、UrlSegmentGroup の numberOfChildren と toString、equalSegments・equalPath・mapChildrenIntoArray、UrlSerializer と DefaultUrlSerializer の宣言）、shared.ts の Params・ParamMap・ParamsAsMap・convertToParamMap と defaultUrlMatcher の入口、utils/tree.ts の Tree の残りのメソッドと findNode / findPath。括弧の中の primary の「:」が往復で outlet に化ける不具合（8576f161ae4）と、それを直したコミットも。

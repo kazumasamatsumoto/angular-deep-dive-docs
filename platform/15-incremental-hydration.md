@@ -4,7 +4,7 @@
 
 > @defer (hydrate on viewport) などの hydrate トリガーが、サーバーでは中身を描画して NGH\_DEFER\_BLOCKS\_KEY に記録し、ブラウザでは中身の JS を読まずに脱水のまま残る仕組み。ɵɵenableIncrementalHydrationRuntime、トリガーが jsaction に変わる行（convertHydrateTriggersToJsAction）、発火したときに親のブロックから順にハイドレートする getParentBlockHydrationQueue、hydrate never。このサイトのシリーズページが章ごとにこれを使っている様子。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/incremental-hydration)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -1053,7 +1053,7 @@ angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモ�
 >
 > この章だけのページには `@defer` がありません。[シリーズを 1 ページで読むページ](README.md)でこの章を開くと、15 章ぶんのブロックが見えます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/incremental-hydration)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

@@ -4,7 +4,7 @@
 
 > IncrementalCompilation.incremental が前のビルドの状態（IncrementalState の Fresh・Analyzed・Delta）と変わったファイルから、作り直すファイルを決める行、FileDependencyGraph（ファイルの依存と、テンプレートやスタイルのような資源の依存）、TraitCompiler.adopt が前の ClassRecord を使い回す仕組み、IncrementalBuildStrategy。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-incremental)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -930,7 +930,7 @@ angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモ�
 >
 > これは記録です。@angular/compiler-cli 22.1.6 を Node で動かした結果（TypeScript 6.0.3）。1 回目の `NgtscProgram` を 2 回目に渡し、2 回目の `compiler.incrementalCompilation` の中（private の `state`・`step`・`phase`）と、各ファイルについての `priorAnalysisFor`・`priorTypeCheckingResultsFor` の答え、`writeFile` に来たファイルを保存しました。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-incremental)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読めることを、節の行に戻して並べます。
 

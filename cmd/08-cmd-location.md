@@ -4,7 +4,7 @@
 
 > location/location.ts・location\_strategy.ts・platform\_location.ts・hash\_location\_strategy.ts・util.ts と viewport\_scroller.ts・version.ts・dom\_adapter.ts の未読の行：「正規化された URL」の定義と normalize・prepareExternalUrl・go の食い違い、APP\_BASE\_HREF の例、Path と Hash の戦略が書く URL、末尾のスラッシュの 2 つの戦略、ブラウザー用の PlatformLocation の在りか、ViewportScroller の余白と anchor。偽物の PlatformLocation を差した本物の Location で確かめる。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cmd-location)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -613,7 +613,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > 押すと、偽物の `PlatformLocation`（受け取った URL を覚えるだけ）を差した injector を行ごとに作り、本物の `Location`・戦略に渡して結果を書きます。押す前と後で、このページの `location.href` と `history.length` を比べて下に書きます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmd-location)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

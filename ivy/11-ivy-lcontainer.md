@@ -4,7 +4,7 @@
 
 > TYPE / NATIVE / VIEW\_REFS / CONTAINER\_HEADER\_OFFSET = 10。ɵɵtemplate がコメントノードを碇として置き、createAndRenderEmbeddedLView がそこにビューを足す。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ivy-lcontainer)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -702,7 +702,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > `ɵɵconditional(ctx.show ? 0 : -1)` を模しています。bindingIndex のマスに前回の分岐番号が入り、変わったときだけ配列と DOM が動きます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ivy-lcontainer)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

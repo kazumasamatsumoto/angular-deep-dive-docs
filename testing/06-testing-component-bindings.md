@@ -4,7 +4,7 @@
 
 > fixture.componentRef.setInput が入力を書き込み、OnPush のビューに印を付ける流れと、createComponent の bindings に inputBinding / outputBinding / twoWayBinding を渡すと、signal の値がテンプレートのバインディングのように入力へ流れ続ける仕組み（dynamic\_bindings.ts）。componentInstance に直接代入してはいけない理由。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/testing-component-bindings)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -432,7 +432,7 @@ Eager（以前の Default）にしても、zoneless では代入を誰も通知�
 >
 > ページの上に `TcbCounter`（`input` の `label`、`model` の `count`、`output` の `picked`）を作ります。親（この章）の signal を動かすと子の表示が変わり、子が `count` を書くと親の signal が変わり、子が emit すると `outputBinding` の関数がログに出ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/testing-component-bindings)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

@@ -4,7 +4,7 @@
 
 > PendingTasksInternal.add / remove が数を持ち、hasPendingTasksObservable が isStable になる。tick の予約、HttpClient、ルーターのナビゲーションが同じカウンタを使う。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/zoneless-pending-tasks)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -103,7 +103,7 @@ zone.js ありの Angular は「zone の中にタスクが残っていない」�
 >
 > ID のボタンを押すと `remove(id)` です。3 件入れて 2 件消しても Subject は動きません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/zoneless-pending-tasks)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 2. ApplicationRef.isStable はこの Subject を反転しただけ
 

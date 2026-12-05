@@ -4,7 +4,7 @@
 
 > 各 schematic の index\_spec.ts が、このシリーズで読んだ約束をどこで固めているか、手元での走らせ方と結果、関係する issue の表と、このシリーズで見つけた食い違い。
 
-angular/angular-cli · 読了 約 10 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sgen-tests-issues)
+angular/angular-cli · 読了 約 10 分 · 基礎
 
 ---
 
@@ -369,7 +369,7 @@ $ git -C ~/angular-research/angular-cli-fix worktree remove --force <work>/sgen-
 
 > **🧪 DEMO — issue を章で絞る**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sgen-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ng new とライブラリの issue が多く、どれも 2018〜2023 年の機能の要望です。第 7〜11 回の範囲では、#26517 の「`build` という target の名前の決め打ち」が server・ssr・app-shell・service-worker の 4 つに共通し（どれも `getMainFilePath` と `project.targets.get('build')` を使う）、#30856 の「MCP の設定を作る ng add」は、ai-config が 2026-05 から MCP の設定を作るようになったあとも開いたままです。
 
@@ -379,7 +379,7 @@ ng new とライブラリの issue が多く、どれも 2018〜2023 年の機�
 
 > **🧪 DEMO — 食い違いと不具合を絞る**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sgen-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > [!NOTE]
 > **ポイント**

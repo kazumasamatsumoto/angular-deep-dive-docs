@@ -4,7 +4,7 @@
 
 > リアクティブ・テンプレート駆動・Signal Forms の 3 つが同じパッケージのどこにあるか（src/model・src/directives・signals/）、エントリポイント（@angular/forms と @angular/forms/signals、compat）、ReactiveFormsModule と FormsModule が何を宣言するか。テストの置き場所（test/ の \*\_spec.ts、signals/test/node と web）と bazel のターゲット、このマシンで走らせた件数と時間。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/forms-overview)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -285,7 +285,7 @@ Angular のフォームには、書き方が 3 つあります。`FormControl` �
 >
 > ボタンは 1 では `reactiveName.setValue`、2 では自分の signal の `set`（`NgModel` が拾って中の `FormControl` に書く）、3 では `model.set` を呼んでいます。1 と 2 は `FormControl` に値をコピーして持ち、3 は `model` そのものを読みます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/forms-overview)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 6. テストの地図
 

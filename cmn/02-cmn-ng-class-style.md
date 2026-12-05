@@ -4,7 +4,7 @@
 
 > NgClass が ngDoCheck のたびに静的な class（@Input('class')）と文字列・配列・Set・オブジェクトを読み直し、クラスごとの状態の表（enabled・changed・touched）を \_updateState で作って \_applyStateDiff で Renderer2 の addClass・removeClass を呼ぶまで。NgStyle が KeyValueDiffer（DefaultKeyValueDiffer）で差分を取り、消す → 足す → 変えるの順に "width.px" の単位を分けて setStyle する行と、shorthand と longhand を同じオブジェクトに入れたときのずれ。\[class\]・\[style\] のバインディングとの違い。ページの上で、本物の NgClass・NgStyle が renderer に送る呼び出しを記録するデモ。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-ng-class-style)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -543,7 +543,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > この章で定義した本物のコンポーネント `CmnNcsTarget` の `<p class="base" cmnNcsCount [ngClass]="cls()" [ngStyle]="sty()">` を描き、`mountWithLog`（`domr-probe.ts`）で、このサイトの本物の `DomRendererFactory2` に届いた呼び出しを記録します。`NgClass` と `NgStyle` はこのサイトの `@angular/common` 22.2.6 の本物です。`cmnNcsCount` は同じ要素の `ngDoCheck` の回数を数えるだけの、この章のディレクティブです。ボタンを押すたびに `detectChanges()` を 1 回走らせます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-ng-class-style)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 デモで確かめられることです（2026-11-05 に headless Chrome で、開発ビルドで記録）。
 

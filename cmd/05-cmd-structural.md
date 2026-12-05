@@ -4,7 +4,7 @@
 
 > directives/ng\_if.ts・ng\_for\_of.ts・ng\_switch.ts・ng\_plural.ts の未読の行：else と then、as と let の局所変数、trackBy の約束、NgSwitch の既定、例のテンプレートが今のコンパイラーで通るか。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cmd-structural)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -664,7 +664,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 > 押すと、本物の `@angular/common`（22.2.6）のディレクティブを使う小さなコンポーネントを行ごとに `createComponent` で作り（文書に付けない div の上）、`detectChanges` して文字と DOM の形を読みます。「説明と違う」の行は左に印を付けます。使ったテンプレートは下の 4 つの欄にあります。  
 > NgForOf の表だけは、同じ関数（cmd-structural.demo-for.ts）を Node（domino の上の JIT、本番の設定）で実行した記録の再生です。NgForOf をこのページで読み込むと、本番ビルドの最初に読む JS（Initial total）が約 2.1 kB 増えたためです（動的 import にしても増えました）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmd-structural)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 📄 `NgIf の表のテンプレート`
 
@@ -736,7 +736,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > 押すと、このページ（本番ビルド）で 3 つの誤った使い方を描き、出た例外を右の列に書きます（NgForOf の 2 行はページでは描きません）。左の 2 列は、同じ関数を Node（domino の上の JIT）で開発モードと本番で実行した記録です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmd-structural)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 開発モードと本番で文が違うのは、どの例外も文を `ngDevMode && …` で作るからです。`ngSwitch` の外の `*ngSwitchCase` は、開発モードでは NG02000 で止まり、本番では確かめを飛ばして `null` の `_addCase` を呼ぶ `TypeError` になります（ng\_switch.ts L221〜225、[NgSwitch の章](../cmn/04-cmn-ng-if-switch.md)）。オブジェクトを `ngForOf` に渡したときは、開発モードは `NgForOf` が包んだ NG02200（keyvalue pipe を勧める文つき）、本番は core の differ が投げる NG0901 で、番号まで変わります。
 

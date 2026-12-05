@@ -4,7 +4,7 @@
 
 > 先に来たほうで tick を走らせ、負けたほうは cancel する。rAF だけだと背景タブで止まり、setTimeout だけだと描画と同じフレームに乗らない。
 
-angular/angular · 読了 約 10 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/zoneless-raf-race)
+angular/angular · 読了 約 10 分 · 中核
 
 ---
 
@@ -274,7 +274,7 @@ angular/angular · 読了 約 10 分 · 中核 · [サイトで読む（デモ�
 >
 > 37〜66 行目と同じ構造で両方を予約し、先に来たほうを記録します。負けたほうは `cleanup` で cancel されます。タブを背景にして戻ってくると、その間の rAF が止まっていたことが分かります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/zoneless-raf-race)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

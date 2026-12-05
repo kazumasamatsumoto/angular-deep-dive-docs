@@ -4,7 +4,7 @@
 
 > VIEW\_DATA.md に描かれた 4 区画。syncViewWithBlueprint で足りないぶんを伸ばし、allocExpando で末尾に追加する。番号 = 意味、という約束。
 
-angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ivy-blueprint)
+angular/angular · 読了 約 11 分 · 中核
 
 ---
 
@@ -508,7 +508,7 @@ angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモ�
 >
 > compiler 章の Demo（decls: 7, vars: 4）が既定値。ディレクティブは「この要素に照合された数」、hostVars は各ディレクティブの host binding 数。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ivy-blueprint)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > [!WARNING]
 > **ハマりどころ**

@@ -4,7 +4,7 @@
 
 > 同じディレクティブが 1 つの要素に何度も当たるとき、テンプレートで当たったものを残して host directive の分を捨て、host directive どうしは入出力の露出を 1 つに合わせる仕組み（コンパイラは 57432f1b6a8、実行時は 9c55fcb3e65。#57846）。合わせられないときの NG8024（型チェックが降りた要素だけ）と NG0312（開発モードの実行時だけ）の違いと、実行時の合わせた結果が def に残ること。ページの上の本物で作って数え、コンパイラの診断は記録で見る。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/hdi-host-dedupe)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -666,7 +666,7 @@ binder が集めた衝突を読むのは、型チェックのコード（TCB）�
 >
 > どの行でも「増えた Shared」は 1 です（作るのに失敗した行は 0）。Tpl は `<span hdiDdShared hdiDdAsOtherSel [value]="…">` で、テンプレートの 1 つが勝つので `other` の別名は登録されず、`[value]` がそのまま届きます。「Plain の def を手で戻す」は、この DEMO のために def のキーを消すだけのボタンで、Angular の API ではありません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/hdi-host-dedupe)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 読み取れることです。最初に読み込んだ状態から、One → Three → Two の順に押した場合です。
 
@@ -693,7 +693,7 @@ binder が集めた衝突を読むのは、型チェックのコード（TCB）�
 >
 > 「記録を再生する」を押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/hdi-host-dedupe)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 1. **plain と asValue：診断なし**
 

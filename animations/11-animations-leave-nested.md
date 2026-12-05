@@ -4,7 +4,7 @@
 
 > 外す要素の子孫で leave を持つものを、同じ LView の leave の Map から親をたどって探す aggregateDescendantAnimations、埋め込みビューへ降りて集める collectNestedViewAnimations と collectAllViewLeaveAnimations（子コンポーネントのビューには降りない）、すべてを待ってから消す runAfterLeaveAnimations。入れ子の leave が入って、戻されて、コンポーネントの境目で絞って入れ直された経緯（#67552・#67633）と、集めるだけのつもりで関数を呼んでしまう判定（22.2.6 では af2c7e386d8 で呼ばない判定になった）。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/animations-leave-nested)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -263,7 +263,7 @@ angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモ�
 >
 > ここまでは、この章を書いたとき（サイトが 22.1.6）の記録です。22.2.6 に上げたあと（2026-11-17）に B を消すと、**`detectChanges` の直後の B-1 は「（なし）」**で、leave のクラスはまだ付いていませんでした。次のフレームのあと +20 ms に `animationstart`、+605 ms に `animationend` と同時に外側の div が外れます。22.2.6 は `hasNestedViewAnimations` で有無だけを見て関数を呼ばないので、B-1 の leave も待ち行列を通ってから 1 回だけ始まります。A の記録は同じでした。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/animations-leave-nested)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

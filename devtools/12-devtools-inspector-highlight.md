@@ -4,7 +4,7 @@
 
 > ページの上でマウスで要素を選ぶ ComponentInspector、選んだ要素やホバーした要素を枠で囲む highlighter、コンソールに $ng0 として置く set-console-reference と logValue。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-inspector-highlight)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -667,7 +667,7 @@ overlay は `body` の直下に置く `position: absolute` の `div` で、44〜
 >
 > 1〜4 段：`[0, 1]` は `<a appTip>`（ディレクティブだけの要素）なので、`$ng0` は要素を返します（58 行目ではなく 61 行目）。4 段目で `[0, 0]` を選び直すと、37〜46 行目で前の位置から外れて先頭に戻ります。8〜12 段：mouseover のたびに `removeComponentHighlight` が先に出ます（72 行目）。mouseout では枠は消えず、`removeComponentHighlight` だけです。`inspectorEnd` で枠が消え、`window` のリスナーが 0 になります（`resize` の 1 つは highlighter のもの）。13〜14 段：検査の枠は TTL の 4000 ms で自分で消えます。18 段：`level: "constructor"` は集合に無いので、何も出ません（`debugLog.warn` は DevTools の開発モードのときだけ出る）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-inspector-highlight)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## テストと直し方
 

@@ -4,7 +4,7 @@
 
 > LView ごとの LQueries と LQuery\_。埋め込みビューの LQuery は宣言したビューの QueryList を共有する clone で、ビューを作り終えた・入れた・外したときに setDirty される。materializeViewResults と collectQueryResults が、書いた順に結果を集め、ng-template の中身を ng-template を書いた位置に（宣言した LContainer の順 → 別の場所に入れたビューは入れた時刻の順）差し込むこと。QueryList の reset・dirty・changes と emitDistinctChangesOnly。ページの上の本物で、ビューを足し引きして DOM の順と結果の順を比べる。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/qry-lquery-results)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -486,7 +486,7 @@ angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモ�
 >
 > 部品 `qlr-stage` のテンプレートに、`#it` の付いた `<span>` を書きました：一番上の `slot`（`<ng-container #slot>`、ここに後からビューを入れる）、A、`@if` の B、`@for` の行、`<ng-template #tpl>` の中、Z。同じ `'it'` を、`@ViewChildren`（`emitDistinctChangesOnly` は既定の `true`）、`@ViewChildren`（`false`）、`viewChildren()` の 3 つで読んでいます。「slot の先頭に T を作る」は `slot` の `ViewContainerRef` の 0 番に、「ng-template の場所に H を作る」は `#tpl` 自身の `ViewContainerRef` の末尾に、`#tpl` のビューを作ります。どのボタンも、状態を変えてから `qlr-stage` の `detectChanges()` を 1 回だけ走らせ、並びと回数を読みます。DOM と結果の並びが違うと、結果の行が赤くなります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/qry-lquery-results)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 確かめられることです（本番ビルドをヘッドレスの Chrome で開いて、ボタンを順に押して確かめました）。
 

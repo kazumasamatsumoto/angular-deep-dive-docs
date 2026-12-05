@@ -4,7 +4,7 @@
 
 > packages/router/test の spec が、このシリーズの各章の約束をどこで固めているか、手元での走らせ方と結果、router の開いている issue のうちこのシリーズの行に当たるものの表。
 
-angular/angular · 読了 約 10 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/rtl-tests-issues)
+angular/angular · 読了 約 10 分 · 基礎
 
 ---
 

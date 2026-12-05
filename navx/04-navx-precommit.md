@@ -4,7 +4,7 @@
 
 > intercept の precommitHandler が commit の前に走り、controller.redirect で行き先を変える行（FakeNavigation の側）と、Router がそれを使う行（navigation\_state\_manager.ts の残り）。precommitHandler の対応（522fa716b84）と取り消し（97fd1de0ac9）とやり直し（da364d26357）、元の navigate イベントをリダイレクトのあとも持つ変更（e8c44a00f9a）、traverse の commit を遅らせる変更（778b7486942）。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/navx-precommit)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -427,7 +427,7 @@ e8c44a00f9a は、da364d26357 が残した TODO（「URL が未確定のリダ�
 >
 > 「navigate('/page-N') を呼ぶ」を押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/navx-precommit)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 試すと分かることです。本番ビルドをヘッドレスの Chrome（155.0.8043.0）で開いて全部のボタンを押し、下の順になることと、このページの `location.href`・`history.length`・`navigation.currentEntry.key` が押す前と同じで、コンソールの警告とエラーが 0 件であることを確かめました（2026-11-07）。このブラウザでは「本物の API を読むだけ」で `typeof window.NavigationPrecommitController` が `'function'` でした。つまり、このブラウザでは `PRECOMMIT_HANDLER_SUPPORTED` が `true` になり、5 節の 169〜170 行目の分岐に入ります。
 

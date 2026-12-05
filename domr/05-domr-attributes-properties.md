@@ -4,7 +4,7 @@
 
 > \[attr.x\]・\[x\]・x="…" がコンパイラの出力（ɵɵattribute・ɵɵdomProperty / ɵɵproperty / ɵɵariaProperty・consts）の段階から別の道を通る仕組み。null で removeAttribute に分かれる setElementAttribute、静的な属性を書く setUpAttributes、名前空間つきの属性（xlink:href）を NAMESPACE\_URIS で setAttributeNS にする行、DefaultDomRenderer2 の setAttribute・removeAttribute・setProperty と、@ で始まる名前を止める checkNoSyntheticProp。既定で出なくなった ng-reflect-\* が input に入れたときだけ付く行。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/domr-attributes-properties)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -565,7 +565,7 @@ consts: [["d", "", 3, "aria-label", "title", "innerHTML"], [3, "href"]],
 >
 > 下の枠に、この章の中で定義した本物のコンポーネント（テンプレートは 1 節の 3 通りの書き方をまとめたもの）を描きます。Renderer2 への呼び出しは、共通部品 `domr-probe.ts` の記録係（本物の RendererFactory2 を包んで、呼ばれた順に 1 行ずつ残す）が記録します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/domr-attributes-properties)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「描く」を押すと、ヘッドレスの Chrome（開発ビルド）では次の 24 回が記録されました（2026-11-04）。
 

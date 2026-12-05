@@ -4,7 +4,7 @@
 
 > \[(x)\] が入力と出力の 2 つとして TCB に書かれる行、signal を直接渡す双方向バインディング（allowSignalsInTwoWayBindings）と model() の型、signal forms の \[formField\] を特別に扱う signal\_forms.ts。双方向バインディングで出力の型が見られない開いている issue。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-two-way)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -574,7 +574,7 @@ signal forms の `[formField]="f"`（[Signal Forms の章](../signals/17-signal-
 >
 > ボタンで `Rating` の入力と出力の形を切り替えて TCB を作ります。強調した行が、入力の側の代入と出力の側の `subscribe` とその中身です。`[formField]` のボタンでは、デモの `FormField` に本物と見分ける印（`hasNgFieldDirective`）を付けています（本物は `@angular/forms/signals` から来たことでも見分ける。5 節の `isFieldDirective`）。inputs.ts・events.ts・bindings.ts・signal\_forms.ts は、この章を書いたときのサイトの 22.1.6 と読んでいるソースで同じでした。いまのサイトの 22.2.6 では、inputs.ts（646e9723db1。[第 10 回](10-typecheck-inputs.md)）・events.ts（312e1d80890）・bindings.ts（97e57157e46）に後から入った行があり、signal\_forms.ts は同じです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-two-way)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 2026-11-02 に Node で同じ関数を呼んで確かめた出力の要点です（位置と印のコメントは省いた）。
 

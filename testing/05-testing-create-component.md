@@ -4,7 +4,7 @@
 
 > TestBed.createComponent が TestComponentRenderer.insertRootElement で root0 のような id の要素を body に置き、ComponentFactory.create にテストモジュールを環境インジェクタとして渡す手順。コンパイルされていないときの 2 種類のエラー、inferTagName、NgZone.run で包む条件、\_activeFixtures への登録と getLastFixture。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/testing-create-component)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -353,7 +353,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > 本物の `createComponent`（`@angular/core` の公開 API）に、先に作った要素を `hostElement` として渡します。「テストと同じ」をオンにすると、作る前に箱の中の `[id^=tcc-root]` を外します（`removeAllRootElementsImpl` を箱の中だけで再現）。外された要素の `ComponentRef` は壊されずに残ることも見てください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/testing-create-component)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 |   | TestBed.createComponent | デモ（公開 API の createComponent） |
 | --- | --- | --- |

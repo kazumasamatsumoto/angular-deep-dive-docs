@@ -4,7 +4,7 @@
 
 > linker/query\_list.ts・destroy\_ref.ts・component\_factory.ts・compiler.ts・ng\_module\_factory\_loader.ts ほかの未読の行：QueryList の changes と dirty、DestroyRef.onDestroy の戻り値、v22 で公開 API から外れた ComponentFactory が説明に残る ComponentRef と、非推奨の Compiler・getModuleFactory が今どう動くか。
 
-angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cra-linker-misc)
+angular/angular · 読了 約 11 分 · 中核
 
 ---
 
@@ -459,7 +459,7 @@ L17 の「`ComponentFactory` が作ったコンポーネント」と 63 行目�
 > 押すと、このページ（本番ビルド）で本物の `@angular/core`（22.2.6）を呼び、結果を「このページ」の列に書きます。コンポーネントは文書に付けない要素の上に `createComponent` で作り、ApplicationRef には付けず、表を作り終えたら destroy します。作った環境の注入器とモジュールも destroy します。  
 >  「開発モード」の列は、同じ関数（cra-linker-misc.demo-lm.ts）を Node（domino の上の JIT）で動かした記録です。上の 2 つの小さな表（platform の `DestroyRef` と、重なった id）は platform を壊すか例外を投げるので、記録だけです（cra-linker-misc.demo-pd.ts）。4 つ目の表（cra-linker-misc.demo-cp.ts）も記録の再生です。`Compiler`・`getNgModuleById`・id を持つ NgModule をこのページで使うと、本番ビルドの最初に読む JS（Initial total）が 0.43 kB 増えたためです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cra-linker-misc)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（壊れたコンポーネントの DestroyRef に onDestroy）
 

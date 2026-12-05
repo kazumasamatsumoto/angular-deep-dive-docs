@@ -4,7 +4,7 @@
 
 > core の acceptance（ng\_project で AOT にした TestBed）と render3・JIT の spec、compiler の binder とパーサの spec、compiler-cli の ngtsc と compliance の spec が、このシリーズの各章の約束をどこで固めているか。runInEachFileSystem で数が 4 倍になることを含めた手元の結果。公開の issue がまだ無いので、merge された PR と、閉じたが中身の入った PR の表、コミットの月ごとの数と、angular-main の preprocessor の続き（684a89027bc・c7fd4a2ed99）。
 
-angular/angular · 読了 約 11 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/fgn-tests-issues)
+angular/angular · 読了 約 11 分 · 基礎
 
 ---
 

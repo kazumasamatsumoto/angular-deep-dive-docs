@@ -4,7 +4,7 @@
 
 > ng serve や --watch で createWatcher（Parcel watcher か chokidar）が ChangedFiles を渡し、build-action が再ビルドを回す行。SourceFileCache と各 BundlerContext が、変わったファイルを読んだ結果だけを捨てる行、.angular/cache の永続キャッシュ（既定は LMDB、予備に SQLite の CacheStore）、esbuild の incremental な rebuild。どこまでが再利用されるか。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cli-cache-watch)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -323,7 +323,7 @@ polling のときは待ち時間を間隔に合わせます。534 行目は「�
 >
 > 溜まっている変更：  なし
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cli-cache-watch)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 3. 再ビルドのループ
 

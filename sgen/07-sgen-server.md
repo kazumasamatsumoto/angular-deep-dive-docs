@@ -4,7 +4,7 @@
 
 > server/index.ts・files/\*：main.server.ts と app.config.server.ts・app.routes.server.ts の雛形、application builder の server と outputMode: 'static' の option、古い builder のときの tsconfig.server.json と server の target、依存と provideClientHydration。
 
-angular/angular-cli · 読了 約 11 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sgen-server)
+angular/angular-cli · 読了 約 11 分 · 発展
 
 ---
 
@@ -543,7 +543,7 @@ webpack の側の雛形には `app.routes.server.ts` がありません。standa
 >
 > `server` を option `{"project":"demo"}` で走らせた記録（22.2.7）。作られたファイル 3・書き換えられたファイル 4・予約された task 1。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sgen-server)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 表から読めることです。
 

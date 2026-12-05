@@ -4,7 +4,7 @@
 
 > area: compiler のラベルで開いている issue のうち、テンプレートの外側（プログラム・handler・静的な評価・import・差分ビルド・循環・HMR・診断）に関係するものと、この 1 年に閉じた issue の表。どの issue がこのシリーズのどの章の行に関係するか、2025 年 11 月〜2026 年に入った修正の読み方と、その修正に付いた spec。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-issues)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -70,7 +70,7 @@ git -C ../angular show --numstat <hash>
 >
 > 2026-11-05 に gh で取ったデータを、このページの中に持っています（通信はしない）。「章」の列は、その issue を読むときに開いておく章、「どこ」はその章の中の場所です。内容は題そのものではなく、日本語で短くしました。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngtsc-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 開いているもので一番コメントが多いのは #42011（55 件、TypeScript の incremental）・#37769（43 件、抽象クラスにもデコレーターが要る）・#37276（32 件、project references）・#48089（29 件、export した配列を imports に）です。どれも 2018〜2022 年の、1 つの関数の直しでは終わらない設計の話です。
 - 2026 年に立って開いているのは #71674（host バインディングの検査）だけでした。コメントは 0 件です。

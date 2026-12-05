@@ -4,7 +4,7 @@
 
 > schematics の変更は HostTree に積まれ、実行の最後に sink がまとめて書き出す。DryRunSink で検査してから HostSink で書く設計、Action（c / o / r / d）の列、衝突（MergeConflict）で止まったときにディスクが変わらない理由、--dry-run が書き込む sink を足さないだけであること。
 
-angular/angular-cli · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/schematics)
+angular/angular-cli · 読了 約 12 分 · 中核
 
 ---
 
@@ -804,7 +804,7 @@ angular/angular-cli · 読了 約 12 分 · 中核 · [サイトで読む（デ�
 >
 > 積んだ操作（Rule の中で呼んだ順）： まだありません
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/schematics)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

@@ -4,7 +4,7 @@
 
 > models.ts の前半の型と説明文：OnSameUrlNavigation、DeprecatedGuard と DeprecatedResolve、GuardResult と RedirectCommand（返しても投げても redirect）、MaybeAsync、UrlMatchResult と UrlMatcher、Data と ResolveData、LoadChildrenCallback、QueryParamsHandling。ガードの戻り値を替えて本物の Router に移らせ、説明に書かれた約束を確かめる。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/rmd-basic-types)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -244,7 +244,7 @@ L129 の `GuardResult` は `boolean | UrlTree | RedirectCommand` です（[ガ�
 >
 > 押すたびに `createApplication` で、このサイトとは別のアプリを作ります。ルートは `''`・`'home'`・`'login'` と、`canActivate` を付けた `'guarded'` です。`'/home'` に入ってから `'/guarded'` へ移り、そのあいだの `router.events` を記録します。`PlatformLocation` は pushState / replaceState を配列に積むだけの偽物で、「偽物の履歴への操作」の列がその記録です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/rmd-basic-types)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 開発モードの Node（同じ関数を domino の上で呼ぶ記録）と、このページの本番ビルドで、同じ結果になりました。
 
@@ -436,7 +436,7 @@ L129 の `GuardResult` は `boolean | UrlTree | RedirectCommand` です（[ガ�
 >
 > 押すと、それぞれ別のアプリを作って移動させ、結果を 1 行ずつ並べます。`htmlFiles` は 218〜220 行目の例そのまま、`atUser` は `'@bob'` を `posParams: {name}` に変える自前の matcher です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/rmd-basic-types)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 `'/docs/a.html'` は 2 セグメントなので、219 行目の `url.length === 1` で外れて `'**'` に落ちます。`QueryParamsHandling` の 5 行は、`'merge'` が `?a=1&b=2`、`'preserve'` が渡した `b: 2` を捨てて `?a=1&b=1`、残りの 3 つが `?b=2` です。
 

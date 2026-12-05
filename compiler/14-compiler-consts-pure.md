@@ -4,7 +4,7 @@
 
 > const\_collection.ts が静的な属性・クラス・スタイル・テンプレート属性を AttributeMarker で区切った配列にまとめ、consts のインデックスで共有する行、pure\_literal\_structures.ts と pure\_function\_extraction.ts が \[x\]="\[a, b\]" の配列リテラルを ɵɵpureFunction2 に変えて毎回の生成を避ける理由、chaining.ts が同じ命令の連続を ɵɵproperty(...)(...) の連鎖にまとめる行。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/compiler-consts-pure)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -757,7 +757,7 @@ phases 配列の 61 番目です（位置は[第 12 回](12-compiler-slots-vars.
 >
 > CpSample の 0 番は `["title", "static", Classes, "card", "big", Styles, "color", "red", "padding", "4px", Bindings, "click", "id"]` になるはずです。`click` が `id` より前なのは、リスナーが作成側の op で、`unit.ops()` が作成側を先に返すからです（3 節）。2 つの `li` は 1 番を共有し、`p` は 2 番 `[Bindings, "title"]`。vars 5 は、`[id]` 1・`[title]` 1・3 要素の配列リテラルの pure function（引数 2 個）1 + 2 = 3 です（[第 12 回](12-compiler-slots-vars.md)）。この章のコンポーネントの consts には、`<app-code>` の `[file]` などの束縛名や、`class="demo"` などが並びます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/compiler-consts-pure)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. pure function：\[x\]="\[a, b\]" を毎回作らない
 

@@ -4,7 +4,7 @@
 
 > navigate / navigateByUrl / NavigationExtras → scheduleNavigation → handleNavigationRequest。navigationId、Promise の resolve/reject、PendingTasks への登録、UrlHandlingStrategy.extract、同じ URL のとき NavigationSkipped になる判定（onSameUrlNavigation）。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/router-navigation-request)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -621,7 +621,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > navigation\_transition.ts L502-521 と L1014-1050 の判定を手元で再現します。本物は UrlTree.toString() で比べますが、ここでは末尾の '/' をそろえた文字列比較です。UrlHandlingStrategy は既定とみなします。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/router-navigation-request)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 7. UrlHandlingStrategy.shouldProcessUrl：3 つの分岐
 

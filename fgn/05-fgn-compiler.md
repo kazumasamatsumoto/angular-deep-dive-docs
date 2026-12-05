@@ -4,7 +4,7 @@
 
 > foreignImports を AST の形だけで読む行（a19c02706fd）、要素名で外のコンポーネントに照合する 3 か所の表（d596d8bd0ac）と、ディレクティブと両方に当たると TS500 になること、@content のパーサと置き場所・名前の検査（1f6e843648f・79e5d5d75f0・337442453b7）、resolve\_foreign\_content の phase と reify、制御フローの中（5bd00add071・2e442f78762）、props は式だけ型チェックされること（aeb55c8bc10）。compiler-cli 22.1.6 と 22.2.6 で 26 のテンプレートをコンパイルした診断と出力、部分コンパイルで foreignImports が消える記録。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/fgn-compiler)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -1196,7 +1196,7 @@ c7fd4a2ed99 は、preprocessor の検査に 4 節の関連メッセージ（firs
 >
 > 手元の作業フォルダの記録スクリプトが、`foreignImports` を持つ小さなコンポーネントを @angular/compiler-cli 22.1.6（このサイトの node\_modules）で `performCompilation`（`strictTemplates`）にかけ、診断の code と出力のテンプレート関数を集めました。22.2.6 でも同じでした。ブラウザでは何もコンパイルしません。外のコンポーネントの代わりは中身の無い関数で、`miniImport` は受け取った値をそのまま返します（ngtsc は評価しないので、形だけあれば足ります）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/fgn-compiler)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ### 記録に出た診断の一覧
 

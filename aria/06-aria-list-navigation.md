@@ -4,7 +4,7 @@
 
 > ListNavigation の next / prev / first / last / goto が \_advance と \_peek で、wrap と無効な項目の飛ばし方（ListFocus.isFocusable）を見ながら次の項目を探す行。peek 系が動かずに先を見る理由と使っている場所（Toolbar・Menu）。orientation と textDirection は入力にあるが ListNavigation は読まず、矢印キーの読み替え（右から左で左右が逆）は ListboxPattern の prevKey / nextKey が受け持つこと。
 
-angular/components · 読了 約 11 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/aria-list-navigation)
+angular/components · 読了 約 11 分 · 中核
 
 ---
 
@@ -280,7 +280,7 @@ peek 系を「動かずに覗く」目的で使っているのは、src/aria で
 >
 > 本物の `ngListbox`（@angular/aria 22.2.7）です。「3」と「5」は `[disabled]="true"`。外側の `div` に CDK の `Dir` ディレクティブ（`[dir]`）を付けています。Tab でリストに入り、矢印キー・Home・End を押してください。キーを押すたびに、押す前と描画のあとの「今の項目」（`data-active="true"` の項目）を下に出します（新しい行が上）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/aria-list-navigation)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - wrap を外して「5」の上で ArrowDown（softDisabled を外していれば「4」の上で）を押すと「（動かない）」になります。図の下半分、122 行目の `i < itemCount` です。
 - softDisabled を外すと「3」「5」を飛ばします（123 行目の `isFocusable` が偽）。End は「4」に止まります（92〜93 行目の `peekLast`）。

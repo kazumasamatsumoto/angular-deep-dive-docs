@@ -4,7 +4,7 @@
 
 > downgradeComponent が返す terminal なディレクティブの定義、link が親の注入器を探して ParentInjectorPromise を置く順、DowngradeComponentAdapter がコンポーネントを作り、属性を $observe / $watch でつなぎ、ngOnChanges と detectChanges を自分の watcher で呼び、output を購読する順、signal の input（5f56a658375）と model()（8d31b82116c）を applyValueToInputSignal で書く行と transform を通らないこと、output emitter（cd7c170763b）と #48032 の今、投影の照合と番号の並べ替え、中身をもう一度コンパイルしていた問題の修正（angular-main の b2d3ba9f5f0、22.2.4 などへ backport）。
 
-angular/angular · 読了 約 15 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/upg-downgrade-component)
+angular/angular · 読了 約 15 分 · 発展
 
 ---
 
@@ -982,7 +982,7 @@ AngularJS の要素が消えると jqLite が要素に `$destroy` のイベン�
 >
 > `<work>/upg-demo/a/record-downgrade.mjs` の記録です（AngularJS 1.8.3・@angular/upgrade 22.1.6・@angular/core 22.1.6・jsdom 26.1.0）。AngularJS のテンプレートは `<ng2-greet ng-if="show" name="Hi {{who}}" [title]="title" bindon-value="m.val" (clicked)="onClicked($event)" on-picked="onPicked($event)"><span class="head">…</span> text <b>bold</b></ng2-greet>` です。`name` は `@Input`（setter で記録）、`title` は `input()`、`value` は `model()`、`clicked` は `EventEmitter`、`picked` は `output()` です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/upg-downgrade-component)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 段を進めると、この章の行がこの順で見えます。
 

@@ -4,7 +4,7 @@
 
 > Promise そのものが差し替えられる。then のコールバックは \_microTaskQueue に入り、最外のタスクが終わった瞬間に drainMicroTaskQueue が一気に流す。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/zone-microtask)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -366,7 +366,7 @@ Task の callback（292〜315 行目）は、303〜304 行目で **`zone.run(del
 >
 > Task の中と外で `promise.then(cb)` を呼んだときの違いを見ます。Task の中では finally（L1437）が流し、外ではネイティブ microtask（L1539）が流します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/zone-microtask)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. ネイティブ Promise と fetch の then も包む
 

@@ -4,7 +4,7 @@
 
 > KeyboardEventManager・PointerEventManager・ClickEventManager が on(修飾キー, キー, 処理) で config を積み、handle が合ったものを全部、積んだ順に走らせる仕組み。getModifiers・hasModifiers（完全一致のビット）、preventDefault と stopPropagation の既定、Pattern の keydown が computed で、組み立てのときに読んだ signal が変わったときだけ作り直される理由、isFakeClick・isProgrammaticClick、プロトタイプ汚染を避けた変更と、配列なしの Ctrl | Shift が合わない落とし穴。
 
-angular/components · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/aria-events)
+angular/components · 読了 約 12 分 · 中核
 
 ---
 
@@ -587,7 +587,7 @@ Aria の Pattern は、「Shift を押しながら ↓ なら範囲を選ぶ」�
 >
 > 本物の `ngListbox` に `[multi]="true"` と `selectionMode="explicit"` を付けています。キーボードで操作できます。Tab でリストに入り、↑ ↓ で動きます。次を押してみてください：Shift だけ、Shift+↓ を 2 回、Space、Ctrl+A（Mac は ⌘+A）、Home、End、Ctrl+Shift+Home、Tab、Ctrl+B。リストの外側の `div` に `(keydown)` があり、泡立って届いたかを記録します。描画のあとに `event.defaultPrevented`・`document.activeElement`・`[(value)]` を読みます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/aria-events)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 見るところは 4 つです（2026-11-02 にヘッドレスの Chrome で apple にフォーカスを置いてキーを送り、ログで確かめました。サイトを 22.2.7 に上げたあと 2026-11-17 に同じキーを送っても、4 つとも同じでした。keyboard-event-manager.ts の 22.2.7 での違いは 63 行目の `Modifier.hasOwnProperty(…)` が `Object.hasOwn(Modifier, …)` になった 1 行だけで、結果は変わりません）。
 

@@ -4,7 +4,7 @@
 
 > route-config.ts の未読の行：ServerRenderingFeature の形、withRoutes の doc と 262 行目の { routes }、withAppShell が ɵcmp でコンポーネントか関数かを分けて ROUTES に足し、注入器ができたときに appShellRoute を書き足す行、ServerRenderingOptions と 2 つのオーバーロード・hasOptions。本物の provideServerRendering を 10 通り呼んで、返る provider の木と注入器の値（maxResponseBodySize: 0 が既定の 1MB になることなど）を並べる。
 
-angular/angular-cli · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ssrl-provide)
+angular/angular-cli · 読了 約 12 分 · 中核
 
 ---
 
@@ -343,7 +343,7 @@ TypeScript のオーバーロード（同じ名前の関数に、呼べる形を
 >
 > `globalThis.ngServerMode`：スクリプトの最初 `undefined` → @angular/ssr を import したあと `undefined` → 最初の `provideServerRendering()` のあと `true`。import だけでは立たず、呼んだときに platform-server 版の L35〜37 が立てます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ssrl-provide)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > [!NOTE]
 > **ポイント**

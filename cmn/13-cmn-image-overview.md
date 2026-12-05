@@ -4,7 +4,7 @@
 
 > NgOptimizedImage の入力（ngSrc・width・height・priority・fill・loading・placeholder など）と、ngOnInit の開発モードの検査（assert の関数の並び）、setHostAttributes が loading・fetchpriority・decoding・width・height を書く行、priority の数の数え方、初期化のあとの入力の変更を止める assertNoPostInitInputChange。ページの上で本物の NgOptimizedImage を描いて、img に書かれた属性を見るデモ。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-image-overview)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -569,7 +569,7 @@ core の 2 つの transform は [cdk-platform-bidi](../cdk/02-cdk-platform-bidi.
 >
 > 「描く」を押すと、この章の中の小さなコンポーネント（`<img [ngSrc] [width] [height] [priority] [fill] [loading]>` を 1 つ持つ）を `createComponent` で作り、下の枠に描きます。`NgOptimizedImage` はこのサイトの本物（`@angular/common` 22.2.6）です。`IMAGE_LOADER` だけはこのコンポーネントの `providers` で差し替えていて、頼まれた幅と高さを文字で描いた SVG を `data:` の URL で返します（通信しません）。「Renderer2 への呼び出し」は、このサイトの本物の `RendererFactory2` を記録係で包んで（`domr-probe.ts`）、`img` に届いた呼び出しを順に並べたものです。width は 0〜1200 に丸めます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-image-overview)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 見どころ：Renderer2 の表で、`setAttribute` が width → height → loading → fetchpriority → decoding → ng-img → src → srcset の順に並びます（489〜506 行目の順）。開発ビルドなら、その前後に `listen … load` と `listen … error` が並びます。3 節の「読み込んだ後に縦横比を見る」リスナーです。最後に並ぶ `removeStyle` は、1 節の 260〜269 行目のホストのスタイルのバインディングが最初の変更検知で `null` だった分です（fill でも placeholder でもないので、どれも書かずに外す側の呼び出しになる）。priority を付けると loading が `eager`、fetchpriority が `high`、decoding が `sync` に変わります。「width を undefined で渡す」は、`width` がない、ではなく `width` has an invalid value で止まります（2 節の 41 行目と 3 節の 1208・1063 行目）。
 

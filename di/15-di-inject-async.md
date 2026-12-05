@@ -4,7 +4,7 @@
 
 > injectAsync(() =&gt; import(...)) は注入コンテキストで inject(Injector) を捕まえ、呼ばれたときに 1 回だけ loader を実行して injector.get する関数を返す。maybeUnwrapDefaultExport による default export の扱い、prefetch オプションと onIdle が IDLE\_SERVICE の requestOnIdle を Promise にする行。@defer の idle トリガーとの関係と、使い所。
 
-angular/angular · 読了 約 10 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/di-inject-async)
+angular/angular · 読了 約 10 分 · 中核
 
 ---
 
@@ -406,7 +406,7 @@ angular/angular · 読了 約 10 分 · 中核 · [サイトで読む（デモ�
 >
 > `LazyGreeter` は `@Injectable({providedIn: 'root'})` で、章の .ts からは `import()` と `import type` でしか参照しません。子コンポーネントは 2 つの `injectAsync` を持ちます。A は `import(...).then(m => m.LazyGreeter)`、B は `import(...)`（default export）で、B だけ `prefetch: () => onIdle({timeout: 2000})` を付けています。「子を作る」を押すたびに子コンポーネントを作り直します（ログの時刻は子の生成からの経過）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/di-inject-async)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 作った直後：ログは「生成」だけ。idle になると「prefetch: onIdle が resolve」→「loader B を呼んだ」（2 節 79 行目 → 71 行目）
 - idle の後に B を押す：loader B はもう呼ばれない（70 行目で `loadedPromise` がある）。A を押す：A は別の `injectAsync` なので loader A が 1 回呼ばれ、2 回目以降は呼ばれない

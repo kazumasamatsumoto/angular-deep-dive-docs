@@ -4,7 +4,7 @@
 
 > provideHttpClientTesting が HttpBackend を HttpClientTestingBackend に差し替える行、送られたリクエストを open 配列に積み、expectOne / match / verify が探す手順、TestRequest.flush / error / event が Observable にイベントを流す行。インターセプタは本物が通る理由と、provideHttpClient より後に書く必要がある理由。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/http-testing)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -543,7 +543,7 @@ HttpClient を使うサービスのテストでは、`provideHttpClientTesting()
 >
 > 章の中では `TestBed` を使えないので、`createEnvironmentInjector([provideHttpClient(withInterceptors([log])), provideHttpClientTesting()], ...)` で TestBed と同じ並びの注入器を作り、そこから `HttpClient` と `HttpTestingController` を取り出しています。バックエンドがテスト用なので、どのボタンを押してもネットワークには出ません。「送る」で `http.get(url).subscribe(...)`、ほかのボタンで `HttpTestingController` を呼びます。投げられた例外は画面に出します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/http-testing)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 試すと次のことが確かめられます。
 

@@ -4,7 +4,7 @@
 
 > tools/angular/compilation/aot-compilation.ts の未読の行と、angular-compilation.ts（AngularCompilation の土台）・compiler-options.ts・diagnostics.ts：tsconfig の読み込みと上書き、差分の再コンパイル、診断の集め方と esbuild のメッセージへの変換、emitAffectedFiles。
 
-angular/angular-cli · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/bcu-aot)
+angular/angular-cli · 読了 約 13 分 · 中核
 
 ---
 
@@ -748,7 +748,7 @@ Angular の変換だけを当てた結果（418〜425 行目、前の章の引�
 >
 > modifiedFiles：（無し。1 回目）
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bcu-aot)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 | 版 | emitDecoratorMetadata の警告と注記（同じ入力を transformCompilerOptions に） |
 | --- | --- |

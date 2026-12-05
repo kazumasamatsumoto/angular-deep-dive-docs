@@ -4,7 +4,7 @@
 
 > ServeCommandModule → ArchitectCommandModule.run → runSingleTarget → Architect.scheduleTarget。「@angular/build:dev-server」という文字列が、どうやって 1 つの関数に変わるのか。
 
-angular/angular-cli · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/boot-architect)
+angular/angular-cli · 読了 約 12 分 · 中核 · [▶ 動画で見る](https://youtu.be/IGHJXGwj5SM)
 
 ---
 
@@ -442,7 +442,7 @@ angular/angular-cli · 読了 約 12 分 · 中核 · [サイトで読む（デ�
 >
 > 左の行番号は `node-modules-architect-host.ts`。値は `builders.json` の実物です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/boot-architect)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 6. loadBuilder：パスを import して「ビルダーであること」を確認する
 

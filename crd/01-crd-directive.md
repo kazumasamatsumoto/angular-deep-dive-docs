@@ -4,7 +4,7 @@
 
 > metadata/directives.ts の Directive の未読の行：selector の書ける形、inputs と outputs の文字列の形、host の書き方、providers、exportAs、queries、standalone、hostDirectives の説明と例。説明の約束を本物で確かめる。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/crd-directive)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -426,7 +426,7 @@ selector の文字列は、AOT でも JIT でもコンパイラの `CssSelector.
 >
 > 押すと、本物の `@angular/core`（22.2.6）で小さなコンポーネントを行ごとに `createComponent` で作り（文書に付けない div の上）、`detectChanges` して DOM と記録を読み、すぐ destroy します。このページは AOT でコンパイルされています。「JIT（記録）」の列は、同じ関数を Node（domino の上の JIT、開発モード）で走らせた手元の記録です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/crd-directive)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 📄 `DEMO 1「selector の形」のテンプレート（data-k は表の行の番号）`
 

@@ -4,7 +4,7 @@
 
 > DefaultUrlSerializer.parse → UrlParser.parseRootSegment → parseChildren → parseSegment。/a/b;x=1(aux:c)?q=1#f がどの関数でどの木になるか。マトリックスパラメータと副アウトレットの括弧の扱い、serialize で戻す手順まで。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/router-url-tree)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -816,7 +816,7 @@ angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモ�
 >
 > このページの `inject(UrlSerializer)`（= `DefaultUrlSerializer`）に文字列を渡しています。木はそのまま描き、下に `serialize` で戻した文字列を出します。副作用はありません（ページは移動しません）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/router-url-tree)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

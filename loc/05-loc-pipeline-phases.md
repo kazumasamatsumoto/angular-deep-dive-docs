@@ -4,7 +4,7 @@
 
 > テンプレートパイプラインが i18n のために走らせる段を順に（create\_i18n\_contexts・propagate\_i18n\_blocks・i18n\_text\_extraction・convert\_i18n\_bindings・resolve\_i18n\_element\_placeholders・resolve\_i18n\_expression\_placeholders・assign\_i18n\_slot\_dependencies・apply\_i18n\_expressions など）。I18nStartOp・I18nContextOp・I18nExpressionOp の形と、ng-template の中のメッセージを外のメッセージにつなぐ仕組み。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/loc-pipeline-phases)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -1180,7 +1180,7 @@ update の op を前から見て、`I18nExpressionOp` ごとに 49 行目で「�
 >
 > 「コンパイルする」を押すと、`loc-compile.ts` の `compileI18nTemplate`（本物の `parseTemplate` → `compileComponentFromMetadata`。legacy ID は付けない）で JS を作り、出力から `ɵɵi18nStart(…)` の呼び出しと、`goog.getMsg` の第 2 引数（名前 → 印の表）を正規表現で抜き出します。印の「意味」の列は 12 節の 260 行目を逆に読んだものです。ngtsc の出力とは括弧や改行の付き方が少し違います。`*ngIf` はディレクティブが無くてもテンプレートになるので、そのまま試せます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/loc-pipeline-phases)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 最初の例では、`span`（`*ngIf`）・`ng-template`・`@if` の 3 つの子のビューに 1・2・3 が振られます。`startTagSpan` が `�*2:1��#1:1�`（テンプレートと要素の 2 つ）、`closeTagSpan` が `�/#1:1��/*2:1�`（逆順）になるのが 12 節の 226〜228 行目です。`interpolation_1` の `�0:1�` は、サブテンプレート 1 の中で 0 番目の式です。`<span>` を 2 つにすると `[…|…]` のリストが出ます。
 

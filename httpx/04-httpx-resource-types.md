@@ -4,7 +4,7 @@
 
 > resource.ts の HttpResourceFn（httpResource と text・blob・arrayBuffer の入口が、それぞれ url・request × defaultValue の有無の 4 つのシグネチャを持つ）、実行時に違うのは responseType だけであること、parse・defaultValue・equal の型（NoInfer）と TypeScript に聞いた記録、parse が呼ばれる 2 か所（応答と転送キャッシュ）、HttpResourceRef の headers・statusCode・hasValue。本物の httpResource をページで動かすデモと、開いている #66636（parse からヘッダーを読みたい）を行から読む。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/httpx-resource-types)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -557,7 +557,7 @@ console.log(JSON.stringify({ typescript: ts.version, cases: CASES.map(([id, expr
 >
 > ボタンを押すと、本物の `@angular/common/http` を `import()` で読み、`provideHttpClient()` と 差し替えの `HttpBackend`（受け取った `HttpRequest` を書き、300ms あとに決めた応答を返すだけ）で注入器を作り、`httpResource` を 1 つ作ります。`effect` が `status()`・`value()`・`headers()`・`statusCode()` を読み、変わるたびに 1 行書きます（`effect` の行に色が付きます）。ネットワークには出ません。応答には `X-Total-Count: 42` のヘッダーが付きます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/httpx-resource-types)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 押すと分かることです（本番ビルドをヘッドレスの Chrome で動かした結果は、章末の「テストと直し方」にあります）。
 

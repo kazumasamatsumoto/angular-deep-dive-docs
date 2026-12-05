@@ -4,7 +4,7 @@
 
 > ɵɵInheritDefinitionFeature が static の鎖を上がり、Object.hasOwn で親自身の def だけを拾う行、inputs・outputs・hostBindings・クエリ・hostAttrs・hostVars・アニメーションの合わせ方、親の features のうち ngInherit を持つものだけを子に呼び直す行、同じ祖先を 2 回混ぜないための shouldInheritFields。汚された prototype への対策（e6953793542）を作業木で前の形に戻し、飾りのない中間のクラスで同じ def が 2 回混ざっていたことも確かめる。ページの上の本物の 3 段の継承で、混ぜられた def を読む。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/hdi-inherit-runtime)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -508,19 +508,19 @@ angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモ�
 >
 > この章には、AOT でコンパイルされた 3 段のクラスがあります。`IrBase` はセレクタの無い `@Directive` で、signal の入力 `tag`・デコレーターの入力 `@Input('irNote') note`・`@Output() pinged`・`viewChild('marker')`・ host の `class: 'ir-base'`・`title: 'from IrBase'`・`[attr.data-ir-tag]`・`(click)` を持ちます。`IrPlain` は Angular の機能を使わない飾りのないクラス、`IrChild` は `@Component` で、入力 `size`・host の `class: 'ir-child'`・`title: 'from IrChild'`・`[attr.data-ir-size]` と、`#marker` のあるテンプレートを持ちます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/hdi-inherit-runtime)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > **🧪 DEMO ② — 子を作って、入力と host の値を見る**
 >
 > `createComponent(IrChild)` で作り、`setInput('tag')`・`setInput('irNote')`・`setInput('size')` をしてから変更検知を 1 回走らせます。作った要素（下の枠の中）を押すか、「ホストを押す」で、親の `(click)` が親の `@Output` を出します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/hdi-inherit-runtime)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > **🧪 DEMO ③ — Object.prototype を汚して def を作る／ディレクティブがコンポーネントを継承する**
 >
 > 「汚して作る」は、`Object.prototype.ɵdir` に `{ hostAttrs: ['data-pwned', 'yes'], hostVars: 7 }` を入れ、その場で `class Bare {}` と `class extends Bare {}` を作って `ɵɵdefineDirective({ features: [ɵɵInheritDefinitionFeature] })` を呼び、`finally` で必ず元に戻します。「継承させる」は、`class extends IrSomeComponent {}`（`ɵcmp` を持つ）をディレクティブとして定義し、セレクタのある場合と無い場合の例外を捕まえて出します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/hdi-inherit-runtime)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 本番ビルドをヘッドレスの Chrome で開き、全部のボタンを押した結果です（2026-11-15、コンソールのエラーと警告は 0 件）。① では `IrChild.ɵcmp` の inputs が `size, tag, irNote`、`hostVars` が 1 → 2、`hostAttrs` が `["title","from IrChild",1,"ir-child","ir-base"]`（子の属性が前、`title` は子の値、class は両方）、`hostBindings` は新しい関数、`viewQuery` は親と同じ関数で、`IrPlain.ɵdir === IrBase.ɵdir` が true なのに `Object.hasOwn(IrPlain, 'ɵdir')` は false でした。② では `data-ir-tag`（親の host バインディング）と `data-ir-size`（子）の両方が付き、親の `viewChild` が子のテンプレートの `<span class="ir-marker">` を見つけ、押すと親の `@Output` が出ました。③ では、汚したあとの `Bare.ɵdir` は汚した値を返すのに、継承の feature を通した def の `hostAttrs` は `null`・`hostVars` は 0 でした。ディレクティブがコンポーネントを継承すると、セレクタがあっても無くても例外の code は 903 で、本番ビルドではメッセージが `NG0903` だけになります（開発ビルドでは「Directives cannot inherit Components. …」まで出ます）。
 

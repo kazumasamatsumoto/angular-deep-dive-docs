@@ -4,7 +4,7 @@
 
 > schematics/src/workflow/\*・sink の残り・tools/\*・tasks/\*：BaseWorkflow と NodeWorkflow の実行の順と lifeCycle、reporter のイベントの順、schema の既定値が入る条件、collection.json を探す engine host（相対パス・node\_modules・別名・extends・名前のキャッシュ）、npm install と RunSchematicTask の task の実行。
 
-angular/angular-cli · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/dvk-workflow)
+angular/angular-cli · 読了 約 13 分 · 中核
 
 ---
 
@@ -917,7 +917,7 @@ schematic の側にも `extends` があります。221〜234 行目、`"extends"
 >
 > 下の段のボタンを押すと記録が出ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/dvk-workflow)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（ng generate の下で）
 

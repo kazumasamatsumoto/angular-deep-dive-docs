@@ -6,7 +6,7 @@
 
 コンポーネントのテンプレートに &lt;ng-content select="\[header\]"&gt; と 1 行書くと、コンパイラは「このコンポーネントは投影の枠をいくつ持ち、どの枠がどのセレクタか」を定義に書き込み、実行時の Angular は、使う側がタグの中に書いたノードを枠に振り分けて、ng-content の場所に描きます。このシリーズでは、その振り分けと描画を、コンパイラの出力と core の projection.ts・node\_manipulation.ts の行で 1 つずつ確かめます。セレクタの照合の規則の入口は template シリーズの「ng-content のセレクタは CSS ではない」にあるので、ここではその先を読みます。
 
-全 6 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/proj)
+全 6 章
 
 1. [1 行の ng-content が生むもの：投影の全体像](01-proj-what-declared.md)  
    &lt;ng-content&gt; と &lt;ng-content select="\[header\]"&gt;、既定の内容つきの枠を書いたコンポーネントと、それを使う側のテンプレートを本物のコンパイラにかけ、出てきた ngContentSelectors・ɵɵprojectionDef・ɵɵprojection と、使う側の何も変わらない出力を指さす。枠の番号は配列の位置で \* も特別扱いされないこと、命令のコメントの 2 か所が古いこと。「枠を宣言するのは中の側、ノードを作るのは外の側」という分担と、実行時に振り分け → 描画と進む地図。

@@ -4,7 +4,7 @@
 
 > platform-browser/src/browser.ts の未読の説明文：bootstrapApplication の例（selector の無いルートは NG05104）と引数、BootstrapContext（サーバーでは必須で、渡すとブラウザーの platform の provider は足されない）、createApplication（platform は使い回し、あとの platformBrowser() は開発モードだけ NG0400）、provideProtractorTestingSupport の説明に無い option、BrowserModule の古い一文と二重読み込みの例外。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/pbd-browser)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -273,7 +273,7 @@ Testability を作ると、最初の 1 つが `window.getAngularTestability` と
 >  ほかのボタンと「開発モード（記録）」の列は、同じ関数（pbd-browser.demo-bs.ts と、記録だけに使う pbd-browser.demo-rec.ts）を Node（domino の上の JIT）で関数ごとに起動し直して動かした記録です。開発モードの例外や console の行、platform を新しく作る手順は、ページでは出せないか、ページの状態を変えるためです。  
 >  2・3 つ目もはじめはページで動かしていましたが、本番ビルドの最初に読む JS（Initial total）が、`provideProtractorTestingSupport` を呼ぶと 486.46 kB から 491.72 kB に（Testability のクラスが最初の chunk に入る）、`bootstrapApplication` を章から呼ぶと 486.47 kB に（main の export が 1 つ増える）なったので、記録にしました。この章の今の形では 486.46 kB のままです。「説明と違う」の行は左に印を付けます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/pbd-browser)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（createApplication のあとで platformBrowser() を呼んだとき）
 

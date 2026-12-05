@@ -4,7 +4,7 @@
 
 > bin/ng.js → bootstrap.js → lib/init.ts → lib/cli → runCommand。グローバルにインストールした CLI が、プロジェクト内の CLI に処理を委ねる仕組みまで。
 
-angular/angular-cli · 読了 約 11 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/boot-ng-command)
+angular/angular-cli · 読了 約 11 分 · 基礎 · [▶ 動画で見る](https://youtu.be/YlixfTq1qmE)
 
 ---
 

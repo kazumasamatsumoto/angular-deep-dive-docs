@@ -4,7 +4,7 @@
 
 > PULL\_REQUEST\_TEMPLATE.md の項目、.github/workflows/pr.yml が走らせる検査と、.ng-dev/pull-request.mjs の requiredStatuses で決まるマージに必須の 5 つ、.pullapprove.yml で決まるレビューの担当（触ったファイルに当たる group 全部と作者以外の 1 人）、CLA、target: と action: のラベルと angular-robot.yml の merge の条件、merge-ready の状態、週替わりの caretaker が ng-dev pr merge で main へ rebase マージし対象ブランチへ cherry-pick する流れ、Google 内部のテスト（google-internal-tests.yml・google-sync-config.json・google-markers.md）。レビューで指摘されたときの直し方。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/contrib-pr-flow)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 
@@ -731,7 +731,7 @@ autosquash の方式（37262 行目の分かれ道）を通ったときは、こ
 >
 > angular-robot.yml の 49〜72 行目、pull-request.mjs の 27〜33 行目、.pullapprove.yml の 69〜71・525〜530 行目、triage-and-labelling.md の 95〜113 行目を小さく再現した表です。本物の bot や PullApprove の判定を呼ぶわけではありません。上から順に、最初に満たしていないものが「いま待っているもの」です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/contrib-pr-flow)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 全体の trace
 

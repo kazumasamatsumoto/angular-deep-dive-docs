@@ -6,7 +6,7 @@
 
 ng new を打つと最初のファイルが並び、ng generate を打つとコンポーネントやサービスのファイルが増えます。その中身は @schematics/angular の各 schematic で、schema.json の option を読み、files/ の雛形を template で埋め、ワークスペースの angular.json や app.config.ts を書き換えています。これまでのシリーズは schematic の道具（Tree・Change・ast-utils・standalone の書き換え）と移行を読み、component の schematic を 1 本読みましたが、ng-new・application・ssr・server・app-shell・library・config・ai-config など、ファイルを作る側の schematic の約 3300 行はまだ読まれていません。このシリーズでは、それぞれの schematic が option をどう解釈し、どの雛形を選び、何を書き換えるのかを、本物の @schematics/angular を Node で動かした Tree の記録と並べて読みます。最後に spec と issue を読みます。
 
-全 12 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/sgen)
+全 12 章
 
 1. [ng new の schematic：ng-new と workspace](01-sgen-ng-new.md)  
    packages/schematics/angular/ng-new/\*・workspace/\*：ng new の option が workspace・application・ai-config の 3 つの schematic にどう分かれて渡り、empty() の上で重ねて move で動かすか、空のワークスペースの雛形（angular.json・package.json・.vscode）、パッケージマネージャの版を聞く execSync、git の初期化と npm install の task。

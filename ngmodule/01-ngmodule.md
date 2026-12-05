@@ -4,7 +4,7 @@
 
 > @NgModule の 7 つのフィールド（declarations / imports / exports / providers / bootstrap / schemas / id）が、クラスに付く 3 つの静的フィールド ɵmod / ɵinj / ɵfac にどう分かれるか。NgModuleDef の形、standalone が既定になった行、シリーズ全体の地図。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -541,7 +541,7 @@ v19 以降、`@Component` / `@Directive` / `@Pipe` は何も書かなければ s
 >
 > @NgModule に書くフィールドを選ぶと、AOT（全体コンパイル）/ JIT それぞれで ɵmod・ɵinj・ɵɵsetNgModuleScope の引数がどうなるかを表にします。ソースを読んで固定した表で、コンパイラは動かしていません。根拠の行番号は第 2 回・第 3 回で引用します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 6. このシリーズで追う関数
 

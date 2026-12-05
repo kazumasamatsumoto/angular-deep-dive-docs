@@ -4,7 +4,7 @@
 
 > tsconfig の angularCompilerOptions（strictTemplates と、strictInputTypes などの個別の strict フラグ）が、NgCompiler の getTypeCheckingConfig で TypeCheckingConfig の 26 項目に展開される行と、個別のフラグが表に勝つ優先順位。strictTemplates が既定で真になった変更（PR #67802）と fullTemplateTypeCheck の削除（#67792）、どの項目が TCB のどこを変えるか。
 
-angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-config)
+angular/angular · 読了 約 11 分 · 中核
 
 ---
 
@@ -261,7 +261,7 @@ TCB を作る側（`@angular/compiler`）が受け取るのは `TypeCheckingConf
 >
 > 「TCB を作る」を押すか、チェックボックスを変えてください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-config)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 「位置のコメントを消す」は、`tcb()` の助け（[第 1 回](01-typecheck-overview.md)）と同じ正規表現でコメントを消す表示だけの切り替えです。「strictTemplates: false の表にする」は、チェックボックスの 12 項目に加え、表に無い `alwaysCheckSchemaInTemplateBodies`・`checkTypeOfAnimationEvents`・`checkTypeOfNonDomReferences`・`useContextGenericType`・`strictLiteralTypes` も非 strict 側の値にします。試すと次のことが見えます。
 

@@ -4,7 +4,7 @@
 
 > branches-and-versioning.md の main と 22.1.x のような版のブランチ、リリースの列車（next・rc・latest）と、ng-dev が各ブランチの package.json の version から今の列車を決める仕組み。target: patch / minor / major / rc / lts のどれを選ぶかで変更がどのブランチに入るか（ng-dev のコードと手引きの食い違いも）、feat や破壊的変更を弾く検査、CHANGELOG に出る形、セマンティックバージョニングと破壊的変更の時期、LTS と非推奨（deprecation）の方針。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/contrib-branches)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -719,7 +719,7 @@ $ git log -1 --format=%b cbb8702143 | grep 'cherry picked'
 >
 > ng-dev の 2 つの関数（5 節の種類の検査 cli.mjs L36659-36689、4 節のブランチの決定 cli.mjs L35695-35779）を小さく再現した表です。各時点のブランチと版は、git のタグと origin の各ブランチの package.json から読みました。「次に出る版」は番号を 1 つ上げただけの目安です（実際には列車が進んで別の版になることがあります）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/contrib-branches)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 全体の trace
 

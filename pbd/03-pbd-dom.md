@@ -4,7 +4,7 @@
 
 > platform-browser/src/dom の events/event\_manager.ts・event\_manager\_plugin.ts・key\_events.ts・dom\_renderer.ts・shared\_styles\_host.ts・util.ts の未読の説明文：EVENT\_MANAGER\_PLUGINS の置き場所、キーの名前の決まり（keydown.shift.enter・code.\* など 20 の名前を本物のテンプレートで当てる）、addEventListener の戻り値、REMOVE\_STYLES\_ON\_COMPONENT\_DESTROY、開発モードだけの addBaseHrefToCssSourceMap、exportNgVar。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/pbd-dom)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -374,7 +374,7 @@ DEMO の「キーの名前」の部品は、20 の名前をテンプレートの
 >  下の 1・2 つ目のボタンは、このページで本物を動かします。1 つ目はコンポーネントを文書に付けない要素の上に作り、`createApplication` で小さなアプリも作って、最後に両方 destroy します。「開発モード（記録）」の列と 3・4 つ目の表は、同じ関数を Node（domino の上の JIT）で動かした記録です。  
 >  本番ビルドの最初に読む JS（Initial total）は、この章を入れても 486.46 kB のままでした。はじめはプラグインのデモを動的 import にしていて、その chunk が platform-browser を直接 import すると、最初に読む chunk の分け方が変わって 487.69 kB に、3 つ目をページで動かすと `REMOVE_STYLES_ON_COMPONENT_DESTROY` の分だけ main の export が増えて 486.47 kB になったので、プラグインのデモは章の chunk に入れ、3 つ目は記録にしました。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/pbd-dom)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（コンポーネントの providers に置いたプラグイン）
 

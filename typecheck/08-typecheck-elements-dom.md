@@ -4,7 +4,7 @@
 
 > TcbElementOp が document.createElement で要素の型を作る行、DomSchemaChecker が知らない要素や属性を見つける仕組み（CUSTOM\_ELEMENTS\_SCHEMA と NO\_ERRORS\_SCHEMA）、checkTypeOfDomBindings。ホストバインディングを型チェックする host\_bindings.ts と、TCB の中の if (true) と別のブロック。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-elements-dom)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -830,7 +830,7 @@ if ((true /*hostBindingsBlockGuard*/)) {
 >
 > ボタンを押すと、このサイトに入っている @angular/compiler 22.2.6 の generateTypeCheckBlock が動きます。位置のコメントは消して表示します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-elements-dom)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 デモの DomSchemaChecker は呼ばれた名前を記録するだけなので、「知らない要素」でも診断は作りません。本物の `RegistryDomSchemaChecker` なら、`checkElement('unknown-el')` で NG8001、`checkTemplateElementProperty('div', 'foo')` で NG8002 を作ります（[ngmodule-schemas](../ngmodule/16-ngmodule-schemas.md)）。
 

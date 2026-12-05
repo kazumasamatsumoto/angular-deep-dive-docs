@@ -4,7 +4,7 @@
 
 > patchBrowser → patchTimer → patchMethod。window.setTimeout が別の関数に置き換わり、元の関数は \_\_zone\_symbol\_\_setTimeout に退避される。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/zone-patching)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -221,7 +221,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > `patchMethod` と `attachOriginToPatched` の結果だけを並べています。このサイト自身は zone.js を読み込んでいないので、実機では「前」の状態です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/zone-patching)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. setTimeout(fn, 0) を呼んだ瞬間
 

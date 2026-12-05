@@ -4,7 +4,7 @@
 
 > lexer・parser・binder の spec、compliance の r3\_view\_compiler\_let（22 項目）、acceptance の let\_spec.ts、platform-server のハイドレーションの spec、ngtsc の型チェックと拡張診断の spec、言語サービスと schematics の spec が、このシリーズの各章の約束をどこで固めているか。15 回の bazel の手元の結果と、runInEachFileSystem で 4 倍になる数え方、@let の issue 22 件と PR の表（分割代入・型注釈の要望、LView の枠の取り違え）、コミットの年ごとの数。
 
-angular/angular · 読了 約 11 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/letd-tests-issues)
+angular/angular · 読了 約 11 分 · 基礎
 
 ---
 

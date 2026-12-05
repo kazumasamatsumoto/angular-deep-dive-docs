@@ -4,7 +4,7 @@
 
 > template/pipeline/src/ingest.ts の ingestComponent が ComponentCompilationJob を作り、ingestNodes が Element / Template / Text / BoundText / 各ブロックを ir の CreateOp と UpdateOp に写す行。ElementStartOp / ElementEndOp、BindingOp（後の specializeBindings で PropertyOp になる）、InterpolateTextOp、ListenerOp の作り方、子テンプレートが別の ViewCompilationUnit になる理由、xref（参照番号）の振り方。
 
-angular/angular · 読了 約 15 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/compiler-ingest)
+angular/angular · 読了 約 15 分 · 発展
 
 ---
 
@@ -637,7 +637,7 @@ R3 AST は「テンプレートの形」をそのまま写した木でした。�
 >
 > この章の .ts には、fixture と同じ形のテンプレート `<div>`…`@if (value()) { hello }` を持つ小さなコンポーネント `IngestSample` を置いてあります（画面には出していない）。ボタンを押すと、このサイトのビルド（Angular CLI → ngtsc → テンプレートパイプライン）がそのクラスに付けた `ɵcmp` を学習用に覗きます。本番ビルドの出力は minify 済みなので、関数名や変数名が短縮されています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/compiler-ingest)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 表示される関数は、9 節の表の op が 74 のフェーズと reify を通ったあとの姿です。`decls` が 3（`<div>`・テキスト・`@if` の 3 スロット）、`vars` が 2 になっていれば、fixture の `MyApp_Template` と同じ数です（fixture は `MyApp` の ɵcmp の `decls` / `vars` を省略しているので、数え方は[第 12 回](12-compiler-slots-vars.md)で確かめます）。fixture の `ɵɵelementStart` が、こちらでは `ɵɵdomElementStart` になっています。`IngestSample` は standalone で依存ディレクティブが 1 つも無いので、DOM 専用の命令を使うモードでコンパイルされるからです（[使ったものだけを依存にする章](../standalone/04-standalone-used-only.md)の `TemplateCompilationMode`）。ingest が積む op は同じ `ElementStartOp` で、どちらの命令にするかは reify が決めます。
 

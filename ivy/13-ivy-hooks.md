@@ -4,7 +4,7 @@
 
 > registerPreOrderHooks / registerPostOrderHooks が \[index, fn, index, fn, …\] を積む。InitPhaseState の 2 ビットで ngOnInit を 1 回だけにする仕組み。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ivy-hooks)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -572,7 +572,7 @@ hooks.ts の中央にあるこのコメントが設計を説明しています�
 >
 > incrementInitPhaseFlags（hooks.ts 217〜220 行目）を 1 回ずつ進めます。実際には初回の refreshView 1 回の中で 3 回進みます。11 になると、次の refreshView からは executeInitAndCheckHooks ではなく executeCheckHooks だけが呼ばれます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ivy-hooks)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 6. callHooks と callHook：負の番号を見て 1 回だけ呼ぶ
 

@@ -4,7 +4,7 @@
 
 > initializeOutputs がコンポーネントの出力（output と EventEmitter）を events の Observable（ReplaySubject と switchMap）にまとめ、NgElementImpl が connect より前に購読して dispatchEvent(new CustomEvent(name, {detail})) にする行。イベントの名前（別名）・detail・bubbles（書いていないので false）、constructor と ngOnInit の emit のどちらが届くか。外して待って戻すと output() の要素でイベントの購読が NG0953 で落ちる記録。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/elements-outputs)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -173,7 +173,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > 「要素を作ってつなぐ」を押すと、`createCustomElement(ElOutEmitter, { injector })` を `<el-outputs-emitter>` の名前で登録し、`document.createElement` で作った要素を枠に入れます。要素と、その親の枠の両方に、`picked`・`legacy`・`renamed-out`・`renamed`・`ready`・`born` の 6 つの名前で `addEventListener` します。要素の中の 3 つのボタンはコンポーネントのテンプレートのボタンで、押すとそれぞれの出力が `emit` します。表の 1 行は、どちらかのリスナーが呼ばれた 1 回です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/elements-outputs)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 試すと分かることです（本番ビルドで確かめた結果は「テストと直し方」の最後にあります）。
 

@@ -4,7 +4,7 @@
 
 > annotations/src/injectable.ts・pipe.ts・service.ts、common/src/di.ts・injectable\_registry.ts：providedIn・useClass・useFactory などの読み取り、コンストラクタの引数の DI のメタデータ、@Pipe の name と pure、ɵprov と ɵfac の書き出し。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/anx-injectable-pipe)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -719,7 +719,7 @@ analyze は、デコレーターの衝突の診断（この前の行で作る NG
 >
 > コンパイラの option（既定に足したもの）: `{}`
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/anx-injectable-pipe)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 見比べると、次のことが分かります。
 

@@ -4,7 +4,7 @@
 
 > @angular/cdk が @angular/cdk/overlay のような 20 あまりの二次エントリポイントに分かれている理由と、BUILD.bazel の deps で決まる依存の層（platform・bidi・coercion・collections・portal → observers・layout・scrolling → a11y → overlay・table・tree・drag-drop → dialog・menu）。見た目を持たない CDK が構造の CSS だけを \_CdkPrivateStyleLoader で読み込む仕組み。Material や新しい @angular/aria が CDK のどこを使っているか、どの回がどこを扱うかの地図。
 
-angular/components · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-overview)
+angular/components · 読了 約 12 分 · 基礎
 
 ---
 
@@ -258,7 +258,7 @@ overlay のコンテナは `position: fixed` で画面全体を覆わないと�
 >
 > ブラウザで表示されると数えます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cdk-overview)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 最初に開いた直後は、ほとんどが 0 のはずです。CDK は「使われたときに初めて DOM を作る」作りだからです。たとえば `cdk-overlay-container` は、最初の overlay を作るときに `OverlayContainer.getContainerElement()` が作ります（[第 5 回](05-cdk.md)）。head の `<style>` も同じで、上の 4 節の `load` が呼ばれるまでは入りません。
 

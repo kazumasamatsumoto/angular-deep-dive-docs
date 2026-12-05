@@ -4,7 +4,7 @@
 
 > builders/prerender/\*・builders/app-shell/\*：routes・routesFile・discoverRoutes からルートを集める仕組み、ワーカーで server の束を import して renderApplication / renderModule を呼び HTML を書く流れ、index.original.html、app-shell の差し込みと重要 CSS の扱い。
 
-angular/angular-cli · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/bwp-prerender-appshell)
+angular/angular-cli · 読了 約 12 分 · 発展
 
 ---
 
@@ -609,7 +609,7 @@ piscina は、ワーカーのファイルの `default` が Promise なら、そ�
 >
 > `ng run demo:prerender` — 終了コード 0（9905 ms）
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bwp-prerender-appshell)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読めることです。
 

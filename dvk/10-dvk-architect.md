@@ -4,7 +4,7 @@
 
 > architect/src/architect.ts・api.ts・create-builder.ts・schedule-by-name.ts・options.ts・node/node-modules-architect-host.ts：options の重ね方（configuration は浅く、overrides は 1 段深く）、scheduleTarget と scheduleBuilder、builder の job のキャッシュ、BuilderContext の中身、progress と結果の流れ、builder が失敗・例外を投げたときの result。
 
-angular/angular-cli · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/dvk-architect)
+angular/angular-cli · 読了 約 13 分 · 中核
 
 ---
 
@@ -921,7 +921,7 @@ builder の中から別の target を走らせて、その出力をそのまま�
 >
 > ボタンを押すと記録が出ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/dvk-architect)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（scheduleTarget(app:echo, overrides)）
 

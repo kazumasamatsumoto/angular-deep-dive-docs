@@ -4,7 +4,7 @@
 
 > buildApplicationInternal → executeBuild → createCompilerPlugin。AOT コンパイルで ɵcmp が作られ、esbuild がそれを束ねる。2 つのツールの分担。
 
-angular/angular-cli · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/boot-application-build)
+angular/angular-cli · 読了 約 13 分 · 中核 · [▶ 動画で見る](https://youtu.be/nKhbsocIPz4)
 
 ---
 

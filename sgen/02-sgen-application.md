@@ -4,7 +4,7 @@
 
 > application/index.ts・schema.json：プロジェクトの場所と名前、angular.json に足す build・serve・test の target、依存の追加、standalone と NgModule、zoneless、スタイルの形式、テストの runner の選び方。
 
-angular/angular-cli · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sgen-application)
+angular/angular-cli · 読了 約 13 分 · 中核
 
 ---
 
@@ -493,7 +493,7 @@ angular/angular-cli · 読了 約 13 分 · 中核 · [サイトで読む（デ�
 >
 > 22.2.7 ／ options `{"name":"shop","minimal":true}`
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sgen-application)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 格子で確かめられるのは、zone.js を選ぶと `polyfills` と `zone.js` の依存が同時に出ること、NgModule を選ぶと `schematics` に 3 つの `standalone: false` が出ること、less だけが依存を 1 つ足すこと、Karma の回は依存が 8 つ増えて `vitest`・`jsdom` が消えることです。type の回は `app.component.*` の 4 つと雛形の `app.ts`・`app.html`・`app.spec.ts` が並び、`app.css` がありません。
 

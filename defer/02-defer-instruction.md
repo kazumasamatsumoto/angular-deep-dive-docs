@@ -4,7 +4,7 @@
 
 > ɵɵdefer が最初の creation pass で TDeferBlockDetails を作り、ビューを作るたびに LContainer と LDeferBlockDetails（状態は Initial）を用意し、破棄のときにトリガーを外す登録をするまでの行。引数（各状態のテンプレートの番号・依存の関数・config の番号・flags）がどこから来るか。ɵɵdefer 自身は placeholder を描かず（描くのは後ろのトリガーの命令）、更新のときには呼ばれないこと。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/defer-instruction)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -299,7 +299,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > 「次の段へ」か段のボタンを押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/defer-instruction)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることです。
 

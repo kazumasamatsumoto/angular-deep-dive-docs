@@ -4,7 +4,7 @@
 
 > autoDetect の既定が ZONELESS\_ENABLED で決まる行、autoDetectTestViews に入ったビューだけがスケジューラの tick で更新される仕組み、ComponentFixtureAutoDetect、zoneless で autoDetectChanges(false) が投げる理由。TestBed.tick（flushEffects は非推奨の別名）が includeAllTestViews を立てる行。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/testing-auto-detect)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -237,7 +237,7 @@ autoDetect が true のとき constructor が何をするかは[第 9 回](09-te
 >
 > 本物の TestBed は使わず、行の条件だけを関数にしています。「スケジューラの tick」は 1019 行目の `_tick`、「TestBed.tick」は 1022〜1023 行目です。zoneless で false の行は、3 節の ng test の結果をそのまま載せています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/testing-auto-detect)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## テストと直し方
 

@@ -4,7 +4,7 @@
 
 > compiler: template type-checking と compiler: extended diagnostics のラベルで開いている 25 件と、この 1 年に閉じた 10 件の表。PR が付いたのに閉じないもの（双方向バインディングの出力の型、ジェネリックの推論）、長く開いている設計の問題（ng-template の型、属性セレクタの import 忘れ、型チェックをビルドの外へ）、?. の一連の修正、新しい private アクセスの要望。どの issue がこのシリーズのどの章に関係するか。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-issues)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -65,7 +65,7 @@ git -C ../angular log --since=2025-09-06 --format='%an' -- packages/compiler/src
 >
 > 2026-11-02 に gh で取ったデータを、このページの中に持っています（通信はしない）。「章」の列はこのサイトの章へのリンクで、その issue を読むときに開いておくとよい章です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 開いている 25 件のうち 16 件は 2022 年以前に立っています。2026 年に立ったのは #71066・#69373・#68122 の 3 件だけです。
 - コメントがいちばん多いのは #46351（52）、次が #28731（44）、#43131（25）です（3 節）。

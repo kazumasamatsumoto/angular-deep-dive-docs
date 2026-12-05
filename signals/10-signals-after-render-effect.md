@@ -4,7 +4,7 @@
 
 > afterRenderEffect({earlyRead, write, mixedReadWrite, read}) がフェーズごとに AfterRenderPhaseEffectNode を作り、前のフェーズの戻り値を次のフェーズに signal として渡す行。依存が変わったフェーズと、その値を読む後続フェーズに dirty が伝わり、実際に走るのは前のフェーズの戻り値の version が進んだときだけになる仕組み、consumerAllowSignalWrites: true の理由、AfterRenderManager に登録されて描画の後に走る順番。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/signals-after-render-effect)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -514,7 +514,7 @@ write が earlyRead の signal を読み、read が write の signal を読ん�
 >
 > earlyRead は `width()` を読んで #src の実際の幅を測り、write はその値を受け取って #dst の幅に書き、同じ値を返します。read は write の値と `tag()` を読みます。mixedReadWrite は書いていません。#src には `max-width` があるので、ある幅を超えると測った値が変わらなくなります。回数は各フェーズの中で signal に書いています（87 行目）。サーバーでは走らないので、この部品はホストに `ngSkipHydration` を付けてブラウザで描き直しています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/signals-after-render-effect)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 | 操作 | earlyRead | write | read | 理由 |
 | --- | --- | --- | --- | --- |

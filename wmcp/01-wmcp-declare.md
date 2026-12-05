@@ -4,7 +4,7 @@
 
 > types.ts の ToolDescriptor と vendor した @mcp-b/webmcp-types（5387e13b10d、API Extractor のため）の JSON Schema からの型推論、declare\_tool.ts が document.modelContext（683172b39a6 で navigator から移った）を探し、registerTool が関数かを確かめ（8cf7731468f）、execute を注入コンテキストで包み（77ec83782f2）、注入器の destroy とブラウザの取り消しを AbortSignal.any で合わせる（e041f9483e5）までを 1 行ずつ。非同期になった登録（f908140d718）と、登録の途中で壊れたときの AbortError を飲む枝（98960556a6d、spec なし）、素通しの annotations（91a2bf84250）、angular-main の公式 webmcp-types（38afab7a244）。ページの上で本物の 22.2.6 の関数を、作り物の modelContext につないで動かす。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/wmcp-declare)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -1093,7 +1093,7 @@ spec も「`registerTool` に同じ `annotations` が渡る」だけを確かめ
 >
 > ボタンを押したときだけ `document.modelContext` に作り物（`registerTool` を記録し、signal の abort で表から消す小さなオブジェクト）を置き、呼び終えたら消します。ブラウザに本物の `modelContext` があるときは動かしません。「3. execute を呼ぶ」は、エージェントの代わりに作り物の表から登録されたツールを取り出して `execute` を呼びます。ツールの `execute` は `inject()` で注入器の値（`'こんにちは'`）を読みます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/wmcp-declare)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 手元の Chrome で 1 から順に押し、続けて下の段を押した結果です。
 

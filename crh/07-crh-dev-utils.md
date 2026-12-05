@@ -4,7 +4,7 @@
 
 > util/\*（ng\_dev\_mode.ts・is\_dev\_mode.ts・assert.ts・stringify.ts・decorators.ts・array\_utils.ts ほか）、image\_performance\_warning.ts、profiler.ts、util/security/trusted\_types\_bypass.ts の未読の行：本番で消える仕組み（本番と開発の JS を数える）、画像の lazy の LCP と大きすぎの警告の条件、SSR の 🅰️ の印と setProfiler の印。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/crh-dev-utils)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -893,7 +893,7 @@ Node の記録で `ɵenableProfiling()` のあと `renderApplication` を回す�
 >
 > 1 はこのページ（本番ビルド）でその場で読みます。2〜5 は、このサイトの本番ビルドと開発ビルドを手元で作り、JS を数えた記録と、開発ビルドを headless Chrome で開いた記録の再生です。6 は Node（domino の上の JIT、@angular/core・platform-server 22.2.6）の記録で、開発モードと本番（`ngDevMode = false`）を並べます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/crh-dev-utils)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

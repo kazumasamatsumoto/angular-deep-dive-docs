@@ -4,7 +4,7 @@
 
 > application/application\_ref.ts・application\_tokens.ts・application\_init.ts・stability\_debug\_impl.ts・tracing.ts の未読の行：isStable・tick・attachView・bootstrap・whenStable の約束、APP\_ID・APP\_INITIALIZER・provideAppInitializer・provideStabilityDebugging の説明と例。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cra-app-ref)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -809,7 +809,7 @@ Observable かどうかは `subscribe` という関数を持つかで決まり�
 >  「開発モード」と「zone.js あり」の列は、同じ関数（cra-app-ref.demo-ar.ts）を Node（domino の上の JIT）で動かした記録です。5 つ目の表は失敗する初期化関数が console にエラーを書くので、ページでは動かさず本番の記録を再生します。  
 >  本番ビルドの最初に読む JS（Initial total）は、このシリーズの 5 つの章を入れても 486.46 kB のままでした。初めは `const { createApplication } = await import('@angular/platform-browser')` と動的に読んでいて、そのときは 493.92 kB に増えました。動的 import の名前空間は分割代入でも tree-shake されず、platform-browser の公開の名前が全部残ったためです。章の .ts の静的 import にすると増えなくなりました。「説明と違う」の行は左に印を付けます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cra-app-ref)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

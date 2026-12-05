@@ -4,7 +4,7 @@
 
 > model/form\_group.ts と form\_array.ts の未読の行：クラスの説明の例（strict に通るか）、addControl・setControl・contains、setValue・patchValue・reset の opts、FormRecord の reset、FormArray の at・insert・removeAt・setControl の負の添字と clear。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/fmd-group-array)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -955,7 +955,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > 押すと、本物の `@angular/forms`（22.2.6）で、行ごとに新しい control を作ります。例は strict に通る形に直したもので、直した所は「操作」の列に書いています。合わない行を赤くします。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/fmd-group-array)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

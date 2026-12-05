@@ -4,7 +4,7 @@
 
 > packages/angular\_devkit/build\_angular/src/builders/browser/index.ts・utils/webpack-browser-config.ts・build-options.ts：options の正規化、webpack の設定を組む関数、webpack を回して結果を集め、index.html・service worker・i18n の後処理をするまで。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/bwp-browser)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -1076,7 +1076,7 @@ build-angular にも `utils/inline-critical-css.ts` の `InlineCriticalCssProces
 >
 > `{ apply } (apply)` は styles.ts の 71〜80 行目で作る、Sass のコンパイラのキャッシュを片付ける小さなプラグインです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bwp-browser)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## テストと直し方
 

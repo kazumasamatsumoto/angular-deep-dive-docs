@@ -4,7 +4,7 @@
 
 > ComponentFactory.create → locateHostElement → createRootTView → createLView。空だった &lt;app-root&gt; が、コンポーネントのホスト要素になる手順。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/boot-application-ref)
+angular/angular · 読了 約 14 分 · 中核 · [▶ 動画で見る](https://youtu.be/L-nWU3rIvDw)
 
 ---
 

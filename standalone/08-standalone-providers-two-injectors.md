@@ -4,7 +4,7 @@
 
 > providers / viewProviders は ɵɵProvidersFeature → providersResolver で TView の data と blueprint に積まれ、NodeInjector から見える。imports に入れた NgModule の providers はコンポーネントではなく getStandaloneInjector が作る環境インジェクタに入る。2 つの行き先を定義ファイルの行で分け、同じトークンを両方に置いたとき実際にどちらが取れるかをデモで確かめる。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/standalone-providers-two-injectors)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -407,13 +407,13 @@ standalone コンポーネントには providers を書く場所が 2 つあり�
 >
 > `inject(TWO_TOKEN)` は 4 節 486 行目でホストの NodeInjector に見つけて終わるので `component`。`inject(EnvironmentInjector).get(TWO_TOKEN)` は環境注入器を直接読むので `module`。環境注入器の名前は、この章を `/chapter/...` で開いていれば `Standalone[StandaloneProvidersTwoInjectorsChapter]` （バンドラがクラス名に `_` を付けることがあります）、シリーズを 1 ページで読む画面では `@defer` の中なので `DeferBlock Injector` です。どちらも `imports` の providers を集めているので値は同じ `module` になります。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/standalone-providers-two-injectors)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > **🧪 DEMO 2 — テンプレートに置いた子 &lt;app-two-child&gt; から**
 >
 > 子は `imports` も `providers` も持ちません。`inject(TWO_TOKEN)` は子のノードに無いので親（章のホスト）へ登り、4 節 655 行目の条件（子ビューから親ビューへ跨いだ直後の要素ノード）を満たすので viewProviders の `VIEW_TOKEN` も見えます。環境側は親の `lView[INJECTOR]` を受け継いでいるので、章と同じ `module` / `null` です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/standalone-providers-two-injectors)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

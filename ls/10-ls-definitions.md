@@ -4,7 +4,7 @@
 
 > getDefinitionAndBoundSpan が、記号の種類ごとに TS の定義を探す行（入力はディレクティブのプロパティ、要素はコンポーネントのクラス、templateUrl や styleUrls はファイルそのもの）。getTypeDefinitionAtPosition との違い、サーバーの handlers/definitions.ts が LSP の Location に直す行。Angular で何も見つからないとき TS に回したいという issue。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ls-definitions)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 

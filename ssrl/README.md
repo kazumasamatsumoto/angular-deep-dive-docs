@@ -6,7 +6,7 @@
 
 「SSR とハイドレーション」「SSR の守りと細部」「SSR のサーバールートの内側」の 3 つのシリーズで、@angular/ssr の中心の流れ（AngularAppEngine がリクエストを受けて、ルートを照合し、描画して返すまで）は読みました。このシリーズでは、そのとき読まずに残した行を埋めます。app.config.server.ts に書く provideServerRendering・withRoutes・withAppShell の中身、server.ts の createRequestHandler / createNodeRequestHandler とビルドがそれを見分ける方法、古い CommonEngine と性能の記録、i18n と URL の小さな関数、そして ng build が prerender のときに動かすワーカー（ルートの取り出し・描画・サーバーの起動・fetch の差し替え）を順に読み、最後に spec と issue を読みます。デモは、本物の @angular/ssr を Node で動かして記録した値をページで再生します。
 
-全 6 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/ssrl)
+全 6 章
 
 1. [provideServerRendering の中身：withRoutes と withAppShell が積む provider](01-ssrl-provide.md)  
    route-config.ts の未読の行：ServerRenderingFeature の形、withRoutes の doc と 262 行目の { routes }、withAppShell が ɵcmp でコンポーネントか関数かを分けて ROUTES に足し、注入器ができたときに appShellRoute を書き足す行、ServerRenderingOptions と 2 つのオーバーロード・hasOptions。本物の provideServerRendering を 10 通り呼んで、返る provider の木と注入器の値（maxResponseBodySize: 0 が既定の 1MB になることなど）を並べる。

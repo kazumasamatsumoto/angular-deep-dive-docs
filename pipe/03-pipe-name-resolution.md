@@ -4,7 +4,7 @@
 
 > テンプレートの "date" という名前が、コンポーネントの imports（standalone）や NgModule のスコープから DatePipe に結ばれる流れ。名前 → PipeMeta の Map が handler と型チェックで別々に作られること、binder が使われた名前だけを集め、dependencies に eager に使ったものだけを出す行、見つからないときの NG8004（TCB を作るときの帯域外の診断）と実行時の NG0302、同じ名前の pipe が 2 つあると AOT も JIT も imports の後ろが勝つこと（警告は JIT の NG0313 だけ）、@defer の中だけで使う pipe が依存の関数に回る行。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/pipe-name-resolution)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -526,13 +526,13 @@ TCB は @defer の中も外も同じ関数の中で確かめます（2 行目と
 >
 > これは記録です。このサイトの node\_modules の ngtsc を Node で動かした結果です（@angular/compiler-cli 22.1.6 / TypeScript 6.0.3）。ページを開いたときにコンパイルしているのではありません。場面を選ぶと、入力・診断・出力の JS（import と開発用の IIFE を除く）・TCB を並べます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/pipe-name-resolution)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > **🧪 DEMO 2 — 同じ名前の pipe 2 つを、このページの上で使う**
 >
 > この章の .ts に、名前が同じ `pnrTag` の pipe を 2 つ（PnrA は `'A:' + v`、PnrB は `'B:' + v.length`）と、imports の順だけが違う 2 つの部品を書きました。このサイトのビルド（AOT）でコンパイルされています。押すと 2 つの部品を描き、`{{ 'xyz' | pnrTag }}` の結果と、部品の `ɵcmp.dependencies` に残ったクラスを並べます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/pipe-name-resolution)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 確かめられることです（このサイトの本番ビルドで確かめました）。
 

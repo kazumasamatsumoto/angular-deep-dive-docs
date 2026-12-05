@@ -6,7 +6,7 @@
 
 「core の説明文の読み残し」では DI・デコレーター・変更検知の説明文を読みました。packages/core/src にはまだ、ApplicationRef・bootstrap・ViewContainerRef・TemplateRef・input()・model()・output()・viewChild()・NgZone・ErrorHandler・DebugElement・DomSanitizer などの説明文（JSDoc）と例が、1 行も引かれないまま残っています。このシリーズでは説明文を 1 段落ずつ読み、そこに書かれた約束を本物の @angular/core を動かして確かめ、最後に spec と issue を読みます。
 
-全 10 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/cra)
+全 10 章
 
 1. [ApplicationRef とアプリのトークンの説明文](01-cra-app-ref.md)  
    application/application\_ref.ts・application\_tokens.ts・application\_init.ts・stability\_debug\_impl.ts・tracing.ts の未読の行：isStable・tick・attachView・bootstrap・whenStable の約束、APP\_ID・APP\_INITIALIZER・provideAppInitializer・provideStabilityDebugging の説明と例。

@@ -4,7 +4,7 @@
 
 > downgradeInjectable が AngularJS の factory になる行、2 つの注入器が互いを探す順（どちらも相手の注入器を名前で 1 回引くだけ）、UpgradeModule の NgModule が NgZone を provide する行（d9e597f3418）、onMicrotaskEmpty か afterTick から $rootScope.$digest を呼ぶ橋と、AngularJS 側の変化が downgrade したコンポーネントの $watch で Angular に届く仕組み、zoneless の混在アプリ（900cd37f68c）、Testability と $interval の橋、#67368（子の注入器に別の NgZone ができる）、trusted\_types の使われ方。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/upg-injection-cd)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -206,7 +206,7 @@ angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモ�
 >
 > NgZone: `NgZone`（UpgradeModule が受け取ったものと同じ: はい）
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/upg-injection-cd)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 3 つの変種を並べると、次のとおりです（記録から数えた回数）。
 

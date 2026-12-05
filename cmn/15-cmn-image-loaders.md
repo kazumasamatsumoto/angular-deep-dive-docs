@@ -4,7 +4,7 @@
 
 > IMAGE\_LOADER の既定（noopImageLoader）と ImageLoaderConfig（src・width・height・isPlaceholder・loaderParams）、createImageLoader が path を確かめて provider を作る行、Cloudflare・Cloudinary・ImageKit・Imgix・Netlify のローダーの URL の作り方と、2025 年末から 2026 年に入った height と独自の変換（51cc9148076・d8790972bea・a6b8cb68afa）、IMAGE\_CONFIG と core の ImagePerformanceWarning。ページの上で本物のローダーに設定を渡して URL を見るデモ。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-image-loaders)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -730,7 +730,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > 「作る」を押すと、選んだ `provide…Loader(path)`（このサイトの本物の `@angular/common` 22.2.6）を `createEnvironmentInjector` で小さな木に入れ、そこから `IMAGE_LOADER` を取り出して下の config で呼びます（spec の `createCloudinaryLoader` と同じやり方）。URL を作るだけで、読み込みはしません。例外は画面に出します。Netlify で表に無いキーを渡したときだけは、110 行目の `console.warn` を出さないよう、71〜77 行目の表を写した集合で先に止めています。「このページの IMAGE\_LOADER」は、この章のコンポーネントに inject した本物で、アプリが何も provide していないので `noopImageLoader` です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-image-loaders)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 試すと良い組：src を `https://angular.dev/a.png` にすると、Netlify 以外の 4 つは 2 節の 113 行目の例外、Netlify は `url=https%3A%2F%2F…` になります。path を `mysite.imgix.net`（`https://` なし）にすると 99 行目の例外です。loaderParams を `{"transform": {"crop": "faces,edges", "fit": "crop"}}` にして Imgix で作ると、`crop=faces&edges&fit=crop` になります（4 節の 66 行目でカンマで割るため。「テストと直し方」）。
 

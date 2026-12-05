@@ -4,7 +4,7 @@
 
 > typecheck の README が書く 5 つの手順（解析 → TCB の生成 → 派生 ts.Program → 診断 → テンプレートへの対応付け）と、compiler パッケージ（TCB の生成）と compiler-cli（置き場所・プログラム・診断）の分担。ページの上で本物の generateTypeCheckBlock を動かし、テンプレートから TCB を作る。spec の置き場と、type\_check\_block\_spec が使う tcb() という助け。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-overview)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -122,7 +122,7 @@ compiler-cli の型チェックのディレクトリには、設計を説明し�
 >
 > ボタンを押すと `@angular/compiler` を読み込み、`parseTemplate` → `R3TargetBinder`（`<user-card>` を入力 `size` を持つコンポーネント `UserCard` として登録）→ `generateTypeCheckBlock` の順に呼びます。テンプレートは自由に書き換えられます。コンポーネント（`this` の型）の名前は `DemoCmp` です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-overview)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 これは再現ではなく、このサイトが使っている本物の `generateTypeCheckBlock` が返した文字列です。ただし ngtsc と違うところが 1 つあります。compiler-cli の `Environment`（[第 5 回](05-typecheck-environment.md)）の代わりに簡単な差し替えを渡しているので、クラスは名前のまま（本物は `i0.DemoCmp` のように import を通す）、型コンストラクタは `_ctor_名前`、pipe は `_pipe_名前` と書かれます。帯域外の診断（`OutOfBandDiagnosticRecorder`）と DOM のスキーマの検査（`DomSchemaChecker`）も、呼ばれたメソッドの名前を記録するだけの差し替えです。
 

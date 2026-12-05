@@ -4,7 +4,7 @@
 
 > \_runAsyncValidator が status を PENDING にし、Promise も Observable も toObservable でそろえ、値が 1 つ届いたら setErrors で確定する流れ。値が変わると前の購読を \_cancelExistingSubscription で捨てる行（debounce はこれを使って自分で書く）、複数の非同期検証を forkJoin で待つ合成（配列で渡すと complete が必要になる）、同期の検証が失敗していると非同期は走らない理由。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/forms-async-validators)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -259,7 +259,7 @@ angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモ�
 >
 > 2 つ目：1 回 `null` を流すが complete しない検証関数を、単体で渡すか配列で渡すか（作った直後の status）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/forms-async-validators)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 試すと次のことが見えます。
 

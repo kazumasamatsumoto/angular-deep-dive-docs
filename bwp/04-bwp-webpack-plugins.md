@@ -4,7 +4,7 @@
 
 > tools/webpack/plugins/\*・utils/stats.ts：scripts を束ねるプラグイン、CommonJS の警告、JS の最適化のワーカーと esbuild の実行器、TypeScript の options の上書き、コンポーネントを数えるプラグインと小さなプラグイン（名前・重複・進み具合・転送量・ソースマップ・変わったファイル）、出力の表。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/bwp-webpack-plugins)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -1851,7 +1851,7 @@ webpack の `ProgressPlugin` を継いで、進み具合を spinner の文に出
 >
 > index.html の script の要素：
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bwp-webpack-plugins)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## テストと直し方
 

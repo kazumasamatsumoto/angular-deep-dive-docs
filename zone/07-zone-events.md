@@ -4,7 +4,7 @@
 
 > patchEventTarget が addEventListener を置き換え、リスナーを EventTask で包む。要素ごとに \_\_zone\_symbol\_\_clickfalse という配列でタスクを持つ。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/zone-events)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -597,7 +597,7 @@ angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモ�
 >
 > 1 つの `button` に `fnA` / `fnB` を付けたり外したりします。左が zone.js が要素に隠した配列、右がブラウザに実際に登録されている関数です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/zone-events)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 6. stopImmediatePropagation も自前
 

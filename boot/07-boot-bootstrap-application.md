@@ -4,7 +4,7 @@
 
 > createProvidersConfig → internalCreateApplication → bootstrap()。「zoneless が既定」はここで決まっている。たった 3 つの関数で DI 木ができるまで。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/boot-bootstrap-application)
+angular/angular · 読了 約 13 分 · 中核 · [▶ 動画で見る](https://youtu.be/w15zPSwHtEA)
 
 ---
 

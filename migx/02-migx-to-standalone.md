@@ -4,7 +4,7 @@
 
 > to-standalone.ts：変える宣言の選び方（bootstrap を除く・読めない bootstrap は丸ごと残す）、standalone: false を外してテンプレートが使う依存を imports に書く（getPotentialImportsFor の候補の選び方・forwardRef）、NgModule の declarations を imports に写す方法、TestBed の spec の書き換えと animations のモジュールを外す判定。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/migx-to-standalone)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -720,7 +720,7 @@ spec の中のテスト用コンポーネントは、テンプレートの型チ
 >
 > options `mode: convert-to-standalone, path: './'` ／ 書き換わったファイル 5 個
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/migx-to-standalone)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## テストと直し方
 

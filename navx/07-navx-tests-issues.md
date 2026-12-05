@@ -4,7 +4,7 @@
 
 > primitives/dom-navigation/testing の spec、router と common の spec の分け方と手元での走らせ方。Navigation API に関係する issue（開いている #71596 ほか）と閉じた issue の表、どの issue がこのシリーズのどの章の行に関係するか。実験的な機能が、取り消しとやり直しを重ねて固まっていく様子。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/navx-tests-issues)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 

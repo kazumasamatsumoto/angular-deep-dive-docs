@@ -4,7 +4,7 @@
 
 > Behavior・Pattern・ディレクティブの 3 種類の spec（signal だけで Pattern を確かめる書き方と、TestBed とブラウザ）、private/testing/test-helpers.ts、ComboboxHarness などのテストハーネス、cdk/testing/private の runAccessibilityChecks 経由で axe-core を走らせる spec、開発モードだけの validate と reportViolations（console.warn）。components リポジトリの bazel のブラウザテスト（chromium と firefox、strict\_deps\_test）の走らせ方と件数、このサイトの Vitest + jsdom で Aria を動かした結果。
 
-angular/components · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/aria-testing)
+angular/components · 読了 約 13 分 · 中核
 
 ---
 
@@ -399,7 +399,7 @@ Pattern が持つべきメソッドは、private/ui-pattern-rules.md に決ま�
 >
 > ボタンを押すと、下の枠の中に違反した使い方の `ngMenu` / `ngMenuItem` を描きます。描く直前から 500ms だけ `console.warn` を横取りして、呼ばれた中身をここに出し、そのあと元に戻します（ブラウザのコンソールには出ません）。このページのビルドでは **ngDevMode = 偽（本番ビルド）** です。偽なら 194 行目の `if` の中が無いので、何も捕まりません。「validate() を直接呼ぶ」は開発モードかどうかに関係なく、Pattern の返り値を見ます。描いた項目には Tab で入れます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/aria-testing)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 2026-11-02 にヘッドレスの Chrome（156）で、このページを開発ビルドと本番ビルド（プリレンダー）の両方で開いて押した結果です。
 

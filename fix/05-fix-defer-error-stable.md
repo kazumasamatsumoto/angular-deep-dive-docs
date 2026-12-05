@@ -4,7 +4,7 @@
 
 > インクリメンタルハイドレーションが ON\_COMPLETE\_FNS の呼び出しを待つのに、その呼び出しが「状態のテンプレートがあるとき」の中にあったため、@error の無い塊の読み込みが失敗すると PendingTasks が戻らなかった件。whenStable を時間で区切って「安定しない」を spec にする書き方と、呼び出しを if の外へ出す直し。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/fix-defer-error-stable)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -252,7 +252,7 @@ incremental\_hydration\_spec.ts の describe `control flow` の中の、`should 
 >
 > これは手元の複製で走らせた記録の再生です。ブラウザの中で bazel を動かしているのではありません。出力は記録から要るところだけ抜き、長い行は「…（略）」で切っています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/fix-defer-error-stable)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ### 直す前の出力の読み方
 

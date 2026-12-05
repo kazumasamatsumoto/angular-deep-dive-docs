@@ -4,7 +4,7 @@
 
 > routerResource と setupAndRunResources。BLOCKING\_SYMBOL / nonBlocking の区別、createTransactionalSnapshot が前のルートの値を保ったまま次を読む手順、createResourceOutletBindingEffects がコンポーネント input へ値を流す仕組み。v22 で入った新しい段。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/router-resources)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -923,7 +923,7 @@ input への束縛は `withComponentInputBinding()` があるときだけです�
 >
 > Route `user/:id` に `resources: (ctx) => ({ user: resource(...) })` を置き、`/user/1`（値 Alice）から `/user/2`（Bob を読み込む）へ遷移します。ルートは再利用され、`withComponentInputBinding()` あり。各時点でパイプラインが何をし、`frozenSnapshot` が何で、コンポーネントの `user` 入力が何を読むかを並べます（擬似。赤い行がパイプラインの待ち）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/router-resources)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

@@ -6,7 +6,7 @@
 
 @angular/elements は、Angular のコンポーネントを Web Components のカスタム要素（customElements.define で登録する、HTML のタグとして使える要素）に包むパッケージです。packages/elements/src は 750 行ほどで、createCustomElement が HTMLElement を継承したクラスを作り、そのクラスが要素のライフサイクル（connectedCallback・attributeChangedCallback・disconnectedCallback）を ComponentNgElementStrategy に渡します。strategy は、要素がページにつながったときにコンポーネントを作り、要素の子を ng-content へ投影し、属性やプロパティで来た値を入力に入れて変更検知の予定を立て、出力を DOM の CustomEvent に直し、要素が外れたら少し待ってからコンポーネントを壊します。このシリーズでは、その流れを 1 つずつ読みます。ページの上のデモは、本物の @angular/elements 22.2.6 で、このページに本物のカスタム要素を登録して動かします。各章の最後に、その仕組みの spec と手元での走らせ方を置きます。最終回は、開いている issue を読みます。
 
-全 8 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/elements)
+全 8 章
 
 1. [Angular Elements の全体像：カスタム要素とコンポーネントの間](01-elements-overview.md)  
    packages/elements/src の分担（create-custom-element・component-factory-strategy・element-strategy・extract-projectable-nodes・utils）と、カスタム要素のライフサイクルの呼び出しが strategy を通ってコンポーネントに届く全体図。NgElement・NgElementStrategy・NgElementStrategyFactory の約束、公開の API（public\_api.ts）、各章へのリンク。

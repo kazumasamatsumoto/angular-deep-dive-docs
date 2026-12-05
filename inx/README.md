@@ -6,7 +6,7 @@
 
 Ivy ランタイムのシリーズ（ivy）は、テンプレート関数が create と update の 2 つのモードで命令（ɵɵelementStart や ɵɵtextInterpolate1 など）を呼び、LView を組み立てて書き換える筋を読みました。けれども、命令の本体が並ぶ packages/core/src/render3/instructions には、まだ約 4700 行の引かれていない行があります。いちばん大きいのは、\[style.x\] や \[class.y\] を扱う styling.ts、@if・@switch・@for の命令が入った control\_flow.ts、{{ }} の補間を受け持つ text\_interpolation.ts・value\_interpolation.ts・interpolation.ts です。ほかに、要素・ng-container・ng-template を作る命令、知らない要素やプロパティを見つけたときの検証、shared.ts の残り、signal forms の control の命令、リスナーと小さな命令があります。このシリーズでは、それらを、本物の @angular/core 22.2.7 で小さなアプリを動かし、命令の呼び出しと LView の中身を記録した結果と並べて読みます。最後に spec と issue を読みます。
 
-全 12 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/inx)
+全 12 章
 
 1. [{{ }} の命令：textInterpolate と interpolation1〜8](01-inx-interpolation.md)  
    instructions/text\_interpolation.ts と interpolation.ts：ɵɵtextInterpolate・ɵɵtextInterpolate1〜8・ɵɵtextInterpolateV が bindingUpdated を何個ずつ調べるか、interpolation1〜8 と interpolationV が前と後ろの文字を足して NO\_CHANGE を返す条件、束縛のインデックスの進め方、引数の数で命令が分かれる理由。

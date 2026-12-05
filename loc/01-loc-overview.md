@@ -4,7 +4,7 @@
 
 > i18n にかかわるコードの置き場（compiler の i18n/ と render3/view/i18n/ とテンプレートパイプラインの i18n の段、core の render3/i18n/ と i18n/、@angular/localize の実行時の部品と tools/、common のロケールのデータ）。翻訳をビルドで差し込む道と、実行時に loadTranslations で読む道の 2 つ。1 つのテンプレートがコンパイラの出力の $localize になり、実行時に DOM になるまでの流れ。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/loc-overview)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -227,7 +227,7 @@ compiler の入口ファイルが外に出しているものも見ておきま�
 >
 > 「コンパイルする」を押すと、`loc-compile.ts` の `compileI18nTemplate` が本物の `parseTemplate` → `compileComponentFromMetadata` を呼びます。出力の JS から `$localize` の呼び出しを抜き出し、ngtsc が書く形（タグ付きテンプレート、`\uFFFD` は実行時の印の区切りの文字 U+FFFD）に並べ直して見せます。本物の ngtsc の出力とは括弧や改行の付き方が違い、`enableI18nLegacyMessageIdFormat` は既定の true（`␟` のあとに古い ID が並ぶ）です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/loc-overview)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 初期値のまま押すと、次の 3 つが読み取れます。
 

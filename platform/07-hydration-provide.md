@@ -4,7 +4,7 @@
 
 > provideClientHydration が features を集め、withDomHydration・転送キャッシュ・インクリメンタルハイドレーション（v22 では既定で有効、withNoIncrementalHydration で外す）を並べる行と、矛盾する組み合わせを開発ビルドで止める行。withDomHydration の IS\_HYDRATION\_DOM\_REUSE\_ENABLED がブラウザでは TransferState に ngh のデータがあるときだけ真になる行、enableHydrationRuntimeSupport が実装を差し替える仕組み、ngcm（クライアント描画）の印、whenStable の後の片付けと 10 秒のタイムアウト警告。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/hydration-provide)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -666,7 +666,7 @@ feature から集めたプロバイダは、この 3 組の後ろに並びます
 >
 > ボタンを押すと、いま開いている document の body 属性・body 直下のコメント・`<script id="ng-state">` を読み、このサイト本体の環境インジェクタから `ɵIS_HYDRATION_DOM_REUSE_ENABLED` と `ɵIS_INCREMENTAL_HYDRATION_ENABLED` を inject した値を並べます。トークンの値はブートストラップのときに 1 回だけ決まります。サイト内でリンクを辿ってこの章に来た場合、document と ng-state は**最初に開いたページのもの**です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/hydration-provide)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 このサイトは全ページをプリレンダーしているので、どのページから入っても `__nghData__` があり、IS\_HYDRATION\_DOM\_REUSE\_ENABLED は true です。`/index.csr.html` はプリレンダーと一緒に出力されるクライアント描画用の HTML で、body に `ngcm=""` が付いています（配っているサーバーなら 2 つめのボタンで見えます）。
 

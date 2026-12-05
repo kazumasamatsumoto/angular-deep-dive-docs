@@ -4,7 +4,7 @@
 
 > TabListPattern が List を使わずに ListFocus・ListNavigation・ListExpansion（multiExpandable: false）を組み、選択を「1 つだけ開く」で表す行。フォーカスと選択を分ける selectionMode、value の文字列でタブとパネルを結ぶ aria-controls・aria-labelledby、パネルの tabindex。pointerdown でなく click で選ぶ変更、選んだタブを消したときにタブの止まり場所が無くなる開いている issue と、それに付いた PR。
 
-angular/components · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/aria-tabs)
+angular/components · 読了 約 12 分 · 中核
 
 ---
 
@@ -577,7 +577,7 @@ spec には tabs.spec.ts の `describe('Dynamic tabs')` に「アクティブな
 >
 > 本物の `ngTabs` / `ngTabList` / `ngTab` / `ngTabPanel` / `ngTabContent` です。`[(selectedTab)]` の初期値は `'a'` です。キーボードで操作できます。Tab でタブの列に入り、←→・Home・End で動きます（explicit のときは Enter / Space で選びます）。キーやクリックやボタンのあと 50ms 待って、各タブの `tabindex`・`aria-selected`、`inert` の付いていないパネル、フォーカスのある要素を読みます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/aria-tabs)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 2026-11-02 にヘッドレスの Chrome で操作して記録しました。**22.1.8 で #33961 の症状は出ました**。サイトを 22.2.7 に上げたあと（2026-11-17）に、起動直後・B をクリック・「tabindex="0" のタブを消す」・「最初に戻す」を押し直しても、下と同じ値が出ました（#33961 は開いたままです）。
 

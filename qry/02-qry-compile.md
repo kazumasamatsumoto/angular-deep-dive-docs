@@ -4,7 +4,7 @@
 
 > compiler の query\_generation.ts が R3QueryMetadata から viewQuery / contentQueries 関数を組み立てる行。toQueryFlags（descendants・isStatic・emitDistinctChangesOnly の 3 ビット。isSignal はフラグではなく命令の名前で分ける）、述語の定数化とカンマの分割、read の引数、signal を先にまとめる作成の段と ɵɵqueryAdvance をまとめる collapseAdvanceStatements。ngtsc が @ViewChild と viewChild() をメタデータにして signal → 単数 → 複数の順に並べる行、JIT（metadata/di.ts と jit/directive.ts）と部分コンパイル + リンカーが同じ関数に合流すること、単数のクエリだけ AOT と JIT でフラグが 4 違うこと。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/qry-compile)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -928,7 +928,7 @@ JIT（実行時に decorator を動かしてコンパイルする道。[standalo
 >
 > 選んでから「コンパイルする」を押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/qry-compile)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 確かめられることです（このサイトの本番ビルドで確かめました）。
 

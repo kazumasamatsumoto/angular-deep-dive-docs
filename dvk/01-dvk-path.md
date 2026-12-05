@@ -4,7 +4,7 @@
 
 > packages/angular\_devkit/core/src/virtual-fs/path.ts・utils/strings.ts・utils/template.ts：Path という印の付いた文字列、normalize・join・relative・dirname の規則、Windows のパスの扱い、dasherize・classify・camelize、テンプレートの小さな言語。
 
-angular/angular-cli · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/dvk-path)
+angular/angular-cli · 読了 約 12 分 · 中核
 
 ---
 
@@ -790,7 +790,7 @@ source map 付きの版の前置きですが、`__e` は速い版（`templateFas
 >
 > ボタンは、手元の Node で `@angular-devkit/core` 22.2.7 の関数を呼んだ戻り値と例外を再生します（22.2.0-next.7 でも同じ結果）。「4」は記録用のワークスペース（`ng new demo-ws --skip-install`）で `ng generate component` を走らせた出力、「6」は 2 つの版の `applyContentTemplate` の結果です。例外の行は左に印を付けます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/dvk-path)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（ng g c admin/HTTPClient のパスと名前）
 

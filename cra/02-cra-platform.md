@@ -4,7 +4,7 @@
 
 > platform/platform.ts・platform\_ref.ts・bootstrap.ts・application/platform\_tokens.ts・application\_ngmodule\_factory\_compiler.ts の未読の行：createPlatform・destroyPlatform・PlatformRef.bootstrapModule の options（v21 から読まれない ngZone）、PLATFORM\_INITIALIZER と SSR の 3 つのトークンの説明と、何度 platform を作れて何度 bootstrap できるか。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cra-platform)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -630,7 +630,7 @@ L38〜40 のコメントは「違う options で複数のモジュールを boot
 > 1 つ目のボタンは、このページの platform の注入器にある `PLATFORM_ID` を読むだけです。ページでは `PlatformRef` を使いません。サイトの platform の注入器は `PlatformRef` を参照しない `createOrReusePlatformInjector`（L167〜194）で作られていて、章で `PlatformRef` を使うと `bootstrapModule` ほかが最初に読む JS に入り、本番ビルドの Initial total が 1.35 kB 増えたためです。  
 >  ほかのボタンは、cra-platform.demo-pf.ts の関数を、platform の無い Node（domino の上の JIT）で関数ごとに起動し直して、開発モードと本番（`ngDevMode = false`）で動かした記録を再生します。3 つ目は zone.js（0.16.2）を読んだ Node、5 つ目は `ngServerMode = true` の Node です。「説明と違う」の行は左に印を付けます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cra-platform)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（作れない注入器で createPlatform を呼んだとき）
 

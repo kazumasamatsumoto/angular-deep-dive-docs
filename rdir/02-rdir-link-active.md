@@ -4,7 +4,7 @@
 
 > router\_link\_active.ts の未読の行：JSDoc の約束（/user で /user/bob が active になるという 1 文は実装と違う）、routerLinkActiveOptions の 4 つの形と null、ariaCurrentWhenActive の toString、queueMicrotask の中で出る isActiveChange、ContentChildren で集めた子の RouterLink の onChanges の購読と、routerLinkActive を変えたとき古いクラスが残る不具合（98c0265880f）。
 
-angular/angular · 読了 約 11 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/rdir-link-active)
+angular/angular · 読了 約 11 分 · 中核
 
 ---
 
@@ -297,7 +297,7 @@ L3 が `{exact: true}` で外れるのは、`exactMatchOptions` の `queryParams
 >
 > サイトとは別の Router（偽の LocationStrategy つき）を作り、`<nav routerLinkActive="has-active">` の中に 3 本のリンクを置きました。L1〜L3 には同じ `routerLinkActiveOptions`・`ariaCurrentWhenActive`・`routerLinkActive` を渡しています。移動ボタンは子の Router の `navigateByUrl` を呼ぶだけで、ページの URL は変わりません。下の表は各要素の class 属性と aria-current、2 つ目の表は起きた順の記録です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/rdir-link-active)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## テストと直し方
 

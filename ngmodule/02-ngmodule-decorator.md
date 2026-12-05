@@ -4,7 +4,7 @@
 
 > makeDecorator が typeFn として compileNgModule を呼ぶ。Object.defineProperty で ɵmod / ɵfac / ɵinj を getter として遅延定義する手順、enqueueModuleForDelayedScoping と flushModuleScopingQueueAsMuchAsPossible が forwardRef を待つ仕組み、AOT ではこの経路が消えること。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-decorator)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -575,7 +575,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > ステップを進めると、その時点で `MyModule` に定義されているプロパティと、getter の中身（コンパイル結果）が作られているかを表にします。ソースを読んで固定した表で、実際に JIT コンパイラは動かしていません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngmodule-decorator)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 5. AOT ではこの経路が消える
 

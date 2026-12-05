@@ -4,7 +4,7 @@
 
 > ListExpansion の open / close / toggle / openAll が expanded の値を書く行と、multiExpandable が偽なら他を閉じる仕組み。AccordionGroup・AccordionTrigger・AccordionPanel が aria-expanded・aria-controls・role="region" をどう結ぶか、トリガーが別のコンポーネントの中にあっても見つかる理由。パネルの中で Enter を押すと開閉してしまう issue #34011（22.2.6 の #34053 でリスナーがトリガーに移って直り、いまのサイトの 22.2.7 のデモでは出ない）。
 
-angular/components · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/aria-accordion)
+angular/components · 読了 約 12 分 · 中核
 
 ---
 
@@ -578,7 +578,7 @@ angular/components · 読了 約 12 分 · 中核 · [サイトで読む（デ�
 >
 > 本物の `ngAccordionGroup` / `ngAccordionTrigger` / `ngAccordionPanel` / `ngAccordionContent` です。キーボードで操作できます。Tab で見出しのボタンに入り、↑↓・Home・End で見出しの間を動き、Enter / Space で開閉します。「1. 入力欄とボタンのある項目」を開いて、中の入力欄・ボタンにフォーカスを移し、Enter・Space・Home を押してみてください。外枠で `keydown` を capture（捕獲。子に届く前に外側で受ける）で記録し、50ms 後に `event.defaultPrevented` と各トリガーの `aria-expanded`、フォーカスのある要素を読みます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/aria-accordion)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 サイトの依存を 22.2.7 に上げたあと（2026-11-17）、同じ手順をヘッドレスの Chrome で押しました。**22.2.7 では #34011 の症状は出ません**。トリガー 1 の Enter は `defaultPrevented=true` で開きます。入力欄の a と Space、中のボタンの Enter / Space、入力欄の Home は、どれも `defaultPrevented=false` で、パネルは開いたまま、フォーカスも動きません。入力欄には空白が入り（メモが「a 」）、中のボタンでは Enter でも Space でも「パネルの中のボタンの click が来た」と出ます。トリガー 2 を開いたあとパネル 1 のボタンで Enter を押しても、`1=true 2=true` のままです。5 節のとおり、パネルの中のキーを受ける人がもういないからです。
 

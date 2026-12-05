@@ -4,7 +4,7 @@
 
 > ICU が実行時に TIcu（cases・create・remove・update）になる解析（i18n\_parse.ts の icuStart と parseIcuCase）、値が変わったときに getPluralCase で case を選び、前の case の DOM を消して新しい case を作る流れ（i18n\_apply.ts）、i18n\_icu\_container\_visitor.ts。ロケールの plural の規則がどこから来るか。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/loc-runtime-icu)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -700,7 +700,7 @@ case の作る命令（`IcuCreateOpCodes`）は、要素なら `ELEMENT_MARKER`�
 >
 > 「比べる」を押すと、`@angular/common/locales` の fr・ru・ar・ja を動的 import して本物の `registerLocaleData` で登録し（en は core に入っています）、5 つのロケールで比べます。ICU の列は、本物の `ɵgetLocalePluralCase`（ロケールのデータの plural 関数）を使った `getPluralCase` と `getCaseIndex` の**写し**で、ICU は `{count, plural, =0 {…} one {…} few {…} many {…} other {…}}` とします。パイプの列は本物の `I18nPluralPipe` を `new NgLocaleLocalization(ロケール)` で作って `transform` した結果、Intl の列はブラウザの `Intl.PluralRules` です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/loc-runtime-icu)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 6. case を消す・作る：applyIcuSwitchCaseRemove と applyMutableOpCodes
 

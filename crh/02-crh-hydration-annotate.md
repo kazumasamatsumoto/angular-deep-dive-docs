@@ -4,7 +4,7 @@
 
 > hydration/annotate.ts・utils.ts の未読の行：どのビューに何を書くか、コンテナーとテンプレートの印、skip と省略のコメント。本物の SSR の出力の ngh を 1 項目ずつ読む。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/crh-hydration-annotate)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -416,7 +416,7 @@ angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモ�
 >
 > 手元の記録のスクリプトが、Node の上の本物の `renderApplication`（platform-server 22.2.6、開発モード、JIT）で描いた HTML と、それを別のプロセスでハイドレートした結果です（crh-hydration-annotate.data.ts）。ボタンでテンプレートを選ぶと、書いたテンプレート、サーバーの HTML、`__nghData__` の 1 つ 1 つと、それを指すホスト要素、この章の説明、ブラウザーの結果を出します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/crh-hydration-annotate)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 4 節の `<!-- ngetn -->` の記録は、「いろいろなテンプレート」のサーバーの HTML の `<!--ngetn-->` を 1 か所だけ書き換えてハイドレートしたもので、例外の文は「NG0500: During hydration Angular expected a text node but the node was not found. … Angular expected this DOM: &lt;span&gt; #text &lt;-- AT THIS LOCATION …」でした。
 

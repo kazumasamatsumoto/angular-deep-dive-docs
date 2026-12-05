@@ -4,7 +4,7 @@
 
 > bazel test でターゲットを走らせ、dist/testlogs の test.log と test.xml で結果を読む流れ。Node（domino）で走るテストとブラウザ（Web Test Runner）で走るテストの違い、1 つの it だけを走らせる --test\_arg=--filter=（--test\_filter は効かない）と fit / fdescribe、--test\_output=streamed、--config=debug、ibazel による保存のたびの再実行。実際に packages/forms のテストを走らせた出力。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/contrib-run-tests)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -588,7 +588,7 @@ exit=2
 >
 > この章で確かめた規則を小さな関数で再現したものです。何も実行しません。表示されたコマンドを、../angular の直下で打ってください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/contrib-run-tests)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでを 1 本に
 

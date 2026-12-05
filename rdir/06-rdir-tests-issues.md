@@ -4,7 +4,7 @@
 
 > router\_link\_spec・router\_link\_active.spec・directives/router\_outlet.spec と integration の router\_links・router\_link\_active・route\_reuse\_strategy・router\_events の spec が各章の約束をどこで固めているか、--filter での走らせ方と数（Node 1170・Chromium 1180・Firefox 1178）、RouterLink・RouterLinkActive・RouterOutlet・events・ExtraOptions の issue と PR の表、origin/main の続き。
 
-angular/angular · 読了 約 10 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/rdir-tests-issues)
+angular/angular · 読了 約 10 分 · 基礎
 
 ---
 

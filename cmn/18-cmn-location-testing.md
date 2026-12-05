@@ -4,7 +4,7 @@
 
 > @angular/common/testing の SpyLocation（urlChanges と履歴の配列）、MockLocationStrategy、MockPlatformLocation が URL を自分で分解して履歴を持つ行、provideLocationMocks が入れ替える provider、v21 から TestBed の既定になった FakeNavigationPlatformLocation（c795960ada1）、ルーターのテストで使われる形。本家の spec が Location をどう試しているか。ページの上で本物の MockPlatformLocation と SpyLocation を動かして履歴を見るデモ。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-location-testing)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -721,7 +721,7 @@ provide\_location\_mocks\_spec.ts は it が 1 つで、19〜20 行目で 2 つ�
 >
 > ボタンを押すと、章の中だけの小さな DI の木を作ります。「MockPlatformLocation」は、本物の `MockPlatformLocation`・本物の `PathLocationStrategy`（`APP_BASE_HREF` は `/`）・本物の `Location`（22.2.6）。「provideLocationMocks」は、本物の `provideLocationMocks()` だけ（`Location` は `SpyLocation`）。どちらも `location.subscribe` と `location.onUrlChange` を 1 つずつ付け、届いた順に下のログに足します。表の配列と位置は、表示のためだけに private のフィールド（`urlChanges`・`urlChangeIndex`・`_history`・`_historyIndex`）を読んでいます。このページの URL と履歴は変わりません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-location-testing)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - MockPlatformLocation で go（/a）→ forward：3 節の 225 行目のとおり `TypeError` になり、そのあと `path()` も例外になります（位置が配列の外のまま）。back を押すと、234〜235 行目で位置が配列の中に戻り、読めるようになります。
 - MockPlatformLocation で go（/a）→ go（/b）→ back → back → go（/c）：配列は `/`・`/a`・`/b`・`/c` の 4 つ、位置は 3 です（209 行目）。ブラウザなら `/`・`/c` の 2 つです。provideLocationMocks でも同じ順に押すと、`_history` が同じ形になります（203 行目）。

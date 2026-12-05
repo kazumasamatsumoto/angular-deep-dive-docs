@@ -4,7 +4,7 @@
 
 > event-dispatch のファイルの分担（eventcontract・event\_contract\_container・earlyeventcontract・action\_resolver・event\_info・event\_type・event・dispatcher・event\_dispatcher・a11y\_click）と、イベントが「早期の契約で貯める → EventContract が受ける → ActionResolver が行き先を決める → Dispatcher が渡す」と流れる全体図。README が挙げる 2 つの問題、Angular が使う 2 つの所（イベントの記録と再生・hydrate トリガー）、公開されている入口（index.ts）と各章へのリンク。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/jsaction-overview)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -273,7 +273,7 @@ README の手順の最後（4 番目）は、この入口と合っていない�
 >
 > 試す順番の例：「契約を作る」→ A の文字（span）を押す → B を押す → そのまま Enter → C を押す（ここまでで「貯めた」が 4 行。B は `<div>` なので Enter は keydown だけ。Tab で動くと Tab の keydown も貯まる）→「dispatcher を登録する」。登録した瞬間に、貯めた 4 つが押した順に渡されます。A は対象が span でも行き先は親の `<button>`、C は `jsaction` が無いので「行き先なし」。貯めていた分は `getIsReplay()` が `true`、`eventPhase` が `101`（`EventPhase.REPLAY`）で、時刻は**押したとき**のままです。登録した後に押すと、`getIsReplay()` は `undefined`、`eventPhase` は本物の泡立ちの段（3）になります。Enter をボタン A で押すと、keydown（A の `jsaction` に無いので行き先なし）と、ブラウザが作る click の 2 つが来ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/jsaction-overview)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > [!WARNING]
 > **ハマりどころ**

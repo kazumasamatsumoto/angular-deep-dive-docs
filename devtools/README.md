@@ -6,7 +6,7 @@
 
 Angular DevTools は、angular/angular の devtools/ にある、Angular で書かれたブラウザの拡張です。拡張は 4 つの場所に分かれて動きます。調べるページの中で動くバックエンド（ng-devtools-backend）、ページと拡張をつなぐ content script、タブごとの接続をまとめる background、そして DevTools のパネルに出る画面（ng-devtools）です。バックエンドは、開発モードの Angular がページに置く window.ng の関数（getComponent・getDirectiveMetadata・ɵgetInjectorProviders・ɵgetSignalGraph・ɵsetProfiler など）を呼んで、コンポーネントの木、プロパティ、注入器、signal のグラフ、変更検知の記録を集め、送れる形に直してメッセージで画面に送ります。これまでの章で読んだ core の窓口（di-debug・signals-debug）の、受け手の側です。このシリーズでは、Angular のページを見つける仕組み、メッセージの道とプロトコル、コンポーネントの木の集め方と同じノードの見分け方、プロパティの直列化と書き換え、要素の選択と強調、プロファイラーと変更検知の解析、注入器の木、signal のグラフ、ルーターと TransferState、そしてテストとビルドを 1 つずつ読みます。ページの上のデモは、本物の devtools のソースを本物の @angular/core 22.1.6（開発モード）のアプリにつないで Node で動かし、記録した結果を見せます。各章の最後に、その仕組みの spec と手元での走らせ方を置きます。最終回は、開いている issue を読みます。
 
-全 20 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/devtools)
+全 20 章
 
 1. [DevTools の全体像：ページ・content script・background・パネル](01-devtools-overview.md)  
    devtools/projects の分担（shell-browser・protocol・ng-devtools-backend・ng-devtools・shared-utils・demo のアプリ）と、拡張が動く 4 つの場所（ページ・content script・background・DevTools のパネル）。バックエンドが頼る core の窓口 window.ng と、開発モードでだけそれが置かれる理由。各章へのリンク。

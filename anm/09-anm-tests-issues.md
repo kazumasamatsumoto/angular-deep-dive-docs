@@ -4,7 +4,7 @@
 
 > packages/animations の spec が、このシリーズで読んだ約束をどこで固めているか、手元での走らせ方と結果、area: animations の issue の表と、このシリーズで見つけた食い違い。
 
-angular/angular · 読了 約 10 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/anm-tests-issues)
+angular/angular · 読了 約 10 分 · 基礎
 
 ---
 
@@ -300,7 +300,7 @@ Chromium: 1/1 test files | 124 passed, 2 failed
 
 > **🧪 一覧（種類で絞れます）**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/anm-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 聞かれそうな質問
 

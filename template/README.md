@@ -6,7 +6,7 @@
 
 @for の差分、コンテンツ投影、@defer、ViewContainerRef、i18n、サニタイズ、そして最後に DOM へどう書き込まれるか。テンプレートが JS になるまでのコンパイラの段は「テンプレートコンパイラの内側」シリーズにまとめました。
 
-全 8 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/template)
+全 8 章
 
 1. [track は何に使われているのか](01-for-track.md)  
    @for の差分アルゴリズムを読む。両端から詰める走査と、入れ替えを 1 回の操作で済ませる判定。track を書き間違えたときに何が起きるかが分かる。

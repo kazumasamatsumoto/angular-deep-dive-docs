@@ -6,7 +6,7 @@
 
 テンプレートの &lt;div \[class.active\]="on" (click)="go()"&gt; は、コンパイルされると ɵɵclassProp や ɵɵlistener の命令になります。命令は DOM を直接は触らず、Renderer2 という窓口を通して要素を作り、属性やクラスを書き、イベントを登録します。ブラウザでその窓口を作るのは @angular/platform-browser の DomRendererFactory2 で、コンポーネントのカプセル化（Emulated・None・ShadowDom）ごとに別の renderer を返し、スタイルの &lt;style&gt; を SharedStylesHost で数えながら足し引きします。イベントは EventManager がプラグイン（DOM のイベント、keydown.enter のようなキーのイベント）に振り分けます。このシリーズは、命令から DOM までの層、renderer の種類とスタイル、core の中でクラスとスタイルのバインディングの値を決める仕組み、イベントの登録、値を消毒するサニタイズと Trusted Types、Title と Meta を 1 つずつ読みます。ページの上のデモは、このサイトの本物の renderer に届く呼び出しを記録したり、本物の KeyEventsPlugin や DomSanitizer を動かしたりします。各章の最後に、その仕組みの spec と手元での走らせ方を置きます。最終回は、開いている issue を読みます。
 
-全 20 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/domr)
+全 20 章
 
 1. [DOM レンダラーの全体像：命令・Renderer2・DomRendererFactory2・EventManager](01-domr-overview.md)  
    テンプレートの命令（ɵɵelementStart・ɵɵproperty・ɵɵclassProp・ɵɵlistener）が DOM を直接触らず、LView に入った Renderer を通して書く分担。core の dom\_node\_manipulation.ts と node\_manipulation.ts、platform-browser の dom\_renderer.ts・shared\_styles\_host.ts・events/、core の styling/ と sanitization/ の場所。ページの上で本物のコンポーネントを描いて、renderer に届いた呼び出しを順に並べるデモ。

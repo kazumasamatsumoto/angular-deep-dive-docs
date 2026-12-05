@@ -6,7 +6,7 @@
 
 @angular/forms には 3 つの API があります。FormControl の木を自分で組むリアクティブフォーム、テンプレートに ngModel を書くテンプレート駆動フォーム、そして signal を根にする Signal Forms。このシリーズは、値と状態を持つ AbstractControl の木、updateValueAndValidity が検証と状態を親へ伝える順番、入力欄と木をつなぐ ControlValueAccessor と setUpControlValueAccessor の配線、ディレクティブ、そして Signal Forms のスキーマと検証までを、実際の行で 1 つずつ読みます。各章の最後に「この仕組みのテストはどこにあり、手元でどう 1 本走らせ、直すならどのファイルか」を置きます。最終回は forms の issue と最近マージされた PR を読み、どこから関わっていくかを考えます。
 
-全 20 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/forms)
+全 20 章
 
 1. [forms の全体像：3 つの API と packages/forms の地図](01-forms-overview.md)  
    リアクティブ・テンプレート駆動・Signal Forms の 3 つが同じパッケージのどこにあるか（src/model・src/directives・signals/）、エントリポイント（@angular/forms と @angular/forms/signals、compat）、ReactiveFormsModule と FormsModule が何を宣言するか。テストの置き場所（test/ の \*\_spec.ts、signals/test/node と web）と bazel のターゲット、このマシンで走らせた件数と時間。

@@ -6,7 +6,7 @@
 
 v21 から ng test の既定になった @angular/build:unit-test は、テストのファイルを探し、application builder の仕組みで esbuild に束ね、出来たファイルをメモリの上に置いたまま Vitest に渡します。CLI のシリーズの 1 章で大筋を読んだこの builder の、まだ読んでいない約 1800 行を読みます。TestBed の初期化を差し込む仮想のファイル、Vitest の設定とどう混ぜるか、coverage（V8 と Istanbul）、ブラウザのモード、watch と後片付けを、2026 年の修正（isolate・quiet・Istanbul・code splitting の出し入れ・後片付けの timeout など）の順に読みます。
 
-全 5 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/vit)
+全 5 章 · [▶ 動画で見る](https://youtu.be/XpHdwsbDIBo)
 
 1. [テストを探す：options の正規化・依存の確認・test-discovery](01-vit-discovery.md)  
    schema.json の既定（include は \*\*/\*.spec.ts と \*\*/\*.test.ts、splitting は true）が architect で足されてから、options.ts の normalizeOptions が reporters・browsers・quiet・setupFiles・runnerConfig を正規化し、preserveSymlinks を build の target から継ぐ（dc27e17fc2 → 4187e5e277 → 6c6bb21485、#34162 の watcher の 4 本）。dependency-checker.ts と createProjectResolver（0010b922f8）が jsdom などを確かめ、--list-tests はその後で一覧だけを出す。test-discovery.ts の findTests が glob とパスを分け（exclude は glob にだけ効く）、getTestEntrypoints が entry の名前を付ける（-2 の重なり、128 文字の短縮と SHA-256 から xxhash への変更 cda8830710）。#34089（--include でも全部をコンパイル、origin/main の 5e05373507）と #34335（見つけた順、01afbf418c）も、本物の ng test の 10 通りの記録で確かめる。

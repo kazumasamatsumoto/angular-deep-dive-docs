@@ -4,7 +4,7 @@
 
 > renderDeferBlockState が今の状態と比べて切り替えを決め（isValidStateChange）、applyDeferBlockState が LContainer の中のビューを消して新しい状態のテンプレートのビューを入れる行。本体のビューに渡す注入器（createDeferBlockInjector・getOrCreateEnvironmentInjector）と、ハイドレーションの脱水されたビューを探す行。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/defer-render-state)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -387,7 +387,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > 「1. 描き始める」を押すと、ここに塊が描かれます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/defer-render-state)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 次の順に押すと、3 節の行がそのまま見えます。
 

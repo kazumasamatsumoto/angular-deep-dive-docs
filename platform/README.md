@@ -6,7 +6,7 @@
 
 サーバーでは platformServer が domino の DOM の上でアプリを起動し、安定するのを待ってから HTML に書き出します。そのとき annotateForHydration が、各コンポーネントの DOM の形を ngh 属性と TransferState に記録します。ブラウザでは provideClientHydration が、その記録を頼りに既存の DOM ノードを 1 つずつ「確保」し、作り直さずに使い回します。@angular/ssr の AngularAppEngine とサーバールート、ビルド時のプリレンダー、不一致のエラー、i18n、イベントの記録と再生、@defer の hydrate トリガーによるインクリメンタルハイドレーションまで、実際の行で 1 ステップずつ追います。このサイト自体がプリレンダー + インクリメンタルハイドレーションで動いているので、デモはこのページの HTML を調べます。
 
-全 15 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/platform)
+全 15 章
 
 1. [SSR とハイドレーションの概観：サーバーで 1 回、ブラウザでもう 1 回](01-ssr-overview.md)  
    リクエスト（またはビルド時のプリレンダー）→ AngularAppEngine → renderAngular（または renderApplication）→ platformServer と domino → whenStable → annotateForHydration → serializeDocument、ブラウザで bootstrapApplication → provideClientHydration → DOM ノードの確保 → 確保されなかったノードの片付け、という全体図。どの回がどこを扱うかの地図と、登場する関数・トークン・HTML の印（ngh / ngcm / nghm / ng-state / ng-server-context / jsaction / ngb）の表。

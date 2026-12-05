@@ -4,7 +4,7 @@
 
 > setValue のあとに呼ばれる updateValueAndValidity の中身を 1 行ずつ（\_setInitialStatus → \_updateValue → \_runValidator → \_calculateStatus → \_runAsyncValidator → 親の updateValueAndValidity）。onlySelf と emitEvent の効き方、disabled の子が値と状態から外れる理由、valueChanges が親より子で先に出る順番。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/forms-update-value-validity)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -358,7 +358,7 @@ angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモ�
 >
 > ふつうに押すと name → profile → root の順です（1420 行目 → 1425 行目）。onlySelf を付けると name だけが出て、root.value は古いまま。emitEvent: false を付けると 1 行も出ませんが、root.value は新しくなります（1417 行目で止まるのはイベントだけ）。空文字で setValue すると name も profile も root も INVALID。name.disable で root.value から name が消え、root.getRawValue() には残ります。「大文字にして setValue し直す」を付けて 'ab' を入れると、内側の setValue が root まで済んでから外側が profile へ進むので、profile と root の valueChanges が 2 回ずつ、どちらも 'AB' で出ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/forms-update-value-validity)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## テストと直し方
 

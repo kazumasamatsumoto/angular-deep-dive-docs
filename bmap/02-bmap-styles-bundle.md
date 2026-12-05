@@ -4,7 +4,7 @@
 
 > styleUrl の CSS が JS の中の文字列になり、angular.json の styles に書いた CSS が @import を並べた仮想の CSS を入口にする別の esbuild の実行で styles-&lt;hash&gt;.css になるまでの分かれ道。normalizeOptimization が配る styles.minify と removeSpecialComments、browserslist から作る esbuild の target で、空白・コメント・色・-webkit-・入れ子がどう変わり、使われない規則が残るか。outputHashing の 4 通りと inject: false の例外、url() の画像（css-resource-plugin）と Google Fonts の @import（css-inline-fonts-plugin）、22.2.7 で効いていないフォントのディスクのキャッシュ（4673cecf00 で修正）。
 
-angular/angular-cli · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/bmap-styles-bundle)
+angular/angular-cli · 読了 約 12 分 · 中核
 
 ---
 
@@ -162,7 +162,7 @@ angular/angular-cli · 読了 約 12 分 · 中核 · [サイトで読む（デ�
 >
 > 題材の `card.css` と、出力の JS から `styles` の所だけを切り出したものです。ブラウザでは何もビルドしません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bmap-styles-bundle)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 コンポーネントの CSS も、esbuild で minify されてから `[_ngcontent-%COMP%]` を付けられます。`%COMP%` が実行時に何に置き換わるかは[第 1 回](01-bmap-component.md)、`<style>` として `<head>` に入る所は[コンポーネントのスタイルの章](../cli/04-cli-component-styles.md)の 8 節です。ここからは、グローバルの `styles.css` の側を追います。
 
@@ -243,7 +243,7 @@ angular/angular-cli · 読了 約 12 分 · 中核 · [サイトで読む（デ�
 >
 > 印の付いた行が、書いたものと出力で違う所です。production は 1 行なので、読むための表示（`}` のあとで改行しただけ）も付けました。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bmap-styles-bundle)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることを 1 つずつ並べます。
 
@@ -389,7 +389,7 @@ esbuild には minify のほかに `target`（出力を読むブラウザとそ�
 >
 > ボタンで切り替えると、出力のファイルの一覧と、CSS の中の `url()` を表示します。ハッシュの 8 文字に色を付けています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bmap-styles-bundle)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 | outputHashing | main | styles | media/logo |
 | --- | --- | --- | --- |
@@ -568,7 +568,7 @@ esbuild には minify のほかに `target`（出力を読むブラウザとそ�
 >
 > 共有の題材を自分の場所に複製し、1 か所だけ変えてビルドした記録です。左から「書いたもの」「出力」と並べ、変わった行に印を付けます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/bmap-styles-bundle)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 呼び出しの連なり
 

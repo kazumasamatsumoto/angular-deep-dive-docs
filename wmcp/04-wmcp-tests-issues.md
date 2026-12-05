@@ -4,7 +4,7 @@
 
 > core の test/webmcp の 2 つと forms の webmcp.spec.ts の 22 本が、このシリーズの各章の約束をどこで固めているか、作り物の modelContext の作り方（polyfill から #71959 のローカルの mock へ）、手元での走らせ方と結果、WebMCP の issue と PR の表（公式の webmcp-types・document への移動・重複したツール名など）と閉じた PR の傾向、angular-main の続き（38afab7a244 など）。
 
-angular/angular · 読了 約 10 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/wmcp-tests-issues)
+angular/angular · 読了 約 10 分 · 基礎
 
 ---
 

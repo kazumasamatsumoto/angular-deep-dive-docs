@@ -4,7 +4,7 @@
 
 > メッセージの中の {{ name }} や &lt;b&gt; や @if に名前を付ける PlaceholderRegistry（placeholder.ts）。タグの名前から START\_BOLD\_TEXT・START\_LINK のような名前を作る表、同じ名前が重なるときの \_1、補間に // i18n(ph="name") と書いて名前を決める書き方。翻訳する人に見える名前と、実行時の �0� のような印の違い。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/loc-placeholders)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -384,7 +384,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > 「並べる」を押すと、`compileI18nTemplate`（このページの @angular/compiler 22.2.6、legacyIds は false）でコンパイルし、`$localize` の部品を @angular/localize の `ɵparseMessage` で読んで、`placeholderNames` と、それぞれの直前の引数（実行時の印）を並べます。「元の文字列」は本物の `parseTemplate` の `Message.placeholders`（i18n\_parser.ts の `placeholderToContent`）から、名前を 5 節の形にそろえて引きます。「印の意味」の列はこの章の .ts の簡単な読み取りです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/loc-placeholders)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 初期値では、`CLOSE_BOLD_TEXT` が 2 回出てきて、どちらの印も `[�/#2�|�/#5�]` の並びになります（2 節の 69 行目）。`:NUM:` は `// i18n(ph="num")` から、`:START_TAG_MY_CMP:` は 5 節の 74 行目の形です。`<b class="x">` の `class` を消すと、2 つめも `START_BOLD_TEXT` にまとまります。
 

@@ -4,7 +4,7 @@
 
 > application builder に渡る options を、build の target → runner（runners/vitest/build-options.ts）→ builder.ts の 3 つの層で重ねる行。outputHashing を media に落とす adjustOutputHashing、code splitting の行き来（0ffe2d27f2 → 4d0be683b7 の ignoreAnnotations → 51565d4bcb → 4b8c62a8f1 → 66bd6bd1ea）、polyfills の既定 \[\] と library の target で分かれる zone.js の 4 通りの読み方（61e25fb1db、origin/main の d09f98ee70）、@angular/localize の自動の読み込み（75c1dce387）、TestBed を初期化する仮想のファイルと DynamicDOMTestComponentRenderer（edfa782d52）、--dump-virtual-files、configuration.ts の vitest-base.config の探索。zoneless・zone.js あり・library・--no-splitting の本物の ng test の記録で、options・仮想のファイルの全文・出力のファイルを並べる。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/vit-build)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -545,7 +545,7 @@ $ git show ce57763985 -- …/runners/vitest/build-options.ts   # origin/main、2
 >
 > polyfills なし・zone.js なし
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/vit-build)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読めることを並べます。
 

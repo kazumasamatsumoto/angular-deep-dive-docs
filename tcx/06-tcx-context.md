@@ -4,7 +4,7 @@
 
 > typecheck/src/context.ts・api/context.ts・tcb\_adapter.ts・type\_check\_file.ts・tcb\_util.ts（一部）・source.ts・line\_mappings.ts・tcb\_print.ts：inline の要否の 3 段と InliningMode の 3 つ（ng build・言語サービスの CopySourceToTcb・Error）の掛け合わせ、ファイルごと・shim ごとの記録、元のファイルへの差し込みと import の足し方、TCB に渡すメタデータ、テンプレートの位置の対応表。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/tcx-context)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -808,7 +808,7 @@ TCB の中の位置からテンプレートの「行と列」を出すときの�
 >
 > コンパイラの option（既定に足したもの）: `{"inliningMode":"InlineOps"}`
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/tcx-context)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - InlineOps の inline の TCB は関数の名前が `_tcb_109` のように「クラスの位置」（context.ts:728 の `node.pos`）、shim の TCB は `_tcb1`（type\_check\_file.ts:84 の連番）です。
 - CopySourceToTcb の shim は、元のファイルの写しのあとに TCB が入り、最後に `IS_A_MODULE`（type\_check\_file.ts:149）が付きます。

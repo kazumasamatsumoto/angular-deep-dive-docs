@@ -4,7 +4,7 @@
 
 > パネルが sendProfilerChunk を貯めて入力欄で絞り、frame-selector で選んだフレームを mergeFrames で足し合わせてから、棒グラフ（bargraph-formatter.ts）・フレームグラフ（flamegraph-formatter.ts）・ツリーマップ（tree-map-formatter.ts）の形に直す行と、記録の書き出しと読み込み。足し合わせで listener の時間とあとから出たフックが落ちることも記録で確かめる。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-profiler-formatters)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -766,7 +766,7 @@ Shift を押しながらなら 204〜209 行目で範囲、Ctrl（mac では Cmd
 >
 > 「記録を再生する」を押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-profiler-formatters)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることです。
 

@@ -4,7 +4,7 @@
 
 > ngtsc がデコレータを analyze → resolve → compileFull の順で処理し、resources.ts が template / templateUrl を読んで parseTemplate を呼ぶ行、parseTemplate の主なオプション（preserveWhitespaces、enableBlockSyntax、enableLetSyntax など。interpolation は形を検査されるだけで使われない）、compileComponentFromMetadata が ingestComponent → transform → emitTemplateFn の 3 手で template 関数を作り、ɵɵdefineComponent の引数を組み立てる流れ。シリーズ全体の入口と出口をつなぐ。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/compiler-entry)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 

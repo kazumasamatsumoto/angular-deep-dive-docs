@@ -4,7 +4,7 @@
 
 > refactor/jasmine-vitest/transformers/jasmine-lifecycle.ts・fake-async-\*.ts：fdescribe・xit・done コールバック・beforeAll の書き換え、fakeAsync・tick・flush を Vitest の偽のタイマーに直す規則。
 
-angular/angular-cli · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sca-jv-lifecycle)
+angular/angular-cli · 読了 約 12 分 · 発展
 
 ---
 
@@ -1158,7 +1158,7 @@ angular/angular-cli · 読了 約 12 分 · 発展 · [サイトで読む（デ�
 >
 > lifecycle.spec.ts 全体：Jasmine は passed。44129f66a3 の Vitest は「Unhandled Errors: Error: done() callback is deprecated, use promise instead」。22.2.7（npm）の Vitest は「Unhandled Errors: Error: done() callback is deprecated, use promise instead」。main（0a61cbc4bf）の Vitest は「Unhandled Errors: Error: done() callback is deprecated, use promise instead」。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sca-jv-lifecycle)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 7. テストと直し方
 

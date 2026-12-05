@@ -4,7 +4,7 @@
 
 > test/ の spec が、仮想のファイルシステムに angular.json と tsconfig と .ts を書き、SchematicTestRunner で本物の bundles を走らせて結果のファイルを比べる形（helpers.ts）。Tsurge のテストの助け（runTsurgeMigration・diffText・dedent・toMatchWithDiff）と、それが CLI と違う当て方（appendLeft）で combine を通らないこと。signal-migration のゴールデンテスト（golden\_test\_runner.ts と、bazel run で golden.txt を作り直す仕組み）。新しい spec を足す手順。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/mig-testing)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 

@@ -4,7 +4,7 @@
 
 > ビルドした JS の $localize の呼び出しを Babel で探してメッセージを集める MessageExtractor（extraction.ts・es2015\_extract\_plugin.ts・es5\_extract\_plugin.ts）と、ソースマップで元の .ts や .html の行に戻す処理、同じ ID で違う文のメッセージを見つける duplicates.ts、localize-extract の CLI。ng extract-i18n から呼ばれる側（CLI の側は cli-i18n へ）。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/loc-extract-tool)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 

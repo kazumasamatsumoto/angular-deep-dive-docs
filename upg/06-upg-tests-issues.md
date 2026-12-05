@@ -4,7 +4,7 @@
 
 > src/common/test と static/test/integration と static/testing の spec の地図、withEachNg1Version が AngularJS 1.5〜1.8 を読み替えて 4 回走らせる仕組みと ng\_web\_test\_suite、手元での走らせ方と結果（38・626・12）、createAngularTestingModule・createAngularJSTestingModule の中身と #34670、保守モードの注（be7ee3a68b2）、$locationShim と #67153、area: upgrade の issue と PR の表。
 
-angular/angular · 読了 約 11 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/upg-tests-issues)
+angular/angular · 読了 約 11 分 · 基礎
 
 ---
 

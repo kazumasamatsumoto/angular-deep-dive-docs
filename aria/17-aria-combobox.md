@@ -4,7 +4,7 @@
 
 > ComboboxPattern が入力欄に残ったフォーカスのまま、キーを 1 つだけ持つ keyboardEventRelay の signal に置き、描画のあとの effect で写しを作ってポップアップ（Listbox・Tree・Grid）へ投げ直す仕組み、select と autocomplete を分ける isEditable・aria-autocomplete、フォーカスが外れたら setTimeout で閉じる行。この 1 年でいちばん多く直された部品で、zone.js との相性や中継の再送の修正、続けて打ったキーが落ちる issue（#33973。直した #34083 は 22.3.0-rc.0 からで、22.2.7 のこのページでは再現する）をページの上で再現。PopupControl はどの Pattern にも使われておらず、filterMode は以前の combobox とともに消えた。
 
-angular/components · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/aria-combobox)
+angular/components · 読了 約 14 分 · 発展
 
 ---
 
@@ -519,7 +519,7 @@ combobox（コンボボックス）は、入力欄やボタンのような「ト
 >
 > 入力欄に Tab で入り、ArrowDown で開いて上下の矢印で動き、Enter で確定できます。英字で打つと先頭一致で絞り込みます（絞り込みはこのページの `computed` で、Aria の仕事ではありません）。Escape で閉じ、Tab で外へ出ると閉じます。あなたが押したキー（`isTrusted` のもの）ごとに、120ms 後の入力欄の `aria-expanded`・`aria-controls` の有無・`aria-activedescendant` が指す候補・`value` を下に出します。下の 2 つのボタンは、入力欄に戻ってから Home を送り、`dispatchEvent` で ArrowDown を 3 回送ります。左は同じタスクの中で続けて、右は 60ms おきです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/aria-combobox)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 2026-11-02 にヘッドレスの Chrome（156）でこのページの開発ビルドを開き、CDP で本物のキーとクリックを送って記録した結果です。
 

@@ -4,7 +4,7 @@
 
 > src/commands/update/\*：パッケージを書かないときの一覧の作り方、一時の CLI の版の決め方、版の範囲と peer の検査と --force、--migrate-only と from/to/name、git の確認。本物の ng update を 20・21 のワークスペースで動かした記録（migration の選び方は ng add と ng update の章）。
 
-angular/angular-cli · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ngx-update)
+angular/angular-cli · 読了 約 14 分 · 発展
 
 ---
 
@@ -767,7 +767,7 @@ DEMO の「6. --migrate-only」で、21 のワークスペース（ローカル�
 >
 > 作業用の場所の 20（20.3.x）と 21（21.2.x）のワークスペースで、本物の `ng` を走らせた標準出力・標準エラー出力・終了コードと、書き換わったファイルの差分です（2026-11-24 の npm の registry）。書き換える記録は、ワークスペースの複製を git に入れてから取りました。ページは registry に触りません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ngx-update)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し（ng update @angular/cli --migrate-only --from=20）
 

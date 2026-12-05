@@ -4,7 +4,7 @@
 
 > module/index.ts・files/\*：routing の module、lazy な route の追加（--route）、宣言先の module を探して import を足す流れ。
 
-angular/angular-cli · 読了 約 10 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sgen-module)
+angular/angular-cli · 読了 約 10 分 · 中核
 
 ---
 
@@ -356,7 +356,7 @@ lazy のときは 3 節の 190 行目でこちらが動きます。92〜94 行�
 >
 > 既存のファイルは書き換えられていません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sgen-module)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## テストと直し方
 

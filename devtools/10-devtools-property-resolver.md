@@ -4,7 +4,7 @@
 
 > パネルの property-resolver（DirectivePropertyResolver・PropertyDataSource）が、開いた行の道筋を getNestedProperties でバックエンドへ送り、バックエンドがその道筋の値だけを 1 段直列化して返す流れと、変更検知のあとに開いた行を覚えたまま頼み直す propertyQuery: Specified（deeplySerializeSelectedProperties）。object-tree-explorer の表示。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-property-resolver)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -524,7 +524,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > 2〜8 段：開くたびに 1 往復し、届いた 1 段分だけが木に差し込まれます。5 段目の配列の答えには `length` が入ります（3 節）。9 段：Specified で頼み直すと、開いていた行は開いたまま、`items.length` は消えます。10〜13 段：`items` を `null` にしてから（変更検知は走らせない）、パネルに残っている `items.1` を開きます。道筋の途中が `null` なので、バックエンドは 270 行目で TypeError を投げ、答えを送りません。パネルには答えを待つ `once` が 1 つ残り、`PriorityAwareMessageBus` は画面の頼み直しを捨てます（12 段）。続けて別の行 `state.user.roles` を開くと、届いた 1 つの答えを**残っていた `once` も受け取り**、`roles` の中身（`"admin"` と `length`）が `items.1` の下に差し込まれます（13 段）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/devtools-property-resolver)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 > [!NOTE]
 > **さらに深く**

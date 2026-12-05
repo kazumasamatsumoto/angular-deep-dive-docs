@@ -4,7 +4,7 @@
 
 > typecheck/extended の api・src・index.ts と、interpolated\_signal\_not\_invoked・uninvoked\_function\_in\_event\_binding・uninvoked\_function\_in\_text\_interpolation・uninvoked\_track\_function・defer\_trigger\_misconfiguration：TemplateCheckWithVisitor の仕組み、診断の名前と重さの設定、それぞれのチェックが何を見て何を言うか。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/tcx-extended-signal-defer)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -780,7 +780,7 @@ hover・interaction・viewport の組は、参照の名前が同じで（204 行
 >
 > コンパイラの option（既定に足したもの）: `{}`
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/tcx-extended-signal-defer)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 📄 `記録のスクリプト ch10.mjs`
 

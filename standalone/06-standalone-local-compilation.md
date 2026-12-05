@@ -4,7 +4,7 @@
 
 > compilationMode: "experimental-local" ではファイル単位でコンパイルするため imports の中身を見られない。ngtsc が DeclarationListEmitMode.RuntimeResolved を選ぶ行、compiler が dependencies: ɵɵgetComponentDepsFactory(Cmp, \[raw imports\]) を出す行、実行時に DepsTracker.getComponentDependencies が rawImports から scope を計算する手順。local\_compilation\_spec の期待出力。CLI が partial を full に書き換える行。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/standalone-local-compilation)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 

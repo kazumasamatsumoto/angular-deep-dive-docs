@@ -4,7 +4,7 @@
 
 > reify.ts が各 IR 命令を r3\_identifiers の ɵɵelementStart / ɵɵproperty / ɵɵtextInterpolate などの呼び出し式（output\_ast）に置き換える行、emitTemplateFn が create ブロック（rf & 1）と update ブロック（rf & 2）を組み立てる行、子テンプレートの関数名の付け方（naming.ts）、compiler-cli の translator が output\_ast を TypeScript の AST に変えて .js に書き出す流れ。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/compiler-reify-emit)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -1218,7 +1218,7 @@ JIT（ブラウザ上でコンパイルする場合。テストの TestBed な�
 >
 > 下の `RemoDemo` は `<p>Hello {{ name() }}</p><button (click)="count.set(count() + 1)">` のテンプレートと `host: { '[attr.data-count]': 'count()' }` を持ちます。ボタンで、このサイトのビルドが生成した `RemoDemo.ɵcmp.template` と `hostBindings` を学習用に覗きます。開発ビルドなら `RemoDemo_Template` や `RemoDemo_Template_button_click_2_listener` の名前が残り、本番ビルド（minify 済み）では短い名前に変わっています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/compiler-reify-emit)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ![同じ output AST が、AOT では TypeScript の構文木を経て、JIT では文字列を経て実行可能になる](../assets/compiler-reify-emit-1.svg)
 

@@ -4,7 +4,7 @@
 
 > data.ts の DataGroup が API の応答をキャッシュする 2 つの戦略（performance はキャッシュを先に、freshness はネットワークを先に timeout まで待つ）、maxAge と maxSize（LruList で古いものから消す）、refreshAhead、cacheOpaqueResponses、version が変わったときにキャッシュを捨てる行。ページの上で本物のワーカーと仮想の時計で maxAge を過ぎさせるデモ。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sw-data-groups)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -572,7 +572,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > 本物の `ngsw-worker.js`（`@angular/service-worker` 22.2.6 の配布物）を、偽物のブラウザ（`sw-sandbox.ts`。キャッシュ・サーバー・タブ・時計をメモリの上の偽物にしたもの）の上で動かします。時計は仮想で、「時計を進める」は本物の時間を待たずに `Date.now()` を進めます。偽物のサーバーはすぐに答えるので、**freshness の timeout で時間切れになる場面はこのデモでは作れません**（4 節と 6 節の行で読んでください）。timeout の値は「有るか無いか」だけが効きます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sw-data-groups)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 試すと、次のように出ます（2026-11-03 に Node で同じ部品を使って確かめた結果）。
 

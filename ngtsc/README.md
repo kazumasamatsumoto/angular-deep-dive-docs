@@ -6,7 +6,7 @@
 
 ng build や ngc を走らせると、TypeScript のプログラムの横で Angular のコンパイラ本体 ngtsc が動きます。ngtsc はクラスに付いたデコレーターを見つけ、@Component や @Directive の引数を TypeScript を動かさずに読み（静的な評価）、クラスごとに「解析・解決・出力」の段を進めて、ɵcmp や ɵfac のような静的なフィールドを JS と .d.ts に書き足します。2 回目からのビルドでは、前のビルドの結果のうち変わっていないクラスを使い回し、公開の形が変わったクラスに頼るものだけを作り直します。テンプレートのコンパイラ（compiler シリーズ）とテンプレートの型チェック（typecheck シリーズ）がこの流れの一部分だとすると、このシリーズはそれを囲む外側の枠を読みます。NgtscProgram と NgCompiler の作られ方、TypeScript の AST からクラスとデコレーターを読むリフレクション、静的な評価、参照を import の文に直す仕組み、TraitCompiler の状態の移り方、ディレクティブと pipe の handler、.d.ts から他のライブラリのメタデータを読む仕組み、JS と .d.ts の書き換え、差分ビルドと意味のグラフ、import の循環、HMR、診断と性能の記録、そして ngtsc のテストの書き方を 1 つずつ読みます。ページの上のデモは、本物の @angular/compiler をブラウザで動かすか、このサイトに入っている本物の @angular/compiler-cli を手元の Node で動かして記録した結果を見せます。各章の最後に、その仕組みの spec と手元での走らせ方を置きます。最終回は、開いている issue を読みます。
 
-全 20 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/ngtsc)
+全 20 章
 
 1. [ngtsc の全体像：tsc の横で動くもう 1 つのコンパイラ](01-ngtsc-overview.md)  
    packages/compiler-cli/src/ngtsc のディレクトリの分担（core・transform・annotations・reflection・partial\_evaluator・imports・metadata・scope・incremental・cycles・typecheck・hmr・perf・diagnostics）と、ngc の入口 main.ts から NgtscProgram・NgCompiler・TraitCompiler・DecoratorHandler までの層。テンプレートのコンパイラ（@angular/compiler）との分担。各章へのリンク。

@@ -4,7 +4,7 @@
 
 > builders/application/tests と tools/esbuild の spec が、このシリーズの各章の約束をどこで固めているか、手元での走らせ方と結果、作業木で 1 か所ずつ変えて落ちる it、angular/build:application の開いている issue のうちこのシリーズの行に当たるものの表。
 
-angular/angular-cli · 読了 約 10 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/abl-tests-issues)
+angular/angular-cli · 読了 約 10 分 · 基礎
 
 ---
 
@@ -174,7 +174,7 @@ unit の `--filter` は shard ごとに効き、0 件に絞っても `PASSED` �
 
 > **🧪 DEMO — 変えた行と落ちた it（14 回）**
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/abl-tests-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 M0 は絞り込みの数を確かめるために変えずに走らせた回です。M2・M6・M7・M9 は、変えても 1 件も落ちませんでした。
 

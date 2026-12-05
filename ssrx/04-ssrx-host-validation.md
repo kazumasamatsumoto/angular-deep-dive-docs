@@ -4,7 +4,7 @@
 
 > @angular/ssr の validation.ts が、Host と X-Forwarded-Host の最初の値を URL に入れて分け、allowedHosts（完全一致・\*.example.com・\*）と照らす行と、外れたときに AngularAppEngine が返す 400 の中身。下線を許した修正（e7e434ca3d）、\* を許して警告を出す修正（3b99ee140d）、不正なホストで CSR に逃げるのをやめた変更（27cd355619）、開発サーバーで検査を止める旗（13902292e7）、正規表現をやめた 5adc925414。環境変数 NG\_ALLOWED\_HOSTS と options の優先（5875b6024f）。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ssrx-host-validation)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -748,7 +748,7 @@ angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デ�
 >
 > request.url：`http://www.example.com/` サーバーのログ：error: ERROR: Bad Request ("http://www.example.com/").
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ssrx-host-validation)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 押すと分かることです。
 

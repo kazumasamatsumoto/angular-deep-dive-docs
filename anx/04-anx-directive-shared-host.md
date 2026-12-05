@@ -4,7 +4,7 @@
 
 > directive/src/shared.ts の extractHostBindings とその周り：host オブジェクトの評価と型チェックのための位置の記録、@HostBinding・@HostListener の引数の検査と同じキーの上書き（同じイベントが黙って 1 つになる）、壊れた host の式の診断の位置、hostDirectives の読み取りとローカルのコンパイルでの制限。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/anx-directive-shared-host)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -614,7 +614,7 @@ host の式が壊れていたときに、診断をどこに出すかを選ぶ関
 >
 > これは記録です。npm の `@angular/compiler-cli` 22.2.7 の `NgtscProgram` で dir.ts を emit しました。「meta」は、学習のために `traitCompiler.recordFor` で `Dir` の analysis を覗き、`extractDirectiveMetadata` が作った値の一部を取り出したものです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/anx-directive-shared-host)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 「@HostBinding / @HostListener」の meta では、`host.properties` が `"class.on": "this.active"`・`"title": "this.title"`（699 行目）、`host.listeners` が `"keydown.enter": "onEnter($event.type)"`（786 行目、第 2 引数を `,` でつなぐ）です。
 - 「host の値が文字列でない」「@HostBinding に引数 2 つ」「@HostListener の第 2 引数が配列でない」「selector: ''」「hostDirectives に関数」は、どれも `FatalDiagnosticError` なので analysis が無く、ɵdir も出ません。@HostBinding の引数の数は TypeScript も TS2554 で指摘します。

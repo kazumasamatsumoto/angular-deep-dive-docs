@@ -4,7 +4,7 @@
 
 > getDateFormatter が y・M・d・E・a・h・Z・w などの記号を dateGetter・dateStrGetter・timeZoneGetter・weekGetter に結び付ける表、ロケールのデータから曜日や月の名前を引く getDateTranslation、ISO の週番号（getThursdayThisIsoWeek）、timezone の '+0900' を分に直す timezoneToOffset と convertTimezoneToLocal。IANA のタイムゾーン名が使えない理由（#48279）。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-date-getters)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -700,7 +700,7 @@ open の issue #48279（2022-11、「IANA のタイムゾーンを日付の書�
 >
 > 「表を作る」を押すと、このサイトの本物の `formatDate`（@angular/common 22.2.6）を、表の行の記号 1 つ × 列の timezone 1 つごとに呼びます。`Y` だけは開発モードの検査（第 10 回の 5 節）に止められないよう `YYYY 'W'ww` で呼びます。下の「timezone の数字」は 895 行目と 909 行目を表示用に移植した計算で、この端末の `Date.parse` を使います。最後の列の名前は自由に変えられます。ja だけ extra（`B`）を登録します。en-US・fr・de の `B` は `NG02303` です。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cmn-date-getters)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - `formatDate(value, format, locale, timezone)` — format\_date.ts 87 — *[第 10 回](10-cmn-format-date.md)*
   - `date.getTimezoneOffset()` — 119 — *その日付の端末のオフセット*

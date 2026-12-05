@@ -4,7 +4,7 @@
 
 > transfer\_cache.ts がキーを作る行（params の並べ方・本文・\\0 の区切り）、同期で動く SHA-256 を手で書いている理由と 1 ステップずつの中身、本文を base64 にする行（32 KB ずつ）と blob の応答が空になる行、運ばれなかったヘッダーを開発モードで知らせる Proxy。キーの衝突を防ぐ修正（3192dccaa3e・a6c7fc5c13e）と、安全なハッシュへの差し替え（5f36274da3f）、Set-Cookie（f76e8a98c10）、開いている #70226・#70947 を、ライブのデモと Node の記録で確かめる。
 
-angular/angular · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/httpx-transfer-cache-key)
+angular/angular · 読了 約 13 分 · 発展
 
 ---
 
@@ -580,7 +580,7 @@ f76e8a98c10（2026-06-16）は、サーバーで受けた応答に `Set-Cookie` 
 >
 > ボタンを押すと、このサイトの依存の `@angular/common/http`（22.2.6）を `import()` で読み、`provideHttpClient()` と `ɵwithHttpTransferCache({includePostRequests: true})`（`provideClientHydration` が足すのと同じ関数）で注入器を作ります。`TransferState` は、`get(key)` の key を書き留めるように継承したものに差し替えます。リクエストを送ると、本物の `transferCacheInterceptorFn` がキーを作って `get` を呼ぶので、そのキーが見えます。「サーバー役」は、サーバーの 327〜333 行目と同じ形（112〜117 行目の 1 文字の名前）で、A の応答を A のキーに書きます。そのあと B を送ります。ネットワークには出ません。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/httpx-transfer-cache-key)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 押すと分かることです。
 

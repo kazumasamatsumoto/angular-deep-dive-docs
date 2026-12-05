@@ -4,7 +4,7 @@
 
 > imports に書いた CmpA を @defer の中だけで使うと、ɵcmp の dependencies から消え、Cmp\_Defer\_DepsFn の import("./cmp-a").then(m =&gt; m.CmpA) になる。resolveDeferBlocks が各ブロックの依存を集め、DeferredSymbolTracker が「その import 文を他で eager に使っていないか」を markAsDeferrableCandidate / canDefer で判定し、compile で import 文ごと削る手順。同じファイルの依存が import() にならない理由、HMR 有効時に全部 eager に戻る行、deferredImports が内部向けである注記。
 
-angular/angular · 読了 約 14 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/standalone-defer-deps)
+angular/angular · 読了 約 14 分 · 発展
 
 ---
 

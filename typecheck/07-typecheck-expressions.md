@@ -4,7 +4,7 @@
 
 > ops/expression.ts の tcbExpression と resolve（Scope を知る側）と、expression.ts の TcbExprTranslator（知らない側）の分担。演算子・関数呼び出し・$any()・代入・安全な参照（?.）・non-null（!）・テンプレートリテラル・typeof / void を TypeScript の式にする行と、括弧と位置のコメント /\*start,end\*/ の付け方。strictSafeNavigationTypes で ?. が変わる理由（View Engine の推論の再現を含む）、2026-08 の optional chaining の修正（e9ba39d671a）。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-expressions)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -650,7 +650,7 @@ x.ts:4 TS2532: Object is possibly 'undefined'.
 >
 > ボタンか Enter で、このサイトに入っている @angular/compiler 22.2.6 の generateTypeCheckBlock を 2 回呼びます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-expressions)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - `TcbExpressionOp.execute()` など — ops/\*.ts
   - `tcbExpression(ast, tcb, scope)` — ops/expression.ts:33

@@ -4,7 +4,7 @@
 
 > directives/reactive\_errors.ts・template\_driven\_errors.ts・error\_examples.ts・errors.ts・shared.ts・util.ts の未読の行：例外と警告の文と例、番号の正と負、shared.ts のトークンと小道具。わざと誤った使い方をして開発モードの本物の文を記録し、本番で何が残るかと並べる。
 
-angular/angular · 読了 約 11 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/fmd-errors)
+angular/angular · 読了 約 11 分 · 発展
 
 ---
 
@@ -265,7 +265,7 @@ origin/main では 60〜69 行目の `missingFormException` が消え、同じ�
 >
 > 場面ごとに別のアプリ（`createApplication`）を作り、部品を文書に付けない div に bootstrap します。`ctrlNameInModelGroup` だけは記録のみです（本番では Promise の中で `TypeError` が投げられ、ErrorHandler に届かずに console に出るため）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/fmd-errors)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 本番の列から分かることは 3 つです。
 

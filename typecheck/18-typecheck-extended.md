@@ -4,7 +4,7 @@
 
 > ExtendedTemplateCheckerImpl が TemplateCheck の一覧を TCB とテンプレートの AST の両方を見て走らせる仕組みと、16 の検査（invalid\_banana\_in\_box・nullish\_coalescing\_not\_nullable・interpolated\_signal\_not\_invoked など）のうち数個を 1 行ずつ。extendedDiagnostics の設定で警告・エラー・抑止を選ぶ行、新しい検査を足すときに触るファイルの一覧。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-extended)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -618,7 +618,7 @@ NgCompiler.makeCompilation が、TemplateTypeChecker・`ts.TypeChecker`（1691 �
 >
 > このサイトの @angular/compiler 22.2.6 の `parseTemplate` で R3 AST を作り、TemplateVisitor と同じ基底クラス `CombinedRecursiveAstVisitor` を継承した訪問者で歩きます（ボタンを押したときだけ）。印を付ける条件は、invalid\_banana\_in\_box の 34・37 行目と nullish\_coalescing\_not\_nullable の 36 行目を書き写したもので、**本物の検査は動かしていません**（compiler-cli は入っていない）。4 節の visitTemplate の上書きはしていないので、\*ngIf を書くと同じ節点が 2 度出ます。`??` があれば、型を見る検査が読みに行く TCB の行を共通部品の generateTypeCheckBlock で出します。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/typecheck-extended)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - 「(\[value\]) と \[(value)\]」を押すと、1 つ目の input の BoundEvent は名前が `[value]`、2 つ目は `valueChange` になります。双方向の正しい形はパーサが入力と `…Change` の出力の 2 つに分けるので、37 行目の条件に当たりません。
 - 「?? を使う」では、`title ?? '無題'` が Binary として 1 回訪れられ、TCB には `((this).title /*…*/) ?? ("無題" …)` の形で残ります。左辺の位置コメントが getSymbolOfNode の探す目印です。

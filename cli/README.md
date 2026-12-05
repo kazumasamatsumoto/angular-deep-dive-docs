@@ -6,7 +6,7 @@
 
 ng build は、esbuild の上に Angular コンパイラを差し込み、コンポーネントのスタイルを別に束ね、oxc で最適化し、遅延チャンクを整理し、budgets を検査して、最後にプリレンダーや i18n の差し込みを行います。ng serve の再ビルドは watcher とキャッシュで変わった所だけをやり直し、コンポーネントの HMR で画面を保ったまま差し替えます。ng generate / ng add / ng update は schematics の Tree の上で動き、すべての変更がいったん仮想の木に積まれてから書き出されます。起動から builder が呼ばれるまでは「起動の全手順」シリーズで追ったので、ここでは builder と schematics の中を 1 段ずつ読みます。
 
-全 16 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/cli)
+全 16 章
 
 1. [CLI とビルドの概観：ng コマンド・architect・builder・schematics](01-cli-overview.md)  
    ng のコマンドが「builder を呼ぶもの」（build / serve / test / extract-i18n、architect 経由）と「schematics を走らせるもの」（generate / new / add。update は独自に NodeWorkflow を作る）に分かれる全体図。@angular/build の application builder の段（コンパイル → スタイル → 最適化 → チャンク → budgets → 後処理）と、どの回がどこを扱うかの地図。登場するパッケージ（@angular/cli・@angular/build・@angular-devkit/architect・@angular-devkit/schematics・@schematics/angular）の表。

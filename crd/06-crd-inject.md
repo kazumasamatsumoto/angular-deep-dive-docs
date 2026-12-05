@@ -4,7 +4,7 @@
 
 > di/injector\_compatibility.ts・metadata.ts・metadata\_attr.ts・injector.ts・r3\_injector.ts の未読の行：inject の options（optional・self・skipSelf・host）、注入の文脈の外で呼んだとき、@Optional ほかのデコレーター、Injector.create と destroy。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/crd-inject)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -593,7 +593,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >  「開発モード」の列は、同じ関数（crd-inject.demo-inj.ts）を Node（domino の上の JIT）で開発モードで実行した記録です。例外の文は開発モードでしか出ないので、記録で見せます。「説明と違う」の行は左に印を付けます。  
 >  3 つ目の表（`deps` に `new Self()` などを入れる説明文の例）だけは記録の再生です。このページで `Self`・`SkipSelf`・`Host`・`Inject` の値を使うと、本番ビルドの最初に読む JS（Initial total）が 0.04 kB 増えたためです（デコレーターの本体は最初の chunk にもともとあり、遅延 chunk に渡す export の名前が 4 つ増える分）。constructor に付けるデコレーター（4 つ目の表）はコンパイルでフラグの数に変わるので、ページで動かしています。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/crd-inject)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

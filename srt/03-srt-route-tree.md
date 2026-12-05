@@ -4,7 +4,7 @@
 
 > routes/route-tree.ts の RouteTree が、経路を / で分けて 1 段ずつ decode し（53b9623b7b）、:param を \* にして木に入れ、段ごとに完全一致 → \* → \*\* の順で後戻りしながら照合する仕組み（4df97d1923 で insertionIndex の順をやめた）と、manifest に入れる toObject / fromObject。buildServerConfigRouteTree が serverRoutes を木にするときの検査と、route-config.ts の withRoutes・provideServerRendering の残りの行。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/srt-route-tree)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -300,7 +300,7 @@ $ git show 4df97d1923 -- …/routes/route-tree.ts   # 2025-01-24「enhance dynam
 >
 > この場面の URL 全部：10 件中 10 件が一致
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/srt-route-tree)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読めることです。`/user/new` は `Client`（`user/new` の完全一致）、`/user/42` は `Server`（`*`）、`/docs` は `docs/**` の serverRoute が Router の `docs` の子 `''` に当たった結果の `/docs`（Prerender）です。`/docs/intro/deep` は、結果の木に `docs/**` が無い（Router に `**` の子が無いので、結果の木は `/docs` と `/docs/intro` だけ）ので、根の `/**`（Server、404）に戻ります。serverRoutes の木では当たる型でも、結果の木には Router にある経路しか入りません。
 

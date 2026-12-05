@@ -4,7 +4,7 @@
 
 > テンプレートやスタイルだけが変わったとき、collectHmrCandidates が差し替え可能なコンポーネントを選ぶ行、dev-server が Vite の WebSocket で angular:component-update を送る行、ブラウザで ɵɵreplaceMetadata（core/src/render3/hmr.ts）が新しい定義を取り込み、既存の LView を作り直す行。HMR にならずに全体を読み直す場合（変更が 32 ファイルを超えたときなど）。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/cli-hmr)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -514,7 +514,7 @@ angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デ�
 >
 > hmr-candidates.ts 34〜37 行目：テンプレートのファイルを持つコンポーネントを候補に入れて次のファイルへ。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/cli-hmr)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 4. 更新モジュールを作る
 

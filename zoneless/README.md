@@ -6,7 +6,7 @@
 
 v21 から zoneless が既定です。「フラグを付けると zone.js が外れる」で終わらせず、誰が通知を出し、通知がどう dirty フラグになり、いつ tick が走るのかを 1 ステップずつ読みます。
 
-全 11 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/zoneless)
+全 11 章
 
 1. [zoneless は既定になった：internalCreateApplication が差し込む 3 つのプロバイダ](01-zoneless-default.md)  
    ChangeDetectionScheduler → ChangeDetectionSchedulerImpl、NgZone → NoopNgZone、ZONELESS\_ENABLED → true。provideZoneChangeDetection はこれを上書きしているだけ。

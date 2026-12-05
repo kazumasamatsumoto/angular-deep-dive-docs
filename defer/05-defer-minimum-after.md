@@ -4,7 +4,7 @@
 
 > applyDeferBlockStateWithScheduling・scheduleDeferBlockUpdate が、loading の after（表示を遅らせる）と minimum（最低限表示する）、placeholder の minimum を TimerScheduler の予定に直す行と、予定のあいだに来た次の状態を NEXT\_DEFER\_BLOCK\_STATE に覚えて予定が明けたら描く扱い。ɵɵdeferEnableTimerScheduling が、minimum や after を書いた塊でだけ渡され、consts の設定を tDetails に置いてタイマー付きの描き方を差し込む理由。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/defer-minimum-after)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -306,7 +306,7 @@ angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモ�
 >
 > 試し方：A を描いてすぐトリガーすると、placeholder の minimum（500 ms）が明けるまで本体は出ません（3 節の 375 行目で覚え、4 節で描く）。このページの chunk は小さいので、読み込みはたいてい 300 ms より早く終わり、A では `@loading` が作られません（357〜361 行目）。B は after が無いので、すぐ `@loading` が出て、読み込みが早くても 1 秒は残ります。読み込みが済んだ塊は `tDetails.loadingState` が COMPLETE のまま残るので、片付けてからもう一度描いてトリガーすると、`@loading` を通らずに本体が出ます（[第 7 回](07-defer-trigger-flow.md)の COMPLETE の枝）。読み込みを遅くする `ɵDEFER_BLOCK_DEPENDENCY_INTERCEPTOR` は開発モードでしか効かない（[第 6 回](06-defer-resource-loading.md)）ので、遅い場合は次の記録で見ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/defer-minimum-after)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 6. DEMO：読み込みの時間を変えた記録
 
@@ -316,7 +316,7 @@ angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモ�
 >
 > 場面のボタンを押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/defer-minimum-after)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることです（数字は記録の値）。
 

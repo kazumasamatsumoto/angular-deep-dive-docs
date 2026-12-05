@@ -4,7 +4,7 @@
 
 > translator/src/api/ast\_factory.ts と api/import\_generator.ts：AstFactory のインターフェースが求める各メソッド（文・式・リテラル・関数・テンプレート・型・ソースマップ）、演算子と変数の種類の文字の集まり、SourceMapRange とテンプレートの部品の形、ImportGenerator と ImportRequest の約束。同じ出力 AST を TypeScript 版と Babel 版（linker）の factory で直して呼び出しの順が同じことを確かめ、もう呼ばれない createThrowStatement を見る。
 
-angular/angular · 読了 約 11 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/trx-ast-factory)
+angular/angular · 読了 約 11 分 · 発展
 
 ---
 
@@ -716,7 +716,7 @@ angular/angular · 読了 約 11 分 · 発展 · [サイトで読む（デモ�
 >
 > 2 つの factory と `LinkerImportGenerator` は公開の入口に出ていません。記録のスクリプト rec-ch3.mjs は、`ExpressionTranslatorVisitor` の `visit…` を包んで、最初の訪問のときに `this.factory` を「呼び出しを書き留める Proxy」に差し替えるようにしてから、本物の ngtsc の部分コンパイルと Babel のリンカーを 1 回ずつ走らせ、そのとき使われた factory と import の係のクラスを取り出しました。そのクラスで、同じ出力 AST を TypeScript 版（ngtsc と同じ設定の `ImportManager`）と Babel 版（`LinkerImportGenerator`、ngImport は `i0`）で直しています。Babel 版はファイル名を app.js と app.ts の 2 通りにしました。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/trx-ast-factory)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - どの場面も、2 つの factory の呼び出しの回数と順が同じです。違うのは返ってくる節の種類（`PropertyAccessExpression` と `MemberExpression`、`Block` と `BlockStatement`）だけです。
 - 「型のついた関数と if」では、Babel 版は app.js のとき型を落とし、app.ts のとき `(rf: number, ctx: any): boolean` を残します（`typesEnabled`）。TypeScript 版はいつも型を作り、.js を書くときに TypeScript が消します。

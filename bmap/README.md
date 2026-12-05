@@ -6,7 +6,7 @@
 
 小さなコンポーネント 1 つを本物の ng build（22.2.7）にかけ、書いたテンプレート・CSS・class と、ビルドが出した JS・CSS・index.html、ブラウザで動いたあとの DOM を並べて見るシリーズです。テンプレートのコンパイル、スタイルのカプセル化、class のバインディング、index.html への差し込みは、それぞれ既存の章が詳しく読んでいるので、ここでは「どこがどう変わったか」の見取り図を作り、各段の詳しい話はその章へ渡します。これまで薄かった CSS の minify と、index.html にクリティカルな CSS とフォントを埋め込む行は、ここでソースを引いて読みます。
 
-全 3 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/bmap)
+全 3 章
 
 1. [コンポーネントの前と後：テンプレートと class は JS に、CSS は styles の文字列に](01-bmap-component.md)  
    \[class.x\]・@if・ng-content を使う小さなコンポーネントを ng build（development と production）にかけ、出力の JS の ɵcmp（template 関数の命令・consts・decls と vars・inputs のフラグ・styles の \[\_ngcontent-%COMP%\]）と、ブラウザで動いたあとの DOM（\_nghost-ng-c… と \_ngcontent-ng-c… の属性、付いた class、@if の目印のコメント）を並べる。production で消えるものと残るもの、styles が \_cN の変数になる条件（定数プール）、%COMP% が APP\_ID と定義の形のハッシュ（c663675611）に置き換わることを本物の値で確かめる。

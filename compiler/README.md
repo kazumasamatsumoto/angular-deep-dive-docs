@@ -6,7 +6,7 @@
 
 コンポーネントの template は、ビルド時に 5 つの段を通って JavaScript の関数になります。HTML の字句解析と構文解析で要素の木を作り、式のパーサとバインディングのパーサで \[prop\] や (event) や {{ }} を式の木にし、R3 AST という Angular 専用の木に組み替えます。そこからディレクティブを照合し、テンプレートパイプラインの IR（create と update の 2 本の命令リスト）に写して、74 個のフェーズで slot の番号、変数、定数配列、advance() を決め、最後に出力用の AST から JS を書き出します。同じ R3 AST から型検査用の TypeScript（Type Check Block）も作られます。compiler と compiler-cli の実際の行で、1 ステップずつ追います。
 
-全 18 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/compiler)
+全 18 章
 
 1. [テンプレートが JS になるまで：パーサ・R3 AST・IR・74 個のフェーズの全体図](01-compiler.md)  
    実際の ngc 出力を見ながら、テンプレート文字列 → トークン → HTML AST → R3 AST → IR → 74 個のフェーズ → 出力という全体図と、AOT・JIT・リンカが同じ compileComponentFromMetadata に合流することを押さえる。

@@ -4,7 +4,7 @@
 
 > params.ts の UrlCodec と AngularJSUrlCodec が、URL を分け（parse）・decode し・組み立てる（encodePath・encodeSearch・encodeHash・normalize）行、AngularJS の encodeUriQuery・encodeUriSegment との合わせ方、Safari の修正（#32959）、query の解析で Object.hasOwn を使う修正（e5c37f21de3）、閉じた 2 つの PR（/index.html の #69023・壊れた % の #69061）。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/lshim-params)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -491,7 +491,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > この URL は記録にあります。ページの上の写しの値は、記録した 22.1.6 の値と同じです。同じ URL を `$$parse` に渡した結果を並べます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/lshim-params)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 - **`/docs/index.html` と `/docs/indexXhtml`**: AngularJS の `url()` は入れたままの path を返し、`$locationShim` の `url()` は `/docs` です。`path()` はどちらも入れたままです（2 節と 4 節）。
 - **`/a%2Fb/c`**: どちらも `%2F` を残します（3 節）。[第 3 回](03-lshim-api.md)の `url()` の setter で違いが出たのは、AngularJS の `url()` の方が `decodeURIComponent` を使うからで、`$$parse` の道では同じです。

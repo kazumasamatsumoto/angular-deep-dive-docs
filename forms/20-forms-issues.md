@@ -4,7 +4,7 @@
 
 > area: forms と forms: \* のラベルで open の issue 159 件を分け、forms: signals が半数を超えることと、state: confirmed のまま残る古い issue（#14988・#48350 など）がこのシリーズのどの回の行の話かを読む。最近マージされた forms の PR 30 本の大きさと種類（docs / test / fix / refactor / perf）を並べ、小さな変更が多いことを見る。issue を手元の spec で再現する下書きと、コメントで役に立つ書き方。2026-11-01 時点のスナップショット。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/forms-issues)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -80,7 +80,7 @@ open の `area: forms` 159 件に付いている `forms: *` のラベルを数�
 >
 > 作られた年ごとの件数（open のまま残っているもの）：
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/forms-issues)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 2. state: confirmed のまま残っている古い issue
 

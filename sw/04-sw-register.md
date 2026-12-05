@@ -4,7 +4,7 @@
 
 > provideServiceWorker と ServiceWorkerModule.register が、アプリの初期化のあとに navigator.serviceWorker.register を呼ぶまで（provider.ts の ngswAppInitializer）。registrationStrategy の registerWhenStable:30000（既定）・registerImmediately・registerWithDelay・Observable、enabled: false や対応しないブラウザのときの NgswCommChannel、SwRegistrationOptions。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/sw-register)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -350,7 +350,7 @@ NgModule のアプリ向けの `ServiceWorkerModule.register` は、同じ関数
 >
 > 下のボタンは、このブラウザの本物の `setTimeout` に 83 行目と同じ値を渡して、何 ms で呼ばれるかを測ります（Service Worker とは関係なく、タイマーだけ）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/sw-register)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 2026-11-03 にこのマシンの Chrome（このページの開発ビルド）で「測る」を押すと、`NaN` は 2.5 ms、`0` は 0.0 ms、231 は 4.7 ms、比べるための 50 は 50.8 ms で呼ばれました。`NaN` を渡したタイマーは、ほぼすぐに鳴ります。
 

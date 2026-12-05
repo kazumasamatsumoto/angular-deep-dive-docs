@@ -4,7 +4,7 @@
 
 > signal-queries-migration の宣言の書き直し（残す option・required の判断・override が落ちる修飾子）、移せないクエリの数え方と tsconfig をまたぐ合流、output-migration の設定・合流・テンプレートの .next の探し方、v22 の model-output が model() と同名の Change の output を見つけて input() と linkedSignal() に分ける入口。
 
-angular/angular · 読了 約 12 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/migx-queries-outputs)
+angular/angular · 読了 約 12 分 · 発展
 
 ---
 
@@ -731,7 +731,7 @@ output の側は 2 通りで集めます。`@Output()` は 108〜112 行目で�
 >
 > `signal-queries-migration`（option `{"insertTodos":true}`、tsconfig `{"compilerOptions":{"strict":true,"noImplicitOverride":true}}`）:  書き換えられました。型検査（本物の @angular/core 22.2.7）: 0 → 0 件。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/migx-queries-outputs)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 | 入力 | 結果 | 理由 |
 | --- | --- | --- |

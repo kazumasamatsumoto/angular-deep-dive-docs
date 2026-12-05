@@ -4,7 +4,7 @@
 
 > dirtyFlags が None なら何もしない。RootEffects を流し、ビューを Targeted で走査し、afterRender を実行し、まだ dirty なら最大 100 回ループする。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/zoneless-tick)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -414,7 +414,7 @@ angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモ�
 >
 > 本物の分岐（594 / 619 / 626 / 660 / 664 / 681 / 705 行目）と同じ条件で、通る行を順に並べます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/zoneless-tick)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

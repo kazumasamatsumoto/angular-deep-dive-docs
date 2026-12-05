@@ -4,7 +4,7 @@
 
 > application\_builder.ts の initializeApplication・setupBuildOptions・runEsbuild と utils.ts・polyfills-plugin.ts・polyfills/ が、テストのファイルを entry にした application builder の options（index なし・hash なし・aot の既定が偽で JIT）を作り、polyfills を jasmine の前と後（zone.js/testing・jasmine の大域の後片付け）に分け、Karma の files をほぼすべて module にして並べ替え、TestBed を初期化する仮想のファイルを作って一時ディレクトリに書き出す行。preserveSymlinks（95d16dc521・41bd100dd8）、localize（75c1dce387・0010b922f8）、届いていなかった progress と poll（0edb6c646f）。
 
-angular/angular-cli · 読了 約 13 分 · 発展 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/kar-build)
+angular/angular-cli · 読了 約 13 分 · 発展
 
 ---
 
@@ -570,7 +570,7 @@ $ git show 701bde4818 --stat   # 2026-08-26「preserve duplicate bundle filename
 >
 > karmaConfig を書かない（builder の既定の設定）
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/kar-build)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読めることを並べます。
 
@@ -586,7 +586,7 @@ $ git show 701bde4818 --stat   # 2026-08-26「preserve duplicate bundle filename
 >
 > （ボタンを押すと結果が出ます）
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/kar-build)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## テストと直し方
 

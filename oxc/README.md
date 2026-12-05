@@ -6,7 +6,7 @@
 
 @angular/build は、TypeScript をコンパイルしたあとの JavaScript を、もう一度 oxc-parser で読んで書き換えています。部分コンパイルのライブラリを仕上げる linker、tree shaking のための pure の印、Angular のメタデータの削除、静的メンバーと enum の包み直しが、1 回の走査にまとめられています。既存の cli-javascript-transformer と cli-linker の章が大筋を書いたので、このシリーズはその内側に入ります。transform 関数の判定（tslib と babel のヘルパー、isPure、静的プロパティの解析）、スタックで書いた後順の走査、linker が部分宣言を読む OxcAstHost と出力を文字列で組む StringAstFactory を読みます。TypeScript の側で働く 3 つの transformer（JIT の resource の置き換え、bootstrap の置き換え、Web Worker）と、2026 年の修正と spec も読みます。
 
-全 5 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/oxc)
+全 5 章
 
 1. [transform の 1 回の走査：何を見て、どこに印を付けるか](01-oxc-transform-pass.md)  
    tools/oxc/oxc-transform.ts の transform が、oxc-parser で読んだ AST を 1 回たどる間に、linker の呼び出し・pure の印・メタデータの削除・静的メンバーと enum の包み直しを、どの判定（tslib と babel のヘルパー名、isPure、canWrapProperty、analyzeClassStaticProperties）で決め、magic-string に書くか。enum と隣り合うクラスで構文が壊れた件の直し（bad31421cb・199a864df9・abd8ec9f3e）、source map の作り方（87551ad5c5・18e4b93a9f）、Bun が // コメントの中の pure の注釈を読んだ件（675f1f5274）。

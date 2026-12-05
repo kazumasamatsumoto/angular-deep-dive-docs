@@ -4,7 +4,7 @@
 
 > deferBlockBehavior（Playthrough が既定、Manual）が DEFER\_BLOCK\_CONFIG としてテストモジュールに入る行、fixture.getDeferBlocks が LView から defer ブロックを集める仕組み、DeferBlockFixture.render が状態のテンプレートの有無を確かめ、Complete なら依存を読み込み、タイマーを飛ばして描く手順、入れ子の getDeferBlocks。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/testing-defer)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -489,7 +489,7 @@ angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモ�
 >
 > 本物のアプリでは、①はボタンを押した瞬間に @loading が作られ、最短 800 ms たってから本体に替わります（`minimum` のタイマー）。テストの `Manual` では、同じテンプレートで `render(DeferBlockState.Loading)` と `render(DeferBlockState.Complete)` を順に呼べば、クリックも 800 ms の待ちもなく、それぞれの状態がすぐ描かれます（3 節の 49〜50 行目の `skipTimerScheduling`）。②はテストの `Manual` ではチェックを入れても進みません（1 節の 502〜503 行目）。`Playthrough` なら、チェックに当たる `flag.set(true)` のあと `await fixture.whenStable()` で本体が出ます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/testing-defer)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 

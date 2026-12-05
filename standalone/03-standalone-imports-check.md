@@ -4,7 +4,7 @@
 
 > ngtsc の ComponentDecoratorHandler.analyze が imports を評価して平坦化する手順、standalone でないコンポーネントに imports を書いたとき（NG2010）、standalone でないものを import したとき（NG2011）、コンポーネントでも directive でも pipe でも NgModule でもないものを import したときのエラー。StandaloneComponentScopeReader が「自分自身」をスコープに最初に入れる行と isPoisoned。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/standalone-imports-check)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 

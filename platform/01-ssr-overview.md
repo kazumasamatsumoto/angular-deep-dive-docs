@@ -4,7 +4,7 @@
 
 > リクエスト（またはビルド時のプリレンダー）→ AngularAppEngine → renderAngular（または renderApplication）→ platformServer と domino → whenStable → annotateForHydration → serializeDocument、ブラウザで bootstrapApplication → provideClientHydration → DOM ノードの確保 → 確保されなかったノードの片付け、という全体図。どの回がどこを扱うかの地図と、登場する関数・トークン・HTML の印（ngh / ngcm / nghm / ng-state / ng-server-context / jsaction / ngb）の表。
 
-angular/angular · 読了 約 12 分 · 基礎 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/ssr-overview)
+angular/angular · 読了 約 12 分 · 基礎
 
 ---
 
@@ -195,7 +195,7 @@ export const appConfig: ApplicationConfig = {
 >
 > ボタンを押すと `fetch(location.pathname)` でこのページの HTML を同じオリジンから取り直し、`DOMParser` で解析して印を数えます（スクリプトは実行されません）。右の列は、いまブラウザが持っている DOM を同じ方法で数えたものです。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/ssr-overview)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 結果の読み方です。
 

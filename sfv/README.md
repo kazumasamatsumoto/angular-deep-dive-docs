@@ -6,7 +6,7 @@
 
 required・min・maxLength・email・pattern・minDate といった Signal Forms の組み込みの検証は、どれも数十行の関数で、最後は validate と metadata の呼び出しに下ります。既存の forms-sf-validation が validate と非同期の検証を、forms-sf-rules-metadata が metadata の仕組みを読んだので、このシリーズはその上に乗る組み込みの検証を 1 つずつ読みます。when・message・error の共通の設定と、空の値を検証しない isEmpty、上限と下限を metadata に載せて \[formField\] の min や maxlength 属性に渡す仕組み、日付の上限下限が MIN の metadata に別の鍵を指させる書き方、エラーの型と既定のメッセージを順に追います。
 
-全 5 章 · [サイトで読む](https://angular-deep-dive-cyan.vercel.app/series/sfv)
+全 5 章
 
 1. [共通の形：when・message・error と、空の値を検証しない isEmpty](01-sfv-common.md)  
    validation/util.ts の BaseValidatorConfig（message と error のどちらか一方、when）、getOption・isEmpty・normalizeErrors、email.ts と pattern.ts が validate に下りるまでの行。空文字・null・false・NaN を検証しない理由と、required だけが空を見る分担（467b37b4b42）、when が email では検証の関数、pattern では metadata の側で評価される違い（df54e6a7b2e）、g フラグの RegExp を pattern に渡すと lastIndex で結果が交互に変わること。

@@ -4,7 +4,7 @@
 
 > triggerResourceLoading が dependencyResolverFn を呼んで import() を始め、Promise.allSettled で待ち、読み込んだディレクティブとパイプを TView の registry に足す（addDepsToRegistry）行、失敗したときに Failed になって error のテンプレートを出す行、DEFER\_BLOCK\_DEPENDENCY\_INTERCEPTOR、読み込み中の PendingTasks、2 つのトリガーが同時に来たときに loadingPromise を共有する行。
 
-angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/defer-resource-loading)
+angular/angular · 読了 約 13 分 · 中核
 
 ---
 
@@ -318,7 +318,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > 本番のビルドで、`defer-rl-widget` の文字列が章の chunk とは別の chunk にだけ入っていることを確かめています（「テストと直し方」の節）。`isStable` の列は、押してから 1 秒の間の変化を貯めて最後に出したものです。押した直後に `false`（3 節の 207 行目）になり、読み込みと描画が済むと `true` に戻ります（6 節の 311 行目）。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/defer-resource-loading)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## 9. DEMO：成功・共有・失敗の記録
 
@@ -328,7 +328,7 @@ angular/angular · 読了 約 13 分 · 中核 · [サイトで読む（デモ�
 >
 > 場面のボタンを押してください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/defer-resource-loading)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることです。
 

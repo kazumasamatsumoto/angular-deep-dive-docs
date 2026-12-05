@@ -4,7 +4,7 @@
 
 > platform-server で描画するとき、shouldAttachTrigger がトリガーの種類ごとに答えを変え、ふつうのトリガーは placeholder を描いて shouldTriggerDeferBlock で止まる行（when が最初から true の塊と on immediate ＋ @loading の塊は placeholder も出ない）。hydrate トリガーの付いた塊だけが triggerDeferBlock(Hydrate) で依存を読んで中身まで描かれる分かれ道と、ハイドレーションの情報（s・dN・\_\_nghDeferData\_\_・ngh=dN・jsaction）に塊がどう記録されるか（詳しくは hydration-annotate・incremental-hydration へリンク）。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/defer-server)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -374,7 +374,7 @@ HTML にする直前、platform-server は `annotateForHydration` を呼び、�
 >
 > 上のボタンで描き方を選んでください。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/defer-server)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 記録から読み取れることです。
 

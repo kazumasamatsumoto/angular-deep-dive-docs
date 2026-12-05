@@ -4,7 +4,7 @@
 
 > DomRendererFactory2 のコンストラクタ（EventManager・SharedStylesHost・APP\_ID・REMOVE\_STYLES\_ON\_COMPONENT\_DESTROY・DOCUMENT・NgZone・CSP\_NONCE・TracingService・CSS\_VAR\_NAMESPACE）と、そこで 1 つだけ作る defaultRenderer。createRenderer は element か type が無ければ defaultRenderer、サーバーでは ShadowDom を Emulated に替え、Emulated と None の renderer だけを rendererByCompId に覚える（ShadowDom の 2 つは毎回作る）。id がぶつかったときの NG0912、HMR の componentReplaced。ページの上で 4 つのカプセル化を 2 つずつ描いて比べるデモ。
 
-angular/angular · 読了 約 12 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/domr-renderer-factory)
+angular/angular · 読了 約 12 分 · 中核
 
 ---
 
@@ -346,7 +346,7 @@ platform-server の spec です。`ShadowDom` のコンポーネントをサー�
 >
 > 「描く」を押すたびに、同じ記録係でもう 1 回描きます。「片付ける」で全部 destroy して記録係も捨てます。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/domr-renderer-factory)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 headless Chrome の開発ビルドで「描く」を 2 回、「直接呼ぶ」を 1 回押した結果です。
 

@@ -4,7 +4,7 @@
 
 > getAllRouteGuards が「離れる経路」と「入る経路」を分け、runCanDeactivateChecks → runCanActivateChecks の順で動く。関数ガードの runInInjectionContext、prioritizedGuardValue、UrlTree / RedirectCommand を返したときの redirectIfUrlTree、runGuardsAndResolvers の既定。
 
-angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモが動きます）](https://angular-deep-dive-cyan.vercel.app/chapter/router-guards)
+angular/angular · 読了 約 14 分 · 中核
 
 ---
 
@@ -949,7 +949,7 @@ angular/angular · 読了 約 14 分 · 中核 · [サイトで読む（デモ�
 >
 > preactivation.ts の getChildRouteGuards / getRouteGuards / deactivateRouteAndItsChildren と、check\_guards.ts の checkGuards の分岐を同じ順で辿ります。Route 設定は `admin`（canActivate: authGuard / canActivateChild: roleGuard）→ `users/:id`（canActivate: userGuard / canDeactivate: unsavedGuard）、`settings`（canDeactivate: unsavedGuard）、`home`。省略: 名前付き outlet、componentless Route、非同期ガードの完了順。
 >
-> ▶ [このデモはサイトで動かせます](https://angular-deep-dive-cyan.vercel.app/chapter/router-guards)
+> （ボタンで動かすデモです。Markdown では説明だけを載せています。）
 
 ## ここまでの呼び出し
 
