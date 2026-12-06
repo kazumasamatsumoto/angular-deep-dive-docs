@@ -4,7 +4,7 @@
 
 > RouterLink のクリック → navigateByUrl → NavigationTransitions → history.pushState → RouterOutlet.activateWith。ブラウザの戻るボタンは popstate から同じ道へ入る。
 
-angular/angular · 読了 約 14 分 · 中核
+angular/angular · 読了 約 14 分 · 中核 · [▶ 動画で見る](https://youtu.be/N0zDfmLcPFk)
 
 ---
 

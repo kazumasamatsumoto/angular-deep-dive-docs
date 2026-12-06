@@ -32,5 +32,5 @@
    renderView がテンプレート関数を Create で呼び、DOM を組む。続く tick が Update で呼び、値を流し込む。同じ関数を 2 回呼ぶ理由。
 12. [クリックから画面が変わるまで](12-boot-click-to-paint.md) · [▶ 動画](https://youtu.be/rzEwXEheB1I)  
    ɵɵlistener → wrapListener → markViewDirty → scheduler.notify → setTimeout と rAF の競走 → tick → refreshView。既定の zoneless での 1 往復。
-13. [SPA の「ページ遷移」で起きていること](13-boot-spa-navigation.md)  
+13. [SPA の「ページ遷移」で起きていること](13-boot-spa-navigation.md) · [▶ 動画](https://youtu.be/N0zDfmLcPFk)  
    RouterLink のクリック → navigateByUrl → NavigationTransitions → history.pushState → RouterOutlet.activateWith。ブラウザの戻るボタンは popstate から同じ道へ入る。
