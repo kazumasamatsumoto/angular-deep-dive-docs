@@ -4,7 +4,7 @@
 
 > LView が Array を継承していること、インスタンスが型紙の slice() で作られること、ライフサイクルフックが TView 側にあることをソースから読む。
 
-angular/angular · 読了 約 12 分 · 中核
+angular/angular · 読了 約 12 分 · 中核 · [▶ 動画で見る](https://youtu.be/qNwvoVnnHag)
 
 ---
 

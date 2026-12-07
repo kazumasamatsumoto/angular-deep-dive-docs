@@ -8,7 +8,7 @@
 
 全 17 章
 
-1. [コンポーネントの実体は配列だった（概観）](01-component.md)  
+1. [コンポーネントの実体は配列だった（概観）](01-component.md) · [▶ 動画](https://youtu.be/qNwvoVnnHag)  
    LView が Array を継承していること、インスタンスが型紙の slice() で作られること、ライフサイクルフックが TView 側にあることをソースから読む。
 2. [Ivy とは何か：ɵcmp にテンプレートが関数として入っている](02-ivy-overview.md)  
    ɵɵdefineComponent が受け取る decls / vars / consts / template。コンポーネントの外を知らずにコンパイルできる「局所性」が、Ivy の設計の中心にある。
