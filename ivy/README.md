@@ -10,7 +10,7 @@
 
 1. [コンポーネントの実体は配列だった（概観）](01-component.md) · [▶ 動画](https://youtu.be/qNwvoVnnHag)  
    LView が Array を継承していること、インスタンスが型紙の slice() で作られること、ライフサイクルフックが TView 側にあることをソースから読む。
-2. [Ivy とは何か：ɵcmp にテンプレートが関数として入っている](02-ivy-overview.md)  
+2. [Ivy とは何か：ɵcmp にテンプレートが関数として入っている](02-ivy-overview.md) · [▶ 動画](https://youtu.be/Ew1OYJwgYlA)  
    ɵɵdefineComponent が受け取る decls / vars / consts / template。コンポーネントの外を知らずにコンパイルできる「局所性」が、Ivy の設計の中心にある。
 3. [テンプレート関数と RenderFlags：同じ関数を Create と Update で 2 回呼ぶ](03-ivy-template-function.md)  
    rf & 1 のブロックは DOM を作り、rf & 2 のブロックは値を流す。executeTemplate がどう呼び分け、ɵɵadvance が「今どの要素か」を進めるか。

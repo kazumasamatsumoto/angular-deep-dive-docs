@@ -4,7 +4,7 @@
 
 > ɵɵdefineComponent が受け取る decls / vars / consts / template。コンポーネントの外を知らずにコンパイルできる「局所性」が、Ivy の設計の中心にある。
 
-angular/angular · 読了 約 12 分 · 中核
+angular/angular · 読了 約 12 分 · 中核 · [▶ 動画で見る](https://youtu.be/Ew1OYJwgYlA)
 
 ---
 
