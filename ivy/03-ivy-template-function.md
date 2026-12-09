@@ -4,7 +4,7 @@
 
 > rf & 1 のブロックは DOM を作り、rf & 2 のブロックは値を流す。executeTemplate がどう呼び分け、ɵɵadvance が「今どの要素か」を進めるか。
 
-angular/angular · 読了 約 11 分 · 中核
+angular/angular · 読了 約 11 分 · 中核 · [▶ 動画で見る](https://youtu.be/kfpTX7P2xjM)
 
 ---
 
