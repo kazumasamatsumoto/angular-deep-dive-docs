@@ -4,7 +4,7 @@
 
 > type / index / child / next / parent / directiveStart / directiveEnd / flags / attrs。要素 1 つにつき 1 個、全インスタンスで共有される。
 
-angular/angular · 読了 約 13 分 · 中核
+angular/angular · 読了 約 13 分 · 中核 · [▶ 動画で見る](https://youtu.be/PjooAUsfX58)
 
 ---
 
