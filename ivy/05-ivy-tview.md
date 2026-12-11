@@ -4,7 +4,7 @@
 
 > type / blueprint / data / bindingStartIndex / expandoStartIndex / フック配列 / components。createTView が何を初期化し、def.tView にどうキャッシュされるか。
 
-angular/angular · 読了 約 14 分 · 中核
+angular/angular · 読了 約 14 分 · 中核 · [▶ 動画で見る](https://youtu.be/1MfJK7JluQU)
 
 ---
 

@@ -16,7 +16,7 @@
    rf & 1 のブロックは DOM を作り、rf & 2 のブロックは値を流す。executeTemplate がどう呼び分け、ɵɵadvance が「今どの要素か」を進めるか。
 4. [TNode：テンプレートの 1 ノードぶんの静的情報](04-ivy-tnode.md) · [▶ 動画](https://youtu.be/PjooAUsfX58)  
    type / index / child / next / parent / directiveStart / directiveEnd / flags / attrs。要素 1 つにつき 1 個、全インスタンスで共有される。
-5. [TView：テンプレートの設計図](05-ivy-tview.md)  
+5. [TView：テンプレートの設計図](05-ivy-tview.md) · [▶ 動画](https://youtu.be/1MfJK7JluQU)  
    type / blueprint / data / bindingStartIndex / expandoStartIndex / フック配列 / components。createTView が何を初期化し、def.tView にどうキャッシュされるか。
 6. [LView：インスタンスごとの 28 + decls + vars + expando](06-ivy-lview.md) · [▶ 動画](https://youtu.be/j4QjJdvD9QE)  
    HEADER の 28 スロットを 1 つずつ。createLView が blueprint.slice() で配列を作り、HOST・CONTEXT・INJECTOR・RENDERER を埋めていく手順。
