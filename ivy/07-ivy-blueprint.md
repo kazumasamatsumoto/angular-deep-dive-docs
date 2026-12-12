@@ -4,7 +4,7 @@
 
 > VIEW\_DATA.md に描かれた 4 区画。syncViewWithBlueprint で足りないぶんを伸ばし、allocExpando で末尾に追加する。番号 = 意味、という約束。
 
-angular/angular · 読了 約 11 分 · 中核
+angular/angular · 読了 約 11 分 · 中核 · [▶ 動画で見る](https://youtu.be/789E4bHWXf4)
 
 ---
 

@@ -20,7 +20,7 @@
    type / blueprint / data / bindingStartIndex / expandoStartIndex / フック配列 / components。createTView が何を初期化し、def.tView にどうキャッシュされるか。
 6. [LView：インスタンスごとの 28 + decls + vars + expando](06-ivy-lview.md) · [▶ 動画](https://youtu.be/j4QjJdvD9QE)  
    HEADER の 28 スロットを 1 つずつ。createLView が blueprint.slice() で配列を作り、HOST・CONTEXT・INJECTOR・RENDERER を埋めていく手順。
-7. [blueprint と TData：同じ番号で 2 本の配列を引く](07-ivy-blueprint.md)  
+7. [blueprint と TData：同じ番号で 2 本の配列を引く](07-ivy-blueprint.md) · [▶ 動画](https://youtu.be/789E4bHWXf4)  
    VIEW\_DATA.md に描かれた 4 区画。syncViewWithBlueprint で足りないぶんを伸ばし、allocExpando で末尾に追加する。番号 = 意味、という約束。
 8. [firstCreatePass：最初の 1 インスタンスだけがする仕事](08-ivy-first-create-pass.md)  
    elementStartFirstCreatePass で TNode を作り、ディレクティブを照合し、フックを登録する。2 インスタンス目は tView.data\[index\] を読むだけ。
