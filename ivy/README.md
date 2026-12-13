@@ -22,7 +22,7 @@
    HEADER の 28 スロットを 1 つずつ。createLView が blueprint.slice() で配列を作り、HOST・CONTEXT・INJECTOR・RENDERER を埋めていく手順。
 7. [blueprint と TData：同じ番号で 2 本の配列を引く](07-ivy-blueprint.md) · [▶ 動画](https://youtu.be/789E4bHWXf4)  
    VIEW\_DATA.md に描かれた 4 区画。syncViewWithBlueprint で足りないぶんを伸ばし、allocExpando で末尾に追加する。番号 = 意味、という約束。
-8. [firstCreatePass：最初の 1 インスタンスだけがする仕事](08-ivy-first-create-pass.md)  
+8. [firstCreatePass：最初の 1 インスタンスだけがする仕事](08-ivy-first-create-pass.md) · [▶ 動画](https://youtu.be/mBeac6DNmgc)  
    elementStartFirstCreatePass で TNode を作り、ディレクティブを照合し、フックを登録する。2 インスタンス目は tView.data\[index\] を読むだけ。
 9. [DOM を組む命令：ɵɵelementStart / ɵɵtext / ɵɵelementEnd](09-ivy-create-instructions.md)  
    createElementNode → appendChild → getParentRElement。renderer 経由で要素を作り、親を見つけて挿す。elementEnd が閉じるのは TNode の木。

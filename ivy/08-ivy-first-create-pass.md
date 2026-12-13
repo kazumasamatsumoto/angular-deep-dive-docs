@@ -4,7 +4,7 @@
 
 > elementStartFirstCreatePass で TNode を作り、ディレクティブを照合し、フックを登録する。2 インスタンス目は tView.data\[index\] を読むだけ。
 
-angular/angular · 読了 約 13 分 · 発展
+angular/angular · 読了 約 13 分 · 発展 · [▶ 動画で見る](https://youtu.be/mBeac6DNmgc)
 
 ---
 
