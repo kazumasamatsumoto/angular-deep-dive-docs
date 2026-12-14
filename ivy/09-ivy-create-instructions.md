@@ -4,7 +4,7 @@
 
 > createElementNode → appendChild → getParentRElement。renderer 経由で要素を作り、親を見つけて挿す。elementEnd が閉じるのは TNode の木。
 
-angular/angular · 読了 約 12 分 · 中核
+angular/angular · 読了 約 12 分 · 中核 · [▶ 動画で見る](https://youtu.be/nJjCUMnlAEE)
 
 ---
 
