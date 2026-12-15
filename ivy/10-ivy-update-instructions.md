@@ -4,7 +4,7 @@
 
 > bindingIndex が前回の値の場所を指す。Object.is で比べ、変わっていなければ NO\_CHANGE。setPropertyAndInputs が DOM かディレクティブ入力かを振り分ける。
 
-angular/angular · 読了 約 12 分 · 中核
+angular/angular · 読了 約 12 分 · 中核 · [▶ 動画で見る](https://youtu.be/UkVMLdDz-jQ)
 
 ---
 

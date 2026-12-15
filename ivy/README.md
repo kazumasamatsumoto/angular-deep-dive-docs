@@ -26,7 +26,7 @@
    elementStartFirstCreatePass で TNode を作り、ディレクティブを照合し、フックを登録する。2 インスタンス目は tView.data\[index\] を読むだけ。
 9. [DOM を組む命令：ɵɵelementStart / ɵɵtext / ɵɵelementEnd](09-ivy-create-instructions.md) · [▶ 動画](https://youtu.be/nJjCUMnlAEE)  
    createElementNode → appendChild → getParentRElement。renderer 経由で要素を作り、親を見つけて挿す。elementEnd が閉じるのは TNode の木。
-10. [値を更新する命令：ɵɵproperty / ɵɵtextInterpolate と bindingUpdated](10-ivy-update-instructions.md)  
+10. [値を更新する命令：ɵɵproperty / ɵɵtextInterpolate と bindingUpdated](10-ivy-update-instructions.md) · [▶ 動画](https://youtu.be/UkVMLdDz-jQ)  
    bindingIndex が前回の値の場所を指す。Object.is で比べ、変わっていなければ NO\_CHANGE。setPropertyAndInputs が DOM かディレクティブ入力かを振り分ける。
 11. [LContainer：@if が入れ替えるビューの入れ物](11-ivy-lcontainer.md)  
    TYPE / NATIVE / VIEW\_REFS / CONTAINER\_HEADER\_OFFSET = 10。ɵɵtemplate がコメントノードを碇として置き、createAndRenderEmbeddedLView がそこにビューを足す。
