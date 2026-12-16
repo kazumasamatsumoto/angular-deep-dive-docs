@@ -4,7 +4,7 @@
 
 > TYPE / NATIVE / VIEW\_REFS / CONTAINER\_HEADER\_OFFSET = 10。ɵɵtemplate がコメントノードを碇として置き、createAndRenderEmbeddedLView がそこにビューを足す。
 
-angular/angular · 読了 約 12 分 · 中核
+angular/angular · 読了 約 12 分 · 中核 · [▶ 動画で見る](https://youtu.be/qcEZH1Lf0Wo)
 
 ---
 
