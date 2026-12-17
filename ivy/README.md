@@ -30,7 +30,7 @@
    bindingIndex が前回の値の場所を指す。Object.is で比べ、変わっていなければ NO\_CHANGE。setPropertyAndInputs が DOM かディレクティブ入力かを振り分ける。
 11. [LContainer：@if が入れ替えるビューの入れ物](11-ivy-lcontainer.md) · [▶ 動画](https://youtu.be/qcEZH1Lf0Wo)  
    TYPE / NATIVE / VIEW\_REFS / CONTAINER\_HEADER\_OFFSET = 10。ɵɵtemplate がコメントノードを碇として置き、createAndRenderEmbeddedLView がそこにビューを足す。
-12. [ビューの木をどう歩くか：CHILD\_HEAD / NEXT / PARENT / DECLARATION\_VIEW](12-ivy-view-tree.md)  
+12. [ビューの木をどう歩くか：CHILD\_HEAD / NEXT / PARENT / DECLARATION\_VIEW](12-ivy-view-tree.md) · [▶ 動画](https://youtu.be/Cd7pEfJ-2jY)  
    addToEndOfViewTree が連結リストを伸ばす。「どこに挿入されたか」の木と「どこで宣言されたか」の木は別で、ずれると transplanted view になる。
 13. [ライフサイクルフックは TView の数列](13-ivy-hooks.md)  
    registerPreOrderHooks / registerPostOrderHooks が \[index, fn, index, fn, …\] を積む。InitPhaseState の 2 ビットで ngOnInit を 1 回だけにする仕組み。

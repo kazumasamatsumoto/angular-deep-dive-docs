@@ -4,7 +4,7 @@
 
 > addToEndOfViewTree が連結リストを伸ばす。「どこに挿入されたか」の木と「どこで宣言されたか」の木は別で、ずれると transplanted view になる。
 
-angular/angular · 読了 約 12 分 · 発展
+angular/angular · 読了 約 12 分 · 発展 · [▶ 動画で見る](https://youtu.be/Cd7pEfJ-2jY)
 
 ---
 
