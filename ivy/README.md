@@ -32,7 +32,7 @@
    TYPE / NATIVE / VIEW\_REFS / CONTAINER\_HEADER\_OFFSET = 10。ɵɵtemplate がコメントノードを碇として置き、createAndRenderEmbeddedLView がそこにビューを足す。
 12. [ビューの木をどう歩くか：CHILD\_HEAD / NEXT / PARENT / DECLARATION\_VIEW](12-ivy-view-tree.md) · [▶ 動画](https://youtu.be/Cd7pEfJ-2jY)  
    addToEndOfViewTree が連結リストを伸ばす。「どこに挿入されたか」の木と「どこで宣言されたか」の木は別で、ずれると transplanted view になる。
-13. [ライフサイクルフックは TView の数列](13-ivy-hooks.md)  
+13. [ライフサイクルフックは TView の数列](13-ivy-hooks.md) · [▶ 動画](https://youtu.be/ylwASS9Q0nw)  
    registerPreOrderHooks / registerPostOrderHooks が \[index, fn, index, fn, …\] を積む。InitPhaseState の 2 ビットで ngOnInit を 1 回だけにする仕組み。
 14. [ディレクティブのインスタンス化と EXPANDO](14-ivy-directives.md)  
    instantiateAllDirectives が directiveStart から directiveEnd まで順に new する。インスタンスは LView の EXPANDO 区画に並び、属性からの初期入力はここで流れる。

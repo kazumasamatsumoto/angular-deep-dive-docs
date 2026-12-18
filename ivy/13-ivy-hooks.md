@@ -4,7 +4,7 @@
 
 > registerPreOrderHooks / registerPostOrderHooks が \[index, fn, index, fn, …\] を積む。InitPhaseState の 2 ビットで ngOnInit を 1 回だけにする仕組み。
 
-angular/angular · 読了 約 13 分 · 中核
+angular/angular · 読了 約 13 分 · 中核 · [▶ 動画で見る](https://youtu.be/ylwASS9Q0nw)
 
 ---
 
