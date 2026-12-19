@@ -4,7 +4,7 @@
 
 > instantiateAllDirectives が directiveStart から directiveEnd まで順に new する。インスタンスは LView の EXPANDO 区画に並び、属性からの初期入力はここで流れる。
 
-angular/angular · 読了 約 12 分 · 発展
+angular/angular · 読了 約 12 分 · 発展 · [▶ 動画で見る](https://youtu.be/eQQo4tcB358)
 
 ---
 

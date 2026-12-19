@@ -34,7 +34,7 @@
    addToEndOfViewTree が連結リストを伸ばす。「どこに挿入されたか」の木と「どこで宣言されたか」の木は別で、ずれると transplanted view になる。
 13. [ライフサイクルフックは TView の数列](13-ivy-hooks.md) · [▶ 動画](https://youtu.be/ylwASS9Q0nw)  
    registerPreOrderHooks / registerPostOrderHooks が \[index, fn, index, fn, …\] を積む。InitPhaseState の 2 ビットで ngOnInit を 1 回だけにする仕組み。
-14. [ディレクティブのインスタンス化と EXPANDO](14-ivy-directives.md)  
+14. [ディレクティブのインスタンス化と EXPANDO](14-ivy-directives.md) · [▶ 動画](https://youtu.be/eQQo4tcB358)  
    instantiateAllDirectives が directiveStart から directiveEnd まで順に new する。インスタンスは LView の EXPANDO 区画に並び、属性からの初期入力はここで流れる。
 15. [命令が「今どこか」を知る方法：LFrame と instructionState](15-ivy-lframe.md)  
    ɵɵelementStart(0, 'h1') には lView が渡されない。enterView / leaveView がグローバルなスタックを積み、bindingIndex と selectedIndex を持ち回る。
